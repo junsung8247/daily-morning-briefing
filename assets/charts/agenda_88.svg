@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
     <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">11/28 주말 글로벌 지정학·에너지 4대 긴급 속보 (내일 OPEC+ 장관회의 & 미-이란·우크라 전선)</text>
-    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">OPEC+ 2027 Q1 쿼터 동결 관측에 WTI는 $83대로 진정됐으나, 오만만 해상봉쇄 첫 무력화 타격으로 군사 긴장은 고조</text>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">11/29(일) OPEC+ 장관급 회의 D-DAY 4대 핵심 충돌 구도 & 중동·동유럽 전선</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">내부 생산능력 실사(MSC) 반발 + 2027 공급과잉 경고(IEA·리스타드) vs 호르무즈 전시 수출차질·운임 급등이 정면 대치</text>
     <line x1="450" y1="268" x2="190" y2="175" stroke="#eab308" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#e11d48" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#0284c7" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
     
     <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
     <circle cx="450" cy="268" r="72" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
-    <text x="450" y="262" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="900" text-anchor="middle">내</text>
-    <text x="450" y="286" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="14.5" font-weight="800" text-anchor="middle">일</text>
+    <text x="450" y="262" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="900" text-anchor="middle">1</text>
+    <text x="450" y="286" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="14.5" font-weight="800" text-anchor="middle">1</text>
     
     
         <g>
             <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#eab308" stroke-width="2.4"/>
-            <text x="190" y="157" fill="#eab308" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">11/29 OPEC+ Q1 동결 가닥</text>
+            <text x="190" y="157" fill="#eab308" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">2027 Q1 현행 동결 가닥</text>
             <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">WTI $83.08 (-0.72%)</text>
-            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">핵심 대표단 2027 Q1 목표치 동결 잠정 공감 + IEA 공급과잉 경고 vs 이라크·카자흐스탄 생산능력 재평가 반발</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">구조적 2027 쿼터 재편을 미루고 1월·Q1 기존 목표를 연장하는 '시간 벌기' 합의 유력(IEA·리스타드 공급과잉 경계)</text>
         </g>
         
         <g>
             <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#e11d48" stroke-width="2.4"/>
-            <text x="710" y="157" fill="#e11d48" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">미 CENTCOM 봉쇄돌파선 타격</text>
-            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">퍼시픽 아처호 무력화</text>
-            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">이란 반다르압바스 출항 팔라우 국적 화물선 추진장치 미군기 무력화 — 대이란 해상봉쇄 첫 실전 타격!</text>
+            <text x="710" y="157" fill="#e11d48" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">이라크·카자흐·러 3각 반발</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">실사 490만 vs 요구 520~600만</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">디골리어&맥노튼 MSC 실사에 이라크가 카르텔 잔류 미래까지 암시하며 격렬 반발 · 카자흐·러시아도 수치 이의 제기</text>
         </g>
         
         <g>
             <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-width="2.4"/>
-            <text x="190" y="347" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">우크라 툴라 타격·흑해 휴전안</text>
-            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">에프레모프 미사일연료 공장</text>
-            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">러 툴라주 합성고무(미사일연료) 공장 장거리 타격 동시, 곡물수출 보호 '흑해 휴전' 공식 제안(러 답변 대기)</text>
+            <text x="190" y="347" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">호르무즈 전시 차질·봉쇄타격</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">퍼시픽 아처호 무력화</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">미 CENTCOM 이란 봉쇄돌파선 첫 타격 + 해상보험·운임 폭등으로 중동 실제 수출량은 명목 쿼터를 하회하는 기현상</text>
         </g>
         
         <g>
             <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2.4"/>
-            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">루카셴코 균열 & 마러라고 온도차</text>
-            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">벨라루스 이례적 공개 의문</text>
-            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">루카셴코 러 침공 역사적 명분 공개 의문 + 트럼프·뤼터 마러라고 회동 직후 트럼프 '양측 도발 자제' 독자 메시지</text>
+            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">우크라 툴라 타격·흑해 휴전안</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">에프레모프 공장 · 루카셴코</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">러 미사일연료 공장 타격과 동시에 흑해 곡물 휴전 공식 제안 · 벨라루스 루카셴코 크렘린 명분 공개 의문</text>
         </g>
         
 </svg>
