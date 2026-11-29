@@ -195,46 +195,46 @@ AGENDAS_PART3 = [
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🔴 연준 'FOMC 블랙아웃 기간' 돌입 & 11월 BTC 현물 ETF 유출 '-$58억' 육박! (실시간 {{LIVE:btc}} · {{LIVE:btc_usd}}({{LIVE:btc_chg}}) — $59K~$60K 바닥 방어전!)",
-        "title": "[11/29 모닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_usd}}, {{LIVE:btc_chg}}) $59K~$60K 공방: 11월 ETF 유출 -$58억 육박 & 연준 FOMC 블랙아웃 경계",
-        "subtitle": "11월 한 달간 -22~23% 급락하며 역대 최악 현물 ETF 환매… 주말 24시간 유일 유동성 창구 속 12/4 미 고용·12월 수급 반전 대기!",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟡 일요일 밤 BTC '{{LIVE:btc}}({{LIVE:btc_chg}}) · {{LIVE:btc_usd}}' 플러스 반등 전환! (바이낸스 숏 $800~900만 청산·$60K 재타진 vs 11월 ETF 유출 -$58억·연준 블랙아웃 공방!)",
+        "title": "[11/29 이브닝] 비트코인 일요일 밤 반등({{LIVE:btc}} · {{LIVE:btc_usd}}, {{LIVE:btc_chg}}) $60K 재타진: 숏 청산·우크라 가상자산법 통과 vs 연준 블랙아웃",
+        "subtitle": "주말 저점 7,896만 원($59.1K) 딛고 장중 $60K 터치하며 숏 포지션 $800~900만 청산… 내일 월말 종가 & 12월 첫 주 ETF 수급 반전 주시!",
         "chartImage": "assets/charts/agenda_31.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
             "title": "비트코인 원화 시세(BTC-KRW) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · 11/29 아침 {{LIVE:btc}}({{LIVE:btc_usd}})로 7,900만 원대 바닥 공방 지속",
+            "subtitle": "실시간 API 연동 차트 · 11/29 밤 {{LIVE:btc}}({{LIVE:btc_chg}})로 플러스 전환하며 $60K·8,000만 원선 재도전",
             "labels": ["11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/28", "11/29"],
-            "values": [8950, 8750, 8550, 8350, 8029, 7893, 8121, 8211, 7896, 7918],
+            "values": [8950, 8750, 8550, 8350, 8029, 7893, 8121, 8211, 7896, 7943],
             "unit": "만원",
             "color": "#f97316",
             "benchmark_val": 8000.0,
-            "benchmark_label": "공방 핵심선 8,000만원",
+            "benchmark_label": "재돌파 기준선 8,000만원",
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "비트코인 시세 (실시간)", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 1개월 {{LIVE:btc_1m}} · 전일 저점(7,896만 원)서 소폭 반등하며 $59K~$60K 방어"},
-            {"label": "11월 ETF 역대급 이탈", "value": "월간 순유출 약 -$58억($5.8B) 육박", "change": "현물 ETF 출범 이후 최악의 월간 환매 — 현금성 자산 이탈 및 11월 누적 -22~23% 하락"},
-            {"label": "연준 블랙아웃 · 다음 주 일정", "value": "12/8~9 FOMC 침묵기 돌입 + 12/4 NFP", "change": "연준 인사 비둘기 발언 공백 속 주말 변동성 경계 — 12월 첫 주 ETF 유입 전환 여부가 분수령"}
+            {"label": "비트코인 시세 (실시간)", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 1개월 {{LIVE:btc_1m}} · 전일 저점(7,896만 원)서 반등하며 $60K 재타진"},
+            {"label": "주말 숏 청산 · 제도권 뉴스", "value": "바이낸스 BTC 숏 $800~900만 청산", "change": "장중 $60K 근접 반등에 숏 스퀴즈 출현 + 우크라 의회 '가상자산법'(소득세 5%·2027 발효) 통과"},
+            {"label": "11월 수급 · 다음 주 관건", "value": "11월 ETF -$58억 · 연준 블랙아웃", "change": "월간 -22~23% 급락 후 12월 첫 주 블랙록 IBIT 순유입 전환 및 12/4 미 고용보고서(NFP)가 분수령"}
         ],
         "facts": [
-            "11월 29일(일) 아침 08:00 KST 기준, 비트코인은 전날 저녁 7,896만 원($59.1K) 저점에서 소폭 숨을 고르며 **실시간 {{LIVE:btc}}({{LIVE:btc_chg}}), 글로벌 {{LIVE:btc_usd}}**에서 $59,000~$60,500 바닥 방어전을 이어가고 있습니다.",
-            "11월 비트코인이 월간 기준 **-22~23% 급락**하며 주식·금 반등에서 소외된 가장 큰 원인은 기관 자금의 대규모 현금화입니다. 최신 집계에 따르면 **11월 미국 비트코인 현물 ETF 누적 순유출이 거의 -$58억($5.8B)에 육박**해 출범 이래 최대 월간 유출을 기록 중입니다(FXEmpire·CoinGlass).",
-            "여기에 **12월 8~9일 FOMC를 앞둔 연준의 공식 침묵 기간(Blackout Period)**이 시작되면서 시장 불안을 달래줄 비둘기파 발언이 차단됐습니다. 아서 헤이즈(Arthur Hayes) 등 시장 전문가들은 전통 증시가 닫힌 주말 동안 크립토가 유일한 24시간 위험회피 출구로 쓰이는 구조를 경고하면서도, 월말 환매와 옵션 만기가 종료되는 **12월 첫 주(12/4 미 고용보고서 포함)**가 중기 바닥 확인의 분수령이 될 것으로 보고 있습니다(BeInCrypto)."
+            "11월 29일(일) 밤 기준, 비트코인이 전날 저녁 7,896만 원($59.1K) 바닥 테스트를 이겨내고 **실시간 {{LIVE:btc}}({{LIVE:btc_chg}}), 글로벌 {{LIVE:btc_usd}}**로 반등 전환에 성공했습니다. 주말 동안 장중 $60,000 심리적 저항선을 다시 두드리면서 바이낸스 등 주요 거래소에서 **약 $800만~$900만 규모의 비트코인 숏(공매도) 포지션이 강제 청산**됐습니다(Pluang).",
+            "다만 11월 월간 기준으로는 여전히 **-22~23% 하락권**에 머물러 있으며, 출범 이래 최대 규모인 **약 -$58억($5.8B)의 11월 미국 현물 ETF 누적 유출**과 **12/8~9 FOMC 앞둔 연준의 공식 침묵 기간(블랙아웃)** 부담이 상단을 누르고 있습니다(FXEmpire·BeInCrypto).",
+            "한편 글로벌 제도권 편입 뉴스도 이어졌습니다. 전쟁 중인 **우크라이나 의회(최고라다)가 2027년 중반 발효 예정인 포괄적 '가상자산 시장법'(초기 우대세율 소득세 5%+군사세 5%)을 공식 통과**시키며 법적 명확성과 국가 세수 확보 기반을 마련했습니다(The Block)."
         ],
-        "previousImplication": "토요일 저녁 7,896만 원($59.1K)까지 밀리며 11/25 저점 재시험을 확인하고 무레버리지 현물 BTC 95%+ 인내를 권고함 (11/28).",
-        "newCatalyst": "11월 미국 현물 ETF 누적 유출 -$58억 육박 확인 · 연준 FOMC 블랙아웃 기간 개시 속 BTC {{LIVE:btc}}({{LIVE:btc_usd}}) $59K~$60K 방어전.",
-        "updatedImplication": "현물 ETF 역대 최악의 월간 유출(-$58억)과 연준 블랙아웃 악재가 한꺼번에 쏟아지는 지금이야말로 **기관 투매의 클라이맥스(막바지 항복 구간)**에 근접한 자리임. 주말 변동성에 휩쓸린 선물·알트 매매를 철저히 배제하고, **7,800만~8,000만 원({{LIVE:btc}}) 구간 무레버리지 현물 BTC 95%+ 분할 적립**으로 12월 수급 반전을 대비해야 함.",
+        "previousImplication": "연준 블랙아웃 돌입과 11월 ETF -$58억 육박 유출 속 $59K~$60K 바닥 공방 구간으로 진단함 (11/29 모닝).",
+        "newCatalyst": "일요일 밤 BTC {{LIVE:btc}}({{LIVE:btc_usd}}, {{LIVE:btc_chg}}) 플러스 전환·바이낸스 숏 $800~900만 청산 및 우크라 가상자산법 공식 통과.",
+        "updatedImplication": "연준 블랙아웃과 11월 역대급 ETF 유출(-$58억)에도 **$59K(7,900만 원) 바닥이 사흘째 깨지지 않고 주말 숏 청산 반등이 출현**한 점은 강한 매도 피로 신호임. 내일(11/30) 월말 종가 마감과 12월 첫 주 IBIT ETF 유입 전환을 확인하기 전까지 **무레버리지 현물 BTC 95%+ 보유·분할 적립** 원칙을 흔들림 없이 지켜야 함.",
         "implicationHistory": [
-            {"time": "11/28 20:00", "text": "🔴 토요일 저녁 BTC 7,896만 원($59.1K) 11/25 저점 턱밑 재시험! 이더리움 $1,660대 부진"},
-            {"time": "11/29 08:00", "text": "🔴 연준 FOMC 블랙아웃 돌입 · 11월 ETF 유출 -$58억 육박! BTC {{LIVE:btc}}({{LIVE:btc_usd}}) $59K~$60K 바닥 공방"}
+            {"time": "11/29 08:00", "text": "🔴 연준 FOMC 블랙아웃 돌입 · 11월 ETF 유출 -$58억 육박! BTC 7,921만 원($59.4K) 바닥 공방"},
+            {"time": "11/29 20:00", "text": "🟡 일요일 밤 BTC {{LIVE:btc}}({{LIVE:btc_usd}}, {{LIVE:btc_chg}}) 플러스 반등 전환! 숏 $800~900만 청산 & 우크라 가상자산법 통과"}
         ],
         "actionPoints": [
-            "주말 연준 블랙아웃 변동성 속 선물·2배 ETF·알트코인 전면 금지, '무레버리지 현물 BTC 95%+' 분할 원칙 고수",
-            "내일(11/30) 월말 종가 마감 및 12월 첫 주 블랙록 IBIT 현물 ETF 순유입 전환·12/4 미 NFP 결과 최우선 체크"
+            "주말 숏 청산 반등 구간에서도 선물·2배 ETF·알트코인 절대 금지, '무레버리지 현물 BTC 95%+' 코어 유지",
+            "내일(11/30) 11월 월봉 마감 및 12월 첫 주 미국 현물 ETF 순유입 전환·12/4 미 NFP 결과 최우선 점검"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "FXEmpire / CoinGlass / BeInCrypto (Nov 29 BTC ~$59K-$60.5K, -22~23% Nov drop, nearly $5.8B monthly spot ETF outflows, Fed pre-FOMC blackout warning)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "Pluang / CoinGlass / FXEmpire / BeInCrypto / The Block (Nov 29 BTC weekend bounce near $60K, $8-9M Binance short liquidations, Ukraine Virtual Assets Law passed)"]
     },
     {
         "id": "agenda_32",
