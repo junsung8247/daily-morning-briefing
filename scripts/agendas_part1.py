@@ -11,97 +11,97 @@ AGENDAS_PART1 = [
     # ==========================================
     {
         "id": "agenda_01",
-        "asOfDate": "2026-11-28",
+        "asOfDate": "2026-12-01",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 블랙프라이데이 뉴욕 대폭발 마감! (S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}) 주간 +5.6% 19개월 최대 · 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) · 다우 {{LIVE:dow}}({{LIVE:dow_chg}}) 4년 만의 최대 주간 랠리 · SOX {{LIVE:sox}}({{LIVE:sox_chg}}) 9,100 돌파!)",
-        "title": "[11/28 모닝] 뉴욕 블프 단축장 대폭발 마감(나스닥 {{LIVE:nasdaq_chg}} · SOX {{LIVE:sox_chg}} · S&P 주간 +5.6%): 2025년 4월 이후 최고 주간 랠리 완성",
-        "subtitle": "다우 50,774(2022년 10월 이후 최대 주간 상승) · 나스닥100 +2.61% · 앤트로픽 +11% · 마이크론 +7.6% · 아마존 ~+4% 전면 숏커버링!",
+        "deltaLabel": "🟢 사이버먼데이 뉴욕 연쇄 랠리! (나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) · SOX {{LIVE:sox}}({{LIVE:sox_chg}}) 9,438 돌파 · S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}) · 구글 +7.35% · 앤트로픽 +15.86%! 단, 11월 월간은 S&P -3.1%·나스닥 -3.8% 마감!)",
+        "title": "[12/01 모닝] 뉴욕 사이버먼데이 AI 대반격 마감(나스닥 {{LIVE:nasdaq_chg}} · SOX {{LIVE:sox_chg}} · 구글 +7.35%): 11월 월간 조정(-3.1%) 털고 12월 랠리 시동!",
+        "subtitle": "사이버먼데이 온라인 매출 $152억~$157억 예상치 돌파 신기록… 앤트로픽 $106.45(+15.86%) 상장 후 최고 마감 & TSMC +3.40% 동반 폭등!",
         "chartImage": "assets/charts/agenda_01.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "sp500",
             "title": "S&P 500 지수 최근 10거래일 실시간 추이 ({{LIVE:sp500}})",
-            "subtitle": "실시간 API 연동 차트 · 11/27 블프 단축장 {{LIVE:sp500_chg}} 급등 마감({{LIVE:sp500}})으로 주간 +5.6% 대반전 완성",
-            "labels": ["11/12", "11/13", "11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27"],
-            "values": [7592.4, 7510.0, 7418.0, 7340.5, 7323.6, 7175.8, 7201.1, 7182.8, 7182.8, 7297.5],
+            "subtitle": "실시간 API 연동 차트 · 11/30 사이버먼데이 {{LIVE:sp500_chg}} 추가 상승({{LIVE:sp500}})하며 11월 마감(월간 -3.1%)",
+            "labels": ["11/13", "11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30"],
+            "values": [7510.0, 7418.0, 7340.5, 7323.6, 7175.8, 7201.1, 7182.8, 7182.8, 7297.5, 7344.7],
             "unit": "pt",
             "color": "#0284c7",
-            "benchmark_val": 7250.0,
-            "benchmark_label": "주간 반등 돌파선 7,250pt",
+            "benchmark_val": 7300.0,
+            "benchmark_label": "안착 돌파선 7,300pt",
             "badge_text": "LIVE {{LIVE:sp500}}"
         },
         "keyMetrics": [
-            {"label": "뉴욕 3대 지수 (11/27 블프 마감)", "value": "S&P {{LIVE:sp500}} / 나스닥 {{LIVE:nasdaq}}", "change": "S&P {{LIVE:sp500_chg}}(주간 +5.6%, 2025.4 이후 최고) · 나스닥 {{LIVE:nasdaq_chg}}(나스닥100 +2.61%) · 다우 {{LIVE:dow}}({{LIVE:dow_chg}})"},
-            {"label": "반도체·AI 지수 폭발", "value": "SOX {{LIVE:sox}} ({{LIVE:sox_chg}})", "change": "단숨에 9,100선 탈환! 앤트로픽 +10.98% · 마이크론 +7.60% · AMD +4.56% · 브로드컴 +3.82%"},
-            {"label": "유일한 경계 변수", "value": "미 10년물 {{LIVE:us10y}} / DXY {{LIVE:dxy}}", "change": "블프 온라인 $129억(+9.2%) 호조와 리스크온에 국채금리가 4.94%로 재반등하며 12/8~9 FOMC 경계"}
+            {"label": "뉴욕 3대 지수 (11/30 마감)", "value": "S&P {{LIVE:sp500}} / 나스닥 {{LIVE:nasdaq}}", "change": "S&P {{LIVE:sp500_chg}}(11월 -3.1%) · 나스닥 {{LIVE:nasdaq_chg}}(11월 -3.8%) · 다우 {{LIVE:dow}}({{LIVE:dow_chg}}, 11월 -1.8%)"},
+            {"label": "반도체·AI 빅테크 폭발", "value": "SOX {{LIVE:sox}} ({{LIVE:sox_chg}})", "change": "구글 +7.35%($295.16) · 앤트로픽 +15.86%($106.45 사상최고!) · TSMC +3.40%($365.37) · NVDA +1.37%"},
+            {"label": "사이버먼데이 소비 신기록", "value": "어도비 $152억~$157억 (예상 돌파)", "change": "당초 예상($151억) 초과하며 2026년 최대 온라인 쇼핑일 등극 — 가계 소비 탄력 입증"}
         ],
         "facts": [
-            "11월 27일(현지시간) 오후 1시(ET) 조기 폐장한 미국 블랙프라이데이 뉴욕 증시는 극적인 주간 대반전을 완성했습니다. **S&P 500은 +114.71pt({{LIVE:sp500_chg}}) 급등한 {{LIVE:sp500}}**으로 주간 **+5.6%(2025년 4월 이후 최고 주간 수익률)**를 기록했고, **나스닥 종합은 +543.70pt({{LIVE:nasdaq_chg}}) 폭등한 {{LIVE:nasdaq}}**(나스닥 100 +2.61%)으로 마감했습니다(LA Times·BigGo).",
-            "**다우존스 산업평균지수 역시 +591.99pt({{LIVE:dow_chg}}) 상승한 {{LIVE:dow}}**로 50,700선을 돌파하며 **2022년 10월 이후 4년 만의 최대 주간 상승률**을 달성했습니다. 특히 **필라델피아 반도체(SOX) 지수가 {{LIVE:sox_chg}} 폭등한 {{LIVE:sox}}**로 단숨에 9,100선을 재탈환했습니다.",
-            "종목별로는 공모가($83) 아래로 추락했던 **앤트로픽(ANT)이 {{LIVE:anthropic_chg}} 폭등({{LIVE:anthropic}})**하며 상장 후 최고 반등을 냈고, **마이크론(+7.60%)·AMD({{LIVE:amd_chg}})·브로드컴(+3.82%)·TSMC({{LIVE:tsm_chg}})·아마존(약 +4%)**이 랠리를 주도했습니다. 다만 **엔비디아({{LIVE:nvda}}, {{LIVE:nvda_chg}})**는 동남아 AI 서버 출하 중단 보도 여파로 상대적 약보합에 머물렀습니다."
+            "11월의 마지막 거래일인 11월 30일(현지시간) 뉴욕 증시는 빅테크·반도체 주도의 강한 연쇄 반등으로 마감했습니다. **S&P 500은 {{LIVE:sp500_chg}} 오른 {{LIVE:sp500}}, 나스닥 종합은 {{LIVE:nasdaq_chg}} 급등한 {{LIVE:nasdaq}}, 다우는 {{LIVE:dow_chg}} 상승한 {{LIVE:dow}}**를 기록했고, **필라델피아 반도체(SOX) 지수는 {{LIVE:sox_chg}} 폭등한 {{LIVE:sox}}**로 9,400선까지 돌파했습니다(TradingKey·BigGo).",
+            "다만 11월 중순의 AI 거품론과 엔비디아(-25%+, 2022년 이후 최악의 월간 성적) 급락 여파로 월간 기준으로는 **S&P 500 -3.1%, 나스닥 -3.8%, 다우 -1.8%** 하락 마감했습니다. 그러나 11월 말 막판 2거래일 동안 **구글({{LIVE:google}}, {{LIVE:google_chg}})·앤트로픽({{LIVE:anthropic}}, {{LIVE:anthropic_chg}})·TSMC({{LIVE:tsm}}, {{LIVE:tsm_chg}})**가 폭발하며 12월 추세 반전의 강력한 발판을 깔았습니다.",
+            "실물 소비도 예상을 뛰어넘었습니다. 어도비 애널리틱스 집계상 **사이버먼데이(11/30) 온라인 매출은 당초 전망($151억)을 웃도는 $152억~$157억**을 기록하며 올해 최대 쇼핑일로 등극했습니다(Euronext)."
         ],
-        "previousImplication": "근원 PCE 3.3%·301조 관세 악재를 11/25 장중 -4%에서 V자 소화하며 공포 정점을 통과했다고 판단함 (11/26).",
-        "newCatalyst": "11/27 블랙프라이데이 단축장서 S&P +1.60%(주간 +5.6%)·나스닥 +2.31%·다우 +1.18%·SOX +4.69% 전면 폭등 마감.",
-        "updatedImplication": "이번 주 초반 극단 투매(코스피 -6.16%·삼성 17만·SK 103만·SOX 급락) 구간에서 공포 매도를 차단하고 코어 종목을 지킨 전략이 **주간 +5.6% 대반등**으로 완벽히 승리함! 특히 **마이크론 +7.60%·SOX +4.69% 폭등**은 다음 주 월요일(11/30) 한국 메모리 대형주(삼성·SK)의 18만·115만 원대 추가 회복 훈풍이 될 전망이나, **미 10년물 {{LIVE:us10y}} 재상승**을 감안해 급등 추격은 자제해야 함.",
+        "previousImplication": "블랙프라이데이 주간 +5.6% 폭등에 이어 12월 첫 주 슈퍼 고용 위크와 사이버먼데이 본장 반응을 주목함 (11/28).",
+        "newCatalyst": "11/30 사이버먼데이 뉴욕 나스닥 +1.45%·SOX +2.74%·구글 +7.35%·앤트로픽 +15.86% 연쇄 폭등 & 사이버먼데이 $152~157억 예상치 돌파.",
+        "updatedImplication": "11월 한 달간 기술주를 짓눌렀던 AI 거품론과 강제 청산이 **구글 +7.35% · 앤트로픽 +15.86%($106) · SOX 9,438 돌파**로 완전히 반전됨! 오늘(12/1) 한국 증시도 **11:00 11월 수출(+90~95% 전망)**과 맞물려 추가 강세 기반이 탄탄하나, 12/4 미 고용보고서(NFP) 앞둔 현금 20% 바벨은 유지해야 함.",
         "implicationHistory": [
-            {"time": "11/26 08:00", "text": "🟢 PCE 3.3%·301조 관세 악재 딛고 나스닥 장중 -4%➔-0.62% 극적 방어! 다우 50,182"},
-            {"time": "11/28 08:00", "text": "🟢 블프 단축장 S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}, 주간 +5.6%)·나스닥 {{LIVE:nasdaq_chg}}·SOX {{LIVE:sox_chg}} 전면 폭등 마감!"}
+            {"time": "11/28 08:00", "text": "🟢 블프 단축장 S&P 7,297(+1.60%, 주간 +5.6%)·나스닥 +2.31%·SOX +4.69% 전면 폭등"},
+            {"time": "12/01 08:00", "text": "🟢 사이버먼데이 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}})·SOX {{LIVE:sox}}({{LIVE:sox_chg}})·구글 +7.35%·ANT +15.86% 연쇄 돌파!"}
         ],
         "actionPoints": [
-            "SOX +4.69%·마이크론 +7.60% 폭등 수혜로 월요일(11/30) 국내 K-메모리(삼성·SK) 갭상승 시 추격 매수 금지, 기존 보유 물량 수익 향유",
-            "12월 초 사이버먼데이·고용지표 및 FOMC(12/8~9) 앞두고 현금·미국채 20% 바벨 비중 규율 유지"
+            "SOX +2.74%·TSMC +3.40%·구글 +7.35% 연쇄 랠리 확인 ➔ 한·미 AI 반도체·빅테크 핵심 코어 보유 유지",
+            "이번 주 금요일(12/4) 미 11월 NFP 고용보고서 및 12/8~9 FOMC 앞둔 현금·1배수 미국채 20% 바벨 규율 사수"
         ],
-        "sources": ["Yahoo Finance 실시간 ^DJI ({{LIVE:dow}}) / ^GSPC ({{LIVE:sp500}}) / ^IXIC ({{LIVE:nasdaq}}) / ^SOX ({{LIVE:sox}})", "LA Times / Forbes / BigGo / TradingKey (Nov 27 Black Friday close: S&P +1.60% weekly +5.6%, Nasdaq +2.31%, Dow +1.18%, Micron +7.60%, ANT +11%)"]
+        "sources": ["Yahoo Finance 실시간 ^DJI ({{LIVE:dow}}) / ^GSPC ({{LIVE:sp500}}) / ^IXIC ({{LIVE:nasdaq}}) / ^SOX ({{LIVE:sox}})", "TradingKey / BigGo / Motley Fool / Euronext (Nov 30 close: S&P +0.65% Nov -3.1%, Nasdaq +1.45% Nov -3.8%, GOOGL +7.35%, ANT +15.86%, Cyber Monday $15.2B-$15.7B)"]
     },
     {
         "id": "agenda_02",
-        "asOfDate": "2026-11-28",
+        "asOfDate": "2026-12-01",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 미 10년물 국채금리 '{{LIVE:us10y}}({{LIVE:us10y_chg}})' 재반등 & 달러인덱스 {{LIVE:dxy}}({{LIVE:dxy_chg}}) '104' 돌파! (블프 온라인 $129억 역대 최대 소비 + 12월 FOMC 인상 경계 재점화!)",
-        "title": "[11/28 모닝] 미 10년물 금리 '{{LIVE:us10y}}({{LIVE:us10y_chg}})' 반등 · DXY '{{LIVE:dxy}}' 104 회복: 블프 역대급 소비가 다시 깨운 12월 FOMC 긴축 경계",
-        "subtitle": "이틀 전 4.85%까지 내려왔던 10년물 금리가 4.94%로 반등하며 5%선 재근접… 12/8~9 FOMC(+25bp) 앞두고 1배수 미국채 바벨 가치 재부각",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟡 미 10년물 국채금리 '{{LIVE:us10y}}({{LIVE:us10y_chg}})' 소폭 진정 vs 달러인덱스 '{{LIVE:dxy}}({{LIVE:dxy_chg}})' 20개월 최고치 육박! (강달러에도 원/달러만 {{LIVE:usdkrw}} 초강세 기현상!)",
+        "title": "[12/01 모닝] 미 10년물 금리 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 5% 아래 방어 vs DXY '{{LIVE:dxy}}' 20개월 최고 육박: 오늘 밤 미 JOLTS 구인건수 주목",
+        "subtitle": "사이버먼데이 $152~157억 호황에도 10년물 금리는 4.92%로 소폭 하락 안정… 1,325원대 환율로 연 4.9% 미국채 확보 기회 지속!",
         "chartImage": "assets/charts/agenda_02.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "us10y",
             "title": "미국 10년물 국채금리(^TNX) 최근 10거래일 실시간 추이 ({{LIVE:us10y}})",
-            "subtitle": "실시간 API 연동 차트 · 11/27 블프 리스크온·강한 소비 지표에 {{LIVE:us10y_chg}} 반등하며 {{LIVE:us10y}} 기록",
-            "labels": ["11/12", "11/13", "11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27"],
-            "values": [5.10, 5.08, 5.06, 5.04, 5.05, 5.02, 4.90, 4.85, 4.85, 4.94],
+            "subtitle": "실시간 API 연동 차트 · 11/30 5.00% 저항선 아래 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 안정 마감",
+            "labels": ["11/13", "11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30"],
+            "values": [5.08, 5.06, 5.04, 5.05, 5.02, 4.90, 4.85, 4.85, 4.94, 4.92],
             "unit": "%",
-            "color": "#f43f5e",
+            "color": "#0284c7",
             "benchmark_val": 5.00,
             "benchmark_label": "핵심 경계선 5.00%",
             "badge_text": "LIVE {{LIVE:us10y}}"
         },
         "keyMetrics": [
-            {"label": "미 10년물 금리 (11/27 마감)", "value": "{{LIVE:us10y}} ({{LIVE:us10y_chg}})", "change": "11/25 4.85%에서 +9bp 반등하며 5.00% 경계선 재접근(1개월 {{LIVE:us10y_1m}})"},
-            {"label": "달러인덱스 & 원/달러", "value": "DXY {{LIVE:dxy}} / 원달러 {{LIVE:usdkrw}}", "change": "DXY 104선 재돌파({{LIVE:dxy_chg}})에도 원/달러는 {{LIVE:usdkrw}} 강세 안정 — 달러 분할 환전 메리트 극대화"},
-            {"label": "금리 반등 배경", "value": "블프 소비 $129억(+9.2%) & FOMC", "change": "추수감사절·블프 소비 탄력 + 위험자산 랠리에 안전자산 채권 차익매물 출회"}
+            {"label": "미 10년물 금리 (11/30 마감)", "value": "{{LIVE:us10y}} ({{LIVE:us10y_chg}})", "change": "1개월 {{LIVE:us10y_1m}} · 5.00% 심리적 상단 아래 4.92%로 진정되며 나스닥 +1.45% 랠리 지원"},
+            {"label": "20개월 최고 육박 강달러", "value": "DXY {{LIVE:dxy}} ({{LIVE:dxy_chg}})", "change": "12월 FOMC 인상 기대로 글로벌 달러는 20개월 최고치 근접 — 금·구리·BTC 월간 압박 요인"},
+            {"label": "원/달러 초강세 괴리", "value": "원/달러 {{LIVE:usdkrw}} ({{LIVE:usdkrw_chg}})", "change": "DXY 104.42 강달러에도 외인 +2.89조 순매수에 원화만 1,325원 초강세 ➔ 달러 자산 매입 호기"}
         ],
         "facts": [
-            "11월 27일(현지시간) 블랙프라이데이 뉴욕 채권시장(오후 2시 ET 조기 폐장)에서 **미 10년물 국채금리는 {{LIVE:us10y_chg}} 반등한 {{LIVE:us10y}}**로 마감했습니다. 직전 거래일(4.85%) 대비 +9bp 오르며 다시 5.00% 경계선 턱밑으로 올라섰습니다.",
-            "채권금리 반등과 함께 **달러 인덱스(DXY)도 {{LIVE:dxy_chg}} 상승한 {{LIVE:dxy}}**로 104선을 회복했습니다. 어도비 애널리틱스 집계상 미국 추수감사절 온라인 소비가 $71억(+10.4% YoY), 블랙프라이데이 소비가 사상 최대 $129억(+9.2% YoY)에 육박하는 강한 명목 소비가 확인되면서, **12월 8~9일 FOMC 25bp 인상 및 '고금리 장기화'** 경계가 다시 살아난 영향입니다.",
-            "눈여겨볼 대목은 **글로벌 달러(DXY 104.01)가 강해지고 미 10년물 금리가 {{LIVE:us10y}}로 뛰었는데도 원/달러 환율은 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})에 머물러 있다**는 점입니다. 한국 투자자 입장에서는 1,333원대 싼 환율로 연 4.94% 고금리 1배수 미국채·단기채를 확보할 수 있는 최적의 창구입니다."
+            "11월 30일(현지시간) 뉴욕 채권시장에서 **미 10년물 국채금리는 {{LIVE:us10y_chg}} 소폭 내린 {{LIVE:us10y}}**로 마감하며 5.00% 돌파 압력을 막아냈습니다. 덕분에 사이버먼데이 소비 호황($152억~$157억)에도 기술주 밸류에이션 부담이 커지지 않고 나스닥(+1.45%)·SOX(+2.74%)가 쾌속 질주했습니다.",
+            "반면 외환시장에서는 12/8~9 FOMC 추가 인상 기대가 반영되며 **글로벌 달러 인덱스(DXY)가 {{LIVE:dxy}}({{LIVE:dxy_chg}})로 20개월 최고치 수준**까지 치솟았습니다(Mining.com). 이 강달러가 금(-6.3%)·구리(-15%)·비트코인(-24%)의 11월 월간 약세를 초래한 주범입니다.",
+            "그럼에도 한국 **원/달러 환율은 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})**로 오히려 1개월 최저권에 머물러 있습니다. 오늘 밤(12/1) **미국 JOLTS 구인건수**를 시작으로 수 ADP·금 12/4 NFP 고용지표가 줄줄이 나오므로, 1,325원대 환율에서 연 {{LIVE:us10y}} 1배수 미국채·단기채 바벨을 다져두기 최적인 구간입니다."
         ],
-        "previousImplication": "11/25 실질 PCE(-0.1%) 둔화로 미 10년물 금리가 4.85%까지 내려오며 증시·금의 구원투수 역할을 수행함 (11/26).",
-        "newCatalyst": "11/27 블프 리스크온과 역대급 소비($129억)에 미 10년물 금리 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 반등 · DXY {{LIVE:dxy}}(104 회복).",
-        "updatedImplication": "12월 FOMC(12/8~9) 전까지는 **미 10년물 금리가 4.85%~5.05% 박스권에서 등락하며 증시 상단을 수시로 시험**할 것임. 따라서 **레버리지 장기채(TMF)는 여전히 배제**하되, **1,330원대 원/달러({{LIVE:usdkrw}})에서 연 {{LIVE:us10y}} 이자를 주는 1배수 미국채·단기채(SGOV/BIL) 바벨 20~30%**를 탄탄히 유지하는 전략이 최강임.",
+        "previousImplication": "11/27 미 10년물 4.94%·DXY 104 반등을 짚으며 1,330원대 1배수 미국채 바벨 유지를 권고함 (11/28).",
+        "newCatalyst": "11/30 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 5% 아래 안정 vs DXY {{LIVE:dxy}} 20개월 최고치 육박 및 원/달러 {{LIVE:usdkrw}} 초강세 괴리.",
+        "updatedImplication": "10년물 금리가 4.92%에 안정된 채 DXY(104.42)만 강해지는데 원/달러는 1,325원까지 내려온 현상은 한국 투자자에게 **'환율 할인 + 연 4.92% 채권 이자' 이중 보너스**임! 오늘 밤 JOLTS와 금요일 NFP 변동성에 대비해 **1배수 미국채·초단기채(SGOV) 바벨 20~30%**를 탄탄히 유지해야 함.",
         "implicationHistory": [
-            {"time": "11/26 08:00", "text": "🟢 근원 PCE 3.3%에도 실질소비(-0.1%) 둔화에 미 10년물 4.85% 추가 하락! 증시·금 구원"},
-            {"time": "11/28 08:00", "text": "🟡 블프 역대급 소비·리스크온에 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 재반등 · DXY {{LIVE:dxy}} 104 회복!"}
+            {"time": "11/28 08:00", "text": "🟡 블프 소비·리스크온에 미 10년물 4.94% 반등 · DXY 104 회복"},
+            {"time": "12/01 08:00", "text": "🟡 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 5% 아래 진정 vs DXY {{LIVE:dxy}} 20개월 최고 육박 · 원/달러 {{LIVE:usdkrw}} 강세 괴리!"}
         ],
         "actionPoints": [
-            "원/달러 {{LIVE:usdkrw}} 강세 구간을 활용해 연 {{LIVE:us10y}} 고금리 1배수 미국채·초단기채(SGOV) 바벨 20~30% 분할 유지",
-            "12/8~9 FOMC(+25bp) 및 12/17~18 일본 BOJ 연쇄 회의 전까지 3배 레버리지 채권·기술주 진입 금지"
+            "원/달러 {{LIVE:usdkrw}} 강세 괴리를 활용해 연 {{LIVE:us10y}} 1배수 미국채·단기채(SGOV/BIL) 바벨 20~30% 분할 확보",
+            "오늘 밤(12/1) 미 JOLTS 구인건수 ➔ 12/2 ADP ➔ 12/4 미 NFP 고용보고서 순차 확인 전까지 3배 레버리지 채권 배제"
         ],
-        "sources": ["Yahoo Finance 실시간 ^TNX ({{LIVE:us10y}}) & DX-Y.NYB ({{LIVE:dxy}})", "Adobe Analytics / TradingEconomics (Nov 27 Black Friday $12.9B online sales +9.2%, 10Y yield rebounds to 4.94%)"]
+        "sources": ["Yahoo Finance 실시간 ^TNX ({{LIVE:us10y}}) & DX-Y.NYB ({{LIVE:dxy}})", "Mining.com (US dollar pushing toward 20-month high ahead of Dec FOMC)"]
     },
     {
         "id": "agenda_03",
@@ -388,20 +388,20 @@ AGENDAS_PART1 = [
     },
     {
         "id": "agenda_09",
-        "asOfDate": "2026-11-30",
+        "asOfDate": "2026-12-01",
         "category": "tech",
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 SK하이닉스 하루 '+11.44% · NXT {{LIVE:skhynix_chg}}' 초대형 폭등! '124만 원선' 완벽 탈환! (11/25 103만 저점 대비 3거래일 만에 +21% 대폭발 · 여전히 4Q PER {{LIVE:skhynix_per4q}} 4.6배!)",
-        "title": "[11/30 마감] SK하이닉스 +11.44% 폭등(실시간 {{LIVE:skhynix}}, {{LIVE:skhynix_chg}}) '124만 원' 돌파! 3일 만에 +21% 대반전 & 4Q PER {{LIVE:skhynix_per4q}}",
-        "subtitle": "외인 +2.89조 폭풍 매수·마이크론 +7.60%·메모리 과잉론 반박 총집결… 11/25 103만 원(PER 3.8배) 분할 매집 전략 역대급 승리!",
+        "deltaLabel": "🟢 SK하이닉스 '자사주 1일 매수 주문 35만주 ➔ 70만주 2배 확대' 파격 발표! (전일 +11.44% 폭등 124만 원 돌파 · 실시간 {{LIVE:skhynix}} · 4Q PER {{LIVE:skhynix_per4q}} · 간밤 SOX +2.74% 겹호재!)",
+        "title": "[12/01 모닝] SK하이닉스 +11.44% 폭등의 결정적 비밀: '1일 자사주 매수 한도 35만 ➔ 70만 주 2배 확대' & 간밤 SOX +2.74% 겹호재",
+        "subtitle": "금융위 자사주 규제 완화(11/24~)를 즉각 실전 가동한 역대급 주주환원… 124만 원대({{LIVE:skhynix}})서도 4Q PER {{LIVE:skhynix_per4q}}(4.6배) 초저평가!",
         "chartImage": "assets/charts/agenda_09.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "skhynix",
             "title": "SK하이닉스(000660) 최근 10거래일 실시간 주가 추이 ({{LIVE:skhynix}})",
-            "subtitle": "실시간 API 연동 차트 · 11/30 정규 +11.44%(NXT {{LIVE:skhynix}} {{LIVE:skhynix_chg}}) 폭등하며 124만 원선 돌파!",
+            "subtitle": "실시간 API 연동 차트 · 11/30 자사주 2배 확대 발표와 외인 폭풍 매수에 +11.44% 폭등({{LIVE:skhynix}})",
             "labels": ["11/13", "11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30"],
             "values": [1220000, 1205000, 1190000, 1185000, 1175000, 1158000, 1030000, 1053000, 1110000, 1237000],
             "unit": "원",
@@ -411,118 +411,118 @@ AGENDAS_PART1 = [
             "badge_text": "LIVE {{LIVE:skhynix}}"
         },
         "keyMetrics": [
-            {"label": "11/30 정규 / 실시간 NXT", "value": "정규 +11.44% / NXT {{LIVE:skhynix}} ({{LIVE:skhynix_chg}})", "change": "11/25 패닉 저점(103만 원) 대비 단 3거래일 만에 무려 +21% 수직 폭등하며 120만 원선 완전 돌파!"},
-            {"label": "실시간 분기 PER (연결)", "value": "4Q {{LIVE:skhynix_per4q}} / 1Q×4 {{LIVE:skhynix_per1qx4}}", "change": "124만 원대까지 뛰어오르고도 여전히 4Q PER 4.6배 — 글로벌 7대 AI 빅테크 압도적 최저 유지!"},
-            {"label": "폭등 핵심 촉매", "value": "외인 +2.89조 · 마이크론 +7.6% · MSCI", "change": "KB증권 '2028~29 메모리 과잉론 과도' 반박 + 외국인 3거래일 연속 집중 매수 + 주주환원 공시"}
+            {"label": "파격 주주환원 실탄", "value": "1일 자사주 주문 35만 ➔ 70만 주(2배!)", "change": "시사저널e: 금융위 1일 자사주 한도 완화 정책을 가장 공격적으로 활용하며 하방 수급 철벽 구축"},
+            {"label": "현 주가 · 실시간 분기 PER", "value": "{{LIVE:skhynix}} / 4Q {{LIVE:skhynix_per4q}}", "change": "1Q×4 {{LIVE:skhynix_per1qx4}} · 11/25 103만 원 저점 대비 3일 만에 +21% 급등하고도 글로벌 7대 빅테크 최저 PER"},
+            {"label": "오늘(12/1) 추가 훈풍", "value": "간밤 SOX +2.74% · TSMC +3.40%", "change": "오전 11:00 한국 11월 수출(+90~95% 전망, 반도체 절반 견인) 발표까지 겹치며 강세 동력 유지"}
         ],
         "facts": [
-            "11월 30일(월) SK하이닉스가 한국 증시 반등의 절대 주역으로 우뚝 섰습니다. KRX 정규장에서 무려 **+11.44% 폭등**한 데 이어 저녁 **실시간 NXT에서는 {{LIVE:skhynix}}({{LIVE:skhynix_chg}})**까지 치솟으며 단숨에 120만 원 고지를 넘어 124만 원 선을 돌파했습니다(뉴스핌).",
-            "불과 3거래일 전인 11/25, 관세 공포 속에 103만 원(4Q PER 3.79배)까지 투매가 쏟아졌던 자리를 외국인 3연속 집중 순매수(오늘 코스피 외인 +2조 8,860억!)와 미국 **마이크론(+7.60%) 폭등**, KB증권의 **'2028~29년 AI 메모리 공급과잉론은 과도한 비관'** 반박 리포트가 완전히 뒤집어 놓았습니다.",
-            "3거래일 만에 +21%나 급등하고도 연결 기준 **최근 4분기 PER은 {{LIVE:skhynix_per4q}}, 최근 1분기×4 PER은 {{LIVE:skhynix_per1qx4}}**에 불과해 중장기 밸류에이션 매력이 여전합니다. 다만 하루 +11~12% 급등 직후 흥분한 신용·추격 매수는 절대 금물입니다."
+            "11월 30일 SK하이닉스 주가가 하루 만에 **+11.44% 대폭등(실시간 {{LIVE:skhynix}})**하며 124만 원선을 돌파한 핵심 배경이 확인됐습니다. SK하이닉스는 **자사주 일일 매수 주문 수량을 기존 35만 주에서 70만 주로 단숨에 2배 확대**하는 파격적인 주주환원 결정을 내놓았습니다(시사저널e).",
+            "금융위가 11월 24일부터 3개월간 1일 자사주 매수 한도를 완화해 주자, SK하이닉스가 즉각 일일 매입 속도를 2배로 끌어올려 외국인(+2조 8,860억 코스피 순매수)의 대규모 매수세와 완벽한 수급 시너지를 일으킨 것입니다.",
+            "간밤 뉴욕에서도 **SOX(+2.74%)·TSMC(+3.40%)·구글(+7.35%)·앤트로픽(+15.86%)**이 연쇄 폭등했고 오늘 오전 11시에는 반도체가 절반 가까이 견인한 **한국 11월 수출입동향**이 발표됩니다. **4Q PER {{LIVE:skhynix_per4q}}** 코어 물량을 단단히 지키되, 단기 3일 +21% 급등 직후 신용 추격만 피하면 됩니다."
         ],
-        "previousImplication": "11/27 배당락일 +5.41%(111만 원) 돌파를 확인하며 12월 120만 원대 재도전 및 코어 보유를 권고함 (11/27).",
-        "newCatalyst": "11/30 정규장 +11.44% · NXT {{LIVE:skhynix}}({{LIVE:skhynix_chg}}) 초대형 폭등으로 124만 원 돌파 & 3거래일 만에 +21% 대반전.",
-        "updatedImplication": "11/25 103만 원(4Q PER 3.79배) 극단 저평가 구간에서 공포 투매를 막고 분할 매집을 제시한 전략이 **3거래일 만에 +21% 대폭발**로 역사적 적중! **4Q PER {{LIVE:skhynix_per4q}}** 코어 물량은 끝까지 보유하되, 단기 급등 직후 추격 매수만 철저히 경계해야 함.",
+        "previousImplication": "어제 +11.44% 폭등(124만 원 돌파)을 확인하며 4Q PER 4.6배 코어 보유 및 추격 금지를 권고함 (11/30).",
+        "newCatalyst": "SK하이닉스 '1일 자사주 매수 주문량 35만 주 ➔ 70만 주 2배 확대' 확인 + 간밤 뉴욕 SOX +2.74%·TSMC +3.40% 연쇄 폭등.",
+        "updatedImplication": "자사주 일일 70만 주(하루 약 8,700억 원 규모 매수 여력!)라는 초강력 수급 방패가 가동된 이상, 조정 시마다 하방 경직성이 과거와 완전히 달라짐! **4Q PER {{LIVE:skhynix_per4q}}** 코어 물량은 흔들림 없이 추세 보유하고, 12/4 미 NFP 눌림이 올 때만 분할 추가해야 함.",
         "implicationHistory": [
-            {"time": "11/27 20:00", "text": "🟢 배당락일 뚫고 +5.41%(1,110,000원) 폭등! 110만 원 즉각 탈환"},
-            {"time": "11/30 20:00", "text": "🟢 하루 +11.44%(NXT {{LIVE:skhynix}}, {{LIVE:skhynix_chg}}) 대폭발! 124만 원 돌파 & 3일 만에 +21% 완승!"}
+            {"time": "11/30 20:00", "text": "🟢 하루 +11.44%(124만 원 돌파) 대폭발! 3일 만에 +21% 완승"},
+            {"time": "12/01 08:00", "text": "🟢 자사주 1일 매수 한도 '35만 ➔ 70만 주 2배 확대' 파격 가동 확인 + 간밤 SOX +2.74% 겹호재!"}
         ],
         "actionPoints": [
-            "103만~111만 원대 보유 코어 물량은 4Q PER {{LIVE:skhynix_per4q}} 저평가 근거로 흔들림 없이 추세 보유",
-            "하루 +11~12% 폭등 직후 신규 추격·레버리지 금지 — 12/4 미 NFP·젠슨 황 의회 청문회 눌림 시에만 분할 대응"
+            "1일 70만 주 자사주 매입 수급 방패 + 4Q PER {{LIVE:skhynix_per4q}} ➔ SK하이닉스 최우선 코어 보유 유지",
+            "단기 3일 +21% 폭등 구간 신규 신용·추격 매수 금지 — 12/4 미 NFP·12/8~9 FOMC 눌림 시 분할 추가"
         ],
-        "sources": ["Naver Finance 실시간 000660 ({{LIVE:skhynix}})", "뉴스핌 / 머니투데이 / 한국경제 (11/30 SK하이닉스 정규 +11.44% 폭등, 외국인 +2.89조 순매수, KB증권 메모리 과잉론 반박)"]
+        "sources": ["Naver Finance 실시간 000660 ({{LIVE:skhynix}})", "시사저널e / 뉴스핌 / 이데일리 (SK하이닉스 1일 자사주 매수 주문 35만주➔70만주 2배 확대, +11.44% 마감)"]
     },
     {
         "id": "agenda_10",
-        "asOfDate": "2026-11-23",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "NEW",
-        "deltaLabel": "🆕 AI 칩 공급망 대격변 (구글 {{LIVE:google}} · 4Q PER {{LIVE:google_per4q}}! 브로드컴 15~20% 마크업 우회 'HBM 직접 조달' & 미디어텍 TPU v8t 확대!)",
-        "title": "[11/23] 구글(Alphabet) {{LIVE:google}} (4Q PER {{LIVE:google_per4q}}): '브로드컴 패싱·HBM 직거래' & 미디어텍 TPU v8t 원가 혁명",
-        "subtitle": "11/20 폭락장 방어(-2.7%) · 11/23 +6.34% 반등 · 11/24 {{LIVE:google_chg}} 선방한 빅테크… 턴키 중개 마진 15~20% 제거로 수백억 달러 CapEx 절감 추진",
-        "chartImage": "assets/charts/agenda_10.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "구글(Alphabet 통합) TPU v8t 공급망 재편과 HBM 직접 조달 파급 경로",
-            "subtitle": "구글({{LIVE:google}}, 4Q PER {{LIVE:google_per4q}})이 브로드컴 단일 의존도를 깨고 자체 칩 원가 효율 극대화 추진",
-            "center_label": "구글 HBM 직거래\nTPU v8t 재편",
-            "badge_text": "GOOGL {{LIVE:google}}",
-            "nodes": [
-                {"title": "브로드컴 마크업 제거", "metric": "중간 마진 15~20% 절감", "desc": "카운터포인트·번스타인: 기존 브로드컴 턴키 구조의 HBM 중개 마진 배제로 원가 대폭 축소", "color": "#e11d48"},
-                {"title": "미디어텍 TPU v8t 동맹", "metric": "수백억 달러 누적 절감", "desc": "구글이 컴퓨트 다이, 미디어텍이 백엔드·I/O를 맡아 브로드컴 단일 의존도 탈피", "color": "#4285f4"},
-                {"title": "SK하이닉스 직거래 협상", "metric": "커스텀 HBM 직접 제안", "desc": "SK하이닉스는 구글과 커스텀 HBM 직납 채널 강화, 삼성·마이크론과도 직거래 경쟁", "color": "#ec4899"},
-                {"title": "알파벳 압도적 방어력", "metric": "4Q PER {{LIVE:google_per4q}} 저평가", "desc": "알파벳 A+C 합산 시총 대비 합리적 PER과 자체 TPU 효율로 반도체 변동성 장세 최상위 방어({{LIVE:google_chg}})", "color": "#059669"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "구글 주가 (실시간)", "value": "{{LIVE:google}} ({{LIVE:google_chg}})", "change": "11/20 폭락장(-2.7%) 독보적 방어에 이어 11/23 반등장에서도 강한 탄력 입증"},
-            {"label": "실시간 분기 PER (A+C통합)", "value": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "change": "알파벳 A+B+C 통합 시총·연결 순이익 기준 · 4Q PER 14배대 저평가"},
-            {"label": "브로드컴 마크업 절감", "value": "HBM 원가의 15~20% 제거", "change": "미디어텍 8세대 훈련용 TPU v8t 병행으로 수명주기 수백억 달러 원가 절감"}
-        ],
-        "facts": [
-            "트렌드포스·번스타인·카운터포인트 리포트에 따르면 **구글(Alphabet)**이 기존 브로드컴 턴키(일괄 위탁) 방식에서 벗어나 **SK하이닉스·삼성전자·마이크론으로부터 HBM을 직접 조달**하는 구조 전환을 추진 중입니다.",
-            "기존 브로드컴 턴키 모델은 HBM 원가에 **15~20%의 중개 마크업**이 붙는 구조였으며, 구글은 **미디어텍(MediaTek)과 8세대 훈련용 TPU v8t** 협업을 확대함으로써 브로드컴 의존도를 낮추고 제품 수명주기 동안 수백억 달러의 AI 인프라 비용을 아낄 수 있게 됩니다.",
-            "특히 11/20 빅테크 폭락장에서 -2.7%로 압도적 방어력을 보여준 데 이어 최신 거래일에도 **{{LIVE:google}}({{LIVE:google_chg}})**로 탄력 있게 반등한 배경에는 **자체 칩(TPU) 내재화에 따른 AI CapEx ROI 우위와 알파벳 통합 최근 4분기 PER {{LIVE:google_per4q}}**라는 탄탄한 밸류에이션 안전마진이 있습니다."
-        ],
-        "previousImplication": "구글 TPU와 엔비디아 GPU의 동반 증설이 HBM 수요를 일방 견인하는 구도였음.",
-        "newCatalyst": "구글 브로드컴 마크업(15~20%) 패싱 · HBM 직거래 및 미디어텍 TPU v8t 추진과 최신 {{LIVE:google}}({{LIVE:google_chg}}) 견조한 흐름.",
-        "updatedImplication": "AI 거품론(ROI 회의론)이 시장을 흔들수록 **엔비디아 세금과 ASIC 중개 마크업을 모두 아끼는 구글(Alphabet 통합, 4Q PER {{LIVE:google_per4q}})**이 가장 안전한 빅테크 승자로 부각됨. 빅테크 조정장 최우선 분할 매수 1순위임.",
-        "implicationHistory": [
-            {"time": "11/22 20:00", "text": "🆕 구글 브로드컴 패싱·HBM 직거래 & 미디어텍 TPU v8t 대격변 확인"},
-            {"time": "11/23 18:00", "text": "🟢 폭락장 속 구글(-2.7%) 최고 방어력 및 4Q PER 저평가 입증"}
-        ],
-        "actionPoints": [
-            "알파벳(구글)을 AI 빅테크 조정장 핵심 방어·성장 코어로 분할 편입(4Q PER {{LIVE:google_per4q}})",
-            "브로드컴 등 중간 턴키 마크업 비중이 큰 ASIC 중개 기업은 마진 압박 리스크 재점검"
-        ],
-        "sources": ["Yahoo Finance / CNBC 실시간 GOOGL ({{LIVE:google}})", "TrendForce / Bernstein / Counterpoint / 조선비즈"]
-    },
-    {
-        "id": "agenda_11",
-        "asOfDate": "2026-11-23",
+        "asOfDate": "2026-12-01",
         "category": "tech",
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 신규 편입 2대 핵심주 해부 (AMD {{LIVE:amd}} · 1Q×4 PER {{LIVE:amd_per1qx4}} '월드랩스 $82억·탈라스' 쌍끌이 인수 & 앤트로픽 {{LIVE:anthropic}} '$9,009억 약정·$2,000억 현금고')",
-        "title": "[11/23] AMD {{LIVE:amd}} '페이페이 리 합류·탈라스 인수' & 앤트로픽(ANT) {{LIVE:anthropic}} '$2,000억 현금 실탄' 정밀 해부",
-        "subtitle": "AMD 4Q PER {{LIVE:amd_per4q}} ➔ 1Q×4 {{LIVE:amd_per1qx4}} 빠른 이익 개선 vs 앤트로픽 GAAP 적자({{LIVE:anthropic_per4q}}) 속 하드웨어 발주 보증수표 역할",
+        "deltaLabel": "🟢 구글(Alphabet) 대폭발! '{{LIVE:google}}({{LIVE:google_chg}})' 하루 +7.35% 급등으로 $295 돌파! (블프 제미나이 쇼핑 ROI + 자체 TPU 8i Max·HBM 직거래 원가 혁명 · 여전히 4Q PER {{LIVE:google_per4q}} 15배!)",
+        "title": "[12/01 모닝] 구글(Alphabet) +7.35% 폭등({{LIVE:google}}) 메가캡 AI 반격 주도! 제미나이 쇼핑 ROI & 자체 TPU 8i Max로 4Q PER {{LIVE:google_per4q}} 재평가",
+        "subtitle": "엔비디아(-25% 월간 부진)에서 빅테크 AI 자금 대이동… 대량 거래 동반하며 $300 턱밑 돌파 & 알파벳 A+C 통합 4Q PER 15배대!",
+        "chartImage": "assets/charts/agenda_10.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/01 구글(Alphabet 통합) +7.35%($295.16) 폭발 4대 핵심 동력 & AI 생태계 우위",
+            "subtitle": "자체 TPU 8i Max·HBM 직거래 원가 절감 + 제미나이 블프 커머스 수익화 입증으로 메가캡 AI 대장주 복귀!",
+            "center_label": "구글 +7.35% 폭등\n$295 돌파 · 4Q 15배",
+            "badge_text": "GOOGL {{LIVE:google}}",
+            "nodes": [
+                {"title": "하루 +7.35% 대량 거래 돌파", "metric": "{{LIVE:google}} ({{LIVE:google_chg}})", "desc": "11/30 뉴욕 정규장서 대량 거래량을 동반하며 +7.35% 급등 — 메가캡 AI 생태계 자금 회귀 주도!", "color": "#4285f4"},
+                {"title": "제미나이 블프·사이버먼데이 ROI", "metric": "전환율·객단가(AOV) 급증", "desc": "블프($130~134억)·사이버먼데이($152~157억)서 제미나이 쇼핑 추천 트래픽이 직접 AI 수익화 증명", "color": "#059669"},
+                {"title": "TPU 8i Max · HBM 직거래", "metric": "브로드컴 마진 15~20% 제거", "desc": "자체 8세대 TPU(미디어텍·AMD EPYC 결합) 및 SK/삼성 HBM 직조달로 AI 인프라 원가 압도적 우위", "color": "#ec4899"},
+                {"title": "앤트로픽 $100억 지분 잭팟", "metric": "4Q PER {{LIVE:google_per4q}} 저평가", "desc": "앤트로픽(ANT {{LIVE:anthropic}}, +15.86%) 상장 후 최고가 급등으로 구글 $100억 투자 지분가치도 동반 폭증!", "color": "#d97706"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "구글 주가 (11/30 마감)", "value": "{{LIVE:google}} ({{LIVE:google_chg}})", "change": "단숨에 $295.16 돌파하며 $300 고지 코앞! 11월 눌림목 분할 매수 전략 압도적 적중"},
+            {"label": "실시간 분기 PER (A+C통합)", "value": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "change": "+7.35% 급등하고도 알파벳 통합 4Q PER 15배대 — 여전히 메가캡 빅테크 최상위 밸류 매력"},
+            {"label": "앤트로픽 지분 시너지", "value": "구글 $100억 투자 ➔ ANT $106.45", "change": "공모가($83) 대비 앤트로픽 +28% 급등으로 구글의 AI 생태계 투자 수익·클라우드 락인 동시 강화"}
+        ],
+        "facts": [
+            "11월 30일(현지시간) 뉴욕 증시에서 **구글(Alphabet)이 대량 거래량을 동반하며 하루 만에 {{LIVE:google_chg}} 폭등한 {{LIVE:google}}**로 마감, $300 고지 턱밑까지 단숨에 뛰어올랐습니다(Motley Fool).",
+            "구글로 메가캡 AI 자금이 거세게 몰린 이유는 네 가지 팩트가 동시에 터졌기 때문입니다: ① 블랙프라이데이($130~134억)와 사이버먼데이($152~157억)에서 **제미나이(Gemini) 기반 AI 쇼핑 추천이 직접 매출 ROI**를 증명했고, ② 자체 **TPU 8i Max/8tx·HBM 직거래**로 엔비디아·브로드컴 중개 비용을 절감 중이며, ③ 구글이 $100억을 투자한 **앤트로픽(ANT)이 $106.45(+15.86%)로 폭등**하며 지분 평가이익까지 터졌고, ④ 그러고도 **알파벳 통합 4Q PER이 {{LIVE:google_per4q}}(15배대)**에 불과하기 때문입니다.",
+            "11월 23일부터 'AI 거품론 장세에서 가장 안전한 빅테크 최우선 1순위'로 강조한 구글이 정확히 기대대로 메가캡 반격의 선봉에 섰습니다."
+        ],
+        "previousImplication": "엔비디아 세금과 ASIC 마크업을 모두 아끼는 구글(4Q PER 14배대)을 AI 빅테크 조정장 1순위 분할 매수 코어로 제시함 (11/23).",
+        "newCatalyst": "11/30 구글 {{LIVE:google}}({{LIVE:google_chg}}) +7.35% 대량 거래 폭등 · 제미나이 블프 ROI 증명 · 앤트로픽($106.45) 지분 가치 급등.",
+        "updatedImplication": "11월 조정장 최우선 픽이었던 **구글이 하루 +7.35%($295.16)**로 완벽히 증명됨! **4Q PER {{LIVE:google_per4q}}(15배대)**로 여전히 비싸지 않으므로 기존 핵심 코어를 굳건히 보유하되, 하루 +7% 급등 직후 추격보다 $285~$290 눌림 시에만 추가 분할해야 함.",
+        "implicationHistory": [
+            {"time": "11/23 18:00", "text": "🟢 폭락장 속 구글(-2.7%) 최고 방어력 & 브로드컴 패싱·HBM 직거래 확인 (1순위 코어 제시)"},
+            {"time": "12/01 08:00", "text": "🟢 구글 {{LIVE:google}}({{LIVE:google_chg}}) +7.35% 대폭발! 제미나이 커머스 ROI & 앤트로픽($106) 지분 잭팟!"}
+        ],
+        "actionPoints": [
+            "알파벳(구글 · 4Q PER {{LIVE:google_per4q}})을 미국 AI 빅테크 최상위 핵심 코어로 추세 보유 유지",
+            "하루 +7.35% 급등 직후 추격 매수 자제 — $300 저항선 돌파 공방 및 12/4 NFP 변동성 시 분할 추가"
+        ],
+        "sources": ["Yahoo Finance / CNBC 실시간 GOOGL ({{LIVE:google}})", "Motley Fool / TradingKey (Nov 30 Alphabet +7.35% surge to $295.16 on heavy volume leading mega-cap AI rotation)"]
+    },
+    {
+        "id": "agenda_11",
+        "asOfDate": "2026-12-01",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "CRITICAL",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🟢 앤트로픽(ANT) '{{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 하루 +15.86% 폭등 · '$106.45' 상장 후 최고 마감! (이틀 연속 +28% 대폭발! vs AMD {{LIVE:amd}}({{LIVE:amd_chg}}) · 1Q×4 PER {{LIVE:amd_per1qx4}} 견조!)",
+        "title": "[12/01 모닝] 앤트로픽(ANT) +15.86%({{LIVE:anthropic}}) 상장 후 사상 최고 마감($100 돌파!): AI 거품론 종결 신호 & AMD({{LIVE:amd}})·하드웨어 낙수 점검",
+        "subtitle": "금요일 +10.98%에 이어 월요일 +15.86% 폭등으로 공모가($83) 대비 +28%… GAAP 적자({{LIVE:anthropic_per4q}}) 추격은 경계하되 AI 인프라 발주 안도!",
         "chartImage": "assets/charts/agenda_11.svg",
         "chartConfig": {
             "type": "bar",
-            "title": "앤트로픽(ANT) S-1 공시 핵심 재무·약정 규모 및 AMD M&A 비교 ($B)",
-            "subtitle": "앤트로픽은 총 $1,195억 조달로 $2,000억+ 현금을 쌓아 1년 내 도래 약정($707억)을 충분히 커버",
-            "categories": ["AMD 월드랩스 인수", "ANT 12M 인프라약정", "ANT 연간 ARR", "ANT IPO+사모 조달", "ANT 보유 현금고"],
-            "series_name_1": "규모 (십억 달러, $B)",
-            "values_1": [8.2, 70.7, 81.0, 119.5, 200.0],
+            "title": "앤트로픽(ANT) 주가 V자 대반전($) 및 핵심 재무·현금 규모($B) 비교",
+            "subtitle": "공모가($83) 하회 공포를 딛고 이틀간 +28% 폭등하며 $106.45 상장 후 최고 종가 경신!",
+            "categories": ["ANT 공모가($)", "11/26 저점($)", "11/27 종가($)", "11/30 사상최고($)", "보유 현금고($2B단위)"],
+            "series_name_1": "주가($) / 현금 지표",
+            "values_1": [83.0, 81.9, 91.88, 106.45, 100.0],
             "color_1": "#d97706",
-            "unit": "$B"
+            "unit": ""
         },
         "keyMetrics": [
-            {"label": "AMD 주가 · 분기 PER", "value": "{{LIVE:amd}} ({{LIVE:amd_chg}})", "change": "4Q PER {{LIVE:amd_per4q}} ➔ 1Q×4 PER {{LIVE:amd_per1qx4}} (이익 가속) · Q3 매출 $13.4B(+45%)"},
-            {"label": "AMD 쌍끌이 M&A", "value": "월드랩스($8.2B) + 탈라스 완결", "change": "AI 대모 페이페이 리(Fei-Fei Li) AMD 수석과학자(EVP) 합류 + 추론 전용 실리콘 확보"},
-            {"label": "앤트로픽(ANT) 실시간", "value": "{{LIVE:anthropic}} ({{LIVE:anthropic_chg}})", "change": "4Q PER {{LIVE:anthropic_per4q}} · ARR $81B+ · 현금 $200B+로 총 $900.9B 약정 초기분 보증"}
+            {"label": "앤트로픽(ANT) 사상최고", "value": "{{LIVE:anthropic}} ({{LIVE:anthropic_chg}})", "change": "금 +10.98% ➔ 월 +15.86% 연쇄 폭등! 공모가($83) 대비 +28% · 상장 후 최고가 마감(적자 {{LIVE:anthropic_per4q}})"},
+            {"label": "AMD 주가 · 분기 PER", "value": "{{LIVE:amd}} ({{LIVE:amd_chg}})", "change": "4Q PER {{LIVE:amd_per4q}} ➔ 1Q×4 PER {{LIVE:amd_per1qx4}} · MI450X/455X·6세대 EPYC·PsiQuantum 확장 지속"},
+            {"label": "하드웨어 4대장 낙수효과", "value": "ANT 현금 $2,000억 ➔ 칩 발주 확정", "change": "앤트로픽 시총·주가 급등은 TSMC({{LIVE:tsm}})·구글({{LIVE:google}})·삼성·SK의 2027~28 주문 안전판"}
         ],
         "facts": [
-            "나스닥에 상장한 **앤트로픽(ANT, 실시간 {{LIVE:anthropic}})**의 SEC 수정 S-1 공시에 따르면 총 장기 인프라 약정은 **$9,009억(12개월 내 만기 $707억, 2030년 누적 $4,516억)**이지만, 공모가 $83 IPO 및 AMD·구글·브로드컴·마이크론이 참여한 $260억 사모 투자로 **총 $1,195억을 조달해 현금·단기투자 잔고가 $2,000억을 돌파**했습니다. 연간 매출 런레이트(ARR)도 **$810억을 넘어** 삼성·SK·TSMC·엔비디아·AMD의 확실한 결제 고객임을 입증했습니다.",
-            "다만 앤트로픽은 아직 대규모 GAAP 적자(4Q PER **{{LIVE:anthropic_per4q}}**, 1Q×4 **{{LIVE:anthropic_per1qx4}}**) 구간이어서 상장 직후 급락과 고변동성을 겪으며 AI 모델주 밸류에이션 거품론을 자극했습니다.",
-            "한편 **AMD(실시간 {{LIVE:amd}}, {{LIVE:amd_chg}})**는 Q3 매출 $134억(+45% YoY)에 이어 11월 16일 **공간지능 기업 월드랩스($82억, 페이페이 리 박사 EVP 겸 수석과학자 합류)**와 **AI 추론칩 기업 탈라스(Taalas)** 인수를 동시 완결하며 풀스택 2위 반격 진영을 갖췄습니다. 최근 4분기 PER({{LIVE:amd_per4q}})보다 최근 1분기×4 PER({{LIVE:amd_per1qx4}})이 크게 낮아 실적 가속도가 뚜렷합니다."
+            "11월 30일(현지시간) 뉴욕 나스닥에서 **앤트로픽(ANT)이 하루 만에 {{LIVE:anthropic_chg}} 폭등한 {{LIVE:anthropic}}**로 마감하며 $100 벽을 단숨에 뚫고 **상장 후 최고 종가(Post-IPO High)**를 갈아치웠습니다(TradingKey·BigGo). 직전 블랙프라이데이(+10.98%)에 이어 단 2거래일 만에 +28.5%를 쏘아 올린 극적인 대반전입니다.",
+            "지난주 공모가($83) 붕괴로 전 세계 기술주에 'AI 모델 거품 붕괴' 공포를 뿌렸던 앤트로픽이 오히려 상장 최고가로 솟구치면서, 월가의 AI 수익성 회의론이 빠르게 걷히고 있습니다. 특히 앤트로픽 $260억 사모에 참여한 **구글($100억)·엔비디아($100억)·AMD($25억)·TSMC($5억)·마이크론($10억)** 등 7대 컨소시엄의 지분 가치와 2027년 하드웨어 발주 신뢰도가 동시에 급상승했습니다.",
+            "한편 **AMD({{LIVE:amd}}, {{LIVE:amd_chg}})**도 6세대 EPYC·MI450X/455X 가속기와 양자컴퓨팅(PsiQuantum) 투자 확장을 발판으로 4Q PER({{LIVE:amd_per4q}}) 대비 1Q×4 PER({{LIVE:amd_per1qx4}}) 개선 추세를 이어가고 있습니다. 다만 앤트로픽 자체는 여전히 GAAP 적자({{LIVE:anthropic_per4q}}) 변동성 구간이므로 직접 추격보다는 확정 이익 하드웨어 4대장으로 수혜를 챙기는 전략이 안전합니다."
         ],
-        "previousImplication": "앤트로픽 IPO 직후 급락이 AI ROI 회의론을 점화하며 기술주 동반 투매를 유발함.",
-        "newCatalyst": "앤트로픽 S-1 '$2,000억+ 현금·$810억 ARR' 확인 및 AMD의 월드랩스($82억·페이페이 리)·탈라스 쌍끌이 인수 완결.",
-        "updatedImplication": "앤트로픽(ANT)은 GAAP 흑자 전환 확인 전까지 관망하되 **앤트로픽이 조달한 $2,000억 현금이 흘러 들어가는 하드웨어 1등주(TSMC·SK하이닉스·삼성·구글)**에 집중하는 것이 승률 최고 전략임. AMD는 최근 1분기×4 PER({{LIVE:amd_per1qx4}}) 하락 추세와 엔비디아 리더십 공백 반사이익을 점검하며 눌림목 대응.",
+        "previousImplication": "앤트로픽의 $2,000억 현금고를 하드웨어 발주 보증수표로 보되 GAAP 적자 구간 ANT 추격 매수는 자제함 (11/23).",
+        "newCatalyst": "11/30 앤트로픽(ANT) {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) +15.86% 폭등으로 $100 돌파 및 상장 후 최고 종가 경신.",
+        "updatedImplication": "앤트로픽 $106 돌파는 **'AI 모델 산업의 자금조달·투자심리 붕괴 우려가 완전히 끝났다'**는 시장의 선언임! 다만 이틀간 +28% 폭등한 적자주 ANT를 지금 따라잡기보다는, 앤트로픽의 $2,000억 실탄이 실제 매출·순이익으로 꽂히는 **구글(4Q 15배)·TSMC(1Q×4 20배)·NVDA(1Q×4 14배)·K-메모리(4~5배)**에 집중하는 것이 리스크 대비 수익률 압승 공식임.",
         "implicationHistory": [
-            {"time": "11/22 20:00", "text": "🟢 앤트로픽 $2,000억 현금고 확인 & AMD 월드랩스·탈라스 인수 완결"},
-            {"time": "11/23 18:00", "text": "🟢 AMD({{LIVE:amd}}, 1Q×4 {{LIVE:amd_per1qx4}})·앤트로픽({{LIVE:anthropic}}, {{LIVE:anthropic_per4q}}) 실시간 PER 대조 추적 가동"}
+            {"time": "11/23 18:00", "text": "🟢 AMD·앤트로픽($2,000억 현금고) 실시간 PER 대조 추적 가동"},
+            {"time": "12/01 08:00", "text": "🟢 앤트로픽(ANT) {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) +15.86% 상장 최고가 돌파! AI 거품론 정면 해소!"}
         ],
         "actionPoints": [
-            "앤트로픽(ANT)은 적자 변동성({{LIVE:anthropic_per4q}}) 구간이므로 추격 매수 자제, 분기별 현금소진율과 흑자 전환 시점 추적",
-            "AMD는 우측 시세보드에서 4Q PER({{LIVE:amd_per4q}}) 대비 1Q×4 PER({{LIVE:amd_per1qx4}}) 축소 속도를 확인하며 분할 관찰"
+            "앤트로픽(ANT) 이틀 +28% 폭등 직후 추격 금지(GAAP 적자 {{LIVE:anthropic_per4q}}) — 하드웨어 수혜주(TSMC·구글·삼성·SK·NVDA)로 수익화",
+            "AMD({{LIVE:amd}})는 우측 시세보드에서 1Q×4 PER({{LIVE:amd_per1qx4}}) 하락 추세를 추적하며 눌림목 대응"
         ],
-        "sources": ["CNBC / Yahoo Finance 실시간 AMD ({{LIVE:amd}}) & ANT ({{LIVE:anthropic}})", "SEC Form S-1 / AMD Official / Unite.AI"]
+        "sources": ["CNBC / Yahoo Finance 실시간 ANT ({{LIVE:anthropic}}) & AMD ({{LIVE:amd}})", "TradingKey / BigGo / DistillIntelligence (Nov 30 Anthropic surges ~16% to post-IPO high close $106.45; AMD 6th-gen EPYC & MI450X/MI455X rollout)"]
     },
 
     # ==========================================
