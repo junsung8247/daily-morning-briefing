@@ -10,50 +10,50 @@ AGENDAS_PART3 = [
     # ==========================================
     {
         "id": "agenda_27",
-        "asOfDate": "2026-12-01",
+        "asOfDate": "2026-12-02",
         "category": "gold",
         "categoryLabel": "금(Gold $/oz) · 안전자산",
         "importance": "CRITICAL",
-        "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟢 국제 금 선물 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,670선 돌파 시도! (12월 FOMC 25bp 인상 92% 압박 속 장중 현물 $3,603 테스트 딛고 DXY 숨고르기에 반등!)",
-        "title": "[12/01 이브닝] 국제 금 선물 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,670대 반등: FOMC 인상 92% 압박 뚫고 빛난 하방 경직성",
-        "subtitle": "아시아 장중 현물 $3,603 압박 후 DXY {{LIVE:dxy}} 숨고르기와 호르무즈 기뢰 교전에 선물 반등… 원/달러 {{LIVE:usdkrw}} 구간 KRX 금현물 보유 유효!",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "🟡 국제 금 선물 '{{LIVE:gold}}({{LIVE:gold_chg}})' 소폭 하락 — 미 10년물 5.05% 재돌파 & DXY 104.72 20개월 신고가 압박! (단, 호르무즈 긴장·중앙은행 매집으로 $3,600 지지력 견고!)",
+        "title": "[12/02 모닝] 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 숨고르기: 미 10년물 5.05% · DXY 104.72 압박 속 $3,600 철벽 지지 공방",
+        "subtitle": "JOLTS·ISM 호조에 국채금리가 5%를 넘어서며 무이자 금값 단기 압박… 12/8~9 FOMC 통과 전 비과세 KRX 금현물 분할 구간!",
         "chartImage": "assets/charts/agenda_27.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "gold",
             "title": "국제 금 선물(GC=F) 최근 10거래일 실시간 추이 ({{LIVE:gold}}/oz)",
-            "subtitle": "실시간 API 연동 차트 · 12/1 장중 압박 딛고 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,670선 회복 시도",
+            "subtitle": "실시간 API 연동 차트 · 12/1 미 10년물 5.05%·DXY 104.72 압박에 {{LIVE:gold}}({{LIVE:gold_chg}}) 숨고르기",
             "labels": ["11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01"],
-            "values": [3810, 3780, 3745, 3560, 3555.1, 3617.8, 3586.4, 3668.5, 3653.2, 3678.0],
+            "values": [3810, 3780, 3745, 3560, 3555.1, 3617.8, 3586.4, 3668.5, 3653.2, 3632.0],
             "unit": "$",
             "color": "#fbbf24",
-            "benchmark_val": 3650.0,
-            "benchmark_label": "지지 기준선 $3,650/oz",
+            "benchmark_val": 3600.0,
+            "benchmark_label": "핵심 지지선 $3,600/oz",
             "badge_text": "LIVE {{LIVE:gold}}"
         },
         "keyMetrics": [
-            {"label": "국제 금 선물 (12/01 실시간)", "value": "{{LIVE:gold}} / oz ({{LIVE:gold_chg}})", "change": "아시아 장중 현물 $3,603 하향 압박을 이겨내고 DXY 숨고르기·호르무즈 교전에 선물 반등"},
-            {"label": "단기 상단 제약 요인", "value": "12월 FOMC +25bp 92% 반영", "change": "미 10년물 {{LIVE:us10y}}·FOMC 인상 기정사실화 속에서도 $3,600 지지력 견고"},
-            {"label": "KRX 금현물 절세 전략", "value": "원/달러 {{LIVE:usdkrw}} · 비과세 10~15%", "change": "원화 초강세(1,326원)가 국내 KRX 금현물 매입 단가 부담을 완화 — 코어 보유 및 FOMC 전후 분할"}
+            {"label": "국제 금 선물 (12/02 실시간)", "value": "{{LIVE:gold}} / oz ({{LIVE:gold_chg}})", "change": "간밤 JOLTS·ISM 서프라이즈로 금리·달러가 동반 급등하며 $3,630대 소폭 조정 마감"},
+            {"label": "단기 하방 압력 2대 축", "value": "미 10년물 {{LIVE:us10y}} · DXY {{LIVE:dxy}}", "change": "10년물 5.05% 돌파·달러 20개월 신고가(104.72)라는 최악의 매크로 역풍에도 $3,600선 사수!"},
+            {"label": "KRX 금현물 절세 전략", "value": "원/달러 {{LIVE:usdkrw}} · 비과세 10~15%", "change": "원화 강세(1,328원) + 금값 조정 겹친 구간 = 12월 FOMC 전후 비과세 KRX 금현물 분할 호기"}
         ],
         "facts": [
-            "12월 1일(화) 저녁 국제 금 선물은 **온스당 {{LIVE:gold}}({{LIVE:gold_chg}})**로 올라서며 $3,670선 안착을 시도 중입니다. 앞서 아시아 장에서는 12월 FOMC 25bp 금리 인상 확률이 **92%**까지 치솟은 부담에 현물 금이 **$3,603 부근(-1%)**까지 밀리기도 했으나(GoodReturns), 달러 인덱스(**DXY {{LIVE:dxy}}**) 숨고르기와 호르무즈 해협 기뢰 무인정 교전 소식이 저가 매수를 불렀습니다.",
-            "11월 한 달간 -6.3% 하락하며 3개월 연속 월간 조정을 거쳤음에도, 11월 중순 저점($3,430대) 대비 **+$240/oz 이상 반등한 $3,650~$3,680 구간**을 탄탄히 다지고 있다는 점이 고무적입니다.",
-            "한국 원/달러 환율이 **1,326원대({{LIVE:usdkrw}})** 초강세를 유지 중인 덕분에 국내 **매매차익 비과세 KRX 금현물 10~15% 코어** 보유 전략은 여전히 가장 편안하고 세금 효율적인 안전자산 방패입니다."
+            "12월 1일(현지시간) 뉴욕 상품시장에서 **국제 금 선물은 {{LIVE:gold_chg}} 내린 온스당 {{LIVE:gold}}**에 마감했습니다(Investing.com·FXStreet). 간밤 미국 JOLTS 구인건수(773.9만)와 ISM 제조업 PMI(55.4)가 모두 예상을 웃돌면서 **미 10년물 국채금리가 5.05%를 돌파하고 달러 인덱스(DXY)가 104.72(20개월 신고가)**로 치솟은 직격탄을 맞았기 때문입니다.",
+            "그럼에도 주목할 점은 금의 압도적인 하방 경직성입니다. 금리 5.05%·강달러 104.72라는 무이자 자산 최악의 환경에서도 호르무즈 유조선 기뢰·사우디 미사일 위협과 글로벌 중앙은행의 구조적 실물 매집(WGC 3분기 321톤)이 하방을 떠받치며 **$3,600 지지선**을 단단히 지켜냈습니다.",
+            "한국 원/달러 환율 역시 **{{LIVE:usdkrw}}**로 1,320원대에 머물고 있어, 12월 8~9일 FOMC(+25bp 기정사실) 전후로 금값이 $3,600 초반을 테스트할 때마다 **매매차익 비과세 KRX 금현물(10~15%)** 비중을 차분히 채워두기 최적의 구간입니다."
         ],
-        "previousImplication": "11월 -6.3%(3개월 연속 하락) 마감 후 $3,650선 방어를 확인하며 KRX 금현물 10~15% 유지를 권고함 (12/01 모닝).",
-        "newCatalyst": "12/1 FOMC +25bp 92% 반영에 현물 $3,603 테스트 후 DXY 숨고르기·호르무즈 교전으로 선물 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,670대 반등.",
-        "updatedImplication": "FOMC 인상 확률 92%라는 최악의 금리 역풍 속에서도 **$3,600 지지 후 즉각 {{LIVE:gold}}로 반등**한 것은 중앙은행 실물 수요(WGC 3분기 321톤)가 하방을 잠그고 있다는 증거임. **비과세 KRX 금현물 10~15%**를 유지하고 12/4 NFP·FOMC 전후 눌림 시 분할 추가 대응이 정석임.",
+        "previousImplication": "FOMC 인상 92% 압박($3,603 테스트)을 딛고 $3,670대 반등을 확인하며 KRX 금현물 10~15% 유지를 권고함 (12/01 이브닝).",
+        "newCatalyst": "12/1 미 JOLTS·ISM 호조에 10년물 5.05% 돌파·DXY 104.72 신고가 ➔ 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,630대 눌림목.",
+        "updatedImplication": "미 10년물 5.05%와 20개월 신고가 강달러를 맞고도 **-0.9%대({{LIVE:gold}}) 소폭 조정에 그치며 $3,600을 지킨 것은 강세 기저가 살아있다는 증거**임. **비과세 KRX 금현물 10~15%**를 흔들림 없이 보유하고 12/4 NFP·12/8~9 FOMC 눌림 시 2차 분할 매집을 실행해야 함.",
         "implicationHistory": [
-            {"time": "12/01 08:00", "text": "🟡 국제 금 11월 -6.3%(3개월 연속 하락) 마감 후 $3,653 $3,650선 방어!"},
-            {"time": "12/01 20:00", "text": "🟢 FOMC 인상 92% 압박($3,603 테스트) 딛고 국제 금 선물 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,670대 반등!"}
+            {"time": "12/01 20:00", "text": "🟢 FOMC 인상 92% 압박 딛고 국제 금 선물 $3,679(+0.37%) 반등"},
+            {"time": "12/02 08:00", "text": "🟡 미 10년물 5.05%·DXY 104.72 급등에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 숨고르기 — $3,600 지지 견고!"}
         ],
         "actionPoints": [
-            "매매차익 비과세 'KRX 금현물' 보유 비중(10~15%) 확고히 유지하며 12월 FOMC 이후 대세 반등 대비",
-            "원/달러 {{LIVE:usdkrw}} 강세 구간을 활용해 12/4 미 NFP·12/8~9 FOMC 눌림 시 2차 분할 추가 검토"
+            "매매차익 비과세 'KRX 금현물' 보유 비중(10~15%) 유지 — 12/8~9 FOMC 악재 해소 이후 반등 대비",
+            "원/달러 {{LIVE:usdkrw}} 강세 + 금값 {{LIVE:gold}} 눌림 구간을 활용해 12/4 미 NFP·FOMC 전후 소액 분할 추가"
         ],
-        "sources": ["Yahoo Finance 실시간 GC=F ({{LIVE:gold}})", "GoodReturns / BullionByPost (Dec 1 Spot gold ~$3,603 pressure on 92% Fed 25bp hike odds before futures rebound)"]
+        "sources": ["Yahoo Finance 실시간 GC=F ({{LIVE:gold}})", "Investing.com / FXStreet / TMGM (Dec 1 Gold slips ~0.9% to ~$3,632-$3,639 as US 10Y breaks >5.0% and DXY hits 20-month high)"]
     },
     {
         "id": "agenda_28",
@@ -191,50 +191,50 @@ AGENDAS_PART3 = [
     # ==========================================
     {
         "id": "agenda_31",
-        "asOfDate": "2026-12-01",
+        "asOfDate": "2026-12-02",
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 비트코인 8,000만 원($61,000) 전격 재탈환! '{{LIVE:btc}}({{LIVE:btc_chg}}) · {{LIVE:btc_usd}}' — 8주 연속 하락·주간 $90억 항복 투매 딛고 강한 반등 개시!",
-        "title": "[12/01 이브닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 8,100만 원대 반등! 11월 -24% 항복 투매 후 '레인보우 매집(BUY!)' 구간 반격",
-        "subtitle": "아침 7,855만 원($59.2K) 바닥 찍고 단숨에 8,100만 원($61.2K) 돌파… DXY 숨고르기·과매도 반발 속 무레버리지 현물 BTC 95%+ 고수!",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟡 비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}}) · {{LIVE:btc_usd}}' — $61K 터치 후 미 10년물 5.05%·ETF 환매 여진에 7,900만 원($60K) 공방! (11월 현물 ETF -$57.8억~$62억 역대급 유출 소화 중!)",
+        "title": "[12/02 모닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 8,000만 원($60K) 줄다리기: 숏 청산 반등 vs 미 10년물 5.05%·ETF 환매 여진",
+        "subtitle": "간밤 $61.2K까지 치솟았다가 10년물 5.05%·DXY 104.72 압박에 $59.8K 후퇴… 11월 ETF -$58~62억 유출 끝자락, 현물 BTC 95%+ 인내 구간!",
         "chartImage": "assets/charts/agenda_31.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
             "title": "비트코인 원화 시세(BTC-KRW) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · 12/1 아침 7,855만 원 저점 찍고 저녁 {{LIVE:btc}}({{LIVE:btc_chg}}) 8,000만 원선 탈환!",
-            "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/28", "11/29", "11/30", "12/01AM", "12/01PM"],
-            "values": [8350, 8029, 7893, 8121, 8211, 7896, 7939, 7918, 7885, 8127],
+            "subtitle": "실시간 API 연동 차트 · 12/2 아침 {{LIVE:btc}}({{LIVE:btc_chg}}) — 8,000만 원($60K) 핵심 분수령 치열한 공방",
+            "labels": ["11/24", "11/25", "11/26", "11/27", "11/28", "11/29", "11/30", "12/01AM", "12/01PM", "12/02AM"],
+            "values": [8029, 7893, 8121, 8211, 7896, 7939, 7918, 7885, 8145, 7943],
             "unit": "만원",
             "color": "#f97316",
             "benchmark_val": 8000.0,
-            "benchmark_label": "재탈환 기준선 8,000만원",
+            "benchmark_label": "공방 기준선 8,000만원",
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "비트코인 실시간 급반등", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 아침 7,855만 원($59.2K) 저점에서 +3%대 반등하며 8,000만 원($61K) 돌파!"},
-            {"label": "11월 항복 매물 소화", "value": "11월 -24% · ETF -$57.8억 · STH $90억 손절", "change": "단기보유자 $90억 손절(항복) 완료 후 역사적 'Bitcoin Rainbow Chart BUY!' 영역서 저가매수 유입"},
-            {"label": "현물 BTC 95%+ 절대 원칙", "value": "선물·레버리지 금지 · 12월 ETF 전환 주시", "change": "연말 재무부 현금 조정·12/8~9 FOMC 변수 상존 — 현물 BTC 95%+ 분할 적립만 유효"}
+            {"label": "비트코인 실시간 공방", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 장중 8,145만 원($61.2K) 돌파 후 10년물 5.05%·강달러에 7,940만 원대 공방"},
+            {"label": "11월 역대급 ETF 유출", "value": "월간 순유출 -$57.8억~$62.0억", "change": "2022년 중반 이후 최악 월간(-23~24%) · 블랙록 IBIT 등 연속 환매 여진이 단기 상단 제약"},
+            {"label": "현물 BTC 95%+ 절대 원칙", "value": "선물·레버리지 금지 · 12월 ETF 전환 주시", "change": "숏 청산 반등에도 12/8~9 FOMC 전까지 변동성 극심 — 무레버리지 현물 BTC 95%+ 적립 고수"}
         ],
         "facts": [
-            "12월 1일(화) 저녁, 아침 08시 7,855만 원($59,246)까지 밀려 극단적 공포를 자극했던 **비트코인이 반나절 만에 {{LIVE:btc_chg}} 반등한 {{LIVE:btc}}(글로벌 {{LIVE:btc_usd}})**로 8,000만 원($61,000) 저항선을 단숨에 되찾았습니다(CoinGlass·Robinhood).",
-            "11월 한 달간 -24% 급락(8주 연속 하락), 미국 현물 ETF **-$57.8억 순유출**, 그리고 최근 1주간 단기보유자(STH)의 **$90억+ 실현손실 항복 투매**를 거치며 비트코인은 장기 밸류에이션 지표인 **'비트코인 레인보우 차트' 기준 역사적 'BUY!(매집)' 영역** 깊숙이 들어온 상태였습니다(KuCoin).",
-            "달러 인덱스(**DXY {{LIVE:dxy}}**) 숨고르기와 뉴욕 증시 선물 강세에 힘입어 12월 첫날 강하게 튀어 올랐으나, **연말 미 재무부 현금잔고(TGA) 조정과 12/8~9 FOMC** 변수가 아직 남아 있습니다. 반등에 흥분해 선물 롱이나 알트코인을 추격하지 말고 **무레버리지 현물 BTC 95%+** 규율을 철저히 지켜야 합니다."
+            "12월 2일(수) 오전 08:00 KST 기준 **비트코인은 {{LIVE:btc}}({{LIVE:btc_chg}}, 글로벌 {{LIVE:btc_usd}})**에서 8,000만 원($60,000) 핵심 분수령을 놓고 팽팽한 줄다리기를 벌이고 있습니다. 어젯밤 숏 포지션 청산과 저가 매수로 8,145만 원($61,200)까지 뛰어올랐으나, 미국 JOLTS·ISM 호조로 **10년물 금리가 5.05%를 돌파하고 달러 인덱스(DXY)가 104.72**까지 치솟자 상승분 일부를 반납했습니다(Investing.com·Crypto.news).",
+            "비트코인의 반등 탄력이 주식(SOX +4.71%)보다 둔한 가장 큰 원인은 기관 수급입니다. 11월 한 달간 미국 현물 비트코인 ETF에서 빠져나간 순유출 규모가 최종 **-$57.8억~$62.0억(2022년 중반 이후 최악의 월간 성적 -23~24%)**에 달했고, 블랙록 IBIT 등 주요 펀드의 환매 여진이 12월 초까지 이어지고 있습니다(FXStreet·TradersUnion).",
+            "다만 단기 보유자 $90억+ 손절과 레인보우 차트 역사적 'BUY!' 구간 진입으로 악성 매물이 상당 부분 정리된 만큼, **선물·2배 레버리지·알트코인 전면 금지** 원칙을 지키며 **무레버리지 현물 BTC 95%+** 분할 적립으로 12월 FOMC 통과와 ETF 순유입 전환을 기다리는 인내가 최선입니다."
         ],
-        "previousImplication": "아침 7,850만 원대($59.2K) 단기보유자 $90억 항복 구간에서 공포 투매 금지 및 현물 BTC 95%+ 역발상 적립을 권고함 (12/01 모닝).",
-        "newCatalyst": "12/1 아침 7,855만 원 저점 확인 후 단숨에 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 8,100만 원($61K+) 강한 기술적 반등 전개.",
-        "updatedImplication": "아침 브리핑에서 짚은 **'$90억 단기보유자 항복 투매 = 역사적 바닥 시그널'**이 반나절 만에 **8,100만 원($61K+) 탈환({{LIVE:btc_chg}})**으로 즉각 응답함! 다만 진정한 대세 전환은 **12월 첫 주 미국 현물 ETF 일간 순유입 전환** 확인이 필요하므로, 추격 레버리지 없이 **무레버리지 현물 BTC 95%+ 보유 및 조정 시 분할 적립** 원칙을 지켜야 함.",
+        "previousImplication": "어제 저녁 8,100만 원($61K+) 반등 시에도 추격 레버리지를 금지하고 12월 ETF 순유입 전환 확인을 강조함 (12/01 이브닝).",
+        "newCatalyst": "12/1 $61.2K 반등 후 미 10년물 5.05% 돌파·11월 현물 ETF -$58~62억 유출 여진에 {{LIVE:btc}}({{LIVE:btc_usd}}) $60K 공방.",
+        "updatedImplication": "전일 8,145만 원 반등 추격 매수를 막고 **무레버리지 현물 규율**을 강조한 판단이 즉각 적중함! 미 10년물 5.05%와 IBIT 환매 여진이 가라앉기 전까지는 **7,800만~8,200만 원($58K~$62K) 변동성 박스권**이 불가피하므로, 선물·알트는 철저히 배제하고 **현물 BTC 95%+ 소액 분할 적립**으로 12월 중순 변곡점을 대비해야 함.",
         "implicationHistory": [
-            {"time": "12/01 08:00", "text": "🔴 BTC 8주 연속 하락·11월 -24%·ETF -$57.8억 확정! 7,885만 원($59.2K) 단기보유자 $90억 항복 절정!"},
-            {"time": "12/01 20:00", "text": "🟢 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 8,100만 원($61K+) 전격 재탈환! 항복 투매 직후 강한 반격!"}
+            {"time": "12/01 20:00", "text": "🟢 비트코인 8,145만 원($61.2K) 전격 재탈환! 추격 레버리지 금지 경고"},
+            {"time": "12/02 08:00", "text": "🟡 미 10년물 5.05%·ETF 환매 여진에 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 8,000만 원($60K) 공방!"}
         ],
         "actionPoints": [
-            "8,100만 원대({{LIVE:btc}}) 반등 추격 선물·2배 레버리지·알트코인 진입 절대 금지 — 무레버리지 현물 BTC 95%+ 유지",
-            "12/1~12/4 미국 현물 BTC ETF(IBIT 등) 일간 순유입 전환 및 12/4 미 NFP 결과 최우선 추적"
+            "미 10년물 5.05%·ETF 환매 여진 속 변동성 극심 ➔ 선물·2배 레버리지·알트코인 전면 금지, 현물 BTC 95%+ 유지",
+            "12/2~12/4 미국 현물 BTC ETF(IBIT 등) 일간 순유입 전환 여부 및 12/4 미 NFP 결과 최우선 추적"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "CoinGlass / KuCoin / Robinhood (Dec 1 BTC rebound above $61K / Rainbow Chart BUY! zone after $5.78B Nov ETF outflows & >$9B STH realized losses)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "Investing.com / Crypto.news / FXStreet / TradersUnion (Dec 1 BTC $60.5K-$61.2K relief bounce trimmed as 10Y >5%, Nov US spot ETF outflows -$5.78B to -$6.20B)"]
     },
     {
         "id": "agenda_32",

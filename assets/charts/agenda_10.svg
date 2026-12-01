@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
     <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/01 구글(Alphabet 통합) +7.35%($295.16) 폭발 4대 핵심 동력 & AI 생태계 우위</text>
-    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">자체 TPU 8i Max·HBM 직거래 원가 절감 + 제미나이 블프 커머스 수익화 입증으로 메가캡 AI 대장주 복귀!</text>
-    <line x1="450" y1="268" x2="190" y2="175" stroke="#4285f4" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#059669" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#ec4899" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/02 구글(Alphabet 통합) $300 육박($299.98) 4대 핵심 동력 & AI 생태계 최강 해자</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">자체 TPU·제미나이 커머스 수익화·자회사 웨이모 로보택시 확장·앤트로픽($110.76) 지분가치 폭등의 4중 시너지</text>
+    <line x1="450" y1="268" x2="190" y2="175" stroke="#4285f4" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#059669" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
     
     <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
     <circle cx="450" cy="268" r="72" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
@@ -12,30 +12,30 @@
     
         <g>
             <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#4285f4" stroke-width="2.4"/>
-            <text x="190" y="157" fill="#4285f4" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">하루 +7.35% 대량 거래 돌파</text>
-            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">$295.16 (+7.35%)</text>
-            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">11/30 뉴욕 정규장서 대량 거래량을 동반하며 +7.35% 급등 — 메가캡 AI 생태계 자금 회귀 주도!</text>
+            <text x="190" y="157" fill="#4285f4" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">2거래일 연쇄 급등 $300 턱밑</text>
+            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">$299.98 (+1.63%)</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">11/30 +7.35% 대폭등에 이어 12/1에도 +1.63% 추가 상승하며 $300 심리선 바로 앞($299.98) 마감!</text>
         </g>
         
         <g>
             <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="2.4"/>
-            <text x="710" y="157" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">제미나이 블프·사이버먼데이 ROI</text>
-            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">전환율·객단가(AOV) 급증</text>
-            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">블프($130~134억)·사이버먼데이($152~157억)서 제미나이 쇼핑 추천 트래픽이 직접 AI 수익화 증명</text>
+            <text x="710" y="157" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">웨이모 × AMD 자율주행 동맹</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">로보택시 피지컬 AI 가속</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">구글 자회사 웨이모(Waymo)가 AMD와 차세대 로보택시용 x86 임베디드 다년 공급 계약 체결 — 상용화 확장!</text>
         </g>
         
         <g>
-            <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#ec4899" stroke-width="2.4"/>
-            <text x="190" y="347" fill="#ec4899" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">TPU 8i Max · HBM 직거래</text>
-            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">브로드컴 마진 15~20% 제거</text>
-            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">자체 8세대 TPU(미디어텍·AMD EPYC 결합) 및 SK/삼성 HBM 직조달로 AI 인프라 원가 압도적 우위</text>
+            <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#d97706" stroke-width="2.4"/>
+            <text x="190" y="347" fill="#d97706" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">앤트로픽 $100억 지분 잭팟</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">ANT $110.76 상장 신고가</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">앤트로픽 사모($83 공모가) $100억 핵심 투자자인 구글의 지분 가치가 ANT $110.76 신고가로 급팽창!</text>
         </g>
         
         <g>
-            <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#d97706" stroke-width="2.4"/>
-            <text x="710" y="347" fill="#d97706" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">앤트로픽 $100억 지분 잭팟</text>
-            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">4Q PER 15.0배 저평가</text>
-            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">앤트로픽(ANT $106.45, +15.86%) 상장 후 최고가 급등으로 구글 $100억 투자 지분가치도 동반 폭증!</text>
+            <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2.4"/>
+            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">4Q PER 15배 압도적 가성비</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">4Q 15.3배 / 1Q×4 34.0배</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">자체 TPU 8i Max·HBM 직거래 원가 절감 + 제미나이 블프 ROI 증명에도 4Q PER 15배대 최강 가성비 유지</text>
         </g>
         
 </svg>

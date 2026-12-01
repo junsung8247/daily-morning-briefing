@@ -103,50 +103,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_19",
-        "asOfDate": "2026-12-01",
+        "asOfDate": "2026-12-02",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
-        "importance": "HIGH",
+        "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 미군(CENTCOM), 호르무즈 해협 '이란 IRGC 기뢰 부설 무인정(USV)' 격파 확인! (WTI {{LIVE:wti}}({{LIVE:wti_chg}}) · 브렌트 $91~$92 반등! 4,000척+ 상선 호위 속 해상 안보 프리미엄 재점화!)",
-        "title": "[12/01 이브닝] 호르무즈 해협 미군 '이란 기뢰부설 무인정' 격파 & WTI {{LIVE:wti}}({{LIVE:wti_chg}}) · 브렌트 $91대 반등: 해상안보 수혜주 점검",
-        "subtitle": "CENTCOM '주요 항로 기뢰 없음 · 상선 4,000척+ 안전 통과' 발표 vs 이란 기뢰 피격 주장 맞불… 공급 여유가 전면 쇼크는 억제!",
+        "deltaLabel": "🚨 국제유가 +5%대 폭등! WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' · 브렌트 '$95' 급등! (이란 IRGC '호르무즈 유조선 3척 기뢰 피격 화재' 발표 & 후티 사우디 리야드·동부 유전 드론·순항미사일 공격!)",
+        "title": "[12/02 모닝] WTI +4.77% 폭등({{LIVE:wti}}) · 브렌트 $95 육박! 호르무즈 유조선 3척 기뢰 피격 주장 & 후티 사우디 유전지대 미사일 공격 충격",
+        "subtitle": "이란 고위당국자 '미국 봉쇄 시 페르시아만 누구도 원유 수출 불가' 초강경 경고… 2027 공급과잉론 압도한 중동 에너지 안보 비상!",
         "chartImage": "assets/charts/agenda_19.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/01 호르무즈 해협 기뢰 무인정 교전 & WTI({{LIVE:wti}})·브렌트($91+) 힘겨루기",
-            "subtitle": "미군의 IRGC 기뢰부설 무인정 격파로 원유에 위험 프리미엄이 재유입됐으나, 글로벌 공급 과잉 전망이 폭등 상단을 제약",
-            "center_label": "호르무즈 기뢰 교전\nWTI {{LIVE:wti}} 반등",
-            "badge_text": "HORMUZ · USV",
+            "title": "12/02 중동 에너지 쇼크 — WTI({{LIVE:wti}}, {{LIVE:wti_chg}})·브렌트($95) 급등 4대 도화선",
+            "subtitle": "호르무즈 유조선 3척 기뢰 피격 주장과 후티 반군의 사우디 동부 유전지대 미사일 공격이 겹치며 유가 리스크 프리미엄 폭발",
+            "center_label": "호르무즈 유조선 3척\nWTI {{LIVE:wti}} 폭등!",
+            "badge_text": "OIL SHOCK +4.8%",
             "nodes": [
-                {"title": "이란 기뢰부설 USV 격파", "metric": "미 중부사령부 공식확인", "desc": "미군 항공기가 호르무즈 해협서 해군 기뢰를 부설하려던 이란 혁명수비대(IRGC) 무인수상정을 사전 파괴!", "color": "#e11d48"},
-                {"title": "CENTCOM 4,000척+ 호위", "metric": "주요 항로 기뢰 클린 유지", "desc": "미 중부사령부는 4,000척 이상 상선이 안전 통과 중이며 주요 항로에 기뢰가 없다고 발표해 전면 봉쇄 공포 차단", "color": "#0284c7"},
-                {"title": "WTI·브렌트 리스크 반등", "metric": "WTI {{LIVE:wti}} / 브렌트 $91+", "desc": "WTI {{LIVE:wti}}({{LIVE:wti_chg}})·브렌트 $91~92대 반등 — 단 글로벌 공급 여유·이라크 OPEC 탈퇴설 부인으로 절제된 상승", "color": "#d97706"},
-                {"title": "방산·특수선·해운 수혜", "metric": "해상안보·기뢰제거·방공", "desc": "호르무즈 무인정·기뢰전 상시화는 원유 투기보다 해상안보 특수선·기뢰대응·방공 K-방산 수주로 직결!", "color": "#059669"}
+                {"title": "유조선 3척 기뢰 피격 주장", "metric": "IRGC 해군 공식발표", "desc": "이란 혁명수비대 해군, 호르무즈 해협을 빠져나가려던 유조선 3척이 기뢰에 충돌해 화재가 발생했다고 발표!", "color": "#e11d48"},
+                {"title": "후티, 사우디 에너지망 타격", "metric": "리야드·동부 유전 요격전", "desc": "친이란 후티 반군이 사우디 에너지 인프라를 겨냥해 드론·순항미사일 공격 감행 — 사우디 연합군 다수 요격", "color": "#f97316"},
+                {"title": "이란 '페르시아만 전면 봉쇄' 경고", "metric": "WTI {{LIVE:wti}} / 브렌트 ~$95", "desc": "이란 고위당국자 '미국이 이란 수출을 막으면 선박·터미널·송유관 누구도 수출 못 한다' 경고 ➔ 유가 +5% 급등!", "color": "#d97706"},
+                {"title": "채권·방산·해운 연쇄 파급", "metric": "미 10년물 5.05% · K-방산", "desc": "유가 급등이 미 10년물 5.05% 돌파를 부채질한 반면, 중동 방공망(천궁-II)·특수선 조선·SMR 원전 가치는 폭증!", "color": "#059669"}
             ]
         },
         "keyMetrics": [
-            {"label": "WTI / 브렌트 (12/01)", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "change": "브렌트유 배럴당 $91~$92대(+1.6%) 동반 반등 — 호르무즈 기뢰 교전 프리미엄 반영"},
-            {"label": "미 CENTCOM 작전 현황", "value": "IRGC 기뢰 무인정 격파 · 4,000척+ 호위", "change": "미군 사전 타격으로 해협 통항 유지 vs 이란 측 유조선 기뢰 피격 주장으로 심리전 지속"},
-            {"label": "OPEC+·이라크 수급 변수", "value": "이라크 'OPEC 탈퇴설' 공식 부인", "change": "OPEC+ 2027 Q1 쿼터 유지 + 글로벌 공급 여유 전망이 유가 $100 폭등 상단 억제"}
+            {"label": "국제유가 하루 +5% 폭등", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "change": "브렌트유도 배럴당 ~$95선까지 치솟으며 11월 말 하락 추세를 하루 만에 완전 반전!"},
+            {"label": "중동 2중 안보 충격", "value": "호르무즈 3척 기뢰 + 사우디 미사일", "change": "IRGC 유조선 3척 기뢰 피격 발표 + 후티 반군 사우디 리야드·동부 유전지대 드론/순항미사일 공격"},
+            {"label": "투자 전략 핵심", "value": "원유 추격 금지 · 방공 K-방산·SMR", "change": "2027 공급과잉 기저가 남아있어 원유 레버리지 위험 — 중동 방공(LIG넥스원·한화시스템) 수혜 집중"}
         ],
         "facts": [
-            "12월 1일(현지시간) 국제 유가는 중동 해상 교전 소식에 반등세를 보였습니다. **WTI 원유 선물은 {{LIVE:wti}}({{LIVE:wti_chg}})**로 배럴당 $83대 중반을 회복했고, 중동 해상 프리미엄이 직결되는 **브렌트유는 배럴당 $91~$92(+1.6%)** 선까지 올라섰습니다(Commodity-Board·MUFG·TradingEconomics).",
-            "직접 도화선은 **미 중부사령부(CENTCOM)가 호르무즈 해협에서 해군 기뢰를 부설하려던 이란 혁명수비대(IRGC)의 무인수상정(USV)을 항공 전력으로 사전 격파**했다는 확인 발표였습니다. 이란 국영매체가 유조선 기뢰 피격을 주장하며 위협을 키웠으나, CENTCOM은 **4,000척 이상의 상선이 안전하게 통과했고 주요 항로는 기뢰로부터 안전하다**며 전면 봉쇄 공포를 차단했습니다.",
-            "한편 이라크 석유부는 쿼터 갈등에 따른 **OPEC 탈퇴 루머를 공식 부인**했습니다(AA). 전면전은 미국이 억제하고 글로벌 원유 공급도 여유가 있어 $100+ 쇼크 확률은 제한적이지만, 해상 무인전 상시화는 **해상안보·기뢰대응 특수선·방공 K-방산**의 구조적 수주를 강하게 자극합니다."
+            "12월 1일(현지시간) 뉴욕 원유시장에서 **WTI 원유 선물이 하루 만에 {{LIVE:wti_chg}} 폭등한 {{LIVE:wti}}**, 국제 기준유인 **브렌트유는 배럴당 $95 부근**까지 치솟았습니다(AA·OnInvest·BigGo). 11월 내내 눌려 있던 에너지 시장이 하룻밤 만에 급반전한 것입니다.",
+            "결정적 도화선은 중동에서 동시에 터진 두 건의 군사 충격이었습니다. 먼저 **이란 혁명수비대(IRGC) 해군이 호르무즈 해협을 통과하려던 유조선 3척이 기뢰에 충돌해 화재가 발생했다**고 발표했고, 이란 고위 당국자는 **'미국의 봉쇄로 이란이 원유를 팔지 못한다면 페르시아만의 선박·터미널·송유관 그 누구도 원유를 수출할 수 없을 것'**이라고 초강경 경고했습니다(DTNPF).",
+            "동시에 친이란 예멘 **후티(Houthi) 반군이 사우디아라비아 리야드와 핵심 석유 생산지인 동부주(Eastern Province) 에너지 인프라를 겨냥해 다수의 드론과 순항미사일 공격**을 감행했고, 사우디 주도 연합군이 이를 요격했습니다(OilPrice·BigGo). 이 유가 폭등이 미 10년물 금리 5.05% 돌파를 자극하는 동시에, 중동 각국의 방공망(천궁-II·L-SAM) 추가 도입 압박을 최고조로 끌어올리고 있습니다."
         ],
-        "previousImplication": "중동 호르무즈 국지 충돌에도 CENTCOM 호위와 공급 여유가 유가 폭등을 막고 있다고 분석함 (11/23).",
-        "newCatalyst": "12/1 미 CENTCOM 이란 기뢰부설 무인정(USV) 격파 확인 · 4,000척+ 호위 발표 · WTI {{LIVE:wti}}({{LIVE:wti_chg}})/브렌트 $91~92 반등 & 이라크 OPEC 탈퇴설 부인.",
-        "updatedImplication": "이란 기뢰 무인정 교전에도 WTI가 {{LIVE:wti}} 선에서 절제된 반등에 그친 것은 **원유 공급 여유와 CENTCOM 4,000척 호위망** 덕분임. 원유 선물 단기 추격은 피하고 **해상안보·기뢰제거·방공망 K-방산(한화시스템·LIG넥스원·HD현대중공업)과 에너지안보 조선/SMR**에 집중하는 것이 정석임.",
+        "previousImplication": "CENTCOM의 기뢰부설 무인정 격파에도 공급 여유로 유가 폭등 상단이 제한적이라고 분석함 (12/01 이브닝).",
+        "newCatalyst": "12/1 IRGC 호르무즈 유조선 3척 기뢰 피격 발표 · 후티 사우디 리야드/동부 유전 미사일 공격 ➔ WTI {{LIVE:wti}}({{LIVE:wti_chg}})·브렌트 $95 급등.",
+        "updatedImplication": "유조선 3척 기뢰 피격 주장과 사우디 유전지대 공격으로 **중동 에너지 리스크가 '관리된 긴장'에서 '실물 공급 위협(WTI $86·브렌트 $95)'으로 한 단계 격상**됨! 다만 2027 글로벌 원유 공급과잉 기저가 남아있어 원유 레버리지 추격은 위험하며, **중동 방공망 수주(LIG넥스원·한화시스템)·해상안보 조선·탈석유 원전(SMR)** 코어 보유가 가장 확실한 대응임.",
         "implicationHistory": [
-            {"time": "11/23 08:00", "text": "🟡 호르무즈 드론 충돌·CENTCOM 호위 속 WTI $80대 초반 안정 확인"},
-            {"time": "12/01 20:00", "text": "🚨 미 CENTCOM 호르무즈 이란 기뢰부설 USV 격파 · WTI {{LIVE:wti}}({{LIVE:wti_chg}})·브렌트 $91대 반등!"}
+            {"time": "12/01 20:00", "text": "🚨 미 CENTCOM 호르무즈 이란 기뢰부설 USV 격파 · WTI $83.34 반등"},
+            {"time": "12/02 08:00", "text": "🚨 호르무즈 유조선 3척 기뢰 피격 주장 & 후티 사우디 유전 미사일 공격! WTI {{LIVE:wti}}({{LIVE:wti_chg}})·브렌트 $95 폭등!"}
         ],
         "actionPoints": [
-            "원유 선물·ETN 뉴스 추격 매매 금지(공급 여유·이라크 탈퇴설 부인으로 상단 제한)",
-            "해상 무인전·기뢰전 상시화 수혜 K-방산(한화시스템·LIG넥스원)·특수선 조선·SMR 코어 유지"
+            "원유 선물·ETN 하루 +5% 급등 직후 추격 매매 금지(2027 공급과잉 기저 및 미군 호위 변수 상존)",
+            "사우디·중동 방공망(천궁-II·L-SAM) 및 대드론·해상안보 K-방산(한화시스템·LIG넥스원·한화에어로) 핵심 보유 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "Commodity-Board / Baird Maritime / MUFG / AA (Dec 1 CENTCOM destroys IRGC mine-laying USV in Strait of Hormuz, >4,000 vessels protected, Brent $91-$92, Iraq denies OPEC exit rumors)"]
+        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "AA / OnInvest / OilPrice / DTNPF / BigGo (Dec 1 WTI +4.8% to ~$86.4 & Brent ~$95 on IRGC claim 3 tankers hit mines in Hormuz, Iran 'no one exports oil' threat, Houthi drone/cruise missile strikes on Riyadh & Saudi Eastern Province)"]
     },
     {
         "id": "agenda_20",
