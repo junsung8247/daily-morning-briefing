@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
+    <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/03 글로벌 반도체 내부 양극화 — 마벨·DOJ 노이즈(SOX -2.59%) vs K-메모리 HBM ASP 2배+ 폭등</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">간밤 SOX 하락은 엔비디아 정치 노이즈와 마벨 개별 가이던스 탓… 정작 HBM·메모리 가격은 내년 2배+ 급등 슈퍼사이클 전조!</text>
+    <line x1="450" y1="268" x2="190" y2="175" stroke="#ec4899" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#3b82f6" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#ef4444" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#059669" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
+    
+    <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
+    <circle cx="450" cy="268" r="72" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+    <text x="450" y="262" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="900" text-anchor="middle">S</text>
+    <text x="450" y="286" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="14.5" font-weight="800" text-anchor="middle">O</text>
+    
+    
+        <g>
+            <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#ec4899" stroke-width="2.4"/>
+            <text x="190" y="157" fill="#ec4899" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">2027 HBM ASP 2배+ 폭등 전망</text>
+            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">1년 만의 슈퍼사이클 전조</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">머니투데이·파이낸셜뉴스: 글로벌 AI 서버 증설에 내년 HBM 평균판매가격(ASP)이 올해의 2배 이상 급등 전망!</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#3b82f6" stroke-width="2.4"/>
+            <text x="710" y="157" fill="#3b82f6" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">삼성 DX 효율화 · HVAC M&A</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">체질개선 + 고성장 M&A 투트랙</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">동아일보: 삼성전자, 부진한 DX(가전·모바일) 부문 경영 효율화 및 AI 데이터센터 냉각(HVAC) 등 대형 M&A 검토</text>
+        </g>
+        
+        <g>
+            <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#ef4444" stroke-width="2.4"/>
+            <text x="190" y="347" fill="#ef4444" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">마벨(Marvell) 가이던스 쇼크</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">데이터센터 호실적 vs 전망 부진</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">마벨의 실적 자체는 견조했으나 다음 분기 매출 가이던스가 기대에 못 미치며 SOX -2.59% 차익실현 유발</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="2.4"/>
+            <text x="710" y="347" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">K-메모리 4배대 절대 저평가</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">삼성 4.15배 · SK 4.73배</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">엔비디아 DOJ 노이즈·마벨 부진으로 오늘 K-메모리가 동반 눌리면 HBM ASP 2배+ 팩트를 믿고 분할 기회!</text>
+        </g>
+        
+</svg>

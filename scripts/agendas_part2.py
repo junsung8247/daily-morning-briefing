@@ -196,50 +196,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_21",
-        "asOfDate": "2026-12-01",
+        "asOfDate": "2026-12-03",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
-        "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟡 구리, 15년 만에 최대 월간 폭락(11월 -14~16%) 딛고 '{{LIVE:copper}}({{LIVE:copper_chg}})' 기술적 반등 개시! (LME 재고 346,175톤·뉴올리언스 창고 급증 소화 속 장기 역발상 구간!)",
-        "title": "[12/01 이브닝] 구리 11월 15년 최대 폭락(-15%) 딛고 {{LIVE:copper}}({{LIVE:copper_chg}}) 반등 개시: LME 재고 34.6만 톤 vs AI 전력망 장기 바닥",
-        "subtitle": "9월 사상최고($14,875/톤) 대비 깊은 조정 소화 후 DXY 숨고르기에 힘입어 $5.60선 탈환 시도… 광산주·우라늄 장기 분할 유효!",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🟢 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' +2.82% 급반등! 중국 양산(Yangshan) 구리 수입 프리미엄 '$400/톤 육박' 폭등이 강달러(104.83)·미 금리 5.08% 완벽 돌파!",
+        "title": "[12/03 모닝] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) +2.82% 급반등! 중국 양산(Yangshan) 수입 프리미엄 '$400/톤 육박' 실물 폭등이 15년 폭락 설욕",
+        "subtitle": "미 10년물 5.08%·DXY 104.83 악재마저 뚫어낸 중국 실물 구리 쟁탈전… 11월 15년 만의 폭락 구간 분할 매수 전략 적중!",
         "chartImage": "assets/charts/agenda_21.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "copper",
             "title": "구리 선물(HG=F) 최근 10거래일 실시간 추이 ({{LIVE:copper}}/lb)",
-            "subtitle": "실시간 API 연동 차트 · 11월 15년 최대 월간 폭락 마감 후 12/1 {{LIVE:copper}}({{LIVE:copper_chg}}) 반등 전개",
-            "labels": ["11/16", "11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01"],
-            "values": [6.08, 5.95, 5.80, 5.60, 5.45, 5.38, 5.42, 5.60, 5.55, 5.61],
+            "subtitle": "실시간 API 연동 차트 · 12/2 중국 양산 수입 프리미엄 ~$400/톤 급등에 {{LIVE:copper}}({{LIVE:copper_chg}}) 강한 V자 반등!",
+            "labels": ["11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02"],
+            "values": [5.95, 5.80, 5.60, 5.45, 5.38, 5.42, 5.60, 5.55, 5.61, 5.66],
             "unit": "$",
             "color": "#d97706",
-            "benchmark_val": 5.50,
-            "benchmark_label": "단기 지지선 $5.50/lb",
+            "benchmark_val": 5.60,
+            "benchmark_label": "돌파 기준선 $5.60/lb",
             "badge_text": "LIVE {{LIVE:copper}}"
         },
         "keyMetrics": [
-            {"label": "구리 실시간 반등 (12/01)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "11월 15년 최대 월간 폭락(-14~16% · LME $12,122/톤) 끝내고 DXY 숨고르기에 반등 출발"},
-            {"label": "조정 원인 (뉴올리언스 창고)", "value": "LME 재고 346,175톤 급증", "change": "9월 고점($14,875/톤) 이후 뉴올리언스 등 LME 창고 재고 유입·중국 PMI 49.4가 조정 유발"},
-            {"label": "중장기 역발상 바닥 논리", "value": "스팟 TC/RC 마이너스 · 칠레 감산", "change": "칠레 광산 생산 차질·원광 부족과 AI 데이터센터/전력망 구조 수요 불변 — 광산주 분할 구간"}
+            {"label": "구리 실시간 급반등 (12/03)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "11월 15년 최대 월간 하락(-14.5%) 끝내자마자 강달러(104.83) 뚫고 이틀 연속 강세 마감!"},
+            {"label": "폭등 핵심 실물 촉매", "value": "중국 양산 수입 프리미엄 '~$400/톤'", "change": "중국 내 실물 정련 구리 수입 수요가 폭발하며 양산(Yangshan) 프리미엄이 $400/톤 턱밑까지 급등!"},
+            {"label": "원자재 코어 전략", "value": "구리 광산 ETF(COPX) · 우라늄(URA)", "change": "마이너스 제련수수료(TC/RC)·칠레 감산·중국 실물 프리미엄 3박자 ➔ 광산주 장기 보유 강화"}
         ],
         "facts": [
-            "11월 한 달간 **-14~16% 급락하며 15년 만에 가장 큰 월간 낙폭**을 기록했던 구리가 12월 첫 거래일(12/1) **{{LIVE:copper}}({{LIVE:copper_chg}})**로 의미 있는 기술적 반등에 나섰습니다(Mining.com·Barchart·TradingEconomics).",
-            "9월 기록적 고점(LME 톤당 $14,875~$15,000)에서 내려온 주된 배경은 뉴올리언스 창고 중심의 **LME 등록 구리 재고 346,175톤 급증**, 20개월 최고 강달러, 그리고 중국 11월 제조업 PMI(49.4) 부진이었습니다.",
-            "그럼에도 달러 인덱스(**DXY {{LIVE:dxy}}**)가 숨을 고르자 즉각 저가 매수세가 유입됐습니다. 칠레 광산 감산에 따른 **마이너스 제련수수료(TC/RC)**와 AI 전력망·우주/지상 데이터센터 장기 수요가 견고하므로, 선물 단타 대신 **구리 광산주/ETF(COPX)·우라늄(URA)** 장기 분할 매집 전략을 유지해야 합니다."
+            "12월 2일(현지시간) 뉴욕·런던 상품시장에서 **구리 선물이 {{LIVE:copper_chg}} 급등한 {{LIVE:copper}}/lb**로 올라서며 11월의 15년 만의 월간 폭락(-14.5%)을 빠르게 설욕하고 있습니다(Share-Talk·Investing.com).",
+            "미 10년물 국채금리 5.08%·달러 인덱스(DXY 104.83)라는 강한 매크로 역풍을 뚫어낸 결정적 실물 촉매는 **중국의 구리 수입 수요 지표인 '양산(Yangshan) 구리 프리미엄'이 톤당 $400 부근까지 수직 폭등**한 것입니다. 종이 선물 투매와 달리 실물 시장에서는 구리 부족 현상이 극심해지고 있음을 입증했습니다.",
+            "칠레 광산 생산 차질에 따른 마이너스 제련수수료(TC/RC)와 AI 전력망 장기 수요까지 맞물려 있으므로, 11월 바닥($5.38~$5.55)에서 모아둔 **구리 광산주/ETF(COPX)·우라늄(URA)** 코어를 흔들림 없이 추세 보유해야 합니다."
         ],
-        "previousImplication": "11월 15년 최대 월간 하락과 LME 재고 34.6만 톤 급증을 확인하며 광산주 장기 바닥 분할을 제시함 (12/01 모닝).",
-        "newCatalyst": "12/1 DXY {{LIVE:dxy}} 숨고르기 속 COMEX 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 기술적 반등 개시.",
-        "updatedImplication": "15년 만에 최대 월간 투매가 끝나자마자 **$5.60선({{LIVE:copper}})으로 반등**하며 과매도 바닥을 확인시켜 줌. 단 LME 재고(34.6만 톤) 소화 과정과 12월 FOMC가 남아 있어 추격 매수보다 **구리 광산 ETF(COPX)·우라늄(URA)** 분할 매집 호흡을 유지해야 함.",
+        "previousImplication": "11월 15년 최대 월간 폭락 이후 LME 재고 소화 속 구리 광산주(COPX)·우라늄(URA) 장기 분할 매집을 권고함 (12/01 이브닝).",
+        "newCatalyst": "12/2 중국 양산(Yangshan) 구리 수입 프리미엄 ~$400/톤 급등 확인 ➔ 강달러(104.83) 뚫고 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 급반등.",
+        "updatedImplication": "양산 수입 프리미엄 **$400/톤 육박**은 중국의 실물 구리 쟁탈전이 다시 불붙었다는 명백한 실물 신호임! 11월 15년 최대 투매 구간을 버티며 모아둔 **구리 광산주/ETF(COPX)와 우라늄(URA)** 코어 비중을 단단히 유지하고 추세 반등을 향유해야 함.",
         "implicationHistory": [
-            {"time": "12/01 08:00", "text": "🔴 구리 11월 -14~16%(15년 최대 월간 낙폭) · LME 재고 346,175톤 급증!"},
-            {"time": "12/01 20:00", "text": "🟡 15년 최대 월간 폭락 딛고 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 기술적 반등 개시!"}
+            {"time": "12/01 20:00", "text": "🟡 15년 최대 월간 폭락 딛고 구리 $5.61(+2.67%) 기술적 반등 개시"},
+            {"time": "12/03 08:00", "text": "🟢 중국 양산 구리 수입 프리미엄 ~$400/톤 폭등! 강달러 뚫고 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 급반등!"}
         ],
         "actionPoints": [
-            "LME 재고 급증(34.6만 톤) 소화 과정 감안해 선물 단타 금지, 구리 광산주/ETF(COPX) 느긋한 장기 분할 매집",
+            "양산 프리미엄 ~$400/톤 실물 강세 확인 ➔ 구리 광산주/ETF(COPX) 핵심 코어 유지(제련사 배제)",
             "원자재 방어 핵심축 우라늄(URA · URNM · 카메코) 보유 병행 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Mining.com.au / Barchart / TradingEconomics (Dec 1 Copper technical recovery after worst month in 15 years, LME New Orleans stock surge to 346,175t)"]
+        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Share-Talk / Investing.com / Newswire.ca (Dec 2 Copper rebounds ~2.8% to $5.66/lb as Chinese Yangshan copper import premiums surge near $400/t despite strong USD)"]
     },
 
     # ==========================================
