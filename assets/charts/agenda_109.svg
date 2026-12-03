@@ -34,8 +34,8 @@
         <g>
             <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="2.4"/>
             <text x="710" y="347" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">K-메모리 4배대 절대 저평가</text>
-            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">삼성 4.15배 · SK 4.73배</text>
-            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">엔비디아 DOJ 노이즈·마벨 부진으로 오늘 K-메모리가 동반 눌리면 HBM ASP 2배+ 팩트를 믿고 분할 기회!</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">삼성 4.3배 · SK 5.0배</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">엔비디아 DOJ 노이즈·마벨 부진에도 K-메모리는 20만전자·130만닉스 탈환! HBM ASP 2배+ 팩트를 믿고 핵심 코어 사수!</text>
         </g>
         
 </svg>
