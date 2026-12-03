@@ -103,50 +103,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_19",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
         "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟡 WTI 원유 '{{LIVE:wti}}({{LIVE:wti_chg}})' 미 재고 증가에 단기 숨고르기! (단, 브렌트 $94~95 고공행진 · 호르무즈 LNG선 'MT Glasgow' 피격·유조선 기뢰 화재 & 트럼프 무기한 봉쇄 선언!)",
-        "title": "[12/03 이브닝] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 미 재고 증가로 숨고르기 vs 브렌트 $94~95 고공: LNG선 피격·호르무즈 봉쇄 장기화",
-        "subtitle": "미 상업용 원유재고 증가가 단기 급등 피로를 식혔으나, MT Glasgow LNG선 피격·트럼프 대이란 무기한 봉쇄로 $85 하방 경직!",
+        "deltaLabel": "🟡 WTI 원유 '{{LIVE:wti}}({{LIVE:wti_chg}})' -3% 급락 · $84대 안착! (미 원유·석유 재고 증가·차익실현이 이란 군부 '우리가 못 팔면 지역 누구도 못 판다' 보복 위협 완벽 압도!)",
+        "title": "[12/04 모닝] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) -3% 추가 급락($84대)! 미 재고 증가가 이란 군부 '역내 원유 보복' 위협 정면 돌파",
+        "subtitle": "미 상업용 원유·석유 재고 증가로 브렌트도 $92~$96대로 후퇴… 트럼프 대이란 무기한 봉쇄 경제 타격 가시화 속 원유 추격 금지 대적중!",
         "chartImage": "assets/charts/agenda_19.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/03 국제유가 줄다리기 — 미 재고 증가(WTI {{LIVE:wti}}, {{LIVE:wti_chg}}) vs 호르무즈 LNG선 피격·무기한 봉쇄",
-            "subtitle": "미국 원유재고 증가로 WTI는 숨을 고르는 반면, 호르무즈 LNG선·유조선 피격과 트럼프 무기한 봉쇄 선언이 브렌트 $94~95를 고정",
-            "center_label": "미 재고↑ 숨고르기 vs\n호르무즈 무기한 봉쇄",
+            "title": "12/04 국제유가 4대 변수 — 미 재고 증가(WTI {{LIVE:wti}}, {{LIVE:wti_chg}}) vs 이란 군부 보복 위협",
+            "subtitle": "미 원유재고 증가·차익매물이 WTI를 $84대까지 밀어 내린 반면, 미 해군 봉쇄로 수출이 끊긴 이란의 역내 에너지망 보복 경계 지속",
+            "center_label": "WTI {{LIVE:wti}} (-3%↓)\n재고 증가 vs 이란 위협",
             "badge_text": "WTI {{LIVE:wti}}",
             "nodes": [
-                {"title": "미 원유재고 증가 ➔ WTI 조정", "metric": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "desc": "미 EIA 주간 상업용 원유재고가 예상을 웃돌며 이틀 연속 급등($87.7) 뒤 단기 차익실현 숨고르기 출회", "color": "#0284c7"},
-                {"title": "호르무즈 LNG선·유조선 피격", "metric": "MT Glasgow 피격 · 유조선 기뢰", "desc": "호르무즈 해협서 LNG 운반선 'MT Glasgow'가 미상 발사체에 피격되고 남부 항로 유조선 기뢰 화재 주장 잇따라!", "color": "#e11d48"},
-                {"title": "트럼프 '무기한 해상봉쇄' 선언", "metric": "브렌트 $94~$95 괴리 고착", "desc": "트럼프 대통령 '이란과 외교 합의 추진 중단·해상봉쇄 무기한 유지' 선언 ➔ 중동 해상 프리미엄(브렌트 $94+) 유지", "color": "#d97706"},
-                {"title": "방공 K-방산·특수선·SMR", "metric": "에너지 안보 코어 수혜", "desc": "원유 선물 추격 대신 중동 방공망(천궁-II·L-SAM)·해상안보 특수선·탈석유 SMR 원전 수주 집중!", "color": "#059669"}
+                {"title": "미 원유·석유 재고 증가 ➔ 급락", "metric": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "desc": "미 EIA 원유·석유제품 재고 증가와 차익실현 매물이 겹치며 WTI가 하루 만에 -3% 떨어져 $84.36(장중 $84.14) 안착!", "color": "#0284c7"},
+                {"title": "미 해군 봉쇄 ➔ 이란 수출 마비", "metric": "수십억 달러 원유수출 차단", "desc": "CENTCOM·에너지 추적 데이터상 트럼프 행정부의 대이란 해상봉쇄로 이란 원유 수입이 전쟁 전 대비 극심하게 급감!", "color": "#d97706"},
+                {"title": "이란 군부 역내 에너지망 경고", "metric": "브렌트 $92~$96대 경계", "desc": "이란 군 고위층 '우리가 원유를 수출하지 못하면 지역 내 누구도 못 할 것' 경고 — 북해산 브렌트유는 $92~$96대 프리미엄 잔존", "color": "#e11d48"},
+                {"title": "방공 K-방산·특수선·SMR", "metric": "에너지 안보 코어 수혜", "desc": "원유 선물 추격 금지 적중! 중동 방공망(천궁-II·L-SAM)·해상안보 특수선·탈석유 SMR 원전 코어 유지가 정답", "color": "#059669"}
             ]
         },
         "keyMetrics": [
-            {"label": "WTI / 브렌트 (12/03)", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "change": "미 EIA 원유재고 증가에 WTI 소폭 조정 vs 브렌트유는 호르무즈 봉쇄 프리미엄으로 $94~$95 고공행진"},
-            {"label": "호르무즈 해상 위기 격화", "value": "LNG선 MT Glasgow 피격 + 유조선 기뢰", "change": "미 공군 엄호 속 남부 항로 유조선 기뢰 충돌 주장 · 트럼프 '대이란 해상봉쇄 무기한 유지' 천명"},
-            {"label": "투자 전략 핵심", "value": "원유 추격 금지 · 방공 K-방산·SMR", "change": "미국 재고 증가가 유가 $100 폭등을 막는 구조 ➔ K-방산·특수선 조선·SMR 코어 보유가 압승"}
+            {"label": "WTI 급락 · 브렌트 후퇴 (12/04)", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "change": "미 재고 증가·차익실현에 WTI $84.36까지 -3% 급락(장중 $84.14), 브렌트유도 $92~$96대로 진정"},
+            {"label": "봉쇄 효과 vs 이란 보복 위협", "value": "이란 수출 마비 ➔ '역내 누구도 못 팔아'", "change": "트럼프·루비오 '경제 압박 효과 입증, 종전 협상 서두르지 않아' vs 이란 군부 역내 인프라 보복 위협"},
+            {"label": "투자 전략 핵심", "value": "원유 추격 금지 대적중 · 방산·SMR", "change": "유가 급락은 글로벌 인플레·한국 교역조건에 호재! 원유 롱 배제 및 방공 K-방산·SMR 코어 유지"}
         ],
         "facts": [
-            "12월 3일(목) 저녁 **WTI 원유 선물은 {{LIVE:wti_chg}} 내린 {{LIVE:wti}}**로 숨을 고른 반면, 중동 해상 리스크가 직결되는 **브렌트유는 배럴당 $94~$95** 선에서 버티고 있습니다(TradingEconomics·CruxInvestor). 미 EIA 주간 상업용 원유재고가 예상보다 크게 늘어나며 직전 이틀 급등($87.7)에 대한 차익 매물이 나온 것입니다.",
-            "그러나 호르무즈 해협의 실전 위험은 오히려 커졌습니다. 최근 **LNG 운반선 'MT Glasgow'가 미상 발사체에 피격**된 데 이어(Ship&Bunker), 이란 혁명수비대(IRGC)는 미군 엄호 아래 남부 항로로 빠져나가던 유조선이 기뢰에 피격돼 화재가 났다고 발표했습니다(CBS·Al Arabiya).",
-            "여기에 **트럼프 대통령이 9개월째 이어진 대이란 충돌에서 외교 합의를 더 이상 추진하지 않고 페르시아만·아라비아해 해상봉쇄를 무기한 유지**하겠다고 선언해, 에너지 안보 리스크는 원유 단타보다 **방공 K-방산·특수선 조선·SMR 원전**의 장기 수혜로 굳어지고 있습니다."
+            "12월 3일(현지시간) 뉴욕 상업거래소에서 **WTI 원유 선물은 하루 만에 {{LIVE:wti_chg}} 급락한 {{LIVE:wti}}**(장중 저점 $84.14)로 내려앉았고, 북해산 브렌트유 역시 배럴당 $92~$96대 구간으로 한 발 물러섰습니다(DTN·Rigzone·EnergyNow). **미국의 상업용 원유 및 석유제품 재고 증가**와 최근 반등에 따른 차익실현 매물이 중동 지정학 우려를 압도한 결과입니다.",
+            "한편 지정학 전선에서는 미 중부사령부(CENTCOM)와 에너지 추적 데이터상 **미 해군 봉쇄로 이란의 원유 수출이 전쟁 전 대비 수십억 달러 규모로 극심하게 차단**되면서, 이란 군 고위 관계자들이 **'우리가 원유를 수출하지 못하면 이 지역 누구도 수출하지 못할 것'**이라며 역내 에너지 인프라 보복을 위협했습니다(Times of Israel·ISW).",
+            "그러나 트럼프 대통령과 마르코 루비오 국무장관은 대이란 경제 압박 효과를 강조하며 종전 협상을 서두르지 않겠다는 강경 기조를 재확인했습니다. WTI의 $84대 하락은 **한국 무역수지와 글로벌 디스인플레에 뚜렷한 호재**이며, 에너지 안보 리스크는 원유 단타 대신 **방공 K-방산·특수선·SMR 코어**로 대응하는 전략이 연전연승 중입니다."
         ],
-        "previousImplication": "호르무즈 위기와 러시아 정유망 타격 이중 충격으로 WTI 2주 최고치($87.7) 돌파 직후 추격 금지를 권고함 (12/02 이브닝).",
-        "newCatalyst": "12/3 미 EIA 원유재고 증가로 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 숨고르기 vs LNG선 MT Glasgow 피격 및 트럼프 '대이란 해상봉쇄 무기한 유지' 선언.",
-        "updatedImplication": "전일 WTI $87.7 급등 직후 추격 매매를 금지한 판단이 **미 재고 증가발 {{LIVE:wti_chg}} 조정**으로 정확히 적중함! 반면 호르무즈 봉쇄 장기화·LNG선 피격은 **방공 K-방산(LIG넥스원·한화시스템)·해상안보 조선·SMR 원전**의 멀티년 수주를 보장하므로 코어 비중을 유지해야 함.",
+        "previousImplication": "전일 WTI $87.7 급등 직후 추격 금지를 권고했고, 미 재고 증가로 숨고르기가 시작됐음을 확인함 (12/03 이브닝).",
+        "newCatalyst": "12/3 미 원유·석유 재고 증가 및 차익실현에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) -3% 추가 급락($84대) vs 이란 군부 역내 에너지 보복 위협.",
+        "updatedImplication": "$87.7 급등 자리에서 원유 추격을 막은 전략이 **이틀 만의 $84.36({{LIVE:wti_chg}}) 급락**으로 완벽히 적중함! 유가 $84대 안정은 오늘 밤 NFP·12/9 FOMC를 앞둔 글로벌 인플레 불안을 크게 덜어주며, 중동 봉쇄 장기화 수혜는 원유 선물이 아닌 **방공 K-방산·특수선·SMR 원전**으로 집중해야 함.",
         "implicationHistory": [
-            {"time": "12/02 20:00", "text": "🚨 호르무즈 위기 + 우크라 러 정유망 타격! WTI $87.7 2주 최고치·브렌트 $95 (추격 금지 경고)"},
-            {"time": "12/03 20:00", "text": "🟡 미 재고 증가로 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 숨고르기 vs LNG선 피격·트럼프 대이란 무기한 봉쇄 선언!"}
+            {"time": "12/03 20:00", "text": "🟡 미 재고 증가로 WTI $85.8 숨고르기 vs 트럼프 대이란 무기한 봉쇄 선언"},
+            {"time": "12/04 08:00", "text": "🟢 미 재고 증가·차익실현에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) -3% 추가 급락($84대)! 인플레 완충 작동!"}
         ],
         "actionPoints": [
-            "원유 선물·ETN 단기 추격 금지 — 미 재고 증가와 중동 봉쇄 간 $83~$88 박스권 변동성 경계",
-            "호르무즈 무기한 봉쇄·LNG선 방호 수혜 K-방산(한화시스템·LIG넥스원·한화에어로)·특수선·SMR 코어 유지"
+            "WTI $84대 안착 확인 — 원유 선물·레버리지 추격 배제, 저유가 원가 절감·교역조건 개선 수혜 주목",
+            "이란 보복 위협·호르무즈 봉쇄 장기화 ➔ 방공 K-방산(LIG넥스원·한화시스템·한화에어로)·SMR 코어 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "CBS News / Ship&Bunker / Al Arabiya / TradingEconomics (Dec 3 WTI eases to ~$85.6 on US crude inventory build; Brent $94-$95; MT Glasgow LNG carrier struck; Trump vows indefinite Iran naval blockade)"]
+        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "DTN / Rigzone / EnergyNow / ISW / Times of Israel (Dec 3 WTI drops ~3% to $84.36 on US crude & petroleum inventory build; CENTCOM blockade slashes Iran exports; Iranian military threatens regional oil exports)"]
     },
     {
         "id": "agenda_20",

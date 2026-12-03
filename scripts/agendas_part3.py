@@ -191,50 +191,50 @@ AGENDAS_PART3 = [
     # ==========================================
     {
         "id": "agenda_31",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 비트코인 '7,000만 원($53K) 붕괴' 플래시 폭락! '{{LIVE:btc}}({{LIVE:btc_chg}}) · {{LIVE:btc_usd}}' — 미 NSA '양자내성암호 긴급 전환' 경고 & 레버리지 롱 '$4억+' 연쇄 청산!",
-        "title": "[12/03 이브닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 7,000만 원 붕괴 쇼크! 미 NSA 양자암호 경고·롱 $4억 청산에 '선물 금지' 원칙 대증명",
-        "subtitle": "금(+2.01% $3,753)·코스피(+3.17%) 폭등 속 크립토만 -10.6% 급락… 원/달러 1,320원 초강세 겹친 6,900만 원대, 공포 투매·레버리지 절대 금지!",
+        "deltaLabel": "🚨 비트코인 장중 '$51,000(2024년 중반 이후 최저!)' 급락 후 미 정부 '즉각·전면적 위협 아니다' 해명에 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 7,000만 원선 회복 안간힘!",
+        "title": "[12/04 모닝] 비트코인 장중 $51K 붕괴 후 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 7,000만 원 턱걸이: NSA·8대 빅테크 양자 경고 & 미 정부 진화 해부",
+        "subtitle": "NSA·CISA·8대 빅테크 공동 양자내성암호(PQC) 전환 촉구로 -14% 투매 후 미 정부 '즉각 위협 아님' 해명에 부분 진정… 선물·알트 0% 철칙!",
         "chartImage": "assets/charts/agenda_31.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
             "title": "비트코인 원화 시세(BTC-KRW) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · 12/3 NSA 양자암호 경고·롱 $4억 청산 직격에 {{LIVE:btc}}({{LIVE:btc_chg}}) 7,000만 원 붕괴!",
-            "labels": ["11/27", "11/28", "11/29", "11/30", "12/01AM", "12/01PM", "12/02AM", "12/02PM", "12/03AM", "12/03PM"],
-            "values": [8211, 7896, 7939, 7918, 7885, 8145, 7943, 7923, 7840, 6973],
+            "subtitle": "실시간 API 연동 차트 · 12/3 밤 $51K 급락 후 미 정부 해명에 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 7,000만 원선 회복 시도",
+            "labels": ["11/28", "11/29", "11/30", "12/01AM", "12/01PM", "12/02AM", "12/02PM", "12/03AM", "12/03PM", "12/04AM"],
+            "values": [7896, 7939, 7918, 7885, 8145, 7943, 7923, 7840, 6987, 7071],
             "unit": "만원",
             "color": "#e11d48",
             "benchmark_val": 7000.0,
-            "benchmark_label": "이탈 경계선 7,000만원",
+            "benchmark_label": "공방 지지선 7,000만원",
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "비트코인 -10%대 플래시 폭락", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 원/달러 1,320원 초강세까지 겹치며 국내 원화 시세 7,000만 원선 단숨에 이탈!"},
-            {"label": "직접 폭락 3대 도화선", "value": "미 NSA 양자 경고 + 롱 $4억+ 청산", "change": "NSA '양자내성암호(PQC) 신속 전환' 경고로 공개키 암호 불안 재점화 + 미 금리 5.08% + 연쇄 롱 청산!"},
-            {"label": "생존·대응 절대 원칙", "value": "레버리지 0% · 현물 BTC 95%+ 인내", "change": "매일 강조한 '선물·2배 ETF 금지'가 $4억 청산 지옥서 계좌 구출 — 12/9 FOMC 전까지 분할 관망!"}
+            {"label": "비트코인 급락 후 7,000만 원 공방", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 장중 한때 $51,000 하회(2024년 중반 이후 최저!) 후 7,000만 원선 가까스로 회복"},
+            {"label": "패닉 도화선 & 미 정부 진화", "value": "NSA·CISA + 8대 빅테크 PQC 공동성명", "change": "AI 연구소의 암호 수학 돌파 보고 ➔ 투매 폭탄 뒤 미 범정부 '즉각적·전면적 위협은 아니다' 긴급 진화!"},
+            {"label": "생존·대응 절대 원칙", "value": "선물·알트 0% · KRX 금 + 현물 BTC", "change": "24시간 수억 달러 레버리지 청산 입증 — 오늘 밤 NFP·주말 청산 진정 확인 전까지 몰빵 금지, 소액 분할만!"}
         ],
         "facts": [
-            "12월 3일(목) 저녁 20:00 KST 기준 **비트코인이 24시간 만에 {{LIVE:btc_chg}} 폭락한 {{LIVE:btc}}(글로벌 {{LIVE:btc_usd}})**로 추락하며 7,000만 원($53,000) 심리적 지지선마저 무너졌습니다(Admiral Markets·BingX). 원/달러 환율이 2년 2개월 최저치(1,320원대)로 급락한 효과까지 겹쳐 원화 체감 낙폭이 더욱 컸습니다.",
-            "시장의 투매를 촉발한 결정적 방아쇠는 **미국 국가안보국(NSA)이 양자컴퓨팅 위협에 대비해 양자내성암호(Post-Quantum Cryptography)로의 신속한 전환을 촉구하는 경고**를 내놓은 것입니다. 이에 비트코인의 공개키 암호(ECDSA) 취약성 우려가 재점화됐고, 미 10년물 5.08% 고금리 압박과 맞물리며 **하루 새 $4억(약 5,300억 원) 이상의 레버리지 롱 포지션이 연쇄 강제청산**됐습니다.",
-            "비록 암호학계에서는 비트코인 네트워크 역시 소프트포크를 통해 양자내성 주소 체계로 업그레이드할 시간이 충분하다고 진단하지만, **12/4 미 NFP와 12/8~9 FOMC**를 앞둔 공포 장세에서 단기 바닥을 예단해 몰빵·레버리지로 받는 것은 치명적입니다. **선물·알트 전면 금지, 무레버리지 현물 BTC 95%+ 소액 분할** 규율을 철통같이 지켜야 합니다."
+            "간밤 글로벌 가상자산 시장은 역사적인 변동성을 겪었습니다. **비트코인은 장중 한때 -14% 가까이 폭락하며 $51,000 선 아래(2024년 중반 이후 최저치)**까지 추락했다가, 미국 정부의 후속 진화 성명에 힘입어 오늘 아침 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 7,000만 원 선을 가까스로 되찾았습니다(CBS News·Futurism·Cointelegraph).",
+            "패닉의 직접 진원지는 **미국 NSA·CISA·백악관 국가사이버국(ONCD)의 양자내성암호(PQC) 긴급 전환 권고**와 이에 호응한 **8대 빅테크(구글·앤트로픽·오픈AI·MS·애플·아마존·클라우드플레어·오라클)의 이례적 심야 공동성명**이었습니다(Unchained·CBC). 선도 AI 연구소들이 현행 암호체계 수학 난제에서 돌파구를 발견했다는 소식이 전해지며 타원곡선암호(ECDSA) 기반 크립토에 투매와 수억 달러 연쇄 청산이 쏟아졌습니다.",
+            "이후 미국 범정부 합동 성명이 **'현 시점에서 즉각적이고 전면적인 위협(immediate and widespread)은 아니다'**라고 진화하면서 극단적 패닉은 숨을 골랐습니다. 비록 비트코인 코어(BIP 프로토콜 업그레이드)로 대응이 가능하나, **오늘 밤(12/4) 미 11월 NFP와 12/9 FOMC**까지 겹친 살얼음판이므로 **선물·2배 ETF·알트 전면 금지, 무레버리지 현물 BTC 95%+ 인내 방어**가 유일한 생존법입니다."
         ],
-        "previousImplication": "데드크로스 경계와 ETF 유출 지속으로 선물·2배 ETF·알트 전면 금지를 강력 경고함 (12/03 모닝).",
-        "newCatalyst": "12/3 미 NSA 양자내성암호(PQC) 긴급 전환 경고 + $4억+ 레버리지 롱 강제청산 ➔ BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 7,000만 원 붕괴.",
-        "updatedImplication": "연일 강조한 **'선물·레버리지·알트 0%' 원칙이 오늘 $4억+ 연쇄 청산 폭락장에서 생명을 구함!** NSA 양자 경고는 단기 극단 공포를 일으키나 장기적으론 프로토콜 PQC 업그레이드로 해결될 변수임. **오늘 공포 투매도, 성급한 몰빵도 금지 — 12/4 NFP·12/9 FOMC 이후 바닥 진정 확인하며 무레버리지 현물 BTC 95%+만 소액 분할** 대응해야 함.",
+        "previousImplication": "NSA 양자 경고에 따른 7,000만 원 붕괴와 $4억 롱 청산 속 선물·알트 전면 금지 및 현물 방어를 강조함 (12/03 이브닝).",
+        "newCatalyst": "12/3 밤 NSA·CISA + 8대 빅테크 PQC 공동성명에 BTC 장중 $51K 하회(2024년 중반 이후 최저) ➔ 미 범정부 '즉각 위협 아님' 해명으로 {{LIVE:btc}} 7,000만 원선 공방.",
+        "updatedImplication": "장중 $51K까지 밀리며 레버리지 롱 계좌를 전멸시킨 간밤의 폭락은 **'무레버리지 현물 + KRX 금현물(10~15%) 분산' 원칙의 절대 가치**를 증명함! 미 정부가 '즉각적 위협 아님'을 공식 확인해 7,000만 원선을 되찾았으나, **오늘 밤 NFP·주말 여진**이 남아 있으므로 성급한 바닥 예단 몰빵을 피하고 **변동성 진정 후 현물 BTC 95%+만 소액 분할** 대응해야 함.",
         "implicationHistory": [
-            {"time": "12/03 08:00", "text": "🔴 현물 ETF 지속 유출·데드크로스 경계에 7,840만 원($59K) 테스트 (레버리지 금지 경고)"},
-            {"time": "12/03 20:00", "text": "🚨 미 NSA 양자암호 전환 경고 & 롱 $4억+ 강제청산! BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 7,000만 원 붕괴!"}
+            {"time": "12/03 20:00", "text": "🚨 미 NSA 양자암호 경고 & 롱 $4억+ 청산! BTC 6,987만원 7,000만 원 붕괴!"},
+            {"time": "12/04 08:00", "text": "🚨 8대 빅테크 PQC 공동성명에 장중 $51K 하회 ➔ 미 정부 '즉각 위협 아님' 해명에 {{LIVE:btc}}({{LIVE:btc_chg}}) 7,000만 원 턱걸이!"}
         ],
         "actionPoints": [
-            "변동성 극한 구간({{LIVE:btc}}) — 선물·2배 ETF·알트코인 전면 금지, 보유 현물 BTC 95%+ 공포 투매 금지",
-            "떨어지는 칼날 성급한 몰빵 자제 — 12/4 NFP · 12/8~9 FOMC 통과 및 롱 청산 완료 확인 후 여유자금 소액 분할"
+            "장중 $51K 급락·연쇄 청산의 교훈 — 선물·2배 ETF·알트코인 절대 금지, 보유 현물 BTC 95%+ 공포 투매 자제",
+            "원/달러 {{LIVE:usdkrw}}(1,317원대) 초강세 + 오늘 밤(12/4) 미 NFP 통과 후 바닥 안착 확인 시 여유자금 소액 분할"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "Admiral Markets / BingX / Kriptofoni (Dec 3 BTC plunges ~10% toward $53K on NSA post-quantum cryptography warning, >5% yields, and >$400M leveraged long liquidations)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "CBS News / Unchained / Futurism / Cointelegraph / CBC (Dec 3 NSA/CISA/ONCD + 8 Big Tech PQC joint statement sends BTC briefly below $51K; US interagency clarifies threat not yet 'immediate and widespread')"]
     },
     {
         "id": "agenda_32",

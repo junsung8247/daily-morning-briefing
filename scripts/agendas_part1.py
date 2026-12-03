@@ -11,50 +11,50 @@ AGENDAS_PART1 = [
     # ==========================================
     {
         "id": "agenda_01",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 뉴욕 증시 극명한 온도차! 다우 '{{LIVE:dow}}({{LIVE:dow_chg}})' 51,257 돌파 vs 반도체(SOX) '{{LIVE:sox}}({{LIVE:sox_chg}})' -2.59% 급락! (미 10년물 {{LIVE:us10y}} 상승 + 엔비디아 DOJ 소환장·마벨 쇼크 직격!)",
-        "title": "[12/03 모닝] 뉴욕 다우 +0.63%(51,257) 우량주 랠리 vs SOX {{LIVE:sox_chg}} · 나스닥 {{LIVE:nasdaq_chg}} 반도체 급락: 오늘(12/3) 젠슨 황 상원 공개청문회 D-DAY!",
-        "subtitle": "S&P 500({{LIVE:sp500}}, {{LIVE:sp500_chg}}) 3연승 멈추며 7,400선 보합 사수… 미 10년물 {{LIVE:us10y}}·달러/엔 161.48엔 압박 속 빅테크 순환매!",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🚀 필라델피아 반도체(SOX) '{{LIVE:sox}}({{LIVE:sox_chg}})' 10,000선 전격 돌파 대폭발! 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}})·S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}) vs 다우 {{LIVE:dow}}({{LIVE:dow_chg}}) — 오늘 밤 11월 비농업고용(NFP) D-DAY!",
+        "title": "[12/04 모닝] SOX {{LIVE:sox}}({{LIVE:sox_chg}}) '10,000선 대돌파' 반도체 혁명! 주간 실업수당 18.1만 건(57년 최저!) 속 오늘 밤(12/4) 미 11월 NFP D-DAY",
+        "subtitle": "젠슨 황 상원 청문회로 NVDA(-0.76%)만 소폭 밀렸을 뿐 AMD +7.14%·마이크론 +5.8%·앤트로픽 +8.28%·팔로알토 +14% 대폭등!",
         "chartImage": "assets/charts/agenda_01.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "sp500",
             "title": "S&P 500 지수 최근 10거래일 실시간 추이 ({{LIVE:sp500}})",
-            "subtitle": "실시간 API 연동 차트 · 12/2 반도체 급락(-2.59%)에도 우량주(다우 +0.63%) 방어로 {{LIVE:sp500}}({{LIVE:sp500_chg}}) 7,400선 사수!",
-            "labels": ["11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02"],
-            "values": [7340.5, 7323.6, 7175.8, 7201.1, 7182.8, 7182.8, 7297.5, 7344.7, 7404.2, 7401.3],
+            "subtitle": "실시간 API 연동 차트 · 12/3 SOX +3.90%(10,002) 대폭발에 S&P {{LIVE:sp500}}({{LIVE:sp500_chg}})·나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) 동반 강세!",
+            "labels": ["11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03"],
+            "values": [7323.6, 7175.8, 7201.1, 7182.8, 7182.8, 7297.5, 7344.7, 7404.2, 7401.3, 7406.0],
             "unit": "pt",
-            "color": "#0284c7",
+            "color": "#059669",
             "benchmark_val": 7400.0,
-            "benchmark_label": "지지 기준선 7,400pt",
+            "benchmark_label": "안착 기준선 7,400pt",
             "badge_text": "LIVE {{LIVE:sp500}}"
         },
         "keyMetrics": [
-            {"label": "뉴욕 3대 지수 (12/02 마감)", "value": "다우 {{LIVE:dow}}({{LIVE:dow_chg}}) / 나스닥 {{LIVE:nasdaq}}", "change": "다우 +321.99pt 우량주 강세 vs S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}) · 나스닥 {{LIVE:nasdaq_chg}}(-111pt) 온도차"},
-            {"label": "반도체 섹터 일제 조정", "value": "SOX {{LIVE:sox}} ({{LIVE:sox_chg}})", "change": "NVDA -3.00% · 구글 -2.78% · TSMC -2.04% · AMD -1.28% 동반 숨고르기(앤트로픽만 +0.92% 신고가!)"},
-            {"label": "금리·환율 동시 압박", "value": "미 10년물 {{LIVE:us10y}} / 달러/엔 161.48엔", "change": "10년물 5.08% 상승·엔화 7월 말 이후 최저(161.48엔) — 오늘 밤 젠슨 황 상원 공개청문회·내일 NFP 대기"}
+            {"label": "뉴욕 3대 지수 (12/03 마감)", "value": "나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) / S&P {{LIVE:sp500}}({{LIVE:sp500_chg}})", "change": "다우 {{LIVE:dow}}({{LIVE:dow_chg}}) 소폭 숨고르기 속 기술·반도체로 강력 순환매 재점화!"},
+            {"label": "SOX 10,000선 대돌파!", "value": "SOX {{LIVE:sox}} ({{LIVE:sox_chg}})", "change": "AMD +7.14% · 마이크론 +5.8%(골드만 매수 상향) · TSMC +1.47% · 팔로알토(보안) +14% 폭등!"},
+            {"label": "고용 초강세 & 오늘 밤 NFP", "value": "신규 실업수당 18.1만 건 (57년 최저!)", "change": "1969년 5월 이후 최저! 오늘 밤 11월 NFP(+9.0~9.2만 명 · 실업률 4.1% 예상)가 12/9 FOMC 결정타!"}
         ],
         "facts": [
-            "12월 2일(현지시간) 뉴욕 증시는 전통 우량주와 AI 반도체가 정반대 길을 걷는 극명한 순환매로 마감했습니다. **다우존스는 +321.99pt({{LIVE:dow_chg}}) 급등한 {{LIVE:dow}}**로 51,200선을 돌파했고 **S&P 500은 -2.94pt({{LIVE:sp500_chg}}) 약보합인 {{LIVE:sp500}}**로 7,400선을 지켜낸 반면, **나스닥은 -111.04pt({{LIVE:nasdaq_chg}}) 내린 {{LIVE:nasdaq}}**, **필라델피아 반도체(SOX) 지수는 {{LIVE:sox_chg}} 떨어진 {{LIVE:sox}}**로 내려앉았습니다(Motley Fool·Morningstar·BigGo).",
-            "반도체 투심을 짓누른 3대 악재는 ① **젠슨 황 엔비디아 CEO의 '중국 불법 우회 유출' 일부 인정 및 법무부(DOJ) 소환장 보도**, ② **마벨(Marvell)의 기대 이하 매출 가이던스**, ③ **미 10년물 국채금리의 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 추가 상승**이었습니다.",
-            "5거래일 연속 상승(+13.9%)하며 장중 20만전자·130만닉스를 터치한 한국 증시도 오늘 아침 단기 차익실현 압력을 피하기 어렵습니다. 다만 S&P 500(7,401)과 다우(+0.63%)가 입증하듯 경기·실적 붕괴가 아닌 **'정치 노이즈 + 5연승 차익소화'**이므로, 내일(12/4) 미 NFP 전후 눌림목은 보유 현금 20% 탄약을 활용할 우량주 재진입 기회입니다."
+            "12월 3일(현지시간) 뉴욕 증시는 젠슨 황 상원 공개청문회·양자보안 경고 등 대형 이벤트가 동시다발로 터진 가운데 **반도체와 사이버보안 대폭발**로 마감했습니다. **필라델피아 반도체(SOX) 지수가 하루 만에 {{LIVE:sox_chg}} 급등한 {{LIVE:sox}}**로 꿈의 10,000선을 단숨에 돌파했고, **나스닥은 {{LIVE:nasdaq_chg}} 오른 {{LIVE:nasdaq}}**, **S&P 500은 {{LIVE:sp500_chg}} 상승한 {{LIVE:sp500}}**로 7,400선에 안착했습니다(다우는 {{LIVE:dow_chg}} 내린 {{LIVE:dow}}, Nasdaq·BigGo).",
+            "엔비디아({{LIVE:nvda}}, {{LIVE:nvda_chg}})가 4시간 상원 청문회 질타로 소폭 밀린 사이 자금이 비엔비디아 AI·메모리·보안주로 거세게 회전했습니다. **AMD(+7.14%)·마이크론(+5.8%, 골드만삭스 투자의견 상향)·앤트로픽(+8.28% 신고가)·팔로알토 네트웍스(+14%, 양자내성암호 수혜)**가 폭등한 반면, 실적 전망을 철회한 **C3.ai(-34%+)** 등 레거시 소프트웨어주는 급락했습니다.",
+            "한편 거시 지표는 극명한 줄다리기를 예고했습니다. 12/3 발표된 **미 주간 신규 실업수당 청구건수가 18만 1,000건으로 1969년 5월 이후 무려 57년 만에 최저치**를 기록하며 고용 강세를 과시한 반면(계속 청구건수 173만 건), 앞선 ADP 민간고용(+7.6만)은 둔화됐습니다. **오늘 밤(12/4 22:30 KST) 발표될 11월 비농업고용(NFP · 컨센서스 +9.0~9.2만 명 · 실업률 4.1% · 임금 전월비 +0.3%)**이 다음 주 12/9 FOMC의 운명을 가를 최대 분수령입니다."
         ],
-        "previousImplication": "12/1 SOX +4.71% 폭등 직후 갭상승 추격 매수를 금지하고 12/3 젠슨 황 청문회·12/4 NFP 앞둔 현금 20% 바벨을 강조함 (12/02 모닝).",
-        "newCatalyst": "12/2 뉴욕 다우 +0.63%(51,257) 급등 vs SOX -2.59%·NVDA -3.00%·구글 -2.78%·TSMC -2.04% 반도체 조정 및 미 10년물 5.08% 상승.",
-        "updatedImplication": "전날 5연승(+13.9%) 자리에서 **추격 매수를 막고 현금 20% 바벨을 지켜둔 전략이 간밤 SOX -2.59% 조정으로 정확히 적중**함! 오늘 한국 반도체 개장 눌림목과 **오늘 밤(12/3) 젠슨 황 상원 공개청문회·내일(12/4) 미 NFP** 변동성을 공포가 아닌 저PER 코어 분할 매수 기회로 활용해야 함.",
+        "previousImplication": "12/2 SOX -2.59% 조정 직후 투매를 금지하고 12/3 젠슨 황 청문회·12/4 NFP 변동성을 분할 기회로 삼자고 권고함 (12/03 모닝).",
+        "newCatalyst": "12/3 SOX {{LIVE:sox}}({{LIVE:sox_chg}}) 10,000선 돌파 · 마이크론 +5.8% · AMD +7.14% · 팔로알토 +14% 폭등 + 주간 실업수당 18.1만 건(57년 최저) 및 오늘 밤 NFP D-DAY.",
+        "updatedImplication": "어제 SOX -2.59% 조정에서 공포 매도를 막아둔 전략이 하루 만에 **SOX +3.90%(10,002) 대폭발·마이크론 +5.8% 급등**으로 완벽히 적중함! 오늘 코스피는 6연승(+17.5%) 위에 마이크론 훈풍을 업고 강세 개장이 예상되나, **오늘 밤 11월 NFP(주간 실업수당 57년 최저 직후)**와 미 10년물 **{{LIVE:us10y}}** 부담이 남아 있으므로 **추격 매수·신용 금지 + 현금 20% 바벨** 규율을 반드시 지켜야 함.",
         "implicationHistory": [
-            {"time": "12/02 08:00", "text": "🟢 미 10년물 5.05% 돌파 뚫고 S&P 7,404(+0.81%)·SOX 9,883(+4.71%) 대폭발!"},
-            {"time": "12/03 08:00", "text": "🟡 다우 {{LIVE:dow}}({{LIVE:dow_chg}}) 급등 vs SOX {{LIVE:sox}}({{LIVE:sox_chg}}) 반도체 조정! 12/3 젠슨 황 상원 공개청문회 D-DAY!"}
+            {"time": "12/03 08:00", "text": "🟡 다우 51,257(+0.63%) vs SOX -2.59% 반도체 조정! 12/3 젠슨 황 청문회 D-DAY"},
+            {"time": "12/04 08:00", "text": "🚀 SOX {{LIVE:sox}}({{LIVE:sox_chg}}) 10,000선 대돌파! 마이크론 +5.8%·AMD +7.14%·팔로알토 +14% & 오늘 밤 11월 NFP D-DAY!"}
         ],
         "actionPoints": [
-            "간밤 SOX -2.59%·NVDA -3.00% 조정 ➔ 오늘 한국 증시 5연승 차익 눌림 시 투매 금지, 우량 저PER 코어 분할 대응 준비",
-            "오늘(12/3) 젠슨 황 상원 은행위 공개청문회 및 내일(12/4) 미 11월 NFP 고용보고서 확인 전까지 현금 20% 바벨 유지"
+            "간밤 SOX +3.90%·마이크론 +5.8% 훈풍 ➔ 코스피 6연승 직후 개장 갭상승 추격·신용 매수 금지, 코어 보유 즐기기",
+            "오늘 밤(12/4 22:30 KST) 미 11월 NFP(+9.0~9.2만 명 컨센서스) 서프라이즈 발 금리 변동성 대비 현금 20% 바벨 사수"
         ],
-        "sources": ["Yahoo Finance 실시간 ^DJI ({{LIVE:dow}}) / ^GSPC ({{LIVE:sp500}}) / ^IXIC ({{LIVE:nasdaq}}) / ^SOX ({{LIVE:sox}})", "Motley Fool / Morningstar / LA Times / BigGo (Dec 2 close: Dow +0.63% to 51,257.32, S&P -0.04% to 7,401.26, Nasdaq -0.45% to 24,689.01, SOX -2.59%)"]
+        "sources": ["Yahoo Finance 실시간 ^SOX ({{LIVE:sox}}) / ^IXIC ({{LIVE:nasdaq}}) / ^GSPC ({{LIVE:sp500}}) / ^DJI ({{LIVE:dow}})", "Nasdaq / BigGo / Staffing Industry / Axios / MUFG (Dec 3 close: SOX +3.90%, Micron +5.8% on GS upgrade, AMD +7.1%, PANW +14%, C3.ai -34%; Initial jobless claims 181K lowest since May 1969; Nov NFP consensus ~90-92K, 4.1% unemployment)"]
     },
     {
         "id": "agenda_02",
@@ -196,50 +196,50 @@ AGENDAS_PART1 = [
     },
     {
         "id": "agenda_05",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🏆 서울 원/달러 '1,321.3원(-4.9원)' — 연중 최저이자 '2년 2개월 만의 최저치' 경신! (실시간 역외 {{LIVE:usdkrw}}, {{LIVE:usdkrw_chg}}! DXY 104.93·엔화 161.48엔 폭풍 속 원화 나홀로 초강세!)",
-        "title": "[12/03 마감] 서울 원/달러 '1,321.3원(-4.9원)' 2년 2개월 만에 최저 추락(실시간 {{LIVE:usdkrw}}): DXY 104.9·엔화 161엔 속 원화 기적!",
-        "subtitle": "외국인 코스피(+3.17%) 폭풍 순매수 & 반도체 수출 네고 물량 겹치며 1,320원 하향 돌파 초읽기… 연 5.08% 미국채·금현물 환전 골든타임!",
+        "deltaLabel": "🏆 역외 원/달러 '1,320원 하향 붕괴!' '{{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})' 1,317원대 추락! (DXY {{LIVE:dxy}} 105 재돌파 강달러 폭풍 속 2년 2개월 최고 강세 확장! & 베센트-가타야마 회담에 달러/엔 160.7엔 진정!)",
+        "title": "[12/04 모닝] 역외 원/달러 '1,320원선 전격 붕괴({{LIVE:usdkrw}})'! DXY {{LIVE:dxy}} 105 돌파 씹어먹은 초강세 원화 — 오늘 밤 NFP 앞둔 달러 환전 절호기",
+        "subtitle": "서울 종가 1,321.3원(2년 2개월 최저)에 이어 간밤 역외서 1,317원대까지 급락… 연 5.08% 미국채·미국 AI 코어 역대급 환전 할인!",
         "chartImage": "assets/charts/agenda_05.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "usdkrw",
             "title": "원/달러 환율(USD/KRW) 최근 10거래일 실시간 추이 ({{LIVE:usdkrw}})",
-            "subtitle": "실시간 API 연동 차트 · 12/3 서울 종가 1,321.3원(-4.9원 · 2년 2개월 최저!) · 역외 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})!",
-            "labels": ["11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03"],
-            "values": [1332.5, 1330.0, 1342.4, 1343.2, 1342.7, 1337.9, 1324.8, 1326.1, 1326.2, 1321.3],
+            "subtitle": "실시간 API 연동 차트 · DXY {{LIVE:dxy}}(105 돌파) 속에서도 역외 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,320원 하향 돌파!",
+            "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04AM"],
+            "values": [1330.0, 1342.4, 1343.2, 1342.7, 1337.9, 1324.8, 1326.1, 1326.2, 1321.3, 1317.5],
             "unit": "원",
             "color": "#10b981",
             "benchmark_val": 1320.0,
-            "benchmark_label": "돌파 초읽기 1,320원",
+            "benchmark_label": "하향 돌파선 1,320원",
             "badge_text": "LIVE {{LIVE:usdkrw}}"
         },
         "keyMetrics": [
-            {"label": "12/03 서울 종가 / 실시간", "value": "종가 1,321.3원(-4.9원) / {{LIVE:usdkrw}}", "change": "연중 최저치이자 무려 '2년 2개월 만의 최저' 기록! 역외 {{LIVE:usdkrw_chg}}로 1,320원 턱밑 압박!"},
-            {"label": "글로벌 강달러와 역대급 괴리", "value": "DXY {{LIVE:dxy}} · USD/JPY 161.48엔", "change": "유로·파운드 수개월 최저 · 일본 엔화 161.48엔 붕괴 속 한국 원화만 나홀로 2년 2개월 최고 강세!"},
-            {"label": "원화 초강세 2대 엔진", "value": "외인 주식 순매수 + 반도체 수출 네고", "change": "월 $486억 무역흑자(연간 $1조 돌파) + 코스피 5,518(+3.17%) 외인 매수 ➔ 연 5.08% 달러채 환전 호기!"}
+            {"label": "역외 원/달러 1,320원 붕괴!", "value": "{{LIVE:usdkrw}} ({{LIVE:usdkrw_chg}})", "change": "서울 종가 1,321.3원(2년 2개월 최저)에 이어 간밤 1,317원대까지 하향 돌파!"},
+            {"label": "DXY 105 돌파 · 엔화 진정", "value": "DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) / 엔화 ~160.7엔", "change": "글로벌 달러가 105선을 넘겼는데도 원화만 초강세! 베센트-가타야마 회담에 엔화도 161.48➔160.7엔 숨통"},
+            {"label": "한국 투자자 환전 기회", "value": "1,317원 원화 + 연 {{LIVE:us10y}} 미국채", "change": "오늘 밤 NFP(22:30 KST) 변동성 전후 1,310원대 극강 원화로 달러채·구글/TSMC 분할 확보 최적기!"}
         ],
         "facts": [
-            "12월 3일(목) 서울 외환시장에서 **원/달러 환율이 전 거래일 대비 4.9원 급락한 1,321.3원**(주간 종가 기준)에 마감하며 **연중 최저치이자 무려 2년 2개월 만에 가장 낮은 수준**을 갈아치웠습니다(뉴스1·이데일리). 저녁 역외 시장에서도 **실시간 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})**로 1,320원 하향 돌파를 시도 중입니다.",
-            "같은 시각 **달러 인덱스(DXY {{LIVE:dxy}})가 21개월 신고가(105 턱밑)**로 치솟으며 유로·파운드가 수개월 최저치로 밀리고 **일본 엔화가 161.48엔**으로 무너져 미·일 재무장관 긴급 회담까지 열린 것과 완벽한 딴판입니다.",
-            "연간 수출 1조 달러·월간 $486억 무역흑자의 반도체 수출 네고 물량과 외국인 코스피(+3.17% · 6연승) 대규모 순매수가 원화 가치를 압도적으로 밀어 올린 결과입니다. **1,320원 극강 원화 환율 + 연 5.08% 미국채**는 한국 투자자가 달러 안전자산·미국 우량주를 확보할 역대급 할인 창구입니다."
+            "12월 4일(금) 오전 08:00 KST 기준 역외 외환시장에서 **원/달러 환율이 {{LIVE:usdkrw_chg}} 추가 하락한 {{LIVE:usdkrw}}**를 기록하며 마침내 심리적 저항선이던 **1,320원 선마저 하향 돌파**했습니다. 전일 서울 주간 종가(1,321.3원 · 2년 2개월 최저)에서 한 발 더 내려선 초강세입니다.",
+            "놀라운 점은 같은 시각 **글로벌 달러 인덱스(DXY {{LIVE:dxy}}, {{LIVE:dxy_chg}})**가 다시 **105 선을 돌파**하는 강달러 폭풍이 몰아쳤다는 사실입니다. 한편 스콧 베센트 미국 재무장관과 가타야마 사쓰키 일본 재무상의 화상 환율 회담 직후 161.48엔까지 밀렸던 **달러/엔 환율은 160.60~160.80엔대로 한숨 돌렸습니다**(FXStreet·TradingNews).",
+            "코스피 6연승(+17.5%)과 간밤 SOX +3.90%·마이크론 +5.8% 훈풍에 따른 외국인 주식 순매수 기대, 그리고 반도체 수출 네고 물량이 원화를 1,310원대 후반으로 끌어내렸습니다. **1,317원 환율과 연 {{LIVE:us10y}} 미국채** 조합은 한국 투자자에게 찾아온 역대급 달러 자산 분할 환전 기회입니다."
         ],
-        "previousImplication": "엔화 160.99엔 붕괴 속 서울 원/달러 1,326원대 방어를 확인하며 연 5% 미국채용 분할 환전을 권고함 (12/02 이브닝).",
-        "newCatalyst": "12/3 서울 원/달러 1,321.3원(-4.9원 · 2년 2개월 최저!) · 역외 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,320원 턱밑 돌파.",
-        "updatedImplication": "글로벌 DXY가 105를 두드리는 날 한국 원화가 **2년 2개월 만에 최고 강세(1,321.3원 · 실시간 {{LIVE:usdkrw}})**를 찍음! 내일(12/4) 미 NFP·12/9 FOMC·12/18 BOJ 변동성에 앞서 **1,320원 극저점 환율로 연 5.08% 1배수 미국채·달러 RP·구글(4Q 14.8배)/TSMC 분할 환전**을 과감히 실행할 최적기임.",
+        "previousImplication": "서울 종가 1,321.3원(2년 2개월 최저) 돌파를 확인하며 1,320원대 달러 분할 환전을 적극 권고함 (12/03 이브닝).",
+        "newCatalyst": "12/4 오전 역외 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,320원 선 하향 돌파! DXY {{LIVE:dxy}} 105 돌파 & 베센트-가타야마 회담 후 달러/엔 160.7엔대 진정.",
+        "updatedImplication": "달러 인덱스가 **105.04({{LIVE:dxy}})**를 넘긴 날 한국 원화가 **1,317원({{LIVE:usdkrw}})**까지 강해진 것은 명백한 국내 수급(반도체 수출·외국인 매수) 프리미엄임! 오늘 밤 **11월 NFP**나 다음 주 **12/9 FOMC**에서 강달러가 재차 튈 수 있으므로, **1,310원대 극저점 환율로 연 5.08% 1배수 미국채·달러 RP·구글(4Q 14.8배)/TSMC 분할 환전**을 과감히 실행해야 함.",
         "implicationHistory": [
-            {"time": "12/02 20:00", "text": "🟢 엔화 160.99엔 붕괴·DXY 21개월 신고가에도 서울 1,326.2원 철벽 사수"},
-            {"time": "12/03 20:00", "text": "🏆 서울 원/달러 1,321.3원(-4.9원 · 2년 2개월 최저!) · 역외 {{LIVE:usdkrw}} 1,320원 돌파 초읽기!"}
+            {"time": "12/03 20:00", "text": "🏆 서울 원/달러 1,321.3원(-4.9원 · 2년 2개월 최저!) 1,320원 돌파 초읽기"},
+            {"time": "12/04 08:00", "text": "🏆 역외 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 마침내 1,320원 붕괴! DXY 105 돌파 속 초강세 원화 환전 절호기!"}
         ],
         "actionPoints": [
-            "2년 2개월 최저 환율 구간({{LIVE:usdkrw}}) — 연 {{LIVE:us10y}} 1배수 미국채·달러 RP·미 AI 코어용 달러 분할 환전 적극 실행",
-            "베센트-가타야마 미·일 환율 회담 및 내일(12/4) 미 NFP 전후 단기 변동성 대비 추가 분할 여력 유지"
+            "1,320원 하향 돌파({{LIVE:usdkrw}}) — 연 {{LIVE:us10y}} 1배수 미국채·달러 RP·미국 빅테크 코어용 달러 분할 환전 적극 실행",
+            "오늘 밤(12/4 22:30 KST) 미 11월 NFP 서프라이즈 시 단기 환율 반등 가능성 감안해 분할 여력 병행"
         ],
-        "sources": ["Yahoo Finance 실시간 KRW=X ({{LIVE:usdkrw}}) & DX-Y.NYB ({{LIVE:dxy}})", "뉴스1 / 이데일리 (12/03 서울 원/달러 주간종가 1,321.3원 -4.9원, 연중 최저 및 2년 2개월 만에 최저치)"]
+        "sources": ["Yahoo Finance 실시간 KRW=X ({{LIVE:usdkrw}}) & DX-Y.NYB ({{LIVE:dxy}})", "FXStreet / TradingNews / 뉴스1 (Dec 4 USD/KRW breaks below 1,320 to ~1,317 despite DXY >105; USD/JPY eases to 160.60-160.80 after Bessent-Katayama talks)"]
     },
 
     # ==========================================
@@ -247,22 +247,22 @@ AGENDAS_PART1 = [
     # ==========================================
     {
         "id": "agenda_06",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "tech",
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 젠슨 황, 오늘(12/3) 미 상원 은행위 TV 공개 청문회 모두발언 공개! ('지정학 속 엔비디아 위치를 충분히 보지 못했다' 인정·사과 vs 고의 유출 부인 · NVDA {{LIVE:nvda}} {{LIVE:nvda_chg}} · 1Q×4 {{LIVE:nvda_per1qx4}}!)",
-        "title": "[12/03 이브닝] 젠슨 황 상원 TV 공개 청문회 모두발언 공개('지정학 안목 부족' 사과 · Fleet Intelligence 제시): 엔비디아 {{LIVE:nvda}}({{LIVE:nvda_chg}}) 분수령!",
-        "subtitle": "하원 12시간 비공개 증언·DOJ 소환장 여파 속 오늘 밤 상원 생중계 청문회 정점 통과… 1Q×4 PER {{LIVE:nvda_per1qx4}}(14배) vs 규제 불확실성!",
+        "deltaLabel": "🚨 젠슨 황 4시간 상원 TV 공개청문회 종료 — '첨단 칩 대중 밀반입 선서 인정' & 초당적 '고의적 묵인' 맹폭 + 2023년 이후 전 기록 보존 명령·이사회 소환장 경고! (SOX +3.90% 폭등 속 NVDA만 {{LIVE:nvda}} {{LIVE:nvda_chg}} 소외!)",
+        "title": "[12/04 모닝] 젠슨 황 4시간 상원 청문회 '초당적 맹폭' & 이사회 소환장 경고: SOX +3.90% 폭등 속 NVDA만 {{LIVE:nvda}}({{LIVE:nvda_chg}}) 나홀로 소외!",
+        "subtitle": "대중 밀반입 선서 시인 + 앨리스 황 사적 관계 미신고 인정… 팀 스콧 위원장 '은폐조냐 수습조냐' 직격 vs 1Q×4 PER {{LIVE:nvda_per1qx4}}(13.9배) 밸류 공방!",
         "chartImage": "assets/charts/agenda_06.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "nvda",
             "title": "엔비디아(NVDA) 최근 10거래일 실시간 주가 추이 ({{LIVE:nvda}})",
-            "subtitle": "실시간 API 연동 차트 · 12/3 상원 TV 공개 청문회 앞두고 {{LIVE:nvda}}({{LIVE:nvda_chg}}, 1Q×4 {{LIVE:nvda_per1qx4}}) $150 방어전",
-            "labels": ["11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02"],
-            "values": [155.0, 151.0, 146.0, 155.38, 149.30, 149.30, 150.49, 152.55, 156.67, 151.72],
+            "subtitle": "실시간 API 연동 차트 · 12/3 SOX +3.90% 대폭발 속 상원 청문회 질타로 NVDA만 {{LIVE:nvda}}({{LIVE:nvda_chg}}, 1Q×4 {{LIVE:nvda_per1qx4}}) $150 공방",
+            "labels": ["11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03"],
+            "values": [151.0, 146.0, 155.38, 149.30, 149.30, 150.49, 152.55, 156.67, 151.72, 150.57],
             "unit": "$",
             "color": "#ef4444",
             "benchmark_val": 150.0,
@@ -270,27 +270,27 @@ AGENDAS_PART1 = [
             "badge_text": "LIVE {{LIVE:nvda}}"
         },
         "keyMetrics": [
-            {"label": "12/03 상원 모두발언 핵심", "value": "'지정학 안목 부족' 인정 · 개인 처신 사과", "change": "젠슨 황, TV 생중계 상원 은행위 공개청문회서 고의 대중 우회 판매는 부인하되 내부 혼란·지정학 대응 미흡 시인"},
-            {"label": "규제 진화 핵심 카드", "value": "'Fleet Intelligence' 추적 · 내부 통제", "change": "미 의회의 제3국 수출통제 강화 압박 속 칩 위치추적 SW 의무화 제시 — 장전 나스닥 선물은 +0.05% 진정"},
-            {"label": "주가 · 실시간 분기 PER", "value": "{{LIVE:nvda}} ({{LIVE:nvda_chg}}) / 1Q×4 {{LIVE:nvda_per1qx4}}", "change": "4Q {{LIVE:nvda_per4q}} · 오늘 밤 공개청문회 통과 시 10월 이후 짓누른 최대 정치 불확실성 정점 통과 여부 주목"}
+            {"label": "12/03 상원 청문회 핵심 결과", "value": "대중 밀반입 선서 인정 · 사적 관계 미신고 시인", "change": "고의 직접 판매는 부인했으나 '제한 칩 탑재 컴퓨터의 대중 밀반입' 시인 + 앨리스 황 관계 이사회·정부 미신고 인정"},
+            {"label": "미 상원 강경 후속 조치", "value": "2023년~ 전 기록 보존 명령 · 이사회 소환장 경고", "change": "팀 스콧(공화)·엘리자베스 워런(민주) 초당적 '고의적 묵인(Willful Blindness)' 질타 — 싱가포르 경유 추궁!"},
+            {"label": "SOX +3.90% 속 나홀로 소외", "value": "{{LIVE:nvda}} ({{LIVE:nvda_chg}}) / 1Q×4 {{LIVE:nvda_per1qx4}}", "change": "4Q {{LIVE:nvda_per4q}} · AMD +7.14%·마이크론 +5.8% 폭등장서 NVDA만 하락! 4분산 전략의 위력 재증명"}
         ],
         "facts": [
-            "12월 3일(현지시간) 워싱턴 D.C.에서 **젠슨 황 엔비디아 CEO가 미 상원 은행위원회 TV 생중계 공개 청문회('Protecting America's AI Advantage: Oversight of U.S. Export Controls')**에 출석합니다(Forbes·Senate.gov·AA). 하원 12시간 비공개 신문과 미 법무부(DOJ) 소환장 보도로 전일 -3.00%({{LIVE:nvda}}) 급락한 직후 맞이하는 최대 정치 분수령입니다.",
-            "사전 공개된 모두발언에서 젠슨 황은 제한 대상 AI 칩을 중국 우회 업체에 고의로 판매하거나 개인적 기밀 유출을 했다는 의혹은 거듭 부인하면서도, **'최근까지 지정학 속에서 엔비디아가 차지하는 위치를 충분히 명확하게 보지 못했다'**고 이례적으로 인정하고 최근 회사 혼란을 부른 개인적 처신에 대해 공개 사과했습니다.",
-            "아울러 해외 클라우드 대상 **'Fleet Intelligence' 칩 추적 소프트웨어 의무화** 등 대대적 컴플라이언스 개편안을 제시했습니다. 오늘 밤 생중계 질의응답을 무사히 넘길 경우 10월 이후 시총을 짓눌렀던 정치 리스크의 정점을 통과할 수 있으나, 사법·수출통제 불확실성이 완전히 해소될 때까지는 **TSMC·구글·K-메모리 4분산**을 고수해야 합니다."
+            "12월 3일(현지시간) 약 4시간에 걸쳐 진행된 **미 상원 은행위원회 공개 청문회('미국의 AI 우위 보호: 수출통제 감독')**에서 **젠슨 황 엔비디아 CEO**는 여야 의원들의 매서운 초당적 십자포화를 맞았습니다(CBS News·Business Insider·The Guardian). 청문회 여파로 간밤 SOX가 +3.90%(10,002) 폭등하고 AMD(+7.14%)·마이크론(+5.8%)이 급등하는 동안 **엔비디아({{LIVE:nvda}})만 {{LIVE:nvda_chg}} 밀리며 나홀로 소외**됐습니다.",
+            "황 CEO는 선서 하에 **'제한 대상 첨단 AI 칩이 탑재된 컴퓨터가 중국으로 밀반입(smuggled)되고 있다고 믿는다'**고 시인하면서도, 엔비디아가 수출통제를 위반해 유령회사에 고의로 공급한 적은 없다고 항변했습니다. 그러나 공화당 **팀 스콧 위원장**은 '수습조(cleanup crew)가 될지 은폐조(cover-up crew)가 될지 선택하라'고 직격했고, 민주당 **엘리자베스 워런 의원** 등은 싱가포르 중개사(Megaspeed International) 등에 대한 경영진의 **'고의적 묵인(Willful Blindness)'**을 질타했습니다.",
+            "더불어 황 CEO는 미 정보당국이 중국 정보기관 연계를 의심하는 고객사 임원(앨리스 황)과의 사적 관계를 보안 인가 보유 상태에서도 **이사회와 미 정부에 신고하지 않았음을 인정**했습니다. 상원 은행위는 엔비디아에 **2023년 1월 1일 이후 모든 내부 기록·컴플라이언스 문서 보존을 공식 명령**하고 이사회 소환장 발부 가능성까지 경고했습니다(LawCommentary). 1Q×4 PER **{{LIVE:nvda_per1qx4}}(13.9배)**의 극단적 저평가에도 사법·거버넌스 리스크가 남아 있으므로, **단독 몰빵 금지 + TSMC·구글·K-메모리 4분산**이 절대 진리입니다."
         ],
-        "previousImplication": "하원 증언 대중 유출 인정·DOJ 소환장 보도로 12/3 상원 공개청문회 정점 변동성을 경계하며 4분산 고수를 권고함 (12/03 모닝).",
-        "newCatalyst": "12/3 젠슨 황 상원 은행위 TV 공개청문회 모두발언 공개('지정학 안목 부족' 인정·사과 · 고의 우회 부인 · Fleet Intelligence 제시).",
-        "updatedImplication": "젠슨 황이 **공개 청문회 모두발언에서 '지정학 안목 부족'을 시인·사과하며 워싱턴과 정면 대결 대신 타협·순응 노선**을 택한 것은 중장기 리스크 해소에 긍정적임! 다만 오늘 밤 생중계 질의응답 헤드라인 변동성에 대비해 **단독 추격은 피하고 $145~$150 지지 확인 + TSMC·구글·K-메모리 4분산**을 유지해야 함.",
+        "previousImplication": "상원 공개청문회 모두발언의 타협 노선을 평가하면서도 생중계 질의응답 변동성 대비 4분산 원칙 고수를 권고함 (12/03 이브닝).",
+        "newCatalyst": "12/3 4시간 상원 청문회 종료 — 대중 밀반입·사적 관계 미신고 시인, 2023년 이후 전 기록 보존 명령·이사회 소환장 경고 속 SOX +3.90%장서 NVDA만 {{LIVE:nvda_chg}} 소외.",
+        "updatedImplication": "간밤 SOX가 +3.90%(10,002) 폭등하는데 **NVDA만 -0.76% 소외**된 사실은, 우리가 11월 말부터 강조해 온 **'엔비디아 단독 집중 탈피 ➔ TSMC·구글·삼성·SK 4분산'**이 얼마나 탁월한 리스크 관리였는지 완벽히 입증함! 다만 청문회 4시간 질타 속에서도 **$150.57(1Q×4 {{LIVE:nvda_per1qx4}} 13.9배)**에서 $150 지지선을 지켜낸 점은 하방 경직성을 보여주므로, **신규 추격은 보류하고 기존 4분산 비중만 침착히 유지**할 것.",
         "implicationHistory": [
-            {"time": "12/03 08:00", "text": "🚨 젠슨 황 '첨단 칩 대중 유출' 첫 인정 & DOJ 소환장 보도! NVDA $151.72(-3.00%) 급락"},
-            {"time": "12/03 20:00", "text": "🚨 젠슨 황 상원 TV 공개청문회 모두발언 공개('지정학 안목 부족' 사과 · 타협 노선) — 오늘 밤 최대 분수령!"}
+            {"time": "12/03 20:00", "text": "🚨 젠슨 황 상원 공개청문회 모두발언 공개('지정학 안목 부족' 사과 · 타협 노선)"},
+            {"time": "12/04 08:00", "text": "🚨 4시간 상원 청문회 초당적 질타 & 2023년~ 기록보존 명령! SOX +3.90% 폭등 속 NVDA만 {{LIVE:nvda}}({{LIVE:nvda_chg}}) 소외!"}
         ],
         "actionPoints": [
-            "오늘 밤(12/3) 젠슨 황 상원 은행위 TV 공개청문회 생중계 변동성 극심 예상 — 장중 추격·레버리지 금지",
-            "단일 기업 사법·수출통제 리스크 헤지: TSMC({{LIVE:tsm}})·구글(4Q {{LIVE:google_per4q}})·삼성·SK 4분산 원칙 고수"
+            "상원 기록보존 명령·이사회 소환장 리스크 잔존 ➔ 엔비디아 단독 비중 확대 금지, $145~$150 지지선 관찰",
+            "단일 기업 정치·사법 리스크에서 자유로운 TSMC({{LIVE:tsm}})·구글(4Q {{LIVE:google_per4q}})·삼성·SK 4분산 코어 유지"
         ],
-        "sources": ["Yahoo Finance / CNBC 실시간 NVDA ({{LIVE:nvda}})", "Forbes / Senate.gov / AA / BTPM (Dec 3 Jensen Huang televised Senate Banking Committee hearing prepared remarks acknowledging geopolitics oversight & apologizing while denying knowing China diversion)"]
+        "sources": ["Yahoo Finance / CNBC 실시간 NVDA ({{LIVE:nvda}})", "CBS News / Business Insider / The Guardian / LawCommentary / NPR (Dec 3 4-hour Senate Banking Committee hearing: Huang admits China chip smuggling under oath & undisclosed relationship; committee demands record preservation back to Jan 2023 & warns of board subpoenas)"]
     },
     {
         "id": "agenda_07",
@@ -341,50 +341,50 @@ AGENDAS_PART1 = [
     },
     {
         "id": "agenda_08",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "tech",
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
-        "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟡 TSMC '{{LIVE:tsm}}({{LIVE:tsm_chg}})' $370선 숨고르기! (직전 $378 돌파 후 SOX -2.59%·미 수출통제 경계에 동반 조정 — 여전히 $409억 증설·ADK/A14 독점 & 1Q×4 PER {{LIVE:tsm_per1qx4}}!)",
-        "title": "[12/03 모닝] TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}) $370선 건강한 숨고르기: 멀티벤더 AI 칩 전쟁·수출통제 노이즈 속 유일한 최종 통행세 승자",
-        "subtitle": "엔비디아 DOJ 소환장·마벨 쇼크로 SOX -2.59% 밀린 날에도 $370선 방어… 2나노·CoWoS $409억 증설 및 1Q×4 PER {{LIVE:tsm_per1qx4}} 코어 불변!",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🟢 TSMC '{{LIVE:tsm}}({{LIVE:tsm_chg}})' $376선 즉각 반등! (NVDA 상원 청문회 하락 속에도 SOX +3.90%·AMD +7.14%·구글 2027 AI 서버 추월 전망의 유일한 최종 파운드리 통행세 승자 · 1Q×4 PER {{LIVE:tsm_per1qx4}}!)",
+        "title": "[12/04 모닝] TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}) 하루 만에 $376 반등! NVDA 독주 균열(AMD +7.1% · 구글 서버 추월 전망) 속 파운드리 독점 해자 극대화",
+        "subtitle": "엔비디아 상원 질타(-0.76%) 날에도 AMD·구글 TPU·커스텀 ASIC 수혜를 고스란히 흡수하며 반등… 1Q×4 PER {{LIVE:tsm_per1qx4}} 최상위 코어!",
         "chartImage": "assets/charts/agenda_08.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "tsm",
             "title": "TSMC(TSM) 최근 10거래일 실시간 주가 추이 ({{LIVE:tsm}})",
-            "subtitle": "실시간 API 연동 차트 · 12/2 SOX -2.59% 조정 속 {{LIVE:tsm_chg}} 숨고르기로 $370선 안착({{LIVE:tsm}}, 1Q×4 {{LIVE:tsm_per1qx4}})",
-            "labels": ["11/17", "11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02"],
-            "values": [362.0, 358.0, 355.0, 349.20, 342.34, 342.34, 353.34, 365.37, 378.32, 370.61],
+            "subtitle": "실시간 API 연동 차트 · 12/3 SOX +3.90% 랠리에 힘입어 하루 만에 {{LIVE:tsm}}({{LIVE:tsm_chg}}, 1Q×4 {{LIVE:tsm_per1qx4}}) 즉각 반등!",
+            "labels": ["11/18", "11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03"],
+            "values": [358.0, 355.0, 349.20, 342.34, 342.34, 353.34, 365.37, 378.32, 370.61, 376.05],
             "unit": "$",
             "color": "#06b6d4",
             "benchmark_val": 370.0,
-            "benchmark_label": "지지 기준선 $370",
+            "benchmark_label": "돌파 지지선 $370",
             "badge_text": "LIVE {{LIVE:tsm}}"
         },
         "keyMetrics": [
-            {"label": "TSMC 주가 & 분기 PER", "value": "{{LIVE:tsm}} ({{LIVE:tsm_chg}})", "change": "4Q PER {{LIVE:tsm_per4q}} · 1Q×4 PER {{LIVE:tsm_per1qx4}} — 전일 $378 급등 후 SOX(-2.59%) 대비 양호한 -2.04% 숨고르기"},
-            {"label": "파운드리 초격차 실물", "value": "$409.3억 증설 · ADK(5배 효율) · A14", "change": "GPU(NVDA·AMD) vs 커스텀 ASIC(구글 TPU·미디어텍) 누가 이겨도 TSMC 2나노·CoWoS 발주 독식"},
-            {"label": "수출통제 리스크 점검", "value": "제3국 우회 단속 경계 vs 하이퍼스케일러", "change": "미 의회 대중 통제 강화로 단기 변동성은 있으나 미국·유럽·우주 AI 대기 물량이 캐파 초과 지속"}
+            {"label": "TSMC 반등 & 분기 PER", "value": "{{LIVE:tsm}} ({{LIVE:tsm_chg}})", "change": "4Q PER {{LIVE:tsm_per4q}} · 1Q×4 PER {{LIVE:tsm_per1qx4}} — 전일 조정 하루 만에 $376선 즉각 회복!"},
+            {"label": "멀티벤더 전쟁의 절대 수혜", "value": "AMD +7.14% · 구글 AI 서버 2027 추월 전망", "change": "엔비디아 정치 노이즈로 비엔비디아 칩(AMD·구글 TPU·브로드컴) 주문이 폭증할수록 TSMC 선단 캐파 독식!"},
+            {"label": "파운드리 초격차 실물", "value": "$409.3억 증설 · ADK(5배 효율) · A14", "change": "2나노·CoWoS 증설 + 앤트로픽·오픈AI 각 $5억 동맹으로 단일 칩사 리스크 완전 초월"}
         ],
         "facts": [
-            "12월 2일(현지시간) 뉴욕 반도체 섹터가 엔비디아 DOJ 소환장 보도와 마벨(Marvell) 가이던스 쇼크로 **SOX -2.59%** 급락한 가운데, **TSMC(TSM)는 {{LIVE:tsm_chg}} 내린 {{LIVE:tsm}}**로 전일 $378.32(+3.54%) 급등분의 일부만 반납하며 $370선을 지켜냈습니다.",
-            "미 의회가 첨단 AI 칩의 제3국 우회 경로 단속을 강화하고 있지만, TSMC는 **이사회 승인 $409.3억(약 55조 원) 2나노·첨단 패키징 증설**, 설계 효율 5배의 **AI 디자인 키트(ADK)**, **1.4나노(A14) 설계 개방**, 그리고 **앤트로픽·오픈AI 각 $5억 지분 동맹**으로 독점 해자를 한층 공고히 하고 있습니다.",
-            "엔비디아·AMD·구글 TPU 간 아키텍처 경쟁이 치열해질수록 모든 선단 칩을 도맡아 생산하는 TSMC(**1Q×4 PER {{LIVE:tsm_per1qx4}}**)의 중립 파운드리 최상위 코어 가치는 오히려 높아집니다."
+            "12월 3일(현지시간) 뉴욕 증시에서 필라델피아 반도체(SOX) 지수가 +3.90%(10,002) 대폭발한 가운데, **TSMC(TSM)는 {{LIVE:tsm_chg}} 반등한 {{LIVE:tsm}}**로 전일 숨고르기를 하루 만에 만회하며 $376 고지를 회복했습니다.",
+            "간밤 엔비디아(-0.76%)가 4시간 상원 청문회 질타에 주춤한 사이 **AMD가 +7.14%($490.43) 폭등**했고, DigiTimes는 **구글(Alphabet)이 자체 AI 가속기(TPU) 외부 확장에 힘입어 2027년 고급 AI 서버 출하량에서 엔비디아를 추월할 것**이라는 전망을 내놓았습니다. 누가 AI 칩 왕좌를 차지하든 모든 선단 칩을 도맡아 제조하는 최종 병목은 TSMC입니다.",
+            "**$409.3억(약 55조 원) 2나노·첨단 패키징 증설**, 설계 효율 5배의 **ADK**, **1.4나노(A14) 설계 개방**이라는 압도적 해자 대비 **1Q×4 PER {{LIVE:tsm_per1qx4}}**는 여전히 합리적인 구간으로, 글로벌 AI 포트폴리오 최상위 중립 코어 지위가 더욱 단단해졌습니다."
         ],
-        "previousImplication": "ADK·A14 기술 초격차로 $350을 돌파한 TSMC를 글로벌 AI 반도체 최상위 중립 코어로 제시함 (11/28).",
-        "newCatalyst": "12/1 $378 돌파 후 12/2 SOX -2.59% 조정에 동반 숨고르기({{LIVE:tsm}}, {{LIVE:tsm_chg}}) — $370 지지 및 1Q×4 PER {{LIVE:tsm_per1qx4}} 유지.",
-        "updatedImplication": "엔비디아(-3.00%)가 워싱턴 사법 노이즈에 흔들리고 마벨이 흔들려도 **TSMC는 $370선(1Q×4 PER {{LIVE:tsm_per1qx4}})**에서 단단히 버팀! GPU·ASIC 전쟁과 단일 기업 정치 리스크를 모두 피하는 최상위 중립 코어로 흔들림 없이 보유하고 눌림 시 분할 추가해야 함.",
+        "previousImplication": "전일 SOX -2.59% 조정 속 $370선을 지지한 TSMC를 최상위 중립 코어로 유지·눌림 매수 대기할 것을 권고함 (12/03 모닝).",
+        "newCatalyst": "12/3 SOX +3.90%·AMD +7.14%·구글 2027 AI 서버 추월 전망 속 TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}) 즉각 $376 반등.",
+        "updatedImplication": "엔비디아가 워싱턴 청문회로 흔들리는 날, **AMD(+7.14%)와 구글 TPU로 쏠리는 모든 멀티벤더 물량이 결국 TSMC 2나노·CoWoS로 귀결된다는 사실이 주가({{LIVE:tsm}}, {{LIVE:tsm_chg}})로 재증명**됨! 최상위 중립 코어로 흔들림 없이 보유하고 오늘 밤 NFP 단기 눌림 시 분할 보강할 것.",
         "implicationHistory": [
-            {"time": "11/28 08:00", "text": "🟢 TSMC $353(+3.21%) 돌파! AI 디자인 키트(ADK · 5배 효율) & A14(1.4나노) 설계 개방!"},
-            {"time": "12/03 08:00", "text": "🟡 SOX -2.59% 급락 속 TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}) $370선 건강한 숨고르기 · 중립 코어 지위 절대화!"}
+            {"time": "12/03 08:00", "text": "🟡 SOX -2.59% 급락 속 TSMC $370선 건강한 숨고르기 · 중립 코어 지위 절대화"},
+            {"time": "12/04 08:00", "text": "🟢 멀티벤더(AMD +7.1%·구글 TPU) 수혜 흡수하며 TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}) 하루 만에 $376 반등!"}
         ],
         "actionPoints": [
             "글로벌 AI 반도체 포트폴리오 최상위 중립 코어로 TSMC({{LIVE:tsm}}, 1Q×4 {{LIVE:tsm_per1qx4}}) 핵심 보유 유지",
-            "오늘(12/3) 젠슨 황 상원 청문회·내일(12/4) NFP 여파로 $360대 눌림 시 분할 매수 우선 검토"
+            "오늘 밤(12/4) 미 11월 NFP 변동성으로 $365~$370 구간 되돌림 출현 시 분할 보강 우선 검토"
         ],
-        "sources": ["Yahoo Finance / CNBC 실시간 TSM ({{LIVE:tsm}})", "BigGo / DigiTimes / CryptoBriefing (Dec 2 TSM -2.04% pullback with SOX -2.59%; $40.93B CapEx, ADK & A14 moat intact)"]
+        "sources": ["Yahoo Finance / CNBC 실시간 TSM ({{LIVE:tsm}})", "BigGo / DigiTimes (Dec 3 TSM rebounds +1.47% to $376.05 on SOX +3.90% rally; Google projected to surpass Nvidia in high-end AI server shipments into 2027)"]
     },
     {
         "id": "agenda_09",
@@ -435,94 +435,94 @@ AGENDAS_PART1 = [
     },
     {
         "id": "agenda_10",
-        "asOfDate": "2026-12-03",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟡 구글(Alphabet) '$300 저항 앞 숨고르기'! '{{LIVE:google}}({{LIVE:google_chg}})' 차익 소화로 '4Q PER {{LIVE:google_per4q}}(14배대!)' 재진입! (앤트로픽 $111.78 신고가 & 자체 TPU·웨이모 해자 불변!)",
-        "title": "[12/03 모닝] 구글(Alphabet) {{LIVE:google}}({{LIVE:google_chg}}) $300 저항 앞 차익 눌림목: 4Q PER {{LIVE:google_per4q}}(14배대!) 재진입 분할 기회",
-        "subtitle": "이틀간 +9% 급등($299.98) 후 미 10년물 5.08%·기술주 조정에 건강한 숨고르기… 알파벳 A+C 통합 4Q PER 14배대 재진입!",
-        "chartImage": "assets/charts/agenda_10.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "12/03 구글(Alphabet 통합) $291 눌림목(4Q PER 14.86배) 4대 핵심 펀더멘털 점검",
-            "subtitle": "$300 저항선 앞 기술적 차익 소화로 4Q PER이 다시 14배대로 내려오며 메가캡 빅테크 최강 분할 매수 매력 복원",
-            "center_label": "구글 {{LIVE:google}} 눌림\n4Q PER 14.9배 복귀!",
-            "badge_text": "GOOGL {{LIVE:google}}",
-            "nodes": [
-                {"title": "$300 앞 차익소화 눌림목", "metric": "{{LIVE:google}} ({{LIVE:google_chg}})", "desc": "이틀간 +9% 급등($299.98) 후 미 10년물 5.08%·반도체 조정에 연동된 건강한 차익실현 — $290 지지 테스트", "color": "#4285f4"},
-                {"title": "4Q PER 14배대 재진입!", "metric": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "desc": "알파벳 A+C 통합 기준 4Q PER이 14.86배로 재하락 — 미국 메가캡 빅테크 중 가장 매력적인 실적 가성비!", "color": "#059669"},
-                {"title": "앤트로픽 $111.78 연속 신고가", "metric": "구글 $100억 지분 가치 급등", "desc": "구글이 $100억을 투자한 앤트로픽(ANT {{LIVE:anthropic}})이 기술주 하락장서도 홀로 +0.92% 신고가 경신!", "color": "#d97706"},
-                {"title": "자체 TPU · 웨이모 로보택시", "metric": "엔비디아 리스크 완벽 우회", "desc": "자체 TPU 8i Max·HBM 직거래 원가 우위 + 웨이모-AMD 로보택시 동맹으로 단일 칩사 정치 노이즈 무관", "color": "#7c3aed"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "구글 주가 (12/02 마감)", "value": "{{LIVE:google}} ({{LIVE:google_chg}})", "change": "전일 $299.98($300 턱밑) 터치 후 미 10년물 5.08%·기술주 차익매물에 $291선 건강한 숨고르기"},
-            {"label": "실시간 분기 PER (A+C통합)", "value": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "change": "다시 14배대(14.86x)로 내려온 알파벳 통합 4Q PER — 빅테크 조정 시 1순위 분할 추가 매력"},
-            {"label": "생태계 2대 호재 불변", "value": "웨이모 로보택시 계약 · ANT {{LIVE:anthropic}}", "change": "앤트로픽 나홀로 신고가($111.78)로 $100억 지분 평가익 확대 + 자체 TPU·제미나이 ROI 견조"}
-        ],
-        "facts": [
-            "12월 2일(현지시간) 뉴욕 증시에서 직전 2거래일 동안 +9% 급등하며 $300 턱밑($299.98)까지 치솟았던 **구글(Alphabet 통합)이 {{LIVE:google_chg}} 내린 {{LIVE:google}}**로 $300 저항선 앞에서 숨을 골랐습니다.",
-            "미 10년물 국채금리 5.08% 상승과 반도체 섹터(-2.59%) 조정에 따른 기계적 차익실현일 뿐, 구글의 4대 구조적 호재(자체 TPU 8i Max·제미나이 쇼핑 ROI·자회사 웨이모 로보택시 확장·앤트로픽 지분)에는 흠집이 전혀 없습니다. 오히려 구글이 $100억을 투자한 **앤트로픽(ANT)은 간밤 기술주 하락장에서도 홀로 +0.92%({{LIVE:anthropic}}) 상장 신고가**를 재경신했습니다.",
-            "이번 숨고르기로 알파벳 A+C 통합 **최근 4분기 PER이 다시 {{LIVE:google_per4q}}(14배대)**로 내려왔습니다. $300 직전 추격을 참았던 투자자에게는 **$285~$292 구간**이 매우 편안한 분할 추가 타점입니다."
-        ],
-        "previousImplication": "구글 $299.98($300 턱밑) 2연승 직후 추격을 자제하고 $300 공방 눌림 시 분할 추가를 권고함 (12/02 모닝).",
-        "newCatalyst": "12/2 $300 저항 앞 차익실현 및 미 10년물 5.08% 여파로 {{LIVE:google}}({{LIVE:google_chg}}) 눌림목 — 4Q PER {{LIVE:google_per4q}}(14배대) 재진입.",
-        "updatedImplication": "어제 $300 턱밑에서 추격 매수를 막고 **눌림목 대기**를 제시한 전략이 하루 만에 적중함! **4Q PER {{LIVE:google_per4q}}(14.86배)** 구간은 미국 메가캡 빅테크 중 가장 견고한 안전마진을 제공하므로, $285~$292 눌림 시 차분히 코어를 늘려갈 기회임.",
-        "implicationHistory": [
-            {"time": "12/02 08:00", "text": "🟢 구글 $299.98(+1.63%) $300 턱밑 2연승! 추격 자제 및 눌림 대기 권고"},
-            {"time": "12/03 08:00", "text": "🟡 $300 저항 앞 숨고르기({{LIVE:google}}, {{LIVE:google_chg}}) ➔ 4Q PER {{LIVE:google_per4q}}(14배대!) 재진입 분할 기회!"}
-        ],
-        "actionPoints": [
-            "알파벳(구글 · 4Q PER {{LIVE:google_per4q}}) 핵심 코어 유지 및 $285~$292 눌림목 소액 분할 추가 검토",
-            "12/4 미 NFP 고용보고서 변동성 대비 현금 바벨 규율 병행 유지"
-        ],
-        "sources": ["Yahoo Finance / CNBC 실시간 GOOGL ({{LIVE:google}}) & ANT ({{LIVE:anthropic}})"]
-    },
-    {
-        "id": "agenda_11",
-        "asOfDate": "2026-12-03",
+        "asOfDate": "2026-12-04",
         "category": "tech",
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 반도체 전면 급락(-2.59%) 속 '앤트로픽(ANT) 나홀로 상승 {{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 사상 최고가 재경신! vs AMD '{{LIVE:amd}}({{LIVE:amd_chg}})' +8.4% 폭등 후 건강한 숨고르기!",
-        "title": "[12/03 모닝] 반도체 급락장서 나홀로 신고가 '앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 4연승! & AMD {{LIVE:amd}}({{LIVE:amd_chg}}) 건강한 조정 점검",
-        "subtitle": "NVDA -3%·구글 -2.8%·SOX -2.6% 악재 뚫고 $111.78 돌파(12/14 침묵기간 종료·러셀 편입 기대) vs AMD 1Q×4 PER {{LIVE:amd_per1qx4}} 고밸류 경계!",
+        "deltaLabel": "🟢 구글(Alphabet 통합) '{{LIVE:google}}({{LIVE:google_chg}})' $291선 지지 & '4Q PER {{LIVE:google_per4q}}(14.8배!)' 초저평가 + 디지타임스 '2027년 고급 AI 서버 출하량 엔비디아 추월 전망' + 앤트로픽 지분(+8.28% 신고가!) 급등!",
+        "title": "[12/04 모닝] 구글(Alphabet) {{LIVE:google}}({{LIVE:google_chg}}) 4Q PER {{LIVE:google_per4q}} 초가성비: '2027 고급 AI 서버 출하 엔비디아 추월' 전망 & 앤트로픽 +8.3% 겹호재",
+        "subtitle": "자체 TPU 가속기 외부 데이터센터 확장 + $100억 투자한 앤트로픽({{LIVE:anthropic}}) 연일 사상 최고가… 메가캡 최강 안전마진!",
+        "chartImage": "assets/charts/agenda_10.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/04 구글(Alphabet 통합 · {{LIVE:google}}, 4Q PER {{LIVE:google_per4q}}) 4대 핵심 펀더멘털 점검",
+            "subtitle": "엔비디아 상원 청문회 리스크가 부각될수록 구글의 자체 TPU 외부 확장·4Q PER 14.8배 안전마진·앤트로픽 지분 가치가 돋보임",
+            "center_label": "구글 {{LIVE:google}}\n2027 AI 서버 추월!",
+            "badge_text": "GOOGL {{LIVE:google}}",
+            "nodes": [
+                {"title": "2027 AI 서버 출하 엔비디아 추월", "metric": "DigiTimes 단독 전망", "desc": "자체 AI 가속기(TPU)를 내부 클라우드 넘어 외부 데이터센터로 확장하며 2027년 고급 AI 서버 출하 1위 도약 전망!", "color": "#4285f4"},
+                {"title": "4Q PER 14배대 절대 안전마진", "metric": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "desc": "알파벳 A+C 통합 기준 4Q PER 14배대 — SOX +3.90% 폭등장 속 아직 과열 없는 미국 빅테크 최강 가성비!", "color": "#059669"},
+                {"title": "앤트로픽 +8.28% 사상 최고가", "metric": "구글 $100억 지분 급등", "desc": "구글이 초기 $100억을 투자한 앤트로픽({{LIVE:anthropic}})이 간밤 +8.28% 폭등하며 5연승 신고가 경신!", "color": "#d97706"},
+                {"title": "8대 빅테크 PQC · 웨이모 동맹", "metric": "차세대 보안·로보택시 선도", "desc": "양자내성암호(PQC) 전환 공동성명 주도 + 자회사 웨이모 로보택시 확장으로 단일 칩 정치 리스크 완전 우회", "color": "#7c3aed"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "구글 주가 (12/03 마감)", "value": "{{LIVE:google}} ({{LIVE:google_chg}})", "change": "전일 숨고르기 뒤 $291선 단단히 지지 — $300 돌파 재도전 에너지를 축적하는 건강한 횡보 구간"},
+            {"label": "실시간 분기 PER (A+C통합)", "value": "4Q {{LIVE:google_per4q}} / 1Q×4 {{LIVE:google_per1qx4}}", "change": "미국 메가캡 빅테크 중 가장 매력적인 4Q 14배대 실적 가성비 — 오늘 밤 NFP 변동성 시 1순위 분할 대상"},
+            {"label": "생태계 대형 호재 (12/04)", "value": "2027 AI 서버 추월 전망 · ANT {{LIVE:anthropic}}", "change": "DigiTimes '2027 구글 AI 서버 출하 엔비디아 추월' 전망 + 지분 보유 앤트로픽 간밤 +8.28% 폭발!"}
+        ],
+        "facts": [
+            "12월 3일(현지시간) 뉴욕 증시에서 **구글(Alphabet A+C 통합)은 {{LIVE:google_chg}} 강보합인 {{LIVE:google}}**로 마감하며 $290 지지선을 견고하게 다졌습니다. 알파벳 A+C 통합 **최근 4분기 PER은 여전히 {{LIVE:google_per4q}}(14.8배)**에 불과해 메가캡 빅테크 중 최강의 밸류에이션 안전마진을 유지 중입니다.",
+            "간밤 업계 전문매체 DigiTimes는 **구글이 자체 맞춤형 AI 가속기(TPU)를 내부 클라우드 넘어 외부 데이터센터 공급망으로 본격 확장함에 따라, 2027년 고급 AI 서버 출하량에서 엔비디아를 추월할 것**이라는 파격 전망을 내놓았습니다. 엔비디아의 워싱턴 청문회 리스크가 불거질수록 '탈엔비디아 풀스택 AI'의 최종 승자로 구글이 부각되고 있습니다.",
+            "여기에 구글이 핵심 지분($100억 투자)을 보유한 **앤트로픽(ANT)이 간밤 {{LIVE:anthropic_chg}} 폭등한 {{LIVE:anthropic}}**로 5연승 사상 최고가를 경신해 평가익도 불어나고 있습니다. **$285~$292 구간**은 오늘 밤 NFP 변동성을 활용한 최우선 분할 매수 타점입니다."
+        ],
+        "previousImplication": "$300 저항 앞 숨고르기로 4Q PER 14배대에 재진입한 $285~$292 구간을 분할 매수 기회로 제시함 (12/03 모닝).",
+        "newCatalyst": "12/3 구글 {{LIVE:google}}({{LIVE:google_chg}}) $291 지지 + DigiTimes '2027 고급 AI 서버 출하 엔비디아 추월' 전망 + 앤트로픽 +8.28% 폭등.",
+        "updatedImplication": "AMD(+7.14%)·앤트로픽(+8.28%)이 수직 폭등하는 사이 **구글은 4Q PER {{LIVE:google_per4q}}(14.8배)의 편안한 자리({{LIVE:google}})**에서 2027년 AI 서버 출하 1위 전망과 앤트로픽 지분 급등이라는 실물 호재를 차곡차곡 쌓고 있음! 과열된 종목 추격 대신 **구글·TSMC·K-메모리 코어**에 무게를 싣는 전략이 압도적으로 유리함.",
+        "implicationHistory": [
+            {"time": "12/03 08:00", "text": "🟡 $300 저항 앞 숨고르기($291) ➔ 4Q PER 14배대 재진입 분할 기회"},
+            {"time": "12/04 08:00", "text": "🟢 구글 {{LIVE:google}}({{LIVE:google_chg}}) $291 지지 · '2027 AI 서버 출하 엔비디아 추월' 전망 & 앤트로픽 +8.28% 겹호재!"}
+        ],
+        "actionPoints": [
+            "알파벳(구글 · 4Q PER {{LIVE:google_per4q}}) 핵심 코어 유지 및 오늘 밤 NFP 변동성 $285~$292 구간 분할 추가",
+            "원/달러 {{LIVE:usdkrw}}(1,317원대) 초강세 환율과 결합해 저PER 미국 AI 메가캡 비중 효율적 확대"
+        ],
+        "sources": ["Yahoo Finance / CNBC 실시간 GOOGL ({{LIVE:google}}) & ANT ({{LIVE:anthropic}})", "DigiTimes (Dec 3 Google forecasted to surpass Nvidia in high-end AI server shipments into 2027 as custom accelerators expand externally)"]
+    },
+    {
+        "id": "agenda_11",
+        "asOfDate": "2026-12-04",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "CRITICAL",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🚀 '비엔비디아 AI 쌍두마차' 대폭발! 앤트로픽(ANT) '{{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 5연승 역대최고가($121 돌파!) & AMD '{{LIVE:amd}}({{LIVE:amd_chg}})' $490 폭등! (NVDA 청문회 소외 자금 대거 유입!)",
+        "title": "[12/04 모닝] 앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) $121 돌파 5연승 신화 & AMD {{LIVE:amd}}({{LIVE:amd_chg}}) $490 대폭발: '탈엔비디아 AI 자금' 대이동!",
+        "subtitle": "앤트로픽 양자보안 AI 연구·지수 편입 기대에 공모가 대비 +45.8% 질주 · AMD 데이터센터·웨이모 수주 폭발… 단, 초고밸류 추격 경계!",
         "chartImage": "assets/charts/agenda_11.svg",
         "chartConfig": {
             "type": "bar",
-            "title": "12/02 뉴욕 AI 6대장 희비 (%) — 반도체 일제 조정 속 '앤트로픽(+0.92%)' 나홀로 신고가!",
-            "subtitle": "엔비디아(-3.00%)·구글(-2.78%)·SOX(-2.59%)가 하락한 날, 앤트로픽만 +0.92%($111.78)로 4거래일 연속 신고가 질주!",
-            "categories": ["앤트로픽(나홀로↑)", "AMD(숨고르기)", "TSMC($370)", "SOX 반도체", "구글($291)", "엔비디아($151)"],
-            "series_name_1": "12월 2일 뉴욕 정규장 등락률 (%)",
-            "values_1": [0.92, -1.28, -2.04, -2.59, -2.78, -3.00],
-            "color_1": "#d97706",
+            "title": "12/03 뉴욕 AI·반도체 6대장 희비 (%) — 앤트로픽(+8.28%)·AMD(+7.14%)·마이크론(+5.80%) 대폭발 vs NVDA(-0.76%)",
+            "subtitle": "젠슨 황 상원 청문회로 엔비디아만 -0.76% 밀린 사이, 비엔비디아 AI·메모리 진영으로 글로벌 자금이 폭포수처럼 유입!",
+            "categories": ["앤트로픽($121)", "AMD($490)", "마이크론(MU)", "SOX(10,002)", "TSMC($376)", "엔비디아($150)"],
+            "series_name_1": "12월 3일 뉴욕 정규장 등락률 (%)",
+            "values_1": [8.28, 7.14, 5.80, 3.90, 1.47, -0.76],
+            "color_1": "#059669",
             "unit": "%"
         },
         "keyMetrics": [
-            {"label": "앤트로픽(ANT) 4연승 신고가", "value": "{{LIVE:anthropic}} ({{LIVE:anthropic_chg}})", "change": "공모가($83) 대비 +34.7% 질주! 12/14 침묵기간 종료(월가 첫 커버리지)·러셀 미국 지수 편입 D-11!"},
-            {"label": "AMD +8.4% 폭등 후 숨고르기", "value": "{{LIVE:amd}} ({{LIVE:amd_chg}})", "change": "웨이모 계약·클로드 3일 이식 폭등(+8.4%) 뒤 -1.28% 양호한 조정(SOX -2.59% 대비 선방)"},
-            {"label": "실시간 분기 PER 체크", "value": "AMD 1Q×4 {{LIVE:amd_per1qx4}} / ANT {{LIVE:anthropic_per4q}}", "change": "앤트로픽 GAAP 적자·AMD 고밸류(4Q {{LIVE:amd_per4q}}) 감안해 추격 금지 · 실적 하드웨어 4대장 집중!"}
+            {"label": "앤트로픽(ANT) 5연승 역대최고", "value": "{{LIVE:anthropic}} ({{LIVE:anthropic_chg}})", "change": "공모가($83) 대비 +45.8% 폭주! AI 양자암호(PQC) 연구·엔터프라이즈 클로드·지수 편입 기대 총폭발!"},
+            {"label": "AMD $490 돌파 대폭등", "value": "{{LIVE:amd}} ({{LIVE:amd_chg}})", "change": "엔비디아 청문회 반사이익 + AI 데이터센터 클러스터·웨이모 자율주행 칩 계약 모멘텀으로 $500 턱밑!"},
+            {"label": "실시간 분기 PER 경고등", "value": "AMD 1Q×4 {{LIVE:amd_per1qx4}} / ANT {{LIVE:anthropic_per4q}}", "change": "AMD 4Q {{LIVE:amd_per4q}}(105배!) · 앤트로픽 GAAP 적자 구간 ➔ 추격 금지, 수혜 통행세 TSMC·K-메모리 집중!"}
         ],
         "facts": [
-            "12월 2일(현지시간) 뉴욕 AI·반도체 섹터가 엔비디아 DOJ 소환장 보도와 마벨(Marvell) 가이던스 쇼크로 일제히 꺾인 날, **앤트로픽(ANT)만은 홀로 {{LIVE:anthropic_chg}} 오른 {{LIVE:anthropic}}**로 4거래일 연속 상승하며 상장 후 최고 종가를 또 갈아치웠습니다.",
-            "공모가($83) 대비 어느덧 +34.7% 치솟은 앤트로픽의 독주 배경에는 오는 **12월 14일 상장 주관사 침묵기간(Quiet Period) 종료에 따른 월가 애널리스트 첫 리포트 개시와 러셀(Russell) 미국 지수 편입** 수급 기대감이 깔려 있습니다. 앤트로픽의 강세는 'AI 모델 수요 자체는 건재하며 어제 반도체 하락은 정치·개별 실적 노이즈'임을 역설적으로 증명합니다.",
-            "전일 웨이모 로보택시 계약과 클로드 미소스 3일 이식 호재로 +8.40% 폭등했던 **AMD 역시 {{LIVE:amd_chg}} 소폭 조정받은 {{LIVE:amd}}**로 SOX(-2.59%) 대비 뛰어난 방어력을 보였습니다. 다만 AMD(1Q×4 **{{LIVE:amd_per1qx4}}**)와 적자주 앤트로픽({{LIVE:anthropic_per4q}}) 추격보다는 저PER 하드웨어 코어(TSMC·구글·삼성·SK) 중심 전략이 안전합니다."
+            "12월 3일(현지시간) 뉴욕 증시에서 엔비디아(-0.76%)가 4시간 상원 공개청문회 포화에 묶인 사이, **비엔비디아 AI 진영의 쌍두마차가 역사적인 대폭발**을 일으켰습니다. **앤트로픽(ANT)은 하루 만에 {{LIVE:anthropic_chg}} 급등한 {{LIVE:anthropic}}**로 5연승 사상 최고가($121 돌파 · 공모가 $83 대비 +45.8%)를 썼고, **AMD 역시 {{LIVE:amd_chg}} 폭등한 {{LIVE:amd}}**로 $500 고지 턱밑까지 치솟았습니다(BigGo·Motley Fool·MLQ).",
+            "**앤트로픽**은 8대 빅테크 양자내성암호(PQC) 공동성명 핵심 주체로 AI 보안 연구 리더십이 부각된 데다, 오는 **12월 14일 침묵기간 종료(월가 첫 리포트 개시) 및 러셀 미국 지수 편입**에 따른 기관 패시브 매수 기대감이 주가를 밀어 올렸습니다(Morningstar·Invezz).",
+            "**AMD**는 엔비디아의 정치·수출통제 리스크가 부각될수록 데이터센터 고객사들이 '제2의 AI 칩 공급선(MI 시리즈 · 웨이모 자율주행 칩)'으로 발주를 다변화한다는 기대가 폭발했습니다. 다만 **AMD 4Q PER {{LIVE:amd_per4q}}(105배) · 1Q×4 {{LIVE:amd_per1qx4}}(82배)**와 적자주 **앤트로픽({{LIVE:anthropic_per4q}})**은 단기 과열이 극심하므로, 이들의 폭등을 **TSMC(21배)·구글(14.8배)·삼성·SK(4~5배)**의 확고한 수요 보증서로 활용하는 전략이 정석입니다."
         ],
-        "previousImplication": "AMD +8.4%·앤트로픽 $110 급등 직후 고점 추격을 자제하고 멀티벤더 최종 승자 TSMC·K-메모리 코어 유지를 권고함 (12/02 모닝).",
-        "newCatalyst": "12/2 SOX -2.59% 급락 속 앤트로픽(ANT) {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) 나홀로 4연승 신고가 & AMD {{LIVE:amd}}({{LIVE:amd_chg}}) 선방.",
-        "updatedImplication": "반도체 급락장에서도 **AI 프런티어 모델 대장주 앤트로픽($111.78)이 4연승 신고가**를 쓴 것은 글로벌 AI 수요의 펀더멘털이 전혀 꺾이지 않았다는 최강 신호임! 적자주 ANT·고PER AMD 추격은 피하되, 앤트로픽의 $2,000억 현금이 꽂히는 **TSMC·구글(14배)·K-메모리(4~5배)** 눌림목 매수 근거로 삼아야 함.",
+        "previousImplication": "SOX 조정 속 앤트로픽 4연승을 AI 수요 건재 신호로 해석하며 고PER 추격 대신 TSMC·구글·K-메모리 집중을 권고함 (12/03 모닝).",
+        "newCatalyst": "12/3 앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) 5연승 $121 역대최고가 & AMD {{LIVE:amd}}({{LIVE:amd_chg}}) $490 폭등!",
+        "updatedImplication": "앤트로픽(+8.28%)과 AMD(+7.14%)의 동반 폭등은 **'엔비디아 정치 리스크 = AI 버블 붕괴'가 아니라 'AI 인프라 지출의 멀티벤더 확산'**임을 100% 확정함! 다만 5연승 적자주(ANT)와 105배 고밸류(AMD)를 지금 추격하면 12/4 NFP·12/14 이후 차익 매물에 물릴 수 있으므로, **구글(앤트로픽 $100억 지분·4Q 14.8배)·TSMC(AMD 위탁생산·1Q×4 21배)·K-메모리(4~5배)**로 안전하게 과실을 수확할 것!",
         "implicationHistory": [
-            {"time": "12/02 08:00", "text": "🚀 AMD +8.40%($463.70) & 앤트로픽 +4.05%($110.76 신고가)"},
-            {"time": "12/03 08:00", "text": "🟢 반도체 -2.59% 급락 속 앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) 나홀로 4연승 신고가! AMD {{LIVE:amd}} 선방!"}
+            {"time": "12/03 08:00", "text": "🟢 반도체 -2.59% 급락 속 앤트로픽($111.78) 나홀로 4연승 신고가!"},
+            {"time": "12/04 08:00", "text": "🚀 앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) $121 5연승 신화 & AMD {{LIVE:amd}}({{LIVE:amd_chg}}) $490 대폭발!"}
         ],
         "actionPoints": [
-            "앤트로픽 4연승(적자 {{LIVE:anthropic_per4q}})·AMD(1Q×4 {{LIVE:amd_per1qx4}}) 추격 매수 자제 — 12/14 ANT 커버리지 개시 확인",
-            "앤트로픽 수요 강세 증명 확인 ➔ 오늘 한국 반도체·구글(4Q 14.9배)·TSMC 조정 시 저가 분할 기회 포착"
+            "앤트로픽 5연승(+45.8% · 적자 {{LIVE:anthropic_per4q}}) · AMD 4Q {{LIVE:amd_per4q}}(105배) 단기 과열 구간 추격 매수 절대 자제",
+            "멀티벤더 AI 폭증의 저PER 수혜주(TSMC · 구글 · 삼성전자 · SK하이닉스) 코어 비중으로 안전하게 수익 향유"
         ],
-        "sources": ["CNBC / Yahoo Finance 실시간 ANT ({{LIVE:anthropic}}) & AMD ({{LIVE:amd}})", "CryptoBriefing / BigGo (Dec 2 Anthropic climbs to $111.78 ahead of Dec 14 quiet period end & Russell inclusion; AMD -1.28% breather vs SOX -2.59%)"]
+        "sources": ["CNBC / Yahoo Finance 실시간 ANT ({{LIVE:anthropic}}) & AMD ({{LIVE:amd}})", "BigGo / Motley Fool / Morningstar / Invezz (Dec 3 Anthropic surges +8.28% to $121.04 ATH on index inclusion & PQC AI spotlight; AMD jumps +7.14% to $490.43 on data center & Waymo momentum)"]
     },
 
     # ==========================================

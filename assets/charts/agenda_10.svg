@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
     <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/03 구글(Alphabet 통합) $291 눌림목(4Q PER 14.86배) 4대 핵심 펀더멘털 점검</text>
-    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">$300 저항선 앞 기술적 차익 소화로 4Q PER이 다시 14배대로 내려오며 메가캡 빅테크 최강 분할 매수 매력 복원</text>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/04 구글(Alphabet 통합 · $291.71, 4Q PER 14.8배) 4대 핵심 펀더멘털 점검</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">엔비디아 상원 청문회 리스크가 부각될수록 구글의 자체 TPU 외부 확장·4Q PER 14.8배 안전마진·앤트로픽 지분 가치가 돋보임</text>
     <line x1="450" y1="268" x2="190" y2="175" stroke="#4285f4" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#059669" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
     
     <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
@@ -12,30 +12,30 @@
     
         <g>
             <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#4285f4" stroke-width="2.4"/>
-            <text x="190" y="157" fill="#4285f4" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">$300 앞 차익소화 눌림목</text>
-            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">$291.63 (-2.78%)</text>
-            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">이틀간 +9% 급등($299.98) 후 미 10년물 5.08%·반도체 조정에 연동된 건강한 차익실현 — $290 지지 테스트</text>
+            <text x="190" y="157" fill="#4285f4" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">2027 AI 서버 출하 엔비디아 추월</text>
+            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">DigiTimes 단독 전망</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">자체 AI 가속기(TPU)를 내부 클라우드 넘어 외부 데이터센터로 확장하며 2027년 고급 AI 서버 출하 1위 도약 전망!</text>
         </g>
         
         <g>
             <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="2.4"/>
-            <text x="710" y="157" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">4Q PER 14배대 재진입!</text>
-            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">4Q 14.9배 / 1Q×4 33.1배</text>
-            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">알파벳 A+C 통합 기준 4Q PER이 14.86배로 재하락 — 미국 메가캡 빅테크 중 가장 매력적인 실적 가성비!</text>
+            <text x="710" y="157" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">4Q PER 14배대 절대 안전마진</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">4Q 14.8배 / 1Q×4 33.0배</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">알파벳 A+C 통합 기준 4Q PER 14배대 — SOX +3.90% 폭등장 속 아직 과열 없는 미국 빅테크 최강 가성비!</text>
         </g>
         
         <g>
             <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#d97706" stroke-width="2.4"/>
-            <text x="190" y="347" fill="#d97706" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">앤트로픽 $111.78 연속 신고가</text>
-            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">구글 $100억 지분 가치 급등</text>
-            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">구글이 $100억을 투자한 앤트로픽(ANT $111.78)이 기술주 하락장서도 홀로 +0.92% 신고가 경신!</text>
+            <text x="190" y="347" fill="#d97706" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">앤트로픽 +8.28% 사상 최고가</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">구글 $100억 지분 급등</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">구글이 초기 $100억을 투자한 앤트로픽($121.04)이 간밤 +8.28% 폭등하며 5연승 신고가 경신!</text>
         </g>
         
         <g>
             <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2.4"/>
-            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">자체 TPU · 웨이모 로보택시</text>
-            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">엔비디아 리스크 완벽 우회</text>
-            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">자체 TPU 8i Max·HBM 직거래 원가 우위 + 웨이모-AMD 로보택시 동맹으로 단일 칩사 정치 노이즈 무관</text>
+            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">8대 빅테크 PQC · 웨이모 동맹</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">차세대 보안·로보택시 선도</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">양자내성암호(PQC) 전환 공동성명 주도 + 자회사 웨이모 로보택시 확장으로 단일 칩 정치 리스크 완전 우회</text>
         </g>
         
 </svg>
