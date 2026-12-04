@@ -193,15 +193,15 @@ AGENDAS_EXTRA = [
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 크립토 48시간 '$28~30억' 역사적 강제청산 + 미 현물 ETF 일간 '-$7.15억' 유출 + 스탠다드차타드 하향 ➔ BTC '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' $46K 추락 vs 금 {{LIVE:gold}}($3,820!) 폭등!",
-        "title": "[12/05 모닝·대청산] 48시간 $30억 청산·현물 ETF 하루 -$7.15억 유출 · 스탠다드차타드 PQC 하향 ➔ BTC {{LIVE:btc}}($46K) 추락 vs 금 {{LIVE:gold}}($3,820) 왕좌",
+        "deltaLabel": "🚨 크립토 48시간 '$28~30억' 역사적 강제청산 + 미 현물 ETF 일간 '-$7.15억' 유출 + 스탠다드차타드 하향 ➔ BTC '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 6,000만 원선 붕괴 vs 금 {{LIVE:gold}}($3,820!) 폭등!",
+        "title": "[12/05 모닝·대청산] 48시간 $30억 청산·현물 ETF 하루 -$7.15억 유출 · 스탠다드차타드 PQC 하향 ➔ BTC {{LIVE:btc}} 6,000만 원 붕괴 vs 금 {{LIVE:gold}}($3,820) 왕좌",
         "subtitle": "NSA·8대 빅테크 양자 경고 ➔ 담보대출 청산($49~51K) 연쇄 폭발… 글래스노드 '역대 최대급 항복일' 속 선물·알트 0% 대증명!",
         "chartImage": "assets/charts/agenda_112.svg",
         "chartConfig": {
             "type": "infographic",
             "title": "12/05 비트코인 대폭락({{LIVE:btc_chg}}) 4대 전개 ($30억 청산 · ETF -$7.15억 · SC 하향 · 금 $3,820 돌파)",
-            "subtitle": "양자 보안 불안·기관 ETF 대탈출·기업 담보대출 연쇄 청산이 겹치며 BTC는 $46K로 추락, 반면 실물 금은 $3,820 돌파!",
-            "center_label": "48h $30억 대청산\nBTC $46K vs 금 $3,820",
+            "subtitle": "양자 보안 불안·기관 ETF 대탈출·기업 담보대출 연쇄 청산이 겹치며 BTC는 6,000만 원선마저 붕괴, 반면 실물 금은 $3,820 돌파!",
+            "center_label": "48h $30억 대청산\nBTC {{LIVE:btc}} vs 금 $3,820",
             "badge_text": "CAPITULATION DAY",
             "nodes": [
                 {"title": "48시간 $28~30억 역사적 청산", "metric": "{{LIVE:btc}} · {{LIVE:btc_usd}}", "desc": "글래스노드 '역사상 최대급 실현손실 항복일' 선언! $49~51K 기업 담보대출 마진콜이 연쇄 투매를 촉발!", "color": "#e11d48"},
@@ -211,12 +211,12 @@ AGENDAS_EXTRA = [
             ]
         },
         "keyMetrics": [
-            {"label": "비트코인 $46K · 6,056만 원 추락", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "이틀 만에 7,840만 ➔ 6,056만 원(-22.7%!) · 2024년 초 이후 최저치권 & 공포·탐욕지수 '극단적 공포'"},
+            {"label": "비트코인 6,000만 원선 붕괴", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "이틀 만에 7,840만 원대서 6,000만 원선마저 하향 붕괴! 2024년 초 이후 최저치권 & '극단적 공포'"},
             {"label": "기관 ETF·레버리지 동시 붕괴", "value": "48h 청산 $28~30억 / ETF 일간 -$7.15억", "change": "초기 휴면지갑 이동 루머 + $49~51K BTC 담보대출 청산선 붕괴 + 스트래티지 매수 일시중단 우려 겹악재!"},
-            {"label": "실물 금과 역사적 디커플링", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}}) $3,820 돌파!", "change": "실물 금(+1.30%) vs BTC(-12.84%) 극명 대조 ➔ KRX 금현물(10~15%) 안전판의 압도적 방어력 입증"}
+            {"label": "실물 금과 역사적 디커플링", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}}) $3,820 돌파!", "change": "실물 금({{LIVE:gold_chg}}) vs BTC({{LIVE:btc_chg}}) 극명 대조 ➔ KRX 금현물(10~15%) 안전판의 압도적 방어력 입증"}
         ],
         "facts": [
-            "12월 3~4일 이틀간 글로벌 가상자산 시장에서 **총 $28억~$30억(약 4조 원) 규모의 역사적 강제 청산**이 터지며 **비트코인이 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 2024년 초 이후 최저권인 $46,000대까지 곤두박질쳤습니다(TradingView·Traders Union·Bitcoin.com).",
+            "12월 3~4일 이틀간 글로벌 가상자산 시장에서 **총 $28억~$30억(약 4조 원) 규모의 역사적 강제 청산**이 터지며 **비트코인이 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 2024년 초 이후 최저치권이자 6,000만 원선 아래까지 곤두박질쳤습니다(TradingView·Traders Union·Bitcoin.com).",
             "양자내성암호(PQC) 공포에 더해 **스탠다드차타드(Standard Chartered)가 '비트코인의 탈중앙화 거버넌스 특성상 이더리움보다 신속한 양자 전환이 어렵다'며 장기 전망을 하향**했고(Decrypt), **미국 현물 비트코인 ETF에서 하루 단일 -$7억 1,500만 달러의 초대형 순유출**이 발생했습니다. 동시에 $49,000~$51,000 경계에 걸린 기업·미디어 BTC 담보대출 청산 공포가 투매를 가속화했습니다.",
             "온체인 데이터 **글래스노드(Glassnode)**는 오늘을 역대 최대급 항복일(Capitulation Day)로 평가했습니다. 정반대로 해킹·양자 위협이 없는 **국제 금 선물은 {{LIVE:gold}}({{LIVE:gold_chg}})**로 $3,820을 돌파했습니다. **선물·알트 0% 원칙을 지키고 12/9 FOMC·ETF 순유출 진정 확인 전까지 성급한 물타기를 절대 피해야** 합니다."
         ],
