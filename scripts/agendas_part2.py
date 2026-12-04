@@ -196,50 +196,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_21",
-        "asOfDate": "2026-12-04",
+        "asOfDate": "2026-12-05",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
-        "deltaStatus": "MAINTAINED",
-        "deltaLabel": "🟡 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' $5.58선 리스크오프 숨고르기! (DXY 105.28 급등·미 NFP 경계·오픈AI 충격에 12월 초 반등 일단 정지 vs 중국 실물 공급 타이트 여전!)",
-        "title": "[12/04 이브닝] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 강달러(105.28)·NFP 경계에 $5.58 숨고르기: 중국 실물 타이트 vs 매크로 리스크오프",
-        "subtitle": "글로벌 위험자산 동반 투매·강달러 압박으로 12월 초 반등 잠시 중단… 양산 프리미엄·광산 감산 실물 구조 불변 속 COPX·우라늄 보유!",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🟢 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' $5.68 즉각 V자 반등! 미 11월 NFP -6,000명발 DXY 104.94 후퇴·미 10년물 5.02% 하락이 중국 실물 프리미엄과 시너지!",
+        "title": "[12/05 모닝] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 하루 만에 $5.68 즉각 반등! 미 NFP발 강달러 진정(104.94)·금리 하락 속 빛난 중국 실물 구리 하방",
+        "subtitle": "뉴욕 기술주 폭락(SOX -6.4%) 속에서도 금(+1.30%)과 함께 동반 상승 마감… 구리 광산주(COPX)·우라늄(URA) 코어 보유 전략 적중!",
         "chartImage": "assets/charts/agenda_21.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "copper",
             "title": "구리 선물(HG=F) 최근 10거래일 실시간 추이 ({{LIVE:copper}}/lb)",
-            "subtitle": "실시간 API 연동 차트 · 12/4 DXY 105.28 강달러·NFP 경계에 {{LIVE:copper}}({{LIVE:copper_chg}}) 단기 숨고르기",
-            "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04"],
-            "values": [5.60, 5.45, 5.38, 5.42, 5.60, 5.55, 5.61, 5.66, 5.68, 5.58],
+            "subtitle": "실시간 API 연동 차트 · 12/4 NFP발 미 금리·달러 하락에 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.68 즉각 반등!",
+            "labels": ["11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04PM", "12/05AM"],
+            "values": [5.45, 5.38, 5.42, 5.60, 5.55, 5.61, 5.66, 5.68, 5.58, 5.68],
             "unit": "$",
             "color": "#d97706",
-            "benchmark_val": 5.55,
-            "benchmark_label": "지지 테스트 $5.55/lb",
+            "benchmark_val": 5.60,
+            "benchmark_label": "안착 지지선 $5.60/lb",
             "badge_text": "LIVE {{LIVE:copper}}"
         },
         "keyMetrics": [
-            {"label": "구리 단기 숨고르기 (12/04)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "LME 약 $12,229/톤 — 12월 초 연속 반등 후 DXY 105.28·미 NFP·오픈AI 리스크오프에 일시 후퇴"},
-            {"label": "실물 하방 지지대 불변", "value": "중국 양산 수입 프리미엄 '~$400/톤'", "change": "종이 선물 투매에도 중국 내 정련 구리 실물 공급 빠듯함 및 마이너스 제련수수료(TC/RC) 지속"},
-            {"label": "원자재 코어 전략", "value": "구리 광산 ETF(COPX) · 우라늄(URA)", "change": "단기 매크로 흔들림은 공포 아닌 보유 구간 — 광산주·우라늄 장기 구조적 코어 유지"}
+            {"label": "구리 V자 즉각 반등 (12/05)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "SOX -6.4%·비트코인 -12.8% 패닉장 속에서도 나홀로 +1%대 반등하며 $5.68 회복!"},
+            {"label": "반등 촉매: 달러·금리 숨통", "value": "DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) · 10년물 {{LIVE:us10y}}", "change": "NFP -6,000명 충격으로 강달러(105.28➔104.94)와 미 10년물(5.08%➔5.02%)이 꺾이자 실물 구리 즉시 반등!"},
+            {"label": "원자재 코어 전략", "value": "구리 광산 ETF(COPX) · 우라늄(URA)", "change": "중국 양산 프리미엄 ~$400/톤 · 마이너스 제련수수료(TC/RC) 구조적 타이트 불변 ➔ 코어 유지!"}
         ],
         "facts": [
-            "12월 4일(금) 글로벌 상품시장에서 **구리 선물이 {{LIVE:copper_chg}} 밀린 {{LIVE:copper}}/lb**(LME 약 $12,229/톤)로 내려앉으며 12월 초 이어지던 반등 랠리가 잠시 숨을 골랐습니다(Moneyweb·TradingEconomics).",
-            "구리 가격을 누른 직접 요인은 실물 수요 붕괴가 아니라 **① 달러 인덱스(DXY {{LIVE:dxy}})의 105.28 돌파, ② 잠시 후(22:30) 미 11월 NFP와 12/9 FOMC 경계, ③ 오픈AI 쇼크발 글로벌 위험자산 동반 회피**입니다.",
-            "중국 양산(Yangshan) 수입 프리미엄(~$400/톤)이 증명하는 실물 수급 긴장과 칠레 감산·AI 전력망 증설이라는 펀더멘털은 여전히 단단하므로, **구리 광산주/ETF(COPX)와 우라늄(URA)** 장기 코어를 흔들림 없이 유지해야 합니다."
+            "12월 4일(현지시간) 뉴욕·글로벌 상품시장에서 **구리 선물은 {{LIVE:copper_chg}} 반등한 {{LIVE:copper}}/lb**로 올라서며, 불과 몇 시간 전 아시아·유럽장 리스크오프 조정($5.58)을 단숨에 되돌렸습니다.",
+            "뉴욕 기술주(SOX -6.40%)와 비트코인(-12.84%)이 붕괴하는 와중에도 구리가 상승 마감한 결정적 이유는 **미 11월 NFP(-6,000명) 쇼크로 달러 인덱스(DXY {{LIVE:dxy}})가 105선 아래로 내려오고 미 10년물 금리가 {{LIVE:us10y}}로 후퇴**했기 때문입니다.",
+            "중국 양산(Yangshan) 구리 수입 프리미엄(~$400/톤)과 칠레 광산 감산·AI 전력망 장기 수요라는 실물 바닥이 탄탄하게 받쳐주고 있어, **구리 광산주/ETF(COPX)와 우라늄(URA)**을 흔들림 없이 들고 간 전략이 다시 한번 빛을 발했습니다."
         ],
-        "previousImplication": "중국 양산 수입 프리미엄 ~$400/톤 폭등을 확인하며 구리 광산주(COPX)·우라늄(URA) 추세 보유를 권고함 (12/03 모닝).",
-        "newCatalyst": "12/4 DXY 105.28 급등·미 NFP 경계·글로벌 리스크오프 여파로 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.58선 단기 숨고르기.",
-        "updatedImplication": "전 자산 블랙프라이데이 투매와 DXY 105.28 강달러 속에서도 구리가 **{{LIVE:copper}}({{LIVE:copper_chg}})** 수준으로 방어한 것은 중국 실물 프리미엄의 하방 지지력을 증명함! **구리 광산주(COPX)·우라늄(URA)** 장기 코어 비중을 그대로 지키고 NFP 이후 눌림만 침착히 관찰할 것.",
+        "previousImplication": "DXY 105.28·NFP 경계에 따른 $5.58 단기 숨고르기에서 공포 매도를 금지하고 COPX·우라늄 코어 유지를 권고함 (12/04 이브닝).",
+        "newCatalyst": "12/4 NFP -6,000명발 DXY 104.94 후퇴·미 10년물 5.02% 하락 속 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.68 즉각 V자 반등.",
+        "updatedImplication": "기술주(-6.4%)와 크립토(-12.8%)가 동시 폭락한 블랙프라이데이에 **금(+1.30% · $3,820)과 구리(+1.04% · $5.68)가 나란히 상승**한 것은 실물 원자재 분산의 강력한 방어력을 증명함! **구리 광산주(COPX)·우라늄(URA)** 장기 코어를 확고히 유지할 것.",
         "implicationHistory": [
-            {"time": "12/03 08:00", "text": "🟢 중국 양산 구리 수입 프리미엄 ~$400/톤 폭등! 강달러 뚫고 구리 $5.68 반등"},
-            {"time": "12/04 20:00", "text": "🟡 DXY 105.28·NFP 경계·리스크오프에 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 단기 숨고르기(실물 타이트 불변)!"}
+            {"time": "12/04 20:00", "text": "🟡 DXY 105.28·리스크오프에 구리 $5.58 단기 숨고르기(공포 매도 금지)"},
+            {"time": "12/05 08:00", "text": "🟢 NFP발 달러·금리 후퇴에 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 하루 만에 $5.68 즉각 V자 반등!"}
         ],
         "actionPoints": [
-            "강달러·NFP 경계발 구리 단기 숨고르기에 공포 매도 금지 — 구리 광산주/ETF(COPX) 코어 유지(제련사 배제)",
-            "원자재 방어축 우라늄(URA · URNM · 카메코) 보유 병행 유지"
+            "기술주 폭락장 속 실물 방어력 입증 — 구리 광산주/ETF(COPX) 핵심 코어 유지(제련사 배제)",
+            "원자재 방어축 우라늄(URA · URNM · 카메코) 및 비과세 KRX 금현물 병행 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Moneyweb / TradingEconomics (Dec 4 Copper retreats toward $5.50-$5.58/lb / LME ~$12,229/t amid stronger USD & pre-NFP risk-off despite tight Chinese physical supply)"]
+        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Kitco / Morningstar / Moneyweb (Dec 4 Copper rebounds to $5.68/lb as soft NFP pulls DXY below 105 and US 10Y down to 5.02%)"]
     },
 
     # ==========================================
