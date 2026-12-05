@@ -200,46 +200,46 @@ AGENDAS_PART1 = [
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🏆 미 NFP '-6,000명' 충격에 달러(DXY {{LIVE:dxy}}) 105 하회 & 역외 원/달러 '{{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})' 다시 1,318원대(1,320원 하향 붕괴!) 초강세!",
-        "title": "[12/05 모닝] 미 NFP -6,000명 쇼크에 DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 105 하회 · 역외 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,318원대 재돌파!",
-        "subtitle": "코스피 -5% 사이드카 날에도 1,322원 방어한 원화가 NFP 발표 직후 다시 1,318원 초강세… 연 5.02% 미국채·미국 빅테크 분할 환전 호기!",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟢 주말 원/달러 서울 마감 '{{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})' 1,322원대 안착! 미 NFP -6,000명 쇼크로 DXY '{{LIVE:dxy}}({{LIVE:dxy_chg}})' 105 하회 & 엔화 160.6~161.1엔 숨고르기!",
+        "title": "[12/05 이브닝] 주말 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,320원대 초강세 방어 & DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 105 하회: 다음 주 12/9 FOMC 환전 전략",
+        "subtitle": "코스피 -5% 사이드카 날에도 1,322원 철벽 방어한 원화 + NFP -6,000명발 강달러 진정… 연 5.02% 미국채·미국 빅테크 분할 환전 호기!",
         "chartImage": "assets/charts/agenda_05.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "usdkrw",
             "title": "원/달러 환율(USD/KRW) 최근 10거래일 실시간 추이 ({{LIVE:usdkrw}})",
-            "subtitle": "실시간 API 연동 차트 · 12/4 미 NFP -6,000명 충격으로 DXY 105 하회하며 역외 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,318원대 진입!",
-            "labels": ["11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04PM", "12/05AM"],
-            "values": [1342.4, 1343.2, 1342.7, 1337.9, 1324.8, 1326.1, 1326.2, 1321.3, 1322.7, 1318.1],
+            "subtitle": "실시간 API 연동 차트 · 코스피 사이드카에도 1,322원대 안착({{LIVE:usdkrw}}, {{LIVE:usdkrw_chg}}) · DXY 104.94 후퇴!",
+            "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04"],
+            "values": [1330.0, 1342.4, 1343.2, 1342.7, 1337.9, 1324.8, 1326.1, 1326.2, 1321.3, 1322.7],
             "unit": "원",
             "color": "#10b981",
             "benchmark_val": 1320.0,
-            "benchmark_label": "하향 돌파선 1,320원",
+            "benchmark_label": "핵심 분기선 1,320원",
             "badge_text": "LIVE {{LIVE:usdkrw}}"
         },
         "keyMetrics": [
-            {"label": "역외 원/달러 1,318원 재돌파", "value": "{{LIVE:usdkrw}} ({{LIVE:usdkrw_chg}})", "change": "어제 사이드카 충격(서울 1,322.7원)을 하루 만에 지우고 다시 1,320원 하향 붕괴 초강세!"},
+            {"label": "원/달러 주말 마감 (12/05)", "value": "{{LIVE:usdkrw}} ({{LIVE:usdkrw_chg}})", "change": "코스피 -5.01% 동시 사이드카·외인 현물 -9,579억 매도에도 1,322원대 초강세 철벽 방어!"},
             {"label": "NFP -6,000명발 달러 후퇴", "value": "DXY {{LIVE:dxy}} ({{LIVE:dxy_chg}}) / 엔화 160.6~161.1엔", "change": "고용 충격에 미 10년물 5.02%·DXY 104.94로 105선 하향 이탈! 일본 엔화도 161선 아래 숨 고르기"},
-            {"label": "한국 투자자 환전 기회", "value": "1,318원 원화 + 구글 4Q 14.5배 · 미국채 5.02%", "change": "미국 증시 급락(SOX -6.4%)과 원화 1,318원 초강세가 동시에 열린 역대급 미국 자산 할인 창구!"}
+            {"label": "한국 투자자 환전 기회", "value": "1,322원 원화 + 구글 4Q 14.5배 · 미국채 5.02%", "change": "미국 증시 급락(SOX -6.4%)과 1,320원대 초강세 원화가 동시에 열린 미국 자산 분할 환전 창구!"}
         ],
         "facts": [
-            "12월 5일(토) 아침 역외 외환시장에서 **원/달러 환율이 {{LIVE:usdkrw_chg}} 하락한 {{LIVE:usdkrw}}**로 다시 1,320원 선을 깨고 내려왔습니다. 전일 서울 정규장에서 코스피 -5.01% 사이드카·외국인 9,579억 매도에도 겨우 1,322.7원으로 버틴 뒤, 밤사이 **미국 11월 비농업고용(NFP) -6,000명 쇼크**가 터지자 즉각 1,310원대 후반으로 복귀한 것입니다.",
+            "주말 기준 **원/달러 환율은 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})**로 1,320원 초반대의 견고한 원화 강세 영역에서 마감했습니다. 전일 서울 정규장에서 코스피 -5.01% 사이드카·외국인 9,579억 매도가 쏟아졌음에도 1,322.7원으로 버텨낸 데 이어, 밤사이 **미국 11월 NFP -6,000명 쇼크**로 역외 변동성까지 빠르게 진정됐습니다.",
             "같은 시각 **달러 인덱스(DXY {{LIVE:dxy}}, {{LIVE:dxy_chg}})**는 장중 105.28 고점에서 **104.94로 105선 아래**로 내려앉았고, **달러/엔(USD/JPY)도 160.64~161.09엔** 범위에서 베센트-가타야마 공조 경계 속에 추가 폭주를 멈췄습니다(Investing.com·FXNX).",
-            "미국 증시가 폭락(SOX -6.40%·구글 -2.17%·TSMC -4.69%)할 때 보통 원/달러 환율은 폭등해 한국 투자자의 매수 단가를 높이지만, 이번에는 **'미국 빅테크 조정 + 원/달러 1,318원(2년 2개월 최저권) + 미 국채 연 5.02%'**라는 드문 이중 할인이 열렸습니다. 12/9 FOMC 전후 분할 환전·매수 기회로 적극 활용해야 합니다."
+            "미국 증시가 폭락(SOX -6.40%·구글 -2.17%·TSMC -4.69%)할 때 보통 원/달러 환율은 폭등하지만, 이번에는 **'미국 빅테크 조정 + 1,320원대 초강세 원화 + 미 국채 연 5.02%'**라는 드문 조합이 열렸습니다. 다음 주 12/9 FOMC 전후 분할 환전·매수 기회로 적극 활용해야 합니다."
         ],
-        "previousImplication": "코스피 -5% 사이드카에도 1,322.7원을 철벽 방어한 원화 체력을 확인하며 1,320원대 분할 환전을 권고함 (12/04 이브닝).",
-        "newCatalyst": "12/4 미 NFP -6,000명 마이너스 쇼크 ➔ DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 105 하회 · 역외 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,318원대 재진입.",
-        "updatedImplication": "미국 반도체(SOX -6.4%)가 급락한 날 환율까지 **1,318원({{LIVE:usdkrw}})**으로 떨어져 주는 것은 한국 투자자에게 찾아오는 최고의 **'주가+환율 더블 할인'**임! 다음 주 12/9 FOMC 변동성 구간에서 **1,310원대 원화로 연 5.02% 미국채·구글(4Q 14.5배)·TSMC(1Q×4 20.1배)**를 침착히 분할 확보할 절호기임.",
+        "previousImplication": "코스피 -5% 사이드카에도 1,322원대를 철벽 방어한 원화 체력을 확인하며 1,320원대 분할 환전을 권고함 (12/04 이브닝).",
+        "newCatalyst": "12/4~5 미 NFP -6,000명 쇼크 ➔ DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 105 하회 · 주말 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 1,322원대 안착.",
+        "updatedImplication": "미국 반도체(SOX -6.4%)가 급락한 날 환율이 **1,322원({{LIVE:usdkrw}})**에 머물러 주는 것은 한국 투자자에게 찾아오는 최고의 **'주가+환율 더블 할인'**임! 다음 주 12/9 FOMC 변동성 구간에서 **1,320원대 원화로 연 5.02% 미국채·구글(4Q 14.5배)·TSMC(1Q×4 20.1배)**를 침착히 분할 확보할 절호기임.",
         "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🟡 장중 1,314원대 찍고 사이드카 충격에 1,322.7원(+1.4원) 철벽 방어"},
-            {"time": "12/05 08:00", "text": "🏆 NFP -6,000명 쇼크에 DXY 104.94(105 하회) · 역외 원/달러 {{LIVE:usdkrw}} 1,318원대 재진입!"}
+            {"time": "12/04 20:00", "text": "🟡 장중 1,314원대 찍고 사이드카 충격에 1,322.7원 철벽 방어"},
+            {"time": "12/05 20:00", "text": "🟢 NFP -6,000명 쇼크에 DXY 104.94(105 하회) · 주말 원/달러 {{LIVE:usdkrw}} 1,322원대 초강세 안착!"}
         ],
         "actionPoints": [
-            "주가 급락 + 원/달러 1,318원({{LIVE:usdkrw}}) 더블 할인 구간 — 연 5.02% 1배수 미국채·구글·TSMC 분할 환전 적극 활용",
+            "주가 급락 + 원/달러 1,322원({{LIVE:usdkrw}}) 더블 할인 구간 — 연 5.02% 1배수 미국채·구글·TSMC 분할 환전 적극 활용",
             "12/9 FOMC 점도표 및 12/18 BOJ 변동성 대비 단기 환투기·레버리지 금지"
         ],
-        "sources": ["Yahoo Finance 실시간 KRW=X ({{LIVE:usdkrw}}) & DX-Y.NYB ({{LIVE:dxy}})", "Investing.com / FXNX / BLS (Dec 4 soft NFP -6,000 pulls DXY below 105 to 104.94 and USD/KRW back to 1,318; USD/JPY closes 160.64-161.09)"]
+        "sources": ["Yahoo Finance 실시간 KRW=X ({{LIVE:usdkrw}}) & DX-Y.NYB ({{LIVE:dxy}})", "Investing.com / FXNX / BLS (Dec 4-5 soft NFP -6,000 pulls DXY below 105 to 104.94; USD/KRW holds 1,322.7; USD/JPY closes 160.64-161.09)"]
     },
 
     # ==========================================
@@ -252,15 +252,15 @@ AGENDAS_PART1 = [
         "categoryLabel": "반도체 · AI 빅테크",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [엔비디아 공시 쇼크!] SEC에 '10-Q 분기보고서 제출 연기(Form NT 10-Q)' & 내부통제 '중대 결함(Material Weaknesses)' 공식 시인! NVDA '{{LIVE:nvda}}({{LIVE:nvda_chg}})' $138 추락(1Q×4 PER {{LIVE:nvda_per1qx4}} 12.8배!)",
-        "title": "[12/05 모닝] 엔비디아 '10-Q 보고서 제출 연기' & 내부통제 중대 결함 공식 시인! NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}}) $138 급락 — 재무 재작성 없음 vs 거버넌스 위기",
-        "subtitle": "이사회 독립조사(메가스피드·대만 수출통제) 여파로 '최고경영진 준법 분위기 조성 실패' 공시… 1Q×4 PER 12.8배 초저평가 vs 신뢰 붕괴!",
+        "deltaLabel": "🚨 [엔비디아 12/9 데드라인!] SEC 'Form NT 10-Q' 5일 연장 마감 = 다음 주 수요일 '12월 9일(FOMC·브로드컴과 동시!)' & 회계법인 PwC 과거 인증보고서 신뢰 불가 선언! NVDA '{{LIVE:nvda}}({{LIVE:nvda_chg}})'!",
+        "title": "[12/05 이브닝] 엔비디아 10-Q 5일 연장 마감 = '12/9(FOMC·브로드컴과 겹쳤다!)' & PwC 과거 감사인증 신뢰 불가 선언: NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}}) 운명의 주",
+        "subtitle": "이사회 독립조사(메가스피드·전 임원 행동강령 위반) 속 내부통제 '중대 결함' 공시… 1Q×4 PER 12.8배 초저평가 vs 12/9 기한 내 제출 여부!",
         "chartImage": "assets/charts/agenda_06.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "nvda",
             "title": "엔비디아(NVDA) 최근 10거래일 실시간 주가 추이 ({{LIVE:nvda}})",
-            "subtitle": "실시간 API 연동 차트 · 12/4 SEC Form NT 10-Q 제출 연기·내부통제 중대 결함 공시에 {{LIVE:nvda}}({{LIVE:nvda_chg}}) $138 급락!",
+            "subtitle": "실시간 API 연동 차트 · 12/4 SEC Form NT 10-Q 연장(12/9 마감)·PwC 과거 인증 신뢰 불가 공시에 {{LIVE:nvda}}({{LIVE:nvda_chg}}) $138 추락!",
             "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04"],
             "values": [146.0, 155.38, 149.30, 149.30, 150.49, 152.55, 156.67, 151.72, 150.57, 138.81],
             "unit": "$",
@@ -270,27 +270,27 @@ AGENDAS_PART1 = [
             "badge_text": "LIVE {{LIVE:nvda}}"
         },
         "keyMetrics": [
-            {"label": "12/04 SEC 충격 공시", "value": "Form NT 10-Q (분기보고서 제출 연기)", "change": "10/25 종료 분기 10-Q 기한 내 제출 포기! 이사회 독립조사(젠슨 황 관계 · 대만/메가스피드 수출통제) 직격!"},
-            {"label": "내부통제 '중대 결함' 공식 시인", "value": "'경영진 준법 분위기(Tone at Top) 실패'", "change": "과거 내부통제 적정 결론 신뢰 불가 선언 — 단, '기존 발표 재무·매출 수치의 재작성(Restatement)은 없다' 명시"},
-            {"label": "주가 폭락 · 12배대 PER 추락", "value": "{{LIVE:nvda}} ({{LIVE:nvda_chg}}) / 1Q×4 {{LIVE:nvda_per1qx4}}", "change": "4Q {{LIVE:nvda_per4q}}(14.8배) · 1Q×4 12.81배로 추락! 그러나 10-Q 정상 제출 전까지 단독 바닥 잡기 금지!"}
+            {"label": "10-Q 5일 연장 최종 마감", "value": "수요일 12월 9일 (FOMC·브로드컴 동시!)", "change": "Form NT 10-Q 5일 연장 기한이 하필 12/9 FOMC·브로드컴 실적과 정면 충돌! 기한 내 제출 여부가 최대 관건"},
+            {"label": "내부통제 중대 결함 · PwC", "value": "'PwC 과거 인증보고서 신뢰 불가' 명시", "change": "이사회 독립조사(메가스피드·전 고위임원 윤리강령 위반) 여파 — 단, 기존 발표 재무·매출 수치 재작성은 없음"},
+            {"label": "주가 폭락 · 12배대 PER 추락", "value": "{{LIVE:nvda}} ({{LIVE:nvda_chg}}) / 1Q×4 {{LIVE:nvda_per1qx4}}", "change": "4Q {{LIVE:nvda_per4q}}(14.8배) · 1Q×4 12.81배로 추락! 12/9 10-Q 정식 제출 확인 전까지 단독 물타기 금지!"}
         ],
         "facts": [
-            "12월 4일(현지시간) 뉴욕 반도체 투매(SOX -6.40%)에 기름을 부은 결정적 사건은 **엔비디아(NVDA)가 미 증권거래위원회(SEC)에 분기보고서 제출 연기 신고서(Form NT 10-Q)를 공식 제출**한 것입니다(SEC·The Guardian·Motley Fool). 직격탄을 맞은 **엔비디아 주가는 정규장에서 {{LIVE:nvda_chg}} 폭락한 {{LIVE:nvda}}**로 $140 선마저 무너졌습니다.",
-            "공시에 따르면 제출 연기는 지난 11월 개시된 **엔비디아 이사회의 독립 조사**(젠슨 황 CEO와 싱가포르 메가스피드 전 임원 및 사내 직원 간의 관계, 대만 출하분 포함 수출통제 준수 여부)가 아직 종결되지 않았기 때문입니다. 더 충격적인 대목은 엔비디아가 재무보고 내부통제에 **'중대 결함(Material Weaknesses)'**이 존재하며 **'최고경영진이 적절한 준법 분위기(tone at the top)를 조성하지 못해 과거 내부통제 결론을 더 이상 신뢰할 수 없다'**고 공식 시인한 점입니다.",
-            "유일한 안도 요인은 엔비디아가 **'기존에 발표한 매출 및 재무 실적 수치에 대한 재작성(Restatement)은 없을 것'**이라고 선을 그은 점입니다. 비록 **1Q×4 PER {{LIVE:nvda_per1qx4}}(12.81배) · 4Q PER {{LIVE:nvda_per4q}}(14.78배)**는 역사적 헐값이지만, 회계·내부통제 불확실성이 걷히고 10-Q가 정식 제출될 때까지는 **단독 물타기를 절대 금지하고 TSMC·구글·K-메모리 코어로 대응**해야 합니다."
+            "12월 4일(현지시간) **엔비디아(NVDA)**가 SEC에 제출한 **분기보고서 제출 연기 신고서(Form NT 10-Q)**의 세부 내용이 주말 월가를 뒤흔들고 있습니다(SEC·Investing.com·Morningstar). 엔비디아는 5일간의 법정 연장 규정을 활용해 **10-Q 예상 제출 마감일을 다음 주 수요일인 12월 9일**로 설정했는데, 공교롭게도 **연준 FOMC 회의 및 브로드컴(AVGO) 실적 발표와 정확히 같은 날**입니다(Pluang).",
+            "더 큰 충격은 내부통제 및 감사인 관련 문구였습니다. 엔비디아는 지난 11월 착수된 **이사회 독립조사(젠슨 황 CEO와 메가스피드 전 임원 관계, 대만 출하 수출통제, 다른 전직 고위 임원들의 행동강령 위반)**를 이유로 재무보고 내부통제에 **'중대 결함(Material Weaknesses)'**을 공시하면서, 투자자들이 **과거 경영진의 내부통제 평가 및 외부 감사인 프라이스워터하우스쿠퍼스(PwC)의 과거 내부통제 인증보고서를 더 이상 신뢰해서는 안 된다**고 밝혔습니다.",
+            "유일한 안도 요인은 **'기존 발표 매출·재무 수치의 재작성(Restatement)은 없다'**는 점입니다. **1Q×4 PER {{LIVE:nvda_per1qx4}}(12.81배)**는 역사적 저평가이지만, **12/9 기한 내 10-Q가 무사히 제출되는지 확인하기 전까지는 단독 물타기를 금지하고 거버넌스 청정 코어(구글 4Q 14.5배·TSMC 1Q×4 20.1배·K-메모리)**에 집중해야 합니다."
         ],
-        "previousImplication": "상원 4시간 청문회 질타와 2023년~ 기록보존 명령을 경고하며 엔비디아 단독 비중 확대 금지 및 4분산 원칙 고수를 강조함 (12/04 모닝).",
-        "newCatalyst": "12/4 엔비디아 SEC Form NT 10-Q 분기보고서 제출 연기 & 내부통제 '중대 결함(Material Weaknesses)' 공식 시인 ➔ {{LIVE:nvda}}({{LIVE:nvda_chg}}) $138 급락.",
-        "updatedImplication": "우리가 11월 말부터 집요하게 외쳐 온 **'엔비디아 단독 집중 탈피 ➔ TSMC·구글·삼성·SK 4분산'**이 오늘 **Form NT 10-Q 제출 연기(-7.81%)** 쇼크에서 계좌를 구해냄! 재무 재작성이 없음을 명시했기에 10-Q 정식 제출 후 강한 반등 여력은 크나, **회계·거버넌스 리스크가 해소되기 전까지는 성급한 엔비디아 추격 물타기 금지 + 거버넌스 청정 코어(구글 4Q 14.5배 · TSMC 1Q×4 20.1배 · 삼성/SK 4배대)**에 현금을 집중해야 함.",
+        "previousImplication": "Form NT 10-Q 지연과 내부통제 중대 결함 공시를 짚으며 10-Q 정상 제출 확인 전까지 엔비디아 단독 물타기 금지를 권고함 (12/05 모닝).",
+        "newCatalyst": "12/5 확인: 엔비디아 10-Q 5일 연장 최종 마감 = 12월 9일(FOMC·브로드컴과 동시!) & 외부감사인 PwC 과거 내부통제 인증보고서 신뢰 불가 선언.",
+        "updatedImplication": "엔비디아의 **10-Q 최종 제출 마감일(12/9)**이 FOMC·브로드컴 실적·한국 만기일과 한날에 겹치면서 다음 주 수~목요일이 사상 초유의 변동성 정점이 됨! **12/9 기한 내 10-Q 정상 제출(재작성 없음 재확인)** 시 12.8배 저평가 반등이 나올 수 있으나, 미제출·추가 연기 위험을 피하기 위해 **제출 확인 전까지 엔비디아 단독 물타기 금지 + 구글·TSMC·K-메모리 우선 분할** 원칙을 고수해야 함.",
         "implicationHistory": [
-            {"time": "12/04 08:00", "text": "🚨 4시간 상원 청문회 질타 & 2023년~ 기록보존 명령! NVDA 단독 확대 금지 경고"},
-            {"time": "12/05 08:00", "text": "🚨 SEC '10-Q 분기보고서 제출 연기' & 내부통제 중대 결함 공식 시인! NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}}) $138 추락!"}
+            {"time": "12/05 08:00", "text": "🚨 SEC Form NT 10-Q 지연 & 내부통제 중대 결함 시인! NVDA $138.81(-7.81%) 추락"},
+            {"time": "12/05 20:00", "text": "🚨 엔비디아 10-Q 5일 연장 마감 = 12/9(FOMC·브로드컴 동시!) & PwC 과거 인증 신뢰 불가 명시!"}
         ],
         "actionPoints": [
-            "10-Q 분기보고서 정식 제출 및 이사회 독립조사 종결 확인 전까지 엔비디아({{LIVE:nvda}}) 성급한 단독 물타기 금지",
+            "12월 9일(수) 10-Q 정식 제출 및 재무 재작성 없음 최종 확인 전까지 엔비디아({{LIVE:nvda}}) 성급한 단독 물타기 금지",
             "신규 현금 20% 탄약은 거버넌스 청정 AI 3대 코어(구글 4Q {{LIVE:google_per4q}} · TSMC 1Q×4 {{LIVE:tsm_per1qx4}} · K-메모리 4배대)에 우선 배분"
         ],
-        "sources": ["SEC Form NT 10-Q / The Guardian / Motley Fool / BigGo (Dec 4 Nvidia delays Q3 Form 10-Q filing amid board investigation into Huang relationships & Taiwan export controls; discloses material weaknesses in internal controls, no financial restatement)", "Yahoo Finance 실시간 NVDA ({{LIVE:nvda}})"]
+        "sources": ["SEC Form NT 10-Q / Investing.com / Morningstar / Pluang (Dec 4-5 Nvidia 5-day 10-Q filing extension deadline set for Wed Dec 9; prior management control assessments & PwC auditor attestation reports no longer reliable; board probe includes former executives' code-of-conduct violations)"]
     },
     {
         "id": "agenda_07",
@@ -530,50 +530,51 @@ AGENDAS_PART1 = [
     # ==========================================
     {
         "id": "agenda_12",
-        "asOfDate": "2026-12-01",
+        "asOfDate": "2026-12-05",
         "category": "frontier",
         "categoryLabel": "미래기술 · 우주 · 로봇 · 원전 · 바이오",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 인류 첫 '우주 궤도 AI 데이터센터' 공식 출범! (12/1 GTC 워싱턴: 엔비디아 × 스페이스X 'NVIDIA Space Computing · Kyber Galaxy(우주용 Vera Rubin NVL72)' 공동 발표!)",
-        "title": "[12/01 이브닝] 엔비디아 × 스페이스X, 궤도 AI 데이터센터 'Kyber Galaxy(우주용 베라 루빈 NVL72)' 공식 발표: 태양광 우주 컴퓨팅 시대 개막",
-        "subtitle": "72 Rubin GPU + 36 Vera CPU를 지상 대비 1/3 초소형·무케이블 방사선 차폐 설계로 스페이스X 저궤도 위성에 탑재… 스타십 대량 발사 연계!",
+        "deltaLabel": "🚀 인류 최초 궤도 AI 클라우드 규제 돌파! (미 FCC, 스페이스X '프로젝트 스타마인드(Starmind)' 태양광 궤도 AI 데이터센터 위성 최대 100만 기 조건부 승인! 엔비디아 Kyber Galaxy 직결!)",
+        "title": "[12/05 이브닝] 미 FCC, 스페이스X 궤도 AI 데이터센터 '스타마인드(Starmind)' 위성 100만 기 조건부 승인! 엔비디아 Kyber Galaxy × 우주 컴퓨팅 본격 개막",
+        "subtitle": "2040년까지 단계적 배치 허용… 저궤도 100% 태양광·광통신(레이저 링크)으로 지상 전력망 병목 돌파! 위성·우주 반도체·방열 밸류체인 초대형 훈풍",
         "chartImage": "assets/charts/agenda_12.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/01 GTC 워싱턴 발표 'NVIDIA Space Computing × SpaceX' 궤도 AI 데이터센터 4대 혁신",
-            "subtitle": "스타십 상단 포획 성공(11월)이 열어젖힌 저비용 궤도 발사가 엔비디아의 우주용 베라 루빈 NVL72(Kyber Galaxy)로 즉각 사업화!",
-            "center_label": "엔비디아 × 스페이스X\n궤도 AI 'Kyber Galaxy'",
-            "badge_text": "SPACE COMPUTING",
+            "title": "12/05 미 FCC 승인 스페이스X '프로젝트 스타마인드(100만 위성)' × 엔비디아 Kyber Galaxy 4대 혁신",
+            "subtitle": "12/1 GTC 엔비디아·스페이스X 공동 발표 직후 미 FCC가 사상 최대 100만 기 궤도 AI 위성 조건부 승인까지 부여하며 사업화 급가속!",
+            "center_label": "FCC 스페이스X 승인\n'스타마인드' 100만 위성",
+            "badge_text": "STARMIND 1M",
             "nodes": [
-                {"title": "우주용 베라 루빈 'Kyber Galaxy'", "metric": "72 Rubin GPU + 36 Vera CPU", "desc": "스페이스X와 공동 설계한 우주 인증 베라 루빈 NVL72 — 지상 시스템의 1/3 크기 초소형·무케이블·NVLink 일체화", "color": "#22c55e"},
-                {"title": "극한 우주환경 생존 공학", "metric": "방사선 차폐 · 진공 액체냉각", "desc": "우주 방사선 비트플립(SEU) 자동 보정 + 진공 환경 전용 액체냉각 루프·전개형 방열판으로 열관리 완성", "color": "#0284c7"},
-                {"title": "100% 태양광 · 스타십 투입", "metric": "지상 전력망 병목 완전 우회", "desc": "저궤도(LEO) 스페이스X 위성 태양광 전력 100% 가동 + 스타십 대량 수송으로 우주 AI 클러스터 초고속 확장", "color": "#7c3aed"},
-                {"title": "우주 전용 AI 소프트웨어 스택", "metric": "GeoNeMo · cuGeo · cuRF", "desc": "표준 CUDA + 지구관측·기후 데이터를 지상 전송 없이 궤도에서 실시간 AI 처리하는 GeoNeMo 툴킷 동시 공개", "color": "#d97706"}
+                {"title": "미 FCC 사상 최대 조건부 승인", "metric": "프로젝트 '스타마인드' 최대 100만 기", "desc": "미 연방통신위원회(FCC)가 2040년까지 단계적 배치를 조건으로 스페이스X 궤도 AI 데이터센터 위성 최대 100만 기 허가!", "color": "#22c55e"},
+                {"title": "엔비디아 'Kyber Galaxy' 직결", "metric": "72 Rubin GPU + 36 Vera CPU", "desc": "12/1 공동 발표한 우주 인증 베라 루빈 NVL72(지상 대비 1/3 크기·방사선 차폐·진공 액체냉각)가 스타마인드 핵심 두뇌로 탑재!", "color": "#0284c7"},
+                {"title": "100% 태양광 · 광통신 링크", "metric": "지상 전력망·부지 병목 완전 돌파", "desc": "저궤도(LEO) 무한 태양광 전력 + 위성 간 초고속 광통신(레이저 링크) + 스타십 대량 수송으로 우주 AI 클러스터 초고속 확장", "color": "#7c3aed"},
+                {"title": "조건부 요건 & 밸류체인 수혜", "metric": "우주쓰레기 저감·궤도 안전 준수", "desc": "FCC가 궤도 충돌·우주쓰레기 안전 마일스톤을 부과 — 우주용 고신뢰 HBM·방열판·광통신·우주태양광 핵심 부품 장기 특수로 연결!", "color": "#d97706"}
             ]
         },
         "keyMetrics": [
-            {"label": "12/01 GTC 워싱턴 발표", "value": "NVIDIA Space Computing (Kyber Galaxy)", "change": "엔비디아·스페이스X 공동 설계 우주 궤도 AI 데이터센터 풀스택 플랫폼 공식 발표!"},
-            {"label": "초소형 우주 하드웨어 스펙", "value": "72 Rubin GPU + 36 Vera CPU (크기 1/3)", "change": "무케이블 NVLink 아키텍처 + 방사선 내성 + 진공 액체냉각 루프 & 전개형 라디에이터 탑재"},
-            {"label": "산업·투자 파급 효과", "value": "스타십 발사 + 우주태양광·방열·위성", "change": "스페이스X-테슬라 합병 관측(AI5 옵티머스)과 맞물려 우주 컴퓨팅·방사선 내성 부품·HBM 수요 확장"}
+            {"label": "12/05 미 FCC 역사적 승인", "value": "스페이스X '스타마인드' 최대 100만 기", "change": "2040년까지 단계적 배치 조건부 인가 — 12/1 엔비디아 'Kyber Galaxy' 발표 나흘 만에 규제 관문까지 전격 돌파!"},
+            {"label": "우주 AI 데이터센터 아키텍처", "value": "저궤도 태양광 + 레이저 링크 + 베라 루빈", "change": "지상 전력난·냉각수 부족 한계를 우회하는 차세대 우주 AI 클라우드(72 Rubin GPU + 36 Vera CPU 초소형 모듈 탑재)"},
+            {"label": "산업·투자 구조적 파급", "value": "TSMC · K-메모리 · 우주 광통신/방열", "change": "지상 AI 거품 논란 속에서도 엔비디아·TSMC·삼성/SK하이닉스 고신뢰 HBM 및 글로벌·국내 우주항공 밸류체인 TAM 대확장!"}
         ],
         "facts": [
-            "12월 1일(현지시간) 워싱턴 D.C.에서 열린 GTC 행사에서 **엔비디아(NVIDIA)와 스페이스X(SpaceX)가 우주 궤도 AI 데이터센터를 위한 풀스택 플랫폼 'NVIDIA Space Computing'을 공식 발표**했습니다(NVIDIA 공식·StreetInsider).",
-            "핵심 하드웨어인 **'카이베르 갤럭시(Kyber Galaxy)'**는 스페이스X와 공동 설계한 **우주 인증형 '베라 루빈(Vera Rubin) NVL72'** 시스템으로, **72개의 Rubin GPU와 36개의 Vera CPU를 NVLink로 통합**하면서도 크기를 지상 서버의 **3분의 1 수준**인 무케이블 구조로 줄였습니다. 우주 방사선으로 인한 연산 오류(비트 플립) 대응과 진공 액체냉각 루프·전개형 방열판 기술이 집약됐습니다.",
-            "저궤도(LEO) 스페이스X 위성의 **100% 태양광 전력**을 사용하고 최근 상단 포획에 성공한 **스타십(Starship)**으로 대량 배치할 수 있어, 지상 데이터센터의 최대 병목인 전력망·부지 한계를 정면 돌파합니다. 표준 CUDA와 함께 궤도 지구관측·기후 데이터를 현지 처리하는 **GeoNeMo·cuGeo·cuRF** 소프트웨어 스택도 함께 공개됐습니다."
+            "12월 5일(현지시간) **미국 연방통신위원회(FCC)가 스페이스X(SpaceX)의 초대형 우주 궤도 AI 데이터센터 프로젝트 '스타마인드(Starmind)'에 대해 최대 100만 기의 저궤도(LEO) 위성 배치를 조건부 승인**하는 역사적 결정을 내렸습니다(TBS News·CASRAI·AA).",
+            "이번 승인은 2040년까지의 단계적 배치 일정과 엄격한 **우주쓰레기 저감·궤도 안전 마일스톤**을 조건으로 부여됐으며, 태양광 에너지와 위성 간 고속 광통신(레이저 링크)을 결합해 지구 전력망·냉각수 한계를 완전히 우회하는 인류 최초의 대규모 궤도 컴퓨팅 인프라 구축을 공식 허가한 것입니다.",
+            "특히 불과 나흘 전(12/1 GTC 워싱턴) **엔비디아와 스페이스X가 공동 발표한 우주 인증 베라 루빈 NVL72 플랫폼 '카이베르 갤럭시(Kyber Galaxy · 72 Rubin GPU + 36 Vera CPU · 지상 서버의 1/3 크기)'**가 스타마인드 위성망의 핵심 연산 모듈로 직결됩니다. 최근 증시 AI 변동성 속에서도 **AI 인프라의 물리적 영토가 우주 궤도로 확장**되고 있음을 입증하는 메가 촉매입니다."
         ],
-        "previousImplication": "스타십 15차 비행 상단 공중 포획 성공으로 완전 재사용 우주경제와 위성 생태계 독점화를 분석함 (11/23).",
-        "newCatalyst": "12/1 GTC 워싱턴 엔비디아 × 스페이스X 'NVIDIA Space Computing(Kyber Galaxy · 우주용 베라 루빈 NVL72)' 궤도 AI 데이터센터 공식 발표.",
-        "updatedImplication": "스타십 재사용 기술이 불과 몇 주 만에 **'태양광 궤도 AI 데이터센터(Kyber Galaxy)'**라는 실질 빅테크 수요로 직결됨! **엔비디아(1Q×4 {{LIVE:nvda_per1qx4}})·TSMC·K-메모리(우주용 고신뢰 HBM)**의 장기 TAM이 지상에서 우주로 넓어졌으며, 우주항공 부품·위성통신·특수합금·태양광 밸류체인도 중장기 구조 수혜축으로 격상됨.",
+        "previousImplication": "12/1 엔비디아 × 스페이스X의 우주용 베라 루빈 NVL72('Kyber Galaxy') 공식 발표로 우주 컴퓨팅 밸류체인 격상을 분석함 (12/01 이브닝).",
+        "newCatalyst": "12/05 미 FCC, 스페이스X 궤도 AI 데이터센터 '프로젝트 스타마인드(Starmind)' 위성 최대 100만 기 조건부 승인(2040년 단계적 배치).",
+        "updatedImplication": "12/1 엔비디아 'Kyber Galaxy' 발표에 이어 나흘 만에 **미 FCC가 스페이스X '스타마인드' 100만 위성 조건부 승인**까지 내주며 우주 AI 데이터센터가 구상이 아닌 **규제 통과 완료 단계의 실전 산업**으로 진입함! 단기 거버넌스 악재가 있는 엔비디아 직접 추격 대신 **파운드리 독점 TSMC({{LIVE:tsm}} · 1Q×4 {{LIVE:tsm_per1qx4}}) · 우주용 고신뢰 HBM 수혜 삼성전자/SK하이닉스 · 위성 광통신/방열/우주태양광 밸류체인**을 중장기 핵심 성장축으로 편입할 것.",
         "implicationHistory": [
             {"time": "11/23 08:00", "text": "🟢 스타십 15차 우주선 상단(Ship 42) 세계 최초 젓가락 공중 포획 대성공"},
-            {"time": "12/01 20:00", "text": "🟢 엔비디아 × 스페이스X, 우주 궤도 AI 데이터센터 'Kyber Galaxy(우주용 베라 루빈 NVL72)' 공식 발표!"}
+            {"time": "12/01 20:00", "text": "🟢 엔비디아 × 스페이스X, 우주 궤도 AI 데이터센터 'Kyber Galaxy(우주용 베라 루빈 NVL72)' 공식 발표!"},
+            {"time": "12/05 20:00", "text": "🚀 미 FCC, 스페이스X '프로젝트 스타마인드' 궤도 AI 데이터센터 위성 최대 100만 기 조건부 승인(2040년 로드맵)!"}
         ],
         "actionPoints": [
-            "우주 궤도 AI 컴퓨팅 신시장 개막 — 엔비디아({{LIVE:nvda}})·TSMC({{LIVE:tsm}})·K-메모리 장기 성장축 재평가",
-            "위성통신·우주항공 부품·특수합금·방열/우주 태양광 관련 글로벌 및 국내 우주 밸류체인 중장기 추적"
+            "FCC 스타마인드 100만 위성 승인 — 단기 AI 급락장을 활용해 TSMC({{LIVE:tsm}})·K-메모리(우주 고신뢰 HBM) 중장기 성장축 분할 매집",
+            "위성 레이저 광통신·우주 태양광·방사선 차폐 반도체·진공 방열판 관련 한·미 우주항공 핵심 부품주 중장기 워치리스트 최상단 배치"
         ],
-        "sources": ["NVIDIA Official / StreetInsider / MLQ.ai / The Defiant (Dec 1 GTC Washington D.C.: NVIDIA Space Computing & Kyber Galaxy space-qualified Vera Rubin NVL72 codesigned with SpaceX, GeoNeMo/cuGeo/cuRF)"]
+        "sources": ["TBS News / CASRAI / Anadolu Agency (Dec 5 U.S. FCC grants SpaceX conditional authorization for Project Starmind orbital AI data center network of up to 1 million satellites through 2040)", "NVIDIA Official / StreetInsider (Dec 1 GTC Washington: NVIDIA Space Computing & Kyber Galaxy space-qualified Vera Rubin NVL72 codesigned with SpaceX)"]
     },
     {
         "id": "agenda_13",

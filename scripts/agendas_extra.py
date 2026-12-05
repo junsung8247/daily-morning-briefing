@@ -193,45 +193,45 @@ AGENDAS_EXTRA = [
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 크립토 48시간 '$28~30억' 역사적 강제청산 + 미 현물 ETF 일간 '-$7.15억' 유출 + 스탠다드차타드 하향 ➔ BTC '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 6,000만 원선 붕괴 vs 금 {{LIVE:gold}}($3,820!) 폭등!",
-        "title": "[12/05 모닝·대청산] 48시간 $30억 청산·현물 ETF 하루 -$7.15억 유출 · 스탠다드차타드 PQC 하향 ➔ BTC {{LIVE:btc}} 6,000만 원 붕괴 vs 금 {{LIVE:gold}}($3,820) 왕좌",
-        "subtitle": "NSA·8대 빅테크 양자 경고 ➔ 담보대출 청산($49~51K) 연쇄 폭발… 글래스노드 '역대 최대급 항복일' 속 선물·알트 0% 대증명!",
+        "deltaLabel": "🚨 크립토 48시간 '$37~38억(롱 83~90%!)' 사상 최악급 연쇄청산! BTC '$42~44K'(미 현물 ETF 출범 전 가격 회귀!) 급락 후 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 바닥 탐색 vs 금 {{LIVE:gold}}!",
+        "title": "[12/05 이브닝·주말대청산] 크립토 48시간 $38억(롱 90%) 대청산·BTC $42~44K 추락! 클라우드플레어 CEO 발언·메타플래닛 정책 선회 vs 2027 초 PQC 패스트트랙",
+        "subtitle": "주말 {{LIVE:btc}}({{LIVE:btc_usd}}) $44K대 숨고르기 — 진정 조건은 일봉 $46,000 돌파! 선물·알트 0% 원칙의 절대적 생존 증명",
         "chartImage": "assets/charts/agenda_112.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/05 비트코인 대폭락({{LIVE:btc_chg}}) 4대 전개 ($30억 청산 · ETF -$7.15억 · SC 하향 · 금 $3,820 돌파)",
-            "subtitle": "양자 보안 불안·기관 ETF 대탈출·기업 담보대출 연쇄 청산이 겹치며 BTC는 6,000만 원선마저 붕괴, 반면 실물 금은 $3,820 돌파!",
-            "center_label": "48h $30억 대청산\nBTC {{LIVE:btc}} vs 금 $3,820",
-            "badge_text": "CAPITULATION DAY",
+            "title": "12/05 주말 비트코인 대청산({{LIVE:btc}}) 4대 핵심 ($38억 청산 · 클라우드플레어 · 메타플래닛 · 2027 PQC)",
+            "subtitle": "NSA·클라우드플레어 CEO 양자 발언이 촉발한 $37~38억 청산으로 ETF 출범 전 가격대($42~44K)까지 밀렸으나 2027 초 PQC 업그레이드 논의 가속!",
+            "center_label": "48h $38억 대청산!\nBTC {{LIVE:btc}} · $44K 공방",
+            "badge_text": "WEEKEND FLUSH",
             "nodes": [
-                {"title": "48시간 $28~30억 역사적 청산", "metric": "{{LIVE:btc}} · {{LIVE:btc_usd}}", "desc": "글래스노드 '역사상 최대급 실현손실 항복일' 선언! $49~51K 기업 담보대출 마진콜이 연쇄 투매를 촉발!", "color": "#e11d48"},
-                {"title": "미 현물 ETF 하루 -$7.15억 유출", "metric": "기관 매물 폭탄 직격", "desc": "미국 비트코인 현물 ETF에서 단 하루 만에 7억 1,500만 달러가 빠져나가며 최근 유입분을 완전히 뒤집음!", "color": "#d97706"},
-                {"title": "스탠다드차타드 PQC 전망 하향", "metric": "탈중앙 거버넌스 전환 속도 우려", "desc": "NSA·8대 빅테크 PQC 경고 이어 SC가 '비트코인은 탈중앙 구조상 양자 업그레이드가 느릴 수 있다'며 전망 하향", "color": "#7c3aed"},
-                {"title": "실물 금 $3,820 전격 돌파!", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "양자 해킹·거버넌스 리스크가 0%인 실물 금은 $3,820 폭등 ➔ 비과세 KRX 금현물(10~15%) 분산의 절대 승리!", "color": "#059669"}
+                {"title": "48시간 $37~38억 역대급 청산", "metric": "롱 포지션 83~90% 전멸!", "desc": "CryptoTimes·Pluang: 24~48시간 청산액이 $37~38억으로 눈덩이처럼 불며 BTC가 $42~44K(현물 ETF 출시 전 가격)까지 급락!", "color": "#e11d48"},
+                {"title": "클라우드플레어 CEO · 메타플래닛", "metric": "ECDSA 지적 · 기업 보유 수정", "desc": "매튜 프린스 클라우드플레어 CEO의 타원곡선암호 취약성 언급 + 일본 메타플래닛 트레저리 정책 조정·SC 하향이 공포 극대화!", "color": "#d97706"},
+                {"title": "2027 초 PQC 패스트트랙 · $46K 저항", "metric": "{{LIVE:btc}} · {{LIVE:btc_usd}}", "desc": "코어 개발진은 양자내성 업그레이드 2027년 초 패스트트랙 추진 중 — 단기 안정화 관문은 일봉 $46,000 돌파 여부!", "color": "#0284c7"},
+                {"title": "실물 금 $3,780+ · ETF 유출 주시", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "미 현물 ETF 일간 -$7억+ 유출이 멈출 때까지 바닥 예단 금지 — KRX 금현물(10~15%) 방패와 철저 분리 관리!", "color": "#059669"}
             ]
         },
         "keyMetrics": [
-            {"label": "비트코인 6,000만 원선 붕괴", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "이틀 만에 7,840만 원대서 6,000만 원선마저 하향 붕괴! 2024년 초 이후 최저치권 & '극단적 공포'"},
-            {"label": "기관 ETF·레버리지 동시 붕괴", "value": "48h 청산 $28~30억 / ETF 일간 -$7.15억", "change": "초기 휴면지갑 이동 루머 + $49~51K BTC 담보대출 청산선 붕괴 + 스트래티지 매수 일시중단 우려 겹악재!"},
-            {"label": "실물 금과 역사적 디커플링", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}}) $3,820 돌파!", "change": "실물 금({{LIVE:gold_chg}}) vs BTC({{LIVE:btc_chg}}) 극명 대조 ➔ KRX 금현물(10~15%) 안전판의 압도적 방어력 입증"}
+            {"label": "비트코인 주말 바닥 탐색", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "$42,000~$44,000대(미 현물 ETF 출시 이전 수준!) 추락 후 $44K 중반 숨고르기 — $46,000 회복이 1차 관문"},
+            {"label": "파생·기관 연쇄 청산 규모", "value": "48h 청산 $37~38억 (롱 83~90%!)", "change": "미 현물 ETF 일간 -$7억+ 유출 + 기업 담보대출 마진콜 + 메타플래닛 트레저리 조정 겹악재!"},
+            {"label": "실물 금과 극명 디커플링", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}}) 주간 강세", "change": "양자 해킹·거버넌스 리스크 0% 실물 금($3,783) 대승리 ➔ KRX 금현물(10~15%) 안전판 유지"}
         ],
         "facts": [
-            "12월 3~4일 이틀간 글로벌 가상자산 시장에서 **총 $28억~$30억(약 4조 원) 규모의 역사적 강제 청산**이 터지며 **비트코인이 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 2024년 초 이후 최저치권이자 6,000만 원선 아래까지 곤두박질쳤습니다(TradingView·Traders Union·Bitcoin.com).",
-            "양자내성암호(PQC) 공포에 더해 **스탠다드차타드(Standard Chartered)가 '비트코인의 탈중앙화 거버넌스 특성상 이더리움보다 신속한 양자 전환이 어렵다'며 장기 전망을 하향**했고(Decrypt), **미국 현물 비트코인 ETF에서 하루 단일 -$7억 1,500만 달러의 초대형 순유출**이 발생했습니다. 동시에 $49,000~$51,000 경계에 걸린 기업·미디어 BTC 담보대출 청산 공포가 투매를 가속화했습니다.",
-            "온체인 데이터 **글래스노드(Glassnode)**는 오늘을 역대 최대급 항복일(Capitulation Day)로 평가했습니다. 정반대로 해킹·양자 위협이 없는 **국제 금 선물은 {{LIVE:gold}}({{LIVE:gold_chg}})**로 $3,820을 돌파했습니다. **선물·알트 0% 원칙을 지키고 12/9 FOMC·ETF 순유출 진정 확인 전까지 성급한 물타기를 절대 피해야** 합니다."
+            "12월 5일(토) 주말 가상자산 시장은 역사적인 레버리지 대청산 여파를 소화 중입니다. 24~48시간 동안 터진 **글로벌 크립토 강제 청산 규모가 $37억~$38억(약 5조 원 · 83~90%가 롱 포지션!)**으로 불어나며 **비트코인은 한때 $42,000~$44,000 구간(미국 현물 ETF 출시 이전 가격대!)**까지 곤두박질친 뒤, 저녁 기준 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**에서 바닥을 다지고 있습니다(CryptoTimes·Pluang·BigGo).",
+            "미 정부가 '즉각적·전면적 위협은 아니다'고 선을 그었음에도 공포가 꺾이지 않은 배경에는 **매튜 프린스(Matthew Prince) 클라우드플레어 CEO**가 비트코인 보안 기반인 타원곡선암호(ECDSA)의 장기 취약성을 공개 언급한 데다, **일본 상장 비트코인 보유 기업 메타플래닛(Metaplanet)의 트레저리 정책 조정**, **스탠다드차타드 목표가 하향**, **미국 현물 ETF 일간 -$7억+ 순유출**이 연쇄적으로 터졌기 때문입니다(매일경제·TradingView).",
+            "비트코인 코어 개발진은 **양자내성(PQC) 업그레이드 제안을 2027년 초로 패스트트랙 가속**하고 있으며, 기술적 분석가들은 **일봉 $46,000 회복 여부**를 1차 진정 신호로 꼽고 있습니다. **선물·알트 0% 원칙을 지키고, 다음 주 12/9 FOMC와 현물 ETF 순유출 중단을 확인하기 전까지 성급한 물타기를 절대 피해야** 합니다."
         ],
-        "previousImplication": "어제 저녁 6,751만 원 재하락에서 성급한 몰빵 물타기 및 선물·알트 전면 금지를 강력 경고함 (12/04 이브닝).",
-        "newCatalyst": "12/4~5 48시간 $28~30억 역사적 청산 + 미 현물 ETF 일간 -$7.15억 유출 + 스탠다드차타드 PQC 전망 하향 ➔ BTC {{LIVE:btc}}($46K) 추락 vs 금 $3,820 돌파.",
-        "updatedImplication": "연일 강조한 **'성급한 물타기 금지 · 선물/알트 0% · KRX 금현물(10~15%) 분리 보유'**가 오늘 $30억 대청산 지옥에서 계좌를 살려냄! 역사적 항복 매도 구간에 들어섰으나 **ETF 하루 -$7.15억 이탈이 멈추기 전엔 바닥을 예단할 수 없으므로 12/9 FOMC 통과·ETF 유출 진정을 확인한 뒤 소액 무레버리지 현물만 분할** 대응할 것.",
+        "previousImplication": "48시간 $30억 청산·ETF -$7.15억 유출을 경고하며 12/9 FOMC 통과 확인 전 성급한 물타기 및 선물·알트 전면 금지를 강조함 (12/05 모닝).",
+        "newCatalyst": "12/5 주말 누적 청산 $37~38억(롱 83~90%) 확대 · BTC $42~44K(현물 ETF 출시 전 수준) 급락 · 클라우드플레어 CEO 발언·메타플래닛 정책 조정 vs 2027 초 PQC 패스트트랙.",
+        "updatedImplication": "청산 규모가 **$37~38억(롱 83~90% 전멸)**까지 치솟으며 레버리지·물타기 계좌를 초토화시킨 이번 주말 폭락은 **'무레버리지 현물 + KRX 금현물(10~15% · $3,783)' 바벨**의 압도적 생존력을 증명함! $44K대 단기 반등에 현혹되지 말고 **일봉 $46,000 회복·ETF 유출 중단·12/9 FOMC 통과 3가지 확인 후에만 현물 BTC 소액 분할**할 것.",
         "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🚨 오픈AI 리스크오프·DXY 105.28 여파로 BTC 6,751만원 재하락(물타기 금지 경고)"},
-            {"time": "12/05 08:00", "text": "🚨 48h $30억 대청산·ETF -$7.15억 유출·SC 하향! BTC {{LIVE:btc}}($46K) 추락 vs 금 $3,820 폭등!"}
+            {"time": "12/05 08:00", "text": "🚨 48h $30억 청산·ETF -$7.15억 유출! BTC 6,000만 원선 하향 붕괴"},
+            {"time": "12/05 20:00", "text": "🚨 누적 청산 $37~38억(롱 90%)·BTC $42~44K 추락 후 {{LIVE:btc}} 공방! 일봉 $46K 회복이 진정 관문!"}
         ],
         "actionPoints": [
-            "48시간 $30억 강제청산 확인 — 선물·마진·2배 ETF·알트코인 영구 배제",
-            "미 현물 ETF 순유출(-$7.15억) 중단 및 12/9 FOMC 통과 확인 전까지 물타기 보류 — KRX 금($3,820) 안전판 고수"
+            "48시간 $38억 강제청산(롱 90% 전멸) 확인 — 선물·마진·2배 ETF·알트코인 영구 배제",
+            "미 현물 ETF 유출 중단 · 일봉 $46,000 회복 · 12/9 FOMC 통과 확인 전까지 공격적 물타기 금지 — KRX 금($3,783) 방패 유지"
         ],
-        "sources": ["TradingView / Traders Union / Bitcoin.com / Decrypt / Glassnode (Dec 4-5 BTC drops to $46K-$48K; $2.8B-$3B 48h liquidations; >$715M single-day spot ETF outflow; Standard Chartered cuts forecast on PQC governance; Glassnode historic capitulation day)"]
+        "sources": ["CryptoTimes / Pluang / TradingView / 매일경제 / BigGo (Dec 5 weekend crypto liquidations reach $3.7B-$3.8B, 83-90% longs; BTC drops to $42K-$44K below pre-ETF levels; Cloudflare CEO Matthew Prince ECDSA comment & Metaplanet policy shift; early-2027 PQC upgrade fast-tracked; $46K key resistance)"]
     },
     {
         "id": "agenda_113",
@@ -460,5 +460,97 @@ AGENDAS_EXTRA = [
             "12/6 이스라엘 새 연정 마감 결과 및 대이란 군사 재개 변수 모니터링 — 비과세 KRX 금($3,820) 안전판 병행 유지"
         ],
         "sources": ["NST / Just Security / FDD (Dec 4-5 UK/EU/NATO joint ultimatum to Russia; Rubio warns conflict risks metastasizing; Russian strike on Kyiv shopping mall)", "Avi-Go / Time / Chatham House / AA / Atlantic Council (Trump says renewed Israeli strikes on Iran would make sense under new government; CENTCOM turns back 160+ vessels; Pakistan deploys troops to Saudi under Mecca pact; NATO-IP4 defense integration against CRINK)"]
+    },
+    {
+        "id": "agenda_119",
+        "asOfDate": "2026-12-05",
+        "category": "geopolitics",
+        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
+        "importance": "CRITICAL",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "🚨 [중동 초긴장 속보!] 호르무즈 인근 미 공군 F-16 추락(펜타곤 '이란 지대공미사일(SAM) 격추 가능성' 조사 · 조종사 미 무인 드론정 극적 구조!) + 이란 기뢰 부설 무인정 격파 & 내일(12/6) 이스라엘 연정 데드라인!",
+        "title": "[12/05 이브닝·속보] 호르무즈 미 공군 F-16 추락(이란 SAM 격추 의혹·무인 드론정 구조!) + CENTCOM 이란 기뢰 무인정 격파 & 내일(12/6) 이스라엘 연정 마감!",
+        "subtitle": "트럼프 '격추 여부 조사 중'… 이스라엘 아이젠코트 반네타냐후 연정 마감 24시간 전(헤르초그 14일 연장 카드 촉각) — 월요일 유가·금·K-방산 변동성 초비상!",
+        "chartImage": "assets/charts/agenda_119.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/05 주말 중동 4대 초긴장 격변 (호르무즈 F-16 추락 · 기뢰 무인정 격파 · 12/6 이스라엘 연정 시한)",
+            "subtitle": "미·이란 무력 충돌이 미 공군 전투기 추락·기뢰전으로 확전 기로에 선 가운데 내일(12/6) 이스라엘 새 정부 운명까지 결정!",
+            "center_label": "호르무즈 F-16 추락!\n& 12/6 이스라엘 시한",
+            "badge_text": "HORMUZ FLASHPOINT",
+            "nodes": [
+                {"title": "미 공군 F-16 호르무즈 추락", "metric": "이란 SAM 격추 의혹 조사 중", "desc": "펜타곤 당국자 '이란 지대공미사일(SAM) 피격 가능성' 의심! 조종사는 비상탈출 뒤 미군 무인수상드론정(USV)에 극적 구조!", "color": "#e11d48"},
+                {"title": "이란 기뢰 부설 무인정 격파", "metric": "CENTCOM 호르무즈 실전 교전", "desc": "미 중부사령부(CENTCOM)가 호르무즈 해협에 기뢰를 부설하려던 이란 무인해상드론(USV)을 포착해 즉각 요격·파괴!", "color": "#d97706"},
+                {"title": "내일(12/6) 이스라엘 연정 데드라인", "metric": "아이젠코트 시한 · 14일 연장 카드", "desc": "야샤르당 가디 아이젠코트 반네타냐후 연정 마감 임박! 베네트 이탈 의원 6명 접촉·네타냐후 순환총리설 속 헤르초그 14일 연장 주목", "color": "#7c3aed"},
+                {"title": "월요일 자산시장 3대 직격탄", "metric": "WTI {{LIVE:wti}} · 금 {{LIVE:gold}} · K-방산", "desc": "이란 미사일 격추 확인 시 월요일 아시아장 개장 직후 국제유가·금 급등 및 K-방산·무인함정(USV) 테마 강력 부각 전망!", "color": "#059669"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "호르무즈 미 F-16 추락 사건", "value": "이란 SAM 격추 의혹 · 무인 드론정 구조", "change": "트럼프 대통령 '이란 격추 vs 기체 결함 조사 진행 중' — 미군 조종사 구출에 무인수상드론정(USV) 실전 투입!"},
+            {"label": "호르무즈 해협 기뢰전 격화", "value": "CENTCOM, 이란 기뢰 부설 무인정 격파", "change": "상선 160척+ 봉쇄 차단에 이어 이란의 기뢰 부설 시도까지 겹치며 세계 원유 수송로 마비 위험 고조!"},
+            {"label": "내일(12/6) 이스라엘 정치 분수령", "value": "아이젠코트 연정 마감 (14일 연장 가능)", "change": "트럼프 '이스라엘 새 정부 대이란 재타격 타당' 발언 직후 연정 결과에 따라 중동 군사 시계 급변!"}
+        ],
+        "facts": [
+            "12월 5일(현지시간) 중동 호르무즈 해협 인근에서 **미 공군 F-16 전투기 1대가 추락**하는 초대형 안보 사건이 발생했습니다(APA·Kyiv Post·ITV). 조종사는 무사히 비상 탈출해 **미군의 무인수상드론정(USV)에 의해 극적으로 구조**됐습니다. 펜타곤 당국자들은 **이란 지대공미사일(SAM)에 의한 격추 가능성**을 유력하게 의심하고 있으며, 도널드 트럼프 대통령은 격추인지 기체 결함인지 정밀 조사가 진행 중이라고 밝혔습니다.",
+            "같은 날 미 중부사령부(CENTCOM)는 **호르무즈 해협 항로에 기뢰(해상 지뢰)를 부설하려던 이란의 무인해상드론(USV)을 포착해 요격·격파**했다고 발표했습니다(GoLocalProv·UK Gov). 이미 상선 160척 이상이 회항 차단된 상태에서 기뢰전과 미군 전투기 격추 의혹까지 겹치며 **호르무즈 해협 전면 충돌 리스크**가 최고조에 달했습니다.",
+            "여기에 **내일(12월 6일)은 이스라엘 야샤르(Yashar)당 대표 가디 아이젠코트(Gadi Eisenkot)의 반(反)네타냐후 연정 구성 1차 데드라인**입니다(The Media Line·Times of Israel). 나프탈리 베네트 전 총리가 아랍 정당 포함 소수 연정에 반대한 가운데 베네트 당 의원 6명이 이탈해 아이젠코트와 독자 협상에 나섰고, 네타냐후와의 순환 총리 거국연정설 및 이츠하크 헤르초그 대통령에 대한 **14일 연장 요청** 가능성이 교차하고 있습니다. 만약 이란 격추가 공식 확인될 경우 월요일(12/7) 개장 직후 **WTI({{LIVE:wti}})·금({{LIVE:gold}}) 급등과 K-방산·무인함정(USV) 수혜**가 폭발할 수 있습니다."
+        ],
+        "previousImplication": "아침 트럼프의 '이스라엘 새 정부 대이란 재타격 타당' 발언과 파키스탄군 사우디 파병을 분석하며 K-방산·금 방패를 강조함 (12/05 모닝).",
+        "newCatalyst": "12/05 호르무즈 인근 미 공군 F-16 추락(펜타곤 이란 SAM 격추 의혹 조사 · 미 무인 드론정 조종사 구조) + CENTCOM 이란 기뢰 부설 무인정 격파 + 12/6 이스라엘 연정 시한 임박.",
+        "updatedImplication": "전투기 추락 원인이 **이란 지대공미사일(SAM) 격추로 판명될 경우 미-이란 직접 보복전**이 불가피해지며, 월요일 아시아장 개장부터 **국제유가(WTI {{LIVE:wti}})·금({{LIVE:gold}}) 스파이크 및 증시 변동성 확대**로 이어짐! 동시에 조종사를 구출한 **미 무인수상드론정(USV) 실전 활약**과 이란 기뢰전은 **K-방산(방공·유도무기·해상 무인체계)**과 **비과세 KRX 금현물(10~15%)**이 왜 포트폴리오 필수 보험인지 완벽하게 재입증함.",
+        "implicationHistory": [
+            {"time": "12/05 20:00", "text": "🚨 호르무즈 미 F-16 추락(이란 SAM 격추 의혹 · 무인 드론정 구조) + 이란 기뢰 무인정 격파 & 내일(12/6) 이스라엘 연정 시한!"}
+        ],
+        "actionPoints": [
+            "일요일(12/6) 펜타곤 F-16 추락 원인 최종 발표 및 이스라엘 아이젠코트 연정 마감(14일 연장 여부) 결과 최우선 확인",
+            "월요일(12/7) 개장 시 중동 긴장 고조 대비 KRX 금현물({{LIVE:gold}}) 안전판 유지 + K-방산·해상 무인체계(USV) 대장주 눌림목 분할 매집"
+        ],
+        "sources": ["APA / Kyiv Post / ITV (Dec 5 U.S. Air Force F-16 crashes near Strait of Hormuz; Pentagon officials suspect Iranian SAM strike; pilot safely rescued by U.S. unmanned drone boat; Trump says investigation ongoing)", "GoLocalProv / UK Gov (CENTCOM intercepts and destroys Iranian sea drones laying sea mines in Strait of Hormuz)", "The Media Line / Times of Israel / Al-Monitor (Dec 6 Israel coalition mandate deadline for Gadi Eisenkot; 6 Bennett lawmakers break ranks; potential 14-day extension from President Isaac Herzog)"]
+    },
+    {
+        "id": "agenda_120",
+        "asOfDate": "2026-12-05",
+        "category": "equities",
+        "categoryLabel": "한·미 증시 · 산업 · 절세 전략",
+        "importance": "CRITICAL",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "🚨 [다음 주 '쿼드러플 슈퍼데이(12/9~10)' 완벽 로드맵!] ① 케빈 워시 FOMC(+25bp 인상 95%↑·2027 점도표) ② 엔비디아 10-Q 5일 연장 최종 마감 ③ 브로드컴 AI 실적($348억) ④ 한국 12/10 네 마녀의 날 4대 폭탄 동시 폭발!",
+        "title": "[12/05 이브닝·주간로드맵] 다음 주 '쿼드러플 슈퍼데이(12/9~10)' 완벽 대비: ① 케빈 워시 FOMC ② 엔비디아 10-Q 마감 ③ 브로드컴 AI 실적 ④ 한국 네 마녀의 날!",
+        "subtitle": "-6,000명 고용 쇼크에도 근원 PCE 3.3%에 매파 금리인상(+25bp) 95%↑… 수요일 미국~목요일 한국 24시간 내 2027년 증시 방향성 완전 결정!",
+        "chartImage": "assets/charts/agenda_120.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "다음 주 12/9(수·미) ~ 12/10(목·한) '쿼드러플 슈퍼데이' 4대 메가 이벤트 충돌 지도",
+            "subtitle": "코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}})·필라델피아 반도체 {{LIVE:sox}}({{LIVE:sox_chg}}) 폭락 직후 찾아온 2026년 마지막 최대 변동성 주간!",
+            "center_label": "12/9~10 4대 충돌!\n'쿼드러플 슈퍼데이'",
+            "badge_text": "QUADRUPLE SUPER-DAY",
+            "nodes": [
+                {"title": "① 케빈 워시 FOMC (12/9 수)", "metric": "+25bp 인상 확률 95~100%", "desc": "NFP -6,000명 쇼크에도 근원 PCE 3.3% 고착에 금리인상 유력! 핵심은 인상 자체가 아니라 '2027년 점도표(Dot Plot)·수정경제전망(SEP)'!", "color": "#e11d48"},
+                {"title": "② 엔비디아 10-Q 최종 마감 (12/9)", "metric": "5일 연장 데드라인 · PwC 철회", "desc": "Form NT 10-Q 5일 연장 기한이 하필 FOMC 당일(12/9)! 정상 제출 성공 시 12.8배 초저평가 안도 랠리 vs 추가 지연 시 신뢰 위기!", "color": "#d97706"},
+                {"title": "③ 브로드컴(AVGO) 실적 (12/9)", "metric": "매출 $348억 · AI칩 $217억 가이던스", "desc": "엔비디아 공백 속 맞춤형 AI칩(ASIC·구글 TPU) 대장주 브로드컴 실적이 AI 설비투자 랠리의 지속 여부를 직접 심판!", "color": "#059669"},
+                {"title": "④ 한국 '네 마녀의 날' (12/10 목)", "metric": "선물·옵션 동시 만기 + 3대 이벤트 흡수", "desc": "FOMC·엔비디아 10-Q·브로드컴 실적이 12/10(목) 한국 선물·옵션 동시 만기일 개장과 정면충돌! 장중 수급 변동성 극대화 예고!", "color": "#0284c7"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "12/9(수) 연준 FOMC 핵심 관전", "value": "+25bp 매파 인상 95%↑ & 2027 점도표", "change": "인상 자체는 상당 부분 선반영 — 워시 의장이 2027년 추가 인상 시사 vs 속도 조절(데이터 의존) 제시 여부가 증시 분수령!"},
+            {"label": "12/9(수) AI 반도체 2대 심판대", "value": "NVDA 10-Q 최종 마감 + 브로드컴 실적", "change": "브로드컴 매출 $348억(AI $217억) 상회 + 엔비디아 10-Q 정상 제출 동시 달성 시 필라델피아 반도체({{LIVE:sox}}) 극적 V자 반등 촉발!"},
+            {"label": "12/10(목) 한국 증시 수급 폭풍", "value": "선물·옵션 동시 만기 ('네 마녀의 날')", "change": "코스피({{LIVE:kospi}}) 12/10 장중 변동성 최대치 — 월·화(12/7~8) 섣부른 풀베팅 금지, 목요일 오후~금요일(12/10~11) 분할 매집 골든존!"}
+        ],
+        "facts": [
+            "오는 **12월 9일(수·미국시간) ~ 12월 10일(목·한국시간)** 24시간 동안 글로벌 금융시장의 2026년 연말과 2027년 상반기 판도를 결정지을 **4대 초대형 이벤트가 한날한시에 정면충돌하는 '쿼드러플 슈퍼데이'**가 펼쳐집니다.",
+            "첫째, **케빈 워시 연준 의장의 12월 FOMC(12/9)**입니다. 11월 비농업고용(-6,000명) 쇼크에도 근원 PCE 3.3% 고착 탓에 월가 금리선물은 **+25bp 매파 금리인상 확률을 95~100%**로 반영하고 있습니다(TradingKey·Investing.com). 시장의 시선은 인상 그 자체보다 워시 의장의 **2027년 점도표(Dot Plot) 및 수정경제전망(SEP)**이 추가 긴축을 예고할지, 일시 중단을 열어둘지에 집중돼 있습니다. 둘째, 하필 같은 날(12/9)이 **엔비디아(NVDA) Form NT 10-Q 5일 연장 제출 최종 마감일**이며(PwC 과거 내부통제 감사의견 철회), 셋째, 맞춤형 AI 반도체 대장주 **브로드컴(AVGO)의 4분기 실적 발표(매출 가이던스 $348억 · AI 반도체 $217억)**까지 겹칩니다(Broadcom).",
+            "넷째, 이 세 가지 미국 메가 이벤트를 한국 증시가 **12월 10일(목) 국내 선물·옵션 동시 만기일('네 마녀의 날')** 개장과 동시에 한꺼번에 흡수하게 됩니다(더스쿠프·데일리25). 여기에 금요일(12/11)에는 **앤트로픽 나스닥 100 패스트트랙 편입 공식 발표**까지 예정돼 있습니다. **월~수요일(12/7~9)에는 보유 현금 20~25%를 절대 소진하지 말고 방어**한 뒤, 4대 불확실성이 걷히는 **목요일 오후~금요일(12/10~11) 투매 구간**에서 초저평가 실적 코어(TSMC·구글·삼성전자·SK하이닉스·K-방산)를 본격 매집하는 것이 최상의 승부수입니다."
+        ],
+        "previousImplication": "금요일 코스피 -5.01%·필라델피아 반도체 -6.40% 동반 쇼크 속에서 12/9 FOMC와 엔비디아 10-Q 통과 전 현금 방어를 권고함 (12/05 모닝).",
+        "newCatalyst": "12/9(수·미)~12/10(목·한) ① 케빈 워시 FOMC(+25bp 95%↑·2027 점도표) ② 엔비디아 10-Q 5일 연장 최종 마감 ③ 브로드컴 Q4 AI 실적($348억/$217억) ④ 한국 12/10 선물·옵션 동시 만기일('네 마녀의 날') 4중 충돌 확정.",
+        "updatedImplication": "다음 주 수~목요일(12/9~10)은 2026년 최후의 **'4대 이벤트 대충돌 주간(쿼드러플 슈퍼데이)'**임! 월요일(12/7) 개장 충격에 겁먹고 손절하거나 반대로 섣불리 풀베팅하는 양쪽 모두 최악의 선택임. **① 월~수(12/7~9) 현금 20~25%·KRX 금({{LIVE:gold}}) 철저 방어 ② 수요일 밤 FOMC 2027 점도표·브로드컴 AI 가이던스·엔비디아 10-Q 정상 제출 3대 팩트 확인 ③ 목요일(12/10) 네 마녀의 날 장중 변동성·금요일(12/11) 나스닥100 발표 전후로 TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·구글(4Q {{LIVE:google_per4q}})·삼성전자(1Q×4 {{LIVE:samsung_per1qx4}})·SK하이닉스(4Q {{LIVE:skhynix_per4q}})·K-방산**을 단계적으로 쓸어 담는 시나리오를 실행할 것!",
+        "implicationHistory": [
+            {"time": "12/05 20:00", "text": "🚨 다음 주 12/9~10 '쿼드러플 슈퍼데이'(워시 FOMC · NVDA 10-Q 마감 · 브로드컴 실적 · 한국 네 마녀의 날) 4중 충돌 대응 로드맵 확정!"}
+        ],
+        "actionPoints": [
+            "월~수(12/7~9): 보유 현금 20~25% 절대 방어 · 신용/미수/레버리지 ETF 전면 금지 · KRX 금현물({{LIVE:gold}}) 방패 유지",
+            "목~금(12/10~11): FOMC 2027 점도표·브로드컴 AI 실적·엔비디아 10-Q 제출 확인 직후 네 마녀의 날 변동성 구간서 TSMC·구글·K-메모리·K-방산 분할 매집"
+        ],
+        "sources": ["TradingKey / Investing.com / FedRateCalc (Dec 9 FOMC pricing 95-100% probability of +25bp hawkish hike under Chair Kevin Warsh despite -6K NFP due to sticky 3.3% Core PCE; focus on 2027 Dot Plot & SEP)", "SEC Form NT 10-Q (Nvidia 5-day filing extension deadline Dec 9; PwC prior attestation withdrawal)", "Broadcom Investor Relations (Dec 9 Q4 earnings: $34.8B total revenue / $21.7B AI semiconductor guidance)", "더스쿠프 / 데일리25뉴스 (12월 10일 한국 증시 선물·옵션 동시 만기일 '네 마녀의 날' 변동성 점검)"]
     }
 ]
