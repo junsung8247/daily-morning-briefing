@@ -191,22 +191,22 @@ AGENDAS_PART3 = [
     # ==========================================
     {
         "id": "agenda_31",
-        "asOfDate": "2026-12-05",
+        "asOfDate": "2026-12-06",
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [주말 추가 붕괴!] 비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 미 현물 ETF 상장 직전 구간($42K~$44K) 터치! — 48시간 $37~38억(롱 83~90%) 초대형 청산 · 클라우드플레어 CEO 언급 · 2027년 초 PQC 긴급 논의!",
-        "title": "[12/05 이브닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $42K~$44K(ETF 이전 가격) 붕괴 후 숨고르기! 48시간 $38억 청산·메타플래닛 선회·$46K 분수령",
-        "subtitle": "주말 사이 롱 비중 83~90%($37~38억) 연쇄 청산… 클라우드플레어 CEO ECDSA 경고 vs 코어 개발진 '2027년 초 양자내성(PQC) 조기 도입' 긴급 가속!",
+        "deltaLabel": "🚨 [간밤 추가 하락 · 역대급 극단 공포!] 비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 장중 $40.8K 저점 터치! — 누적 청산 '$43억+' · 공포탐욕지수 '2~8(극단 공포!)' · 헤지펀드 베이시스 트레이드 대규모 청산!",
+        "title": "[12/06 모닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 장중 $40.8K 저점! 공포지수 '2~8' 역대급 패닉 & 헤지펀드 베이시스 트레이드 청산",
+        "subtitle": "2026년 고점 대비 -50%↑ · 누적 레버리지 청산 $43억 돌파… 현물 ETF 유출 배후 '기관 베이시스 청산' 드러나며 12/9 FOMC가 최후 관문!",
         "chartImage": "assets/charts/agenda_31.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
             "title": "비트코인 원화 시세(BTC-KRW) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · 주말 48시간 $38억 청산으로 $42K~$44K(ETF 이전 구간)까지 밀린 뒤 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 탐색 중!",
-            "labels": ["11/30", "12/01AM", "12/01PM", "12/02AM", "12/02PM", "12/03AM", "12/03PM", "12/04AM", "12/04PM", "12/05PM"],
-            "values": [7918, 7885, 8145, 7943, 7923, 7840, 6987, 7061, 6751, 5816],
+            "subtitle": "실시간 API 연동 차트 · 간밤 $40.8K 저점 터치·누적 청산 $43억+ 속 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 극단 공포 구간!",
+            "labels": ["12/01AM", "12/01PM", "12/02AM", "12/02PM", "12/03AM", "12/03PM", "12/04AM", "12/04PM", "12/05PM", "12/06AM"],
+            "values": [7885, 8145, 7943, 7923, 7840, 6987, 7061, 6751, 5785, 5653],
             "unit": "만원",
             "color": "#e11d48",
             "benchmark_val": 6000.0,
@@ -214,28 +214,28 @@ AGENDAS_PART3 = [
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "주말 BTC 실시간 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 장중 $42K~$44K(2024년 미 현물 ETF 상장 직전 구간!)까지 급락 후 5,800만 원대 변동성 장세"},
-            {"label": "48시간 역대급 롱 청산 확대", "value": "$37~38억 강제청산 (롱 83~90%)", "change": "아침 $30억에서 주말 사이 $38억으로 눈덩이 확대 + 미 현물 ETF -$7.15억 유출 + 메타플래닛 재무 정책 변화 여파"},
-            {"label": "핵심 기술·가격 분수령", "value": "안정화 기준 $46K · 2027초 PQC 가속", "change": "클라우드플레어 CEO ECDSA 언급에 패닉 ➔ 코어 개발진 '2027년 초 PQC 조기 업그레이드' 긴급 논의! $46K 일봉 안착 전 관망!"}
+            {"label": "일요일 아침 실시간 BTC 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 간밤 장중 $40.8K($40,782) 저점 터치 후 $42K~$43K대 공방(2026년 고점 대비 -50% 이상 하락!)"},
+            {"label": "역사적 극단 공포 & $43억 청산", "value": "공포탐욕지수 2~8 / 누적 청산 $43억+", "change": "Alternative.me·CMC 역대 최저급 공포(2~8/100)! 글래스노드 '기관 헤지펀드 베이시스 트레이드 대규모 청산'이 ETF 유출 주범 지목"},
+            {"label": "생존·반등 3대 체크포인트", "value": "선물·알트 0% · $46K 회복 · FOMC", "change": "월요일(12/7) 미 현물 ETF 환매 진정 + 12/9 FOMC 통과 + 일봉 $46K 안착 확인 전 성급한 몰빵 절대 금지!"}
         ],
         "facts": [
-            "12월 5일(토) 저녁 기준 **비트코인은 주말 사이 글로벌 $42K~$44K(2024년 미국 현물 ETF 승인 직전 가격대!)까지 급락**하며 추가 항복 매도를 겪은 뒤 현재 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**에서 극심한 바닥 탐색전을 벌이고 있습니다(CryptoTimes·Pluang·TradingView).",
-            "아침 $30억 수준이던 48시간 크립토 강제청산 규모는 주말 추가 급락으로 **총 $37억~$38억(약 5조 원 · 이 중 롱 포지션 83~90%)**까지 불어났습니다. **매슈 프린스 클라우드플레어(Cloudflare) CEO의 ECDSA(타원곡선 서명) 양자 취약성 언급**과 일본 비트코인 트레저리 대표 기업 **메타플래닛(Metaplanet)의 보유 정책 선회 신호**, 스탠다드차타드의 거버넌스 하향이 투심을 얼어붙게 했습니다(매일경제·Decrypt).",
-            "다만 급락의 직접 트리거인 양자 공포에 대응해 **비트코인 코어 개발 커뮤니티가 '2027년 초 양자내성암호(PQC) 조기 도입 제안' 논의를 긴급 가속**하고 있습니다. 기술적 안정화의 1차 관문은 **일봉 기준 $46K 회복 안착**이며, 12/9 FOMC와 월요일 미 현물 ETF 유출 중단 확인 전까지는 **선물·알트 0% + KRX 금({{LIVE:gold}}) 방패 유지 + 현물 BTC 성급한 추격 물타기 금지**가 절대 원칙입니다."
+            "12월 6일(일) 아침 기준 **비트코인은 간밤 한때 글로벌 $40.8K($40,782) 저점까지 밀린 뒤 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 추가 하락하며 2026년 고점 대비 50% 이상, 2025년 말 역대 최고점 대비 약 60% 폭락한 극단적 투매 구간에 머물고 있습니다(Bitcoin.com·CoinGlass·IG).",
+            "최근 수일간 누적 레버리지 강제 청산 규모는 **$43억(약 5.7조 원)을 돌파**했고, 주요 크립토 **공포·탐욕 지수(Alternative.me·CoinMarketCap)는 100점 만점에 2~8점**이라는 역사적 바닥권('극단적 공포')으로 곤두박질쳤습니다(CryptoBriefing·Benzinga). 특히 온체인 분석사 **글래스노드(Glassnode)**는 최근 쏟아진 미국 현물 ETF 대규모 순유출의 상당 부분이 **기관 헤지펀드의 '베이시스 트레이드(현물 ETF 매수 + 선물 매도 차익거래)' 강제 청산**에서 비롯됐다고 분석했습니다(Decrypt).",
+            "양자내성암호(PQC) 공포와 클라우드플레어 CEO 발언으로 불붙은 매도세가 파생상품 베이시스 청산으로 증폭된 전형적 **'기계적 디레버리징'**입니다. 비트코인 코어 개발진이 2027년 초 PQC 업그레이드 논의를 가속 중인 가운데, **선물·2배 ETF·알트 0%와 KRX 금현물({{LIVE:gold}}) 방패**를 지키면서 내일(12/7) 미 현물 ETF 유출 진정 및 **12/9 FOMC·일봉 $46K 회복**을 확인한 뒤에만 여유자금으로 대응해야 합니다."
         ],
-        "previousImplication": "오늘 아침 6,000만 원선 붕괴·48시간 $30억 청산에서 '12/9 FOMC와 현물 ETF 유출 진정 확인 전 성급한 몰빵 절대 금지'를 강력 경고함 (12/05 모닝).",
-        "newCatalyst": "12/05 주말 48시간 청산 $37~38억(롱 83~90%) 확대 + BTC $42K~$44K(ETF 상장 이전 수준) 터치 + 클라우드플레어 CEO ECDSA 발언·메타플래닛 선회 vs 2027년 초 PQC 조기 논의 가속.",
-        "updatedImplication": "아침 6,000만 원선 붕괴 직후 성급한 물타기를 막아낸 원칙 덕분에 **주말 $42K~$44K 추가 급락 및 $38억 롱 청산 지옥**을 완벽히 피해냄! 지금은 **2024년 ETF 출범 이후 쌓인 레버리지가 완전히 도려내지는 역사적 항복 구간**이나, 월요일(12/7) 미 현물 ETF 추가 환매 여부와 12/9 FOMC가 남아 있음. **일봉 $46K 회복 안착 + ETF 유출 진정 + 12/9 FOMC 통과** 3박자 확인 전까지 관망하며 여유자금만 극소액 대기할 것!",
+        "previousImplication": "어제 저녁 48시간 $38억 청산과 $42K~$44K 급락에서 '일봉 $46K 안착·ETF 유출 진정·12/9 FOMC 확인 전 공격적 물타기 유보'를 경고함 (12/05 이브닝).",
+        "newCatalyst": "12/06 간밤 BTC 장중 $40.8K 저점 터치({{LIVE:btc}}, {{LIVE:btc_usd}}) · 누적 청산 $43억+ 돌파 · 공포탐욕지수 2~8(역대급 극단 공포) · 글래스노드 '헤지펀드 베이시스 트레이드 청산' 규명.",
+        "updatedImplication": "어제 저녁 5,785만 원에서 물타기를 막아낸 원칙이 **간밤 {{LIVE:btc}}({{LIVE:btc_chg}}) 추가 하락 및 장중 $40.8K 테스트**를 또 한 번 막아냄! 다만 공포탐욕지수 **'2~8점'**과 **기관 베이시스 트레이드 강제 청산**은 펀더멘털 붕괴보다 기계적 수급 청산이 정점에 임박했음을 뜻함. **월요일(12/7) ETF 유출 둔화와 12/9 FOMC 통과 확인 직후가 2026~2027년 최대의 저점 분할 매집 기회**가 될 수 있으므로 지금 패닉 투매도, 섣부른 풀베팅도 모두 금물임!",
         "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🚨 오픈AI 리스크오프·DXY 105.28 직격! BTC 6,751만원 재하락(성급한 물타기 금지 경고)"},
             {"time": "12/05 08:00", "text": "🚨 48시간 $30억 역대급 청산·ETF -$7.15억 유출! BTC 6,000만 원선 붕괴!"},
-            {"time": "12/05 20:00", "text": "🚨 주말 청산 $38억(롱 83~90%) 확대·$42K~$44K(ETF 이전 구간) 터치! {{LIVE:btc}}({{LIVE:btc_chg}}) — $46K 안착·2027초 PQC 논의 주시!"}
+            {"time": "12/05 20:00", "text": "🚨 주말 청산 $38억(롱 83~90%) 확대·$42K~$44K 터치! $46K 안착·2027초 PQC 논의 주시!"},
+            {"time": "12/06 08:00", "text": "🚨 간밤 $40.8K 저점 터치({{LIVE:btc}} · {{LIVE:btc_usd}})! 누적 청산 $43억+ · 공포지수 2~8 · 헤지펀드 베이시스 청산 확인!"}
         ],
         "actionPoints": [
-            "48시간 $38억 청산(롱 83~90%) — 선물·2배 ETF·알트코인 절대 접근 금지, 보유 현물 BTC 패닉 투매 자제",
-            "일봉 $46K 회복 안착 · 월요일(12/7) 미 현물 ETF 유출 진정 · 12/9 FOMC 통과 확인 전까지 공격적 물타기 유보(KRX 금 {{LIVE:gold}} 방패 유지)"
+            "공포지수 2~8점·누적 청산 $43억+ 극단 패닉 — 보유 현물 BTC 바닥 투매 자제, 선물·레버리지·알트 0% 영구 엄수",
+            "월요일(12/7) 미 현물 ETF 베이시스 청산 진정 + 12/9 FOMC 통과 + $46K 안착 확인 시에만 여유자금 단계 분할(KRX 금 {{LIVE:gold}} 유지)"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "CryptoTimes / Pluang / TradingView / 매일경제 (Dec 5 weekend crypto liquidations hit $3.7B-$3.8B with 83-90% longs; BTC dips to $42K-$44K pre-spot-ETF levels; Cloudflare CEO Matthew Prince ECDSA comment & Metaplanet treasury shift; core devs fast-track early-2027 PQC proposals; $46K key resistance)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "Bitcoin.com / CoinGlass / CryptoBriefing / Decrypt / Benzinga (Dec 5-6 BTC intraday low $40,782 before hovering $42K-$43K; >$4.3B leveraged liquidations; Crypto Fear & Greed Index plunges to historic 2-8/100; Glassnode cites institutional hedge fund basis trade unwinds driving spot ETF outflows)"]
     },
     {
         "id": "agenda_32",

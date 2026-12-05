@@ -11,20 +11,20 @@ AGENDAS_PART1 = [
     # ==========================================
     {
         "id": "agenda_01",
-        "asOfDate": "2026-12-05",
+        "asOfDate": "2026-12-06",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [월가 블랙프라이데이 3중 쇼크!] 미 11월 비농업고용 '-6,000명' 마이너스 쇼크 + 오픈AI 매출 정체 + 엔비디아 10-Q 제출 연기 ➔ SOX '{{LIVE:sox}}({{LIVE:sox_chg}})' · 나스닥 '{{LIVE:nasdaq}}({{LIVE:nasdaq_chg}})' · S&P '{{LIVE:sp500}}({{LIVE:sp500_chg}})' 대폭락!",
-        "title": "[12/05 모닝] 월가 '3중 쇼크' 대폭락! NFP -6,000명 고용 위축 + 오픈AI + NVDA 10-Q 연기 ➔ SOX {{LIVE:sox_chg}} · 나스닥 {{LIVE:nasdaq_chg}} · NVDA -7.81%",
-        "subtitle": "오라클 -9%·코어위브 -12%·세레브라스 -17%·AMD -8.01% AI 인프라 연쇄 폭락 속 '앤트로픽(+4.10% 나스닥100 편입)'만 나홀로 질주!",
+        "deltaLabel": "🚨 [12/8~9 FOMC D-2 초긴장!] 월러 연준 이사 '50bp 충격 인상' 매파 경고 vs 트럼프 '케빈 워시 의장과 통화·저금리 압박' 공개 충돌! SOX '{{LIVE:sox}}({{LIVE:sox_chg}})' · S&P '{{LIVE:sp500}}({{LIVE:sp500_chg}})' 월요일 운명의 주간 개막!",
+        "title": "[12/06 모닝] FOMC(12/8~9) D-2 '백악관 vs 연준' 정면충돌! 월러 '50bp 충격 인상' 경고 vs 트럼프-케빈 워시 통화 공개 — 이번 주 증시 운명 결정",
+        "subtitle": "+25bp 인상(4.00~4.25%) 확률 88~91%+ 기정사실화… 끈적한 물가·호르무즈 유가 변수 속 2027년 점도표가 나스닥({{LIVE:nasdaq}})·SOX({{LIVE:sox}}) 방향타!",
         "chartImage": "assets/charts/agenda_01.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "sp500",
             "title": "S&P 500 지수 최근 10거래일 실시간 추이 ({{LIVE:sp500}})",
-            "subtitle": "실시간 API 연동 차트 · 12/4 NFP -6,000명·오픈AI·NVDA 10-Q 3중 쇼크로 주간 상승분 전액 반납({{LIVE:sp500}}, {{LIVE:sp500_chg}})",
+            "subtitle": "실시간 API 연동 차트 · NFP -6,000명·오픈AI·NVDA 10-Q 쇼크 직후({{LIVE:sp500}}, {{LIVE:sp500_chg}}) 12/8~9 FOMC D-2 돌입!",
             "labels": ["11/19", "11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04"],
             "values": [7175.8, 7201.1, 7182.8, 7182.8, 7297.5, 7344.7, 7404.2, 7401.3, 7406.0, 7297.1],
             "unit": "pt",
@@ -34,27 +34,28 @@ AGENDAS_PART1 = [
             "badge_text": "LIVE {{LIVE:sp500}}"
         },
         "keyMetrics": [
-            {"label": "뉴욕 3대 지수 동반 급락 (12/04)", "value": "나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) / S&P {{LIVE:sp500}}({{LIVE:sp500_chg}})", "change": "S&P 주간 상승분 전액 반납 · 다우 {{LIVE:dow}}({{LIVE:dow_chg}}, -396p)만 방어주 순환매로 상대 선방"},
-            {"label": "반도체·AI 인프라 패닉 투매", "value": "SOX {{LIVE:sox}} ({{LIVE:sox_chg}})", "change": "NVDA -7.81% · AMD -8.01% · 오라클 -9%+ · 코어위브 -12%+ · 세레브라스 -17%+ (앤트로픽만 +4.10% 신고가!)"},
-            {"label": "거시 충격: 11월 NFP 마이너스!", "value": "비농업고용 -6,000명 (예상 +9.2만!)", "change": "9~10월 누적 -7.8만 명 대폭 하향 수정! 실업률 4.0% · 미 10년물 {{LIVE:us10y}} 하락 ➔ 12/9 FOMC 대혼돈!"}
+            {"label": "12/8~9 FOMC 금리 경로", "value": "+25bp 인상(4.00~4.25%) 88~91%+", "change": "크리스토퍼 월러 이사 '인플레 꺾기 위해 50bp 충격(shock people) 필요할 수도' 초매파 경고!"},
+            {"label": "트럼프-케빈 워시 공개 긴장", "value": "트럼프 '워시와 통화'·저금리 재요구", "change": "미국 경제 강세를 찬사하면서도 차입금리 인하를 압박 ➔ 연준 독립성 vs 인플레 억제 정면충돌!"},
+            {"label": "직전 주간 뉴욕 마감 & 주간 핵심", "value": "SOX {{LIVE:sox}}({{LIVE:sox_chg}}) / S&P {{LIVE:sp500}}({{LIVE:sp500_chg}})", "change": "월·화(12/7~8) FOMC 관망 장세 ➔ 수요일 밤(12/9) FOMC 2027 점도표 + 브로드컴 실적 + NVDA 10-Q 최종 심판!"}
         ],
         "facts": [
-            "12월 4일(현지시간) 뉴욕 증시는 거시경제와 AI 섹터에서 초대형 악재가 한꺼번에 터지며 참혹한 블랙프라이데이로 마감했습니다. **필라델피아 반도체(SOX) 지수가 하루 만에 {{LIVE:sox_chg}} 폭락한 {{LIVE:sox}}**로 10,000선 돌파 하루 만에 9,300대로 주저앉았고, **나스닥은 {{LIVE:nasdaq_chg}} 내린 {{LIVE:nasdaq}}**, **S&P 500은 {{LIVE:sp500_chg}} 하락한 {{LIVE:sp500}}**(주간 상승분 전액 반납), **다우는 {{LIVE:dow_chg}} 내린 {{LIVE:dow}}**에 마감했습니다(TradingKey·MLQ·Moomoo).",
-            "AI 투매를 촉발한 쌍두 악재는 ① **WSJ의 오픈AI 연환산 매출 $500억 정체(4Q 목표 -20% 미달) 보도**로 오라클(-9%+)·코어위브(-12%+)·세레브라스(-17%+) 등 네오클라우드·AI 파트너가 연쇄 폭락한 데 이어, ② **엔비디아({{LIVE:nvda}}, {{LIVE:nvda_chg}})가 SEC에 분기보고서(Form 10-Q) 제출 연기 및 내부통제 '중대 결함'을 공시**한 충격이었습니다.",
-            "동시에 미 노동부(BLS)가 발표한 **11월 비농업고용(NFP)이 컨센서스(+9.0~9.2만 명)를 완전히 뒤엎고 -6,000명 감소**를 기록(9~10월 합산 -7.8만 명 하향 수정, 실업률 4.0%)하며 경기 둔화 우려까지 겹쳤습니다. 다음 주 **12월 9일(한국 12/10 새벽) FOMC 점도표와 브로드컴(AVGO) 실적**이라는 초대형 분수령을 앞두고 현금 20% 바벨·신용 0% 규율이 절대적입니다."
+            "12월 6일(일) 일요일 아침, 글로벌 금융시장은 내일(월)부터 시작되는 **12월 8~9일 FOMC(한국시간 12/10 새벽 발표)**를 앞두고 팽팽한 긴장감 속에 돌입했습니다. 연방기금금리 선물 시장은 케빈 워시 의장이 이끄는 연준이 기준금리를 **25bp 인상해 4.00~4.25%로 올릴 확률을 88~91% 이상** 반영하고 있습니다(Investing.com·SMCTerminal).",
+            "시장을 더욱 긴장시킨 것은 연준 내부의 매파 목소리와 백악관의 정면충돌입니다. **크리스토퍼 월러(Christopher Waller) 연준 이사** 등 일부 매파 인사들은 끈적한 근원 물가와 호르무즈 발 에너지 인플레이션 위험을 꺾기 위해 **'50bp 인상으로 시장에 충격을 줄(shock people) 필요성'**까지 거론했습니다(TMGM·Chase). 반면 **도널드 트럼프 대통령은 케빈 워시 연준 의장과의 통화 사실을 공개**하며 미국 경제의 강세를 치켜세우는 동시에 **낮은 차입 금리 선호를 재차 압박**해 중앙은행 독립성 갈등이 다시 수면 위로 떠올랐습니다(AA).",
+            "직전 금요일 **필라델피아 반도체(SOX {{LIVE:sox}}, {{LIVE:sox_chg}})**와 **나스닥({{LIVE:nasdaq}}, {{LIVE:nasdaq_chg}})**이 NFP -6,000명·오픈AI·엔비디아 10-Q 3중 쇼크로 급락한 직후여서, 이번 FOMC에서는 25bp 인상 자체보다 **2027년 점도표(추가 긴축 vs 동결 시사)**가 연말 산타랠리 여부를 가를 최종 방아쇠입니다."
         ],
-        "previousImplication": "코스피 6연승·SOX 10,002 돌파 직후 갭상승 추격 금지와 오늘 밤 NFP 변동성 대비 현금 20% 바벨 사수를 경고함 (12/04).",
-        "newCatalyst": "12/4 미 11월 NFP -6,000명 쇼크 + WSJ 오픈AI 정체 + 엔비디아 10-Q 제출 연기 3중 타격 ➔ SOX {{LIVE:sox_chg}} · 나스닥 {{LIVE:nasdaq_chg}} 대폭락.",
-        "updatedImplication": "목~금요일 내내 경고했던 **'추격·신용 매수 금지 + 현금 20% 바벨 사수'**가 코스피 사이드카(-5.01%)와 간밤 SOX -6.40% 대폭락에서 계좌를 완벽히 지켜냄! 이제 다음 주 **월요일 한국장 추가 눌림 ~ 수요일(12/9) FOMC·브로드컴 실적**이 12월 최고의 분할 매수 시험대이므로, 성급히 몰빵하지 말고 **현금 20%를 3회 이상 쪼개 구글(4Q 14.5배)·TSMC(1Q×4 20배)·삼성(4.1배)·SK(4.7배)**에 정교하게 분할 배치해야 함.",
+        "previousImplication": "금요일 NFP -6,000명·오픈AI·NVDA 10-Q 3중 쇼크 직후 월요일 추가 눌림~수요일 FOMC까지 현금 20% 3회 분할 대응을 권고함 (12/05 모닝).",
+        "newCatalyst": "12/06 FOMC(12/8~9) D-2 — 월러 이사 '50bp 충격 인상' 매파 발언 vs 트럼프 '케빈 워시 의장과 통화·저금리 압박' 공개 충돌 부각.",
+        "updatedImplication": "월러의 50bp 언급은 실제 50bp 단행보다 **'트럼프의 저금리 압박에 굴복하지 않고 25bp 인상과 인플레 억제 의지를 지키겠다'**는 연준의 선제적 시그널 성격이 강함! 따라서 25bp 인상 자체는 상당 부분 선반영됐으며, **월~수(12/7~9) 변동성 구간에 신용 0%·현금 20~25%를 사수한 뒤 12/10 새벽 FOMC 2027 점도표가 '추가 인상 자제(속도 조절)'로 확인되는 순간**이 12월 최고의 반등 매수 찬스임!",
         "implicationHistory": [
             {"time": "12/04 08:00", "text": "🚀 SOX 10,002(+3.90%) 돌파 — 갭상승 추격 금지·오늘 밤 NFP 대비 현금 20% 경고"},
-            {"time": "12/05 08:00", "text": "🚨 NFP -6,000명·오픈AI·NVDA 10-Q 3중 쇼크! SOX {{LIVE:sox_chg}} · 나스닥 {{LIVE:nasdaq_chg}} · S&P {{LIVE:sp500_chg}} 대폭락!"}
+            {"time": "12/05 08:00", "text": "🚨 NFP -6,000명·오픈AI·NVDA 10-Q 3중 쇼크! SOX {{LIVE:sox_chg}} · 나스닥 {{LIVE:nasdaq_chg}} · S&P {{LIVE:sp500_chg}} 대폭락!"},
+            {"time": "12/06 08:00", "text": "🚨 FOMC D-2! 월러 '50bp 충격 인상' 경고 vs 트럼프-케빈 워시 통화·저금리 압박 공개 충돌 — 2027 점도표가 분수령!"}
         ],
         "actionPoints": [
-            "월요일(12/7) 개장 동반 하락 시 공포 투매·신용 사용 절대 금지 — 현금 20% 탄약 3~4회 분할 투입 준비",
-            "다음 주 슈퍼 수요일(12/9 · 한국 12/10 새벽) FOMC 점도표 + 브로드컴(AVGO) Q4 실적 확인이 연말 방향타 결정"
+            "월~수(12/7~9): FOMC 50bp 노이즈·백악관-연준 신경전 변동성 대비 신용·레버리지 0% & 현금 20~25% 사수",
+            "목요일(12/10 새벽) FOMC 2027 점도표·브로드컴 실적 확인 직후 구글(4Q {{LIVE:google_per4q}})·TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·K-메모리 분할 매집"
         ],
-        "sources": ["Yahoo Finance 실시간 ^SOX ({{LIVE:sox}}) / ^IXIC ({{LIVE:nasdaq}}) / ^GSPC ({{LIVE:sp500}}) / ^DJI ({{LIVE:dow}})", "BLS / TradingKey / MLQ / Forbes / FXStreet (Dec 4 Nov NFP -6,000 jobs vs +90K est, Sep-Oct revised down -78K; SOX -6.40%, NVDA -7.81% on 10-Q delay, ORCL -9%+, CoreWeave -12%+)"]
+        "sources": ["Yahoo Finance 실시간 ^SOX ({{LIVE:sox}}) / ^IXIC ({{LIVE:nasdaq}}) / ^GSPC ({{LIVE:sp500}}) / ^DJI ({{LIVE:dow}})", "Investing.com / TMGM / Chase / Anadolu Agency (Dec 5-6 FOMC preview: 88-91% odds of +25bp hike to 4.00-4.25%; Waller floats 50bp / 'shock people' warning; Trump discloses call with Chair Warsh pushing lower rates)"]
     },
     {
         "id": "agenda_02",
