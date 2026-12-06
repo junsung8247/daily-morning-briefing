@@ -58,46 +58,46 @@ AGENDAS_EXTRA = [
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [크립토 사상 최악급 디레버리징!] 누적 청산 '$43억+' 돌파 · 공포탐욕지수 '2~8/100' 바닥권! BTC 간밤 $40.8K 터치 후 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' — 글래스노드 '기관 헤지펀드 베이시스 트레이드 강제 청산' 규명!",
-        "title": "[12/06 모닝·극단공포] 크립토 누적 청산 $43억+ · 공포지수 '2~8'! BTC 장중 $40.8K 터치 배후는 '기관 헤지펀드 베이시스 트레이드 청산'",
-        "subtitle": "주말 {{LIVE:btc}}({{LIVE:btc_usd}}) $42K~$43K 공방 — PQC 공포로 촉발된 현물 ETF 유출이 파생 베이시스 청산으로 번진 전형적 기계적 투매!",
+        "deltaLabel": "🟡 [극단 공포 2~8점서 일요일 기술적 반등!] 누적 청산 '$43억+'·$40.8K 저점 후 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 반등! — 파이어블록스 PQB 초안 가속 vs DWF '스트래티지·내일 ETF 수급이 진바닥 관건!'",
+        "title": "[12/06 이브닝·반등시험] 크립토 공포지수 '2~8' 저점서 {{LIVE:btc}}({{LIVE:btc_chg}}) 반등! 파이어블록스 PQB 초안 vs 스트래티지·월요일 ETF 베이시스 잔여물량",
+        "subtitle": "주말 숏커버링 반등으로 6,000만 원선($45~46K) 재도전… 얇은 주말 호가 추격 금지, 내일(12/7) 미국장 현물 ETF 유출 진정 확인 필수!",
         "chartImage": "assets/charts/agenda_112.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/06 크립토 극단 공포({{LIVE:btc}}) 4대 핵심 ($43억 청산 · 공포지수 2~8 · 베이시스 청산 · 2027 PQC)",
-            "subtitle": "공포탐욕지수가 역대 최저권인 2~8점으로 추락한 가운데 글래스노드는 헤지펀드의 현물-선물 베이시스 청산이 ETF 유출을 키웠다고 분석!",
-            "center_label": "공포지수 2~8!\n$43억+ · 베이시스 청산",
-            "badge_text": "EXTREME FEAR 2-8",
+            "title": "12/06 일요일 저녁 비트코인 반등({{LIVE:btc}}) 4대 검증 포인트 (공포 2~8 · PQB · 스트래티지 · ETF)",
+            "subtitle": "$40.8K 저점·누적 청산 $43억+ 직후 반등이 나왔으나 진바닥 확정에는 월요일 ETF 유출 둔화·스트래티지 방어·12/9 FOMC가 필수!",
+            "center_label": "$40.8K 저점 반등!\n{{LIVE:btc}} ({{LIVE:btc_chg}})",
+            "badge_text": "BOUNCE TEST",
             "nodes": [
-                {"title": "누적 청산 $43억+ · $40.8K 저점", "metric": "{{LIVE:btc}} ({{LIVE:btc_usd}})", "desc": "BTC가 간밤 장중 $40.8K($40,782) 저점을 찍으며 2026년 고점 대비 -50% 이상 급락! 누적 레버리지 청산액 $43억 돌파!", "color": "#e11d48"},
-                {"title": "공포탐욕지수 '2~8' 역대 바닥", "metric": "Alternative.me · CMC 2~8/100", "desc": "크립토 투자심리가 역사상 최악의 거시 붕괴 국면과 맞먹는 한 자릿수 '극단적 공포(2~8점)' 구간으로 추락!", "color": "#d97706"},
-                {"title": "기관 베이시스 트레이드 강제 청산", "metric": "현물 ETF 매도 + 선물 숏 해제", "desc": "글래스노드: 펀딩비·선물 스프레드 축소로 헤지펀드가 '현물 ETF 롱·선물 숏' 차익거래를 일제히 풀며 ETF 대규모 순유출 초래!", "color": "#0284c7"},
-                {"title": "2027 초 PQC · $46K & KRX 금", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "코어 개발진 2027년 초 PQC 업그레이드 가속 — 월요일 ETF 환매 진정·12/9 FOMC 통과·$46K 회복 전 관망(금 방패 유지)!", "color": "#059669"}
+                {"title": "공포 2~8 바닥서 기술적 반등", "metric": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "desc": "누적 청산 $43억+·장중 $40.8K($40,833) 저점·공포지수 2~8점 극단 과매도 직후 주말 숏커버링 반등으로 6,000만 원선 타진!", "color": "#0284c7"},
+                {"title": "파이어블록스 'PQB' 초안 가속", "metric": "오픈소스 양자내성 비트코인", "desc": "기관 수탁사 파이어블록스의 PQB 초안·코어 개발진 2027초 PQC 논의·NIST 격자 표준 신뢰 재확인으로 양자 공포 일부 진정!", "color": "#059669"},
+                {"title": "DWF '스트래티지 생존이 관건'", "metric": "기업 트레저리 · 베이시스 청산", "desc": "DWF랩스: 스트래티지 등 대형 비트코인 보유 기업의 강제 청산 회피와 월요일 헤지펀드 ETF 베이시스 청산 종료가 진바닥 조건!", "color": "#d97706"},
+                {"title": "월요일 ETF · $46K · KRX 금", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "주말 얇은 호가 반등 추격 금지 — 내일 ETF 순유출 중단·12/9 FOMC·일봉 $46K 안착 확인 전 관망(KRX 금 방패 유지)!", "color": "#e11d48"}
             ]
         },
         "keyMetrics": [
-            {"label": "일요일 아침 BTC & 저점 기록", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "간밤 $40.8K($40,782) 저점 터치 후 $42K~$43K 공방 — 2026년 고점 대비 -50%↑, 2025년 말 ATH 대비 약 -60% 급락!"},
-            {"label": "기관 수급·심리 극단 지표", "value": "공포지수 2~8 / 누적 청산 $43억+", "change": "글래스노드 '헤지펀드 베이시스 트레이드 강제 청산'이 현물 ETF 대규모 유출의 핵심 원인임을 규명!"},
-            {"label": "실물 금과 극명 디커플링", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "양자·파생 청산 리스크 0% 실물 금의 압도적 방어력 입증 ➔ KRX 금현물(10~15%) 방패와 철저 분리 관리"}
+            {"label": "일요일 저녁 BTC 반등 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "바이낸스 $40.8K 저점·공포지수 2~8점 바닥 찍고 기술적 반등 — 일봉 $46K(6,000만 원선) 안착이 1차 관문!"},
+            {"label": "PQC 대응 vs 기업 재무 변수", "value": "파이어블록스 PQB 초안 / 스트래티지 관전", "change": "기관 수탁·NIST의 PQC 대응 가속 vs DWF랩스 '스트래티지 등 기업 보유사 강제 언와인딩 회피 필수'"},
+            {"label": "실물 금과 분리 관리 원칙", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "양자·파생 청산 리스크 0% 실물 금의 압도적 방어력 ➔ KRX 금현물(10~15%) 방패와 철저 분리 관리"}
         ],
         "facts": [
-            "12월 6일(일) 아침, 비트코인 투매가 정점을 향해 치닫고 있습니다. 간밤 장중 **$40.8K($40,782) 저점**까지 밀렸던 비트코인은 현재 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**에서 숨을 고르고 있으며, 최근 누적 강제청산 규모는 **$43억(약 5.7조 원)**을 넘어섰습니다(Bitcoin.com·24/7 Wall St·CoinGlass).",
-            "공포의 수위는 역사적 극단치입니다. Alternative.me와 코인마켓캡(CMC)의 **크립토 공포·탐욕 지수는 한 자릿수인 '2~8점(극단적 공포)'**까지 추락했습니다(CryptoBriefing·Benzinga). 특히 온체인 분석사 **글래스노드(Glassnode)**는 최근 미국 현물 ETF 대규모 환매의 배후에 **기관 헤지펀드들의 '베이시스 트레이드(현물 ETF 매수 + 선물 매도 차익거래)' 대규모 강제 언와인딩**이 자리하고 있다고 짚었습니다(Decrypt).",
-            "NSA·8대 빅테크 PQC 경고와 클라우드플레어 CEO의 ECDSA 언급이 불을 붙이자, 펀딩비 급락과 선물 스프레드 붕괴로 기관 차익거래 물량이 기계적으로 쏟아진 구조입니다. **기계적 청산이 마무리되면 반등 탄력도 크지만**, 월요일(12/7) 미 현물 ETF 추가 유출 여부와 12/9 FOMC가 남아 있어 **선물·알트 0% + 일봉 $46K 회복 및 FOMC 통과 확인 후 소액 분할** 원칙을 끝까지 지켜야 합니다."
+            "12월 6일(일) 저녁, 지난 한 주간 26% 가까이 폭락하며 바이낸스 기준 **$40.8K($40,833) 저점·공포탐욕지수 2~8점·누적 청산 $43억+**을 기록했던 비트코인이 주말 숏커버링 반등에 힘입어 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**까지 회복했습니다(FinanceFeeds·Pluang).",
+            "공포의 진원지였던 양자내성암호(PQC) 이슈에 대해 기관 수탁사 **파이어블록스(Fireblocks)의 오픈소스 양자내성 비트코인(PQB) 초안** 공개와 NIST의 격자 기반 PQC 표준 신뢰 재확인이 투자심리를 일부 진정시켰습니다(PostQuantum·CryptoSlate·NIST).",
+            "그러나 **DWF랩스**는 진정한 대바닥이 확인되려면 **스트래티지(Strategy) 등 대형 기업 보유자들의 유동성 방어(강제 청산 회피)**가 필수적이라고 짚었고(Pluang), **글래스노드**가 지목한 **기관 헤지펀드 베이시스 트레이드 잔여 청산 물량**이 내일(12/7) 미국 현물 ETF 개장 직후 다시 출회할 수 있습니다. 주말 반등 추격을 참고 **내일 ETF 수급·12/9 FOMC·$46K 안착**을 먼저 확인해야 합니다."
         ],
-        "previousImplication": "어제 저녁 48시간 $38억 청산·$42~44K 급락에서 일봉 $46K 회복·ETF 유출 중단·12/9 FOMC 통과 확인 전 물타기 금지를 강조함 (12/05 이브닝).",
-        "newCatalyst": "12/06 간밤 BTC 장중 $40.8K 저점 터치 · 누적 청산 $43억+ 돌파 · 공포탐욕지수 2~8(역대 바닥권) · 글래스노드 '기관 헤지펀드 베이시스 트레이드 강제 청산' 규명.",
-        "updatedImplication": "누적 청산 **$43억 돌파와 공포지수 2~8점**은 레버리지·헤지펀드 베이시스 청산이 막바지 항복 구간에 들어섰음을 시사함! 그러나 월요일(12/7) 미 현물 ETF 개장 직후 잔여 베이시스 물량이 한 차례 더 출회할 수 있으므로 **월~수(12/7~9)에는 무리한 추격 물타기를 참고, 12/9 FOMC 통과·ETF 유출 진정 확인 시점**에 무레버리지 현물 분할 매집으로 전환할 것.",
+        "previousImplication": "아침 누적 청산 $43억+·공포지수 2~8·기관 베이시스 청산에서 월~수 추격 물타기 자제를 권고함 (12/06 모닝).",
+        "newCatalyst": "12/06 일요일 저녁 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 기술적 반등 + 파이어블록스 오픈소스 PQB 초안 + DWF랩스 '스트래티지 생존이 진바닥 관건' 진단.",
+        "updatedImplication": "공포지수 **2~8점** 극단 과매도 직후 **{{LIVE:btc}}({{LIVE:btc_chg}})** 반등이 나왔으나, 주말 얇은 거래량 반등에 올라타는 것은 위험함! **내일(12/7) 미국 현물 ETF 개장 시 베이시스 청산 유출이 눈에 띄게 줄어드는지 + 12/9 FOMC 통과**를 확인한 뒤 무레버리지 현물 분할 매집으로 전환할 것.",
         "implicationHistory": [
-            {"time": "12/05 08:00", "text": "🚨 48h $30억 청산·ETF -$7.15억 유출! BTC 6,000만 원선 하향 붕괴"},
             {"time": "12/05 20:00", "text": "🚨 누적 청산 $37~38억(롱 90%)·BTC $42~44K 추락! 일봉 $46K 회복이 진정 관문!"},
-            {"time": "12/06 08:00", "text": "🚨 누적 청산 $43억+ · 공포지수 2~8! 간밤 $40.8K 저점 배후 '기관 베이시스 트레이드 청산' 확인!"}
+            {"time": "12/06 08:00", "text": "🚨 누적 청산 $43억+ · 공포지수 2~8! 간밤 $40.8K 저점 배후 '기관 베이시스 트레이드 청산' 확인!"},
+            {"time": "12/06 20:00", "text": "🟡 일요일 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 반등 시도! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지 시험대!"}
         ],
         "actionPoints": [
-            "누적 청산 $43억+·공포지수 2~8 — 선물·마진·2배 ETF·알트코인 영구 배제, 현물 패닉 손절 금지",
-            "월요일(12/7) 미 현물 ETF 베이시스 청산 종료 여부 · 12/9 FOMC · 일봉 $46K 회복 확인 후 단계 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
+            "주말 얇은 호가 반등({{LIVE:btc_chg}}) 추격 매수·선물/2배 ETF/알트코인 영구 배제",
+            "월요일(12/7) 미 현물 ETF 베이시스 청산 종료 여부 · 스트래티지 건전성 · 12/9 FOMC · 일봉 $46K 안착 확인 후 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
         ],
-        "sources": ["Bitcoin.com / CoinGlass / CryptoBriefing / Decrypt / Benzinga (Dec 5-6 BTC intraday low $40,782; >$4.3B total liquidations; Crypto Fear & Greed Index plunges to 2-8/100; Glassnode reveals institutional hedge fund basis trade unwinds driving spot ETF outflows)"]
+        "sources": ["FinanceFeeds / Pluang / PostQuantum / CryptoSlate / NIST (Dec 6 BTC rebounds off $40,833 Binance low; Fireblocks Post-Quantum Bitcoin PQB open-source draft; DWF Labs flags Strategy/corporate treasuries survival as key to definitive bottom)"]
     },
     {
         "id": "agenda_113",
@@ -283,49 +283,50 @@ AGENDAS_EXTRA = [
     },
     {
         "id": "agenda_118",
-        "asOfDate": "2026-12-05",
+        "asOfDate": "2026-12-06",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "HIGH",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 영·EU·NATO 대러 종전협상 최후통첩 & 루비오 '푸틴 협상 의지 회의적·분쟁 전이 경고' + 트럼프 '이스라엘 새 정부 대이란 재타격 타당' · 파키스탄군 사우디 공식 파병!",
-        "title": "[12/05 모닝·속보] 영·EU·NATO 대러 종전 최후통첩 & 루비오 '분쟁 전이' 경고 + 트럼프 '이스라엘 새 정부 대이란 재타격 타당' · 파키스탄군 사우디 파병!",
-        "subtitle": "미·유럽·우크라 화상 회동에도 러 키이우 쇼핑몰 공습·독일 대사관 인근 드론 피습… 호르무즈 상선 160척+ 차단 속 K-방산·금($3,820) 수혜 고착!",
+        "deltaLabel": "🚨 미 CIA 국장 랫클리프 '푸틴, 올겨울 우크라 종전 협상 의사 없다(내년 봄이 분수령!)' + 김정은 집권 후 첫 중국 국빈 방중 완료 & 중국군 동중국해 대일 전투순찰 — 유럽·동북아 동시 긴장 고조!",
+        "title": "[12/06 이브닝·안보] 미 CIA 국장 '푸틴 올겨울 종전협상 없다' 단언 + 김정은 첫 국빈 방중·중군 동중국해 대일 순찰: 방산·금({{LIVE:gold}}) 장기 프리미엄 고착!",
+        "subtitle": "레이건 국방포럼서 CIA '모스크바, 겨울 우크라 붕괴 도박 중'… 김정은 12월 말 최고인민회의 예고 & NATO-IP4(한국) 방산 통합 가속!",
         "chartImage": "assets/charts/agenda_118.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/05 유럽·중동 4대 안보 격변 (영·EU 대러 최후통첩 · 트럼프 이스라엘 발언 · 파키스탄 사우디 파병)",
-            "subtitle": "서방의 종전 최후통첩과 중동 해상봉쇄(상선 160척+ 차단)·사우디-파키스탄 파병이 동시 진행되며 방산·금 프리미엄 장기화",
-            "center_label": "서방 대러 최후통첩 &\n중동 재타격·사우디 파병",
-            "badge_text": "GLOBAL DEFENSE",
+            "title": "12/06 유럽·동북아·중동 4대 글로벌 안보 격변 (CIA 겨울전쟁 경고 · 김정은 방중 · 동중국해 순찰)",
+            "subtitle": "우크라 조기 종전 기대가 꺾이고 북·중 밀착과 동중국해 긴장까지 겹치며 글로벌 방산·금({{LIVE:gold}}) 슈퍼사이클이 2027년까지 고착!",
+            "center_label": "CIA '겨울 종전 없다'\n& 김정은 첫 국빈 방중",
+            "badge_text": "CRINK FLASHPOINT",
             "nodes": [
-                {"title": "영·EU·NATO 대러 최후통첩", "metric": "미 특사·유럽·우크라 합동 회동", "desc": "쿠슈너·위트코프 미 특사와 유럽·우크라 회동 직후 영·EU·NATO가 러시아에 '지체 없는 실질 종전협상' 공동 최후통첩!", "color": "#0284c7"},
-                {"title": "루비오 '분쟁 전이' 경고·키이우 공습", "metric": "쇼핑몰 피격 · 독일대사관 드론", "desc": "루비오 국무장관 '푸틴 협상 의지 회의적·사보타주/드론 전이 위험' 경고 속 러 키이우 쇼핑몰 공습·민간인 희생!", "color": "#e11d48"},
-                {"title": "트럼프 '이스라엘 재타격 타당'", "metric": "호르무즈 상선 160척+ 차단", "desc": "트럼프 '이스라엘 새 정부 출범 후 대이란 군사행동 재개는 타당' 발언 + CENTCOM 대이란 봉쇄 상선 160척+ 회항 조치!", "color": "#d97706"},
-                {"title": "파키스탄군 사우디 공식 파병", "metric": "메카 공동방위협정 · CRINK 대응", "desc": "후티 공습 대응해 파키스탄이 사우디에 정규군 공식 파병 + NATO, 'CRINK(중·러·이란·북)' 맞서 한국 등 IP4 방산 통합 논의!", "color": "#059669"}
+                {"title": "미 CIA '푸틴 올겨울 협상 없다'", "metric": "랫클리프 레이건 국방포럼 발언", "desc": "존 랫클리프 CIA 국장: 푸틴은 겨울철 우크라 붕괴를 노려 협상 거부 중 — 우크라가 버틸 경우 내년 봄에야 협상 창구 개방 가능!", "color": "#e11d48"},
+                {"title": "김정은 집권 후 첫 국빈 방중", "metric": "12/1~3 방중 · 12월 말 최고인민회의", "desc": "시진핑 초청 첫 국빈 방중(정상회담·톈진 산업시찰)으로 북·중 전략 밀착 복원 + 12월 말 최고인민회의 소집 예고!", "color": "#d97706"},
+                {"title": "중국군 동중국해 대일 전투순찰", "metric": "PLA 동중국해 무력시위", "desc": "중국 인민해방군(PLA)이 일본의 '도발적 행동' 대응을 명분으로 동중국해 전투준비 순찰을 단행하며 동북아 안보 긴장 자극!", "color": "#7c3aed"},
+                {"title": "한국 K-방산 & NATO-IP4 수혜", "metric": "12/10 국방반도체법 + 금 {{LIVE:gold}}", "desc": "중·러·이란·북(CRINK) 공조 대응 위한 NATO-IP4(한국) 방산 통합 + 12/10 국방반도체법 시행으로 K-방산 중장기 수주 기반 강화!", "color": "#059669"}
             ]
         },
         "keyMetrics": [
-            {"label": "동유럽 외교·군사 정면충돌", "value": "영·EU·NATO 대러 최후통첩 vs 키이우 공습", "change": "미·유럽·우크라 화상 공조 직후 공동성명 발표 vs 루비오 '푸틴 협상 의지 회의적·분쟁 전이' 경고"},
-            {"label": "중동 군사 재편 가속", "value": "트럼프 '이스라엘 재타격 타당' · 파키스탄 파병", "change": "CENTCOM 대이란 봉쇄 상선 160척+ 회항 차단 + 사우디-파키스탄 '메카 협정' 정규군 파병 현실화!"},
-            {"label": "한국 방산·안전자산 수혜", "value": "NATO × IP4(한국) 방산 통합 · 금 {{LIVE:gold}}", "change": "중·러·이란·북(CRINK) 공조 대응 위한 NATO-한국 방산 공급망 통합 + 실물 금($3,820) 구조적 상승!"}
+            {"label": "미 CIA 국장 우크라 전황 평가", "value": "'푸틴, 올겨울 종전 협상 안 한다'", "change": "12/5 레이건 국방포럼 — 러시아의 겨울 공세 도박 속 우크라가 버텨야 내년 봄 외교 돌파구 가능(단기 종전 기대 차단!)"},
+            {"label": "동북아 북·중·일 안보 지각변동", "value": "김정은 첫 국빈 방중 & PLA 동중국해 순찰", "change": "12/1~3 북·중 정상회담·톈진 시찰(12월 말 최고인민회의 예고) + 중국군 대일 전투준비 순찰 동시 전개"},
+            {"label": "K-방산·금 중장기 투자 근거", "value": "NATO-IP4 통합 · 금 {{LIVE:gold}}({{LIVE:gold_chg}})", "change": "유럽·중동·동북아 3대 전선 장기화로 K-방산 조정 시 저가 매집 + 비과세 KRX 금현물(10~15%) 방패 확고!"}
         ],
         "facts": [
-            "12월 4~5일 유럽과 중동 양대 전선에서 안보 긴장이 최고조에 달했습니다. 미국 특사단(재러드 쿠슈너·스티브 위트코프)과 유럽 안보보좌관·우크라이나 협상단의 화상 공조 직후, **영국·EU·NATO는 러시아에 '지체 없이 실질적인 종전 협상에 임하라'는 공동 최후통첩**을 발표했습니다(NST·SANA). 그러나 **마르코 루비오 미 국무장관**은 푸틴의 진정한 평화 의지에 강한 회의를 표하며 드론·사보타주 확산을 통한 **'분쟁 전이(metastasizing)' 위험**을 경고했고, 실제로 러시아의 키이우 쇼핑몰 공습 및 독일 대사관 인근 드론 사건이 터졌습니다(Just Security·FDD).",
-            "중동에서는 **도널드 트럼프 대통령이 '이스라엘에 새 정부가 들어서면 대이란 군사 행동을 재개하는 것이 타당하다(would make sense)'**고 발언해 12/6 이스라엘 연정 시한 직전 중동 긴장을 재점화했습니다(Avi-Go·Time). 미 중부사령부(CENTCOM)는 대이란 해상봉쇄로 이미 **160척 이상의 상선을 회항 차단**했다고 밝혔습니다.",
-            "동시에 미국의 직접 방위 보장에 불안을 느낀 걸프 지역에서는 **'메카 공동방위협정'에 따라 파키스탄이 사우디 아라비아에 공식 병력 파병**을 개시했고(Chatham House·AA), NATO 내부에서는 중·러·이란·북한('CRINK') 연대에 맞서 **한국·일본·호주·뉴질랜드(IP4)와 방산 산업을 긴밀히 통합**하는 전략이 본격 논의되고 있습니다(Atlantic Council). 월요일 증시 눌림 시 **K-방산 대장주** 저가 매집의 가장 확실한 실물 근거입니다."
+            "12월 5일(현지시간) 미 캘리포니아 레이건 국방포럼(Reagan National Defense Forum)에 참석한 **존 랫클리프(John Ratcliffe) 미 CIA 국장은 '블라디미르 푸틴 러시아 대통령이 올겨울 우크라이나 전쟁의 외교적 종전에 나설 가능성은 낮다'**고 못 박았습니다(The Guardian·Kyiv Post·RFE/RL). 모스크바가 겨울철 에너지·전선 붕괴를 노리며 장기전을 고수하고 있어, 우크라이나가 겨울을 버텨내야 내년 봄에야 비로소 협상 여지가 생길 것이라는 미 정보당국의 냉정한 평가입니다.",
+            "동북아 전선에서도 굵직한 안보 이벤트가 잇따랐습니다. **김정은 북한 국무위원장이 시진핑 주석 초청으로 집권 이후 첫 중국 국빈 방문(12/1~3 · 톈진 산업시찰)**을 마치고 귀국해 북·중 전략·경제 밀착을 복원했으며 12월 말 최고인민회의 소집을 예고했습니다(한겨레·동아일보). 동시에 **중국 인민해방군(PLA)은 일본을 겨냥해 동중국해 전투준비 순찰**을 실시하며 역내 군사 긴장을 높였습니다(AEI).",
+            "중동(호르무즈 기뢰전·파키스탄군 사우디 파병)에 더해 우크라이나 겨울 장기전과 북·중 밀착·동중국해 긴장까지 3대 전선이 동시에 굳어지면서, NATO의 **IP4(한국 포함) 방산 통합**과 이번 주 목요일(12/10) 시행되는 한국의 **국방반도체법**이 맞물려 K-방산의 2027년 구조적 수혜가 더욱 뚜렷해졌습니다."
         ],
-        "previousImplication": "UN 안보리 상선 150건 피격 토의와 후티 리야드 공습을 짚으며 사이드카 급락으로 눌린 K-방산 대장주 분할 매집을 권고함 (12/04 이브닝).",
-        "newCatalyst": "12/4~5 영·EU·NATO 대러 최후통첩 & 루비오 분쟁 전이 경고 + 트럼프 '이스라엘 새 정부 대이란 재타격 타당' 발언 + 파키스탄군 사우디 공식 파병 + NATO-IP4(한국) 방산 통합 논의.",
-        "updatedImplication": "트럼프의 이스라엘 대이란 재타격 용인 발언과 파키스탄군의 사우디 공식 파병, 그리고 NATO의 **IP4(한국 포함) 방산 산업 통합 논의**는 K-방산이 단기 테마가 아니라 **글로벌 안보 아키텍처의 핵심 공급자**로 완전히 자리 잡았음을 의미함! 월요일(12/7) 증시 변동성으로 K-방산이 동반 눌릴 때 **한화에어로·LIG넥스원·현대로템·한화시스템**을 보유 현금 20%로 우선 분할 매집할 것.",
+        "previousImplication": "영·EU·NATO 대러 최후통첩과 파키스탄군 사우디 파병을 분석하며 월요일 K-방산 눌림목 매집을 권고함 (12/05 모닝).",
+        "newCatalyst": "12/05~06 미 CIA 랫클리프 국장 '푸틴 올겨울 종전협상 없다(내년 봄 분수령)' 단언 + 김정은 첫 중국 국빈 방중 완료 + 중국군 동중국해 대일 전투순찰.",
+        "updatedImplication": "최근 증시가 반도체 급등락에 쏠리며 K-방산이 단기 숨 고르기를 거쳤으나, **CIA 국장의 '올겨울 우크라 종전 불가' 공식 평가 + 북·중 밀착 + 12/10 한국 국방반도체법 시행**은 방산주 매도 명분이 전혀 없음을 입증함! 이번 주 변동성으로 K-방산 대장주(한화에어로·LIG넥스원·현대로템·한화시스템)가 눌릴 때마다 분할 매집하고 **KRX 금({{LIVE:gold}})** 방패를 유지할 것.",
         "implicationHistory": [
-            {"time": "12/05 08:00", "text": "🚨 영·EU·NATO 대러 최후통첩 + 트럼프 '이스라엘 대이란 재타격 타당' + 파키스탄군 사우디 공식 파병!"}
+            {"time": "12/05 08:00", "text": "🚨 영·EU·NATO 대러 최후통첩 + 트럼프 '이스라엘 대이란 재타격 타당' + 파키스탄군 사우디 공식 파병!"},
+            {"time": "12/06 20:00", "text": "🚨 미 CIA 국장 '푸틴 올겨울 종전협상 없다' 단언 + 김정은 첫 국빈 방중 & 중군 동중국해 순찰 — K-방산·금 프리미엄 고착!"}
         ],
         "actionPoints": [
-            "월요일(12/7) AI 쇼크 여파로 K-방산 대장주 동반 하락 시 'NATO-IP4 방산 통합·중동 방공' 근거로 적극 분할 매집",
-            "12/6 이스라엘 새 연정 마감 결과 및 대이란 군사 재개 변수 모니터링 — 비과세 KRX 금($3,820) 안전판 병행 유지"
+            "내일(12/7) 개장 및 12/9~10 FOMC 변동성 구간서 단기 숨 고르기 중인 K-방산 대장주(한화에어로·LIG넥스원·현대로템) 분할 매집",
+            "유럽·중동·동북아 3중 지정학 장기화 대비 비과세 KRX 금현물({{LIVE:gold}}) 포트폴리오 10~15% 안전판 유지"
         ],
-        "sources": ["NST / Just Security / FDD (Dec 4-5 UK/EU/NATO joint ultimatum to Russia; Rubio warns conflict risks metastasizing; Russian strike on Kyiv shopping mall)", "Avi-Go / Time / Chatham House / AA / Atlantic Council (Trump says renewed Israeli strikes on Iran would make sense under new government; CENTCOM turns back 160+ vessels; Pakistan deploys troops to Saudi under Mecca pact; NATO-IP4 defense integration against CRINK)"]
+        "sources": ["The Guardian / Kyiv Post / RFE/RL (Dec 5 Reagan National Defense Forum: CIA Director John Ratcliffe says Putin unlikely to negotiate diplomatically on Ukraine this winter; spring opening if Ukraine holds)", "AEI / 한겨레 / 동아일보 (PLA East China Sea combat readiness patrols vs Japan; Kim Jong Un concludes first China state visit Dec 1-3, Tianjin tour, late-Dec Supreme People's Assembly)"]
     },
     {
         "id": "agenda_119",
@@ -334,45 +335,46 @@ AGENDAS_EXTRA = [
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [호르무즈 F-16 '미군 아군 오사' 급반전! & 오늘(12/6) 이스라엘 연정 D-DAY!] 미 예비조사 '또 다른 미 F-16 오인 사격' 유력 + IRGC '미 무인 드론정(Saronic Corsair) 나포' 주장 & 아이젠코트 UTJ 막판 협상!",
-        "title": "[12/06 모닝·반전] 호르무즈 미 F-16 추락 '미군 아군 오사(Friendly Fire)' 유력 급반전! IRGC 미 무인정 나포 주장 & 오늘(12/6) 이스라엘 연정 최종 시한!",
-        "subtitle": "조종사 구출한 무인정 '사로닉 코세어(Saronic Corsair)' 실전 활약… 전면전 공포는 일부 완화 vs 이스라엘 새 정부 출범·이란 무인정 나포 변수 촉각!",
+        "deltaLabel": "🚨 [오늘(12/6) 이스라엘 정권교체 최종 시한 임박 & 호르무즈 F-16 '아군 오사' 반전!] 아이젠코트 'UTJ 타결 여부 무관하게 헤르초그 대통령에 비상 소수내각 출범 보고' 배수진 vs IRGC 미 무인정(코세어) 나포 주장!",
+        "title": "[12/06 이브닝·D-DAY] 이스라엘 아이젠코트 오늘(12/6) 연정 최종 시한 '비상 소수내각 강행' 배수진! 호르무즈 F-16 '아군 오사' 반전 속 중동 운명의 밤",
+        "subtitle": "초정통파 UTJ 막판 협상 불발 시에도 네타냐후 축출 강행·실패 시 조기총선… 월요일(12/7) 아침 개장 전 이스라엘 결과·WTI({{LIVE:wti}}) 방향타 주시!",
         "chartImage": "assets/charts/agenda_119.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/06 중동 4대 급반전 (호르무즈 F-16 아군 오사설 · 코세어 USV 나포 주장 · 오늘 이스라엘 연정 D-DAY)",
-            "subtitle": "미·이란 전면 보복전 공포를 키웠던 F-16 추락이 '아군 오사' 가능성으로 급선회한 가운데 오늘 이스라엘 새 정부 운명이 결정됨!",
-            "center_label": "F-16 '아군 오사' 반전!\n& 오늘 12/6 이스라엘 시한",
-            "badge_text": "HORMUZ TWIST",
+            "title": "12/06 일요일 밤 중동 4대 분수령 (이스라엘 아이젠코트 최종 보고 · F-16 아군 오사 · 코세어 USV)",
+            "subtitle": "오늘 밤 이스라엘 새 정부 출범(또는 조기총선) 여부가 트럼프의 '이스라엘 대이란 재타격 용인' 발언과 맞물려 중동 군사 시계를 결정!",
+            "center_label": "오늘 밤 이스라엘 결단!\n& F-16 '아군 오사' 반전",
+            "badge_text": "ISRAEL D-DAY",
             "nodes": [
-                {"title": "미 F-16 '아군 오사' 유력 반전", "metric": "미 예비조사 · 이란군 동일 주장", "desc": "초기 이란 SAM 격추 의혹에서 급선회! 미 예비조사와 이란 군사령부 모두 '또 다른 미 F-16 오인 사격' 가능성 거론!", "color": "#0284c7"},
-                {"title": "사로닉 코세어(USV) 구조 & 나포설", "metric": "무인정 2번째 실전 구조 · IRGC 주장", "desc": "조종사를 구출한 미 무인수상정 'Saronic Corsair' 위력 입증! 단 IRGC 해군은 통신 교란 후 미 코세어 무인정 나포를 주장", "color": "#d97706"},
-                {"title": "오늘(12/6) 이스라엘 연정 D-DAY", "metric": "아이젠코트 28일 시한 · UTJ 막판 딜", "desc": "초정통파 UTJ(하레디 징집 절충·재정위원장직) 라비 지도부 최종 결단 임박! 아이젠코트, 14일 연장 없이 오늘 정부 구성 보고 추진", "color": "#7c3aed"},
-                {"title": "월요일 원유·금·방산 파장", "metric": "WTI {{LIVE:wti}} · 금 {{LIVE:gold}} · K-방산", "desc": "아군 오사 판명 시 월요일 유가 전면전 폭등 공포는 완화 — 단 이스라엘 새 정부 출범·호르무즈 기뢰전·USV 무인방산 테마는 지속!", "color": "#059669"}
+                {"title": "오늘(12/6) 이스라엘 최종 보고", "metric": "아이젠코트 28일 시한 마감!", "desc": "초정통파 UTJ(하레디 징집 절충) 최종 응답 대기 속, 타결 불발 시에도 '비상 소수내각' 출범을 헤르초그 대통령에 보고하는 배수진!", "color": "#7c3aed"},
+                {"title": "새 정부 출범 vs 조기총선 갈림길", "metric": "네타냐후 축출 · 대이란 시계", "desc": "비상내각 인준 성공 시 네타냐후 정권 교체(대이란 군사 재개 변수!), 인준 실패 시 재차 조기총선 정국 돌입!", "color": "#e11d48"},
+                {"title": "호르무즈 F-16 '아군 오사' 반전", "metric": "미 예비조사 · 이란군 동일 주장", "desc": "초기 이란 SAM 격추 의혹에서 '타 미 F-16 오인 사격' 유력으로 급선회 ➔ 내일 아침 국제유가 전면전 갭상승 공포 일부 완화!", "color": "#0284c7"},
+                {"title": "사로닉 코세어(USV) 구조 & 나포설", "metric": "WTI {{LIVE:wti}} · 금 {{LIVE:gold}}", "desc": "미 무인정 코세어가 2번째 조종사 구조에 성공한 직후 IRGC가 통신 교란 나포를 주장 — 해상 무인방산·KRX 금 방패 유효!", "color": "#059669"}
             ]
         },
         "keyMetrics": [
-            {"label": "호르무즈 F-16 추락 급반전", "value": "'미군 아군 오사' 가능성 급부상", "change": "CBS·ClashReport: 미 예비조사서 타 F-16 오인 사격 유력 검토 · 이란 군사령부도 아군 오사 주장 ➔ 즉각 전면전 리스크 완화"},
-            {"label": "해상 무인정(USV) 전장 쟁탈전", "value": "사로닉 코세어 구조 vs IRGC 나포 주장", "change": "미 무인 드론정 코세어가 이번 분쟁 2번째 조종사 구조에 성공한 직후 IRGC 해군이 미 코세어 무인정 나포를 주장하며 긴장 지속"},
-            {"label": "오늘(12/6) 이스라엘 정권 교체 기로", "value": "아이젠코트 28일 시한 최종 마감!", "change": "UTJ 라비 지도부(하레디 징집 절충) 승인 여부 · 헤르초그 대통령 최종 보고 결과에 따라 대이란 군사 시계 재가동 여부 결정!"}
+            {"label": "오늘(12/6) 이스라엘 정치 데드라인", "value": "아이젠코트 '비상 소수내각' 배수진", "change": "The Guardian·JPost: UTJ 합류 지연 시에도 문호 열어둔 채 정부 구성 보고 추진(불발 시 조기총선 직행!)"},
+            {"label": "호르무즈 F-16 추락 급반전", "value": "'미군 아군 오사' 가능성 유력", "change": "CBS·ClashReport: 미 예비조사·이란군 모두 타 F-16 오인 사격 거론 ➔ 월요일 아침 유가 패닉 폭등 리스크 진정"},
+            {"label": "내일(12/7) 아침 개장 체크포인트", "value": "WTI {{LIVE:wti}}({{LIVE:wti_chg}}) · 금 {{LIVE:gold}}", "change": "이스라엘 최종 발표 결과 + 아시아장 선물 개장(내일 08:00 KST) 유가·금 반응 확인 후 차분히 대응!"}
         ],
         "facts": [
-            "12월 6일(일) 아침, 어제 전 세계를 긴장시켰던 오만 해안 인근 호르무즈 해협 **미 공군 F-16 전투기 추락 사건이 '미군 아군 오사(Friendly Fire)' 가능성으로 급반전**했습니다(CBS News·Clash Report). 미 국방부 후속 예비 검토에서 또 다른 미군 전투기의 오인 사격이 유력 원인으로 떠올랐으며, 이란 군사령부(카탐 알안비야) 역시 자국 방공망 데이터상 미 F-16 간 오인 사격이었다고 주장해 초기 '이란 SAM 격추' 보도를 뒤집었습니다.",
-            "비상 탈출한 조종사를 가장 먼저 구출해 헬기로 인계한 것은 **미군 무인수상드론정 '사로닉 코세어(Saronic Corsair)'**로, 이번 분쟁에서만 두 번째 미군 구조 작전에 성공하며 해상 무인체계(USV)의 실전 가치를 증명했습니다(OPB·House of Saud). 다만 직후 **이란 혁명수비대(IRGC) 해군이 통신을 교란해 미 코세어 무인정 1척을 나포했다고 주장**(Roya News)해 호르무즈 해상 긴장은 여전히 꺼지지 않았습니다.",
-            "한편 **오늘(12월 6일)은 이스라엘 야샤르당 대표 가디 아이젠코트의 반(反)네타냐후 연정 구성 28일 시한 마감일**입니다(Times of Israel·The Guardian). 아이젠코트는 초정통파 **UTJ(유대교토라연합)**에 하레디 병역 면제 절충안과 크네세트 재정위원장직을 제시해 라비 지도부(히르쉬·란다우)의 최종 결단을 기다리고 있으며, 14일 연장 없이 오늘 헤르초그 대통령에게 연정 구성 가능을 보고하려 총력전을 벌이고 있습니다."
+            "12월 6일(일) 저녁(이스라엘 현지 일요일 낮), **야샤르당 대표 가디 아이젠코트(Gadi Eisenkot)의 반(反)네타냐후 연정 구성 28일 대통령 위임 시한이 최종 마감**에 돌입했습니다(The Guardian·Jerusalem Post·TheJournal.ie). 초정통파 **UTJ(유대교토라연합)** 지도부와 신학교 학생 병역 면제 절충안을 두고 막판 마라톤 협상이 이어지는 가운데, 아이젠코트는 UTJ 최종 서명이 늦어지더라도 **확장 가능성을 열어둔 '비상 소수내각'을 출범시켜 네타냐후 내각을 교체하겠다고 헤르초그 대통령에게 통보할 태세**이며, 이마저 실패할 경우 조기총선이 불가피합니다.",
+            "한편 어제 중동 확전 공포를 키웠던 호르무즈 해협 인근 **미 공군 F-16 전투기 추락은 미 국방부 예비검토와 이란 군사령부(카탐 알안비야) 모두 '또 다른 미 F-16에 의한 아군 오사(Friendly Fire)' 가능성**을 거론하며 급반전됐습니다(CBS News·Clash Report).",
+            "다만 조종사를 구출한 **미 무인수상드론정 '사로닉 코세어(Saronic Corsair)'** 1척을 **이란 혁명수비대(IRGC) 해군이 통신 교란으로 나포했다고 주장**(Roya News)하고, CENTCOM의 이란 기뢰 무인정 격파까지 이어져 호르무즈 긴장은 여전히 진행형입니다. **내일 아침(12/7) 개장 전 이스라엘 최종 결과와 국제유가(WTI {{LIVE:wti}})·금({{LIVE:gold}}) 선물 시초가**를 반드시 점검해야 합니다."
         ],
-        "previousImplication": "어제 저녁 호르무즈 F-16 추락(이란 SAM 격추 의혹)과 CENTCOM 기뢰 무인정 격파로 월요일 유가·금 스파이크 경보를 발령함 (12/05 이브닝).",
-        "newCatalyst": "12/06 호르무즈 F-16 추락 '미군 아군 오사' 유력 급반전 + 사록닉 코세어 USV 2번째 실전 구조 & IRGC 나포 주장 + 오늘(12/6) 이스라엘 아이젠코트 연정 마감 D-DAY.",
-        "updatedImplication": "F-16 추락이 이란 미사일 격추가 아닌 **아군 오사로 가닥이 잡히면 월요일(12/7) 개장 직후 국제유가(WTI {{LIVE:wti}}) 전면전 갭상승·증시 패닉 위험은 한숨 돌리게 됨!** 다만 **IRGC의 미 무인정 나포 주장·호르무즈 기뢰전·오늘(12/6) 이스라엘 새 정부 출범 여부**가 남아 있고, 미군 조종사 구조에 빛난 **해상 무인함정(USV) · K-방산 · 비과세 KRX 금현물({{LIVE:gold}})**의 중장기 수혜 논리는 오히려 더욱 선명해짐.",
+        "previousImplication": "아침 호르무즈 F-16 '아군 오사' 급반전과 오늘 이스라엘 UTJ 막판 협상을 분석함 (12/06 모닝).",
+        "newCatalyst": "12/06 일요일 저녁 이스라엘 아이젠코트, UTJ 최종 타결 여부와 무관하게 헤르초그 대통령에 '비상 소수내각' 추진 통보 배수진(불발 시 조기총선).",
+        "updatedImplication": "F-16 추락의 아군 오사 반전 덕분에 **월요일(12/7) 아침 국제유가(WTI {{LIVE:wti}}) 전면전 폭등 공포는 크게 누그러짐!** 이제 오늘 밤(한국 새벽) 확정될 **이스라엘 새 정부 출범(또는 조기총선) 결과**가 대이란 군사 시계를 좌우할 핵심 변수이므로, **KRX 금현물({{LIVE:gold}}) 10~15% 안전판**을 유지하며 내일 아침 개장 반응을 차분히 확인한 뒤 K-방산·해상 무인함정(USV) 눌림목을 선별할 것.",
         "implicationHistory": [
             {"time": "12/05 20:00", "text": "🚨 호르무즈 미 F-16 추락(이란 SAM 격추 의혹 · 무인 드론정 구조) + 이란 기뢰 무인정 격파 & 내일(12/6) 이스라엘 연정 시한!"},
-            {"time": "12/06 08:00", "text": "🔄 F-16 추락 '미군 아군 오사' 유력 급반전(전면전 갭상승 완화) vs IRGC 코세어 무인정 나포 주장 & 오늘(12/6) 이스라엘 연정 최종 마감!"}
+            {"time": "12/06 08:00", "text": "🔄 F-16 추락 '미군 아군 오사' 유력 급반전(전면전 갭상승 완화) vs IRGC 코세어 무인정 나포 주장 & 오늘(12/6) 이스라엘 연정 마감!"},
+            {"time": "12/06 20:00", "text": "🚨 이스라엘 아이젠코트 오늘 최종 시한 '비상 소수내각 강행' 배수진(실패 시 조기총선) — 내일 아침 유가·금 개장 체크!"}
         ],
         "actionPoints": [
-            "오늘(12/6) 밤 이스라엘 아이젠코트의 헤르초그 대통령 연정 보고 결과(새 정부 출범 vs 14일 연장) 및 미 국방부 F-16 최종 조사 결과 확인",
-            "월요일(12/7) 아군 오사 반전으로 유가 패닉 완화 시 추격 매수 자제 — K-방산·해상 무인함정(USV) 대장주 눌림목 선별 & KRX 금({{LIVE:gold}}) 유지"
+            "내일(12/7) 08:00 아시아 선물 개장 전 이스라엘 아이젠코트-헤르초그 최종 결과(비상내각 vs 조기총선) 확인",
+            "아군 오사 반전으로 유가 급등 공포 완화 시 원유 추격 금지 — K-방산·무인함정(USV) 눌림목 선별 & KRX 금({{LIVE:gold}}) 유지"
         ],
-        "sources": ["CBS News / Clash Report / OPB / Roya News (Dec 5-6 preliminary U.S. review & Iran Khatam al-Anbiya point to potential U.S. friendly fire in F-16 crash near Hormuz; pilot rescued by Saronic Corsair USV drone boat; IRGC Navy claims seizure of U.S. Corsair USV)", "Times of Israel / The Guardian / Arab News (Dec 6 Israel 28-day coalition mandate deadline for Gadi Eisenkot; marathon UTJ conscription talks awaiting rabbinical decision; reporting to President Herzog today)"]
+        "sources": ["The Guardian / Jerusalem Post / TheJournal.ie (Dec 6 Israel coalition deadline: Gadi Eisenkot ready to notify President Herzog of government formation, prepared to pursue emergency minority cabinet if UTJ talks stall, with new elections as fallback)", "CBS News / Clash Report / OPB / Roya News (U.S. F-16 crash near Hormuz preliminary review points to friendly fire; Saronic Corsair USV rescue & IRGC seizure claim)"]
     },
     {
         "id": "agenda_120",
@@ -466,5 +468,51 @@ AGENDAS_EXTRA = [
             "12/9(수) 브로드컴 Q4 실적(AI 가이던스)과 엔비디아 10-Q 정상 제출 여부를 동시 확인한 뒤 12/10~11 분할 매집 집행"
         ],
         "sources": ["Morningstar / TradingView / Invezz / Motley Fool (Morgan Stanley analyst Joseph Moore swaps Top Semiconductor Pick from Nvidia to Broadcom ahead of Dec 9 earnings; Broadcom targets $115B FY27 / $230B FY28 AI semiconductor revenue)", "Dealroom / SemiAnalysis / Ornn / VLSI.kr (Blackwell B200/B300/GB300 GPU rental prices dip ~10% in Nov; Ornn B200 median high-$8/GPU-hr; Elon Musk highlights split between small inference vs scarce mega-training clusters)", "NVIDIA Official / Fortune / BigGo (Nvidia creates first-ever Chief Compliance Officer role & permanent board trade compliance committee reporting to Jensen Huang and Board)"]
+    },
+    {
+        "id": "agenda_122",
+        "asOfDate": "2026-12-06",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🚨 [내일(12/7) 개장 K-반도체 초핵심 변수!] 트럼프 레이건 국방포럼 '한국·일본 콕 집어 100~300% 징벌 관세' 압박 vs 한국 12/10(목) '국방반도체법' 전격 시행(R&D 100% 지원·인증제)!",
+        "title": "[12/06 이브닝·신규] 트럼프 '한국·일본 100~300% 반도체 관세' 재압박(미국 공장 증설 요구) vs 한국 12/10 '국방반도체법' 전격 시행: 내일(12/7) 삼성·SK·방산칩 대응법",
+        "subtitle": "TSMC 애리조나 착공과 맞물려 삼성전자·SK하이닉스 대미 투자 압박 극대화… 한편 국내 방산용 반도체는 R&D 전액 지원·3년 인증 혜택 개막!",
+        "chartImage": "assets/charts/agenda_122.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/06 한·미 반도체 4대 정책 격돌 (트럼프 100~300% 관세 위협 vs 한국 12/10 국방반도체법 시행)",
+            "subtitle": "미국 내 공장 현지화 압박은 K-메모리 단기 노이즈인 반면, 12/10 국방반도체법 시행은 국내 방산·시스템반도체 생태계에 직통 정책 호재!",
+            "center_label": "트럼프 100~300% 관세!\nvs 12/10 국방반도체법",
+            "badge_text": "CHIP TARIFF & LAW",
+            "nodes": [
+                {"title": "트럼프 한국·일본 정조준 관세", "metric": "미국 비현지화 시 100~300%", "desc": "레이건 국방포럼 기조연설서 한국·일본·중국·멕시코·캐나다를 콕 집어 미국 공장 미건설 기업에 100·200·300% 징벌 관세 경고!", "color": "#e11d48"},
+                {"title": "삼성·SK 대미 공장 압박 vs 초저PER", "metric": "삼성 1Q×4 {{LIVE:samsung_per1qx4}} · SK 4Q {{LIVE:skhynix_per4q}}", "desc": "TSMC 애리조나 증설과 맞물려 삼성 테일러·SK 인디애나 투자 확대 압박 가중! 단 양사 모두 이미 미국 거점 확보 & PER 4~5배대 초저평가!", "color": "#d97706"},
+                {"title": "한국 '국방반도체법' 12/10 전격 시행", "metric": "R&D 전액 지원 · 3년 인증·우선 반영", "desc": "12월 10일 하위법령 본격 시행! 연구개발비 전액 지원 원칙·국방반도체 인증제(유효 3년) 및 우선 채택·지체상금 감면까지 전폭 지원!", "color": "#059669"},
+                {"title": "스페이스X NROL-132 & 락업 주시", "metric": "팔콘9 21회 재사용 · 락업 만료 임박", "desc": "스페이스X는 미 정찰위성 NROL-132 발사·21회 착륙 성공! 한편 월가는 스페이스X 주요 주식 보호예수(락업) 만료 수급도 예의주시!", "color": "#0284c7"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "트럼프 레이건 국방포럼 관세 위협", "value": "한국·일본 등 100%·200%·300% 관세", "change": "미국 공장·미국인 고용 없이 미국 시장 판매 시 업종별 초고율 관세 경고 — 삼성·SK 대미 추가 투자 압박!"},
+            {"label": "한국 12/10 국방반도체법 본격 시행", "value": "R&D 전액 지원 + 3년 인증 + 제재 감면", "change": "첨단 무기체계 핵심 국방반도체 자립화 법안 12/10(목) 발효 ➔ 국내 방산전자·시스템반도체·소부장 직통 수혜!"},
+            {"label": "K-메모리 밸류에이션 안전마진", "value": "삼성전자 1Q×4 {{LIVE:samsung_per1qx4}} / SK하이닉스 4Q {{LIVE:skhynix_per4q}}", "change": "관세 수사(修辭)로 내일(12/7) 흔들려도 삼성 테일러·SK 인디애나 미국 거점 + 4배대 PER 안전마진 확고!"}
+        ],
+        "facts": [
+            "내일(12월 7일) 한국 증시 개장을 앞두고 삼성전자·SK하이닉스에 직결되는 **트럼프 대통령의 초강경 관세 발언**이 부각되고 있습니다. 트럼프 대통령은 미 레이건 국방포럼 기조연설에서 **대미 무역흑자국으로 한국·일본·중국·멕시코·캐나다를 직접 거명**하며, 미국 내 공장을 짓고 미국 노동자를 고용하지 않고 미국에 제품을 팔려는 기업에는 **업종에 따라 100%, 200%, 최대 300%의 징벌적 관세**를 매기겠다고 경고했습니다(매일경제·코리아헤럴드·조선일보).",
+            "TSMC의 애리조나 초대형 착공 행보와 맞물린 이번 발언은 **삼성전자({{LIVE:samsung}})와 SK하이닉스({{LIVE:skhynix}})**에 미국 내 제조·패키징 투자를 더욱 늘리라는 압박입니다. 다만 삼성(텍사스 테일러 팹)과 SK하이닉스(인디애나 HBM 패키징 거점) 모두 이미 대규모 미국 현지 투자를 진행 중이며, AI 데이터센터 필수재인 HBM은 대체 불가 영역이어서 관세 위협은 실제 부과보다 협상 지렛대 성격이 강합니다.",
+            "한편 국내에서는 첨단 무기체계용 반도체의 국산화·생태계 조성을 위한 **'국방반도체 육성 및 지원에 관한 법률(국방반도체법)' 하위법령이 이번 주 목요일(12월 10일) 본격 시행**됩니다(데일리디펜스·문화일보·Seoulz). **연구개발(R&D) 사업비 전액 지원 원칙, 유효기간 3년의 국방반도체 인증제 및 무기체계 우선 반영, 사업 지연 시 지체상금 감면**이 가동돼 방산전자·국방 시스템반도체·소부장 밸류체인에 강력한 정책 모멘텀을 제공합니다."
+        ],
+        "previousImplication": "코스피 사이드카 급락 속에서 삼성전자·SK하이닉스의 4~5배대 극강 저평가를 확인하며 12/9~10 슈퍼데이 분할 매집을 권고함 (12/05).",
+        "newCatalyst": "12/06 트럼프 레이건 국방포럼 '한국·일본 등 비현지화 기업 100~300% 관세' 재압박 부각 + 한국 12/10(목) '국방반도체법'(R&D 전액지원·3년 인증) 전격 시행 확정.",
+        "updatedImplication": "트럼프의 **100~300% 관세 발언**으로 내일(12/7) 장 초반 K-메모리가 출렁이더라도, **삼성(테일러)·SK(인디애나)는 이미 미국 현지화 트랙에 올라탄 데다 1Q×4 {{LIVE:samsung_per1qx4}}·4Q {{LIVE:skhynix_per4q}}라는 역사적 저평가 방어선**을 보유함! 단기 관세 노이즈에 흔들리지 말고 **12/9~10 FOMC·브로드컴 통과 구간서 K-메모리 분할 매집 + 12/10 국방반도체법 수혜(한화시스템·LIG넥스원·국방 반도체 소부장)**를 병행 주목할 것!",
+        "implicationHistory": [
+            {"time": "12/06 20:00", "text": "🚨 트럼프 레이건 국방포럼 '한국·일본 100~300% 관세' 압박 vs 한국 12/10(목) '국방반도체법(R&D 전액지원)' 전격 시행!"}
+        ],
+        "actionPoints": [
+            "내일(12/7) 트럼프 관세 발언 여파로 삼성전자({{LIVE:samsung}})·SK하이닉스({{LIVE:skhynix}}) 장 초반 변동성 확대 시 공포 매도 금지(12/10~11 분할 매집 대기)",
+            "12/10(목) 국방반도체법 본격 시행 — 한화시스템·LIG넥스원 및 국내 방산용 시스템반도체·신뢰성 인증 관련주 중장기 수혜 점검"
+        ],
+        "sources": ["매일경제 / 코리아헤럴드 / 조선일보 (Reagan National Defense Forum: Trump names South Korea, Japan, China, Mexico, Canada; threatens 100%-300% tariffs on companies without U.S. factories, pressuring Samsung & SK Hynix)", "데일리디펜스 / 문화일보 / Seoulz (South Korea Defense Semiconductor Act subordinate legislation takes effect Dec 10: 100% R&D subsidy principle, 3-year certification & priority adoption, liquidated damage waivers)", "Space.com / Longbridge (SpaceX Falcon 9 NROL-132 launch & 21st booster landing; upcoming SpaceX stock lock-up expiration watch)"]
     }
 ]
