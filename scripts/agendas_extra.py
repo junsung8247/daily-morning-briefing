@@ -53,94 +53,51 @@ AGENDAS_EXTRA = [
     },
     {
         "id": "agenda_112",
-        "asOfDate": "2026-12-06",
+        "asOfDate": "2026-12-07",
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 [극단 공포 2~8점서 일요일 기술적 반등!] 누적 청산 '$43억+'·$40.8K 저점 후 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 반등! — 파이어블록스 PQB 초안 가속 vs DWF '스트래티지·내일 ETF 수급이 진바닥 관건!'",
-        "title": "[12/06 이브닝·반등시험] 크립토 공포지수 '2~8' 저점서 {{LIVE:btc}}({{LIVE:btc_chg}}) 반등! 파이어블록스 PQB 초안 vs 스트래티지·월요일 ETF 베이시스 잔여물량",
-        "subtitle": "주말 숏커버링 반등으로 6,000만 원선($45~46K) 재도전… 얇은 주말 호가 추격 금지, 내일(12/7) 미국장 현물 ETF 유출 진정 확인 필수!",
+        "deltaLabel": "🟡 [월요일 아침 6,000만 원선 탈환!] 공포 2~8점·$40.8K 저점서 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 강반등! — 오늘 밤 미 현물 ETF 개장 수급 & 12/9 FOMC가 $46K 돌파 진바닥 시험대!",
+        "title": "[12/07 모닝·반등시험] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}}) 6,000만 원선 탈환·$46K 문턱! 오늘 밤 미 현물 ETF 베이시스 청산 종료 여부가 진바닥 분수령",
+        "subtitle": "주말 숏커버링·파이어블록스 PQB 초안에 6,000만 원 회복… 오늘 밤 미국장 기관 ETF 수급·스트래티지 방어·12/9 FOMC 확인 전 추격 금지!",
         "chartImage": "assets/charts/agenda_112.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/06 일요일 저녁 비트코인 반등({{LIVE:btc}}) 4대 검증 포인트 (공포 2~8 · PQB · 스트래티지 · ETF)",
-            "subtitle": "$40.8K 저점·누적 청산 $43억+ 직후 반등이 나왔으나 진바닥 확정에는 월요일 ETF 유출 둔화·스트래티지 방어·12/9 FOMC가 필수!",
-            "center_label": "$40.8K 저점 반등!\n{{LIVE:btc}} ({{LIVE:btc_chg}})",
-            "badge_text": "BOUNCE TEST",
+            "title": "12/07 월요일 아침 비트코인 6,000만 원 탈환({{LIVE:btc}}) 4대 검증 포인트 (ETF · PQB · 스트래티지 · FOMC)",
+            "subtitle": "$40.8K 저점·누적 청산 $43억+ 직후 강반등이 나왔으나 진바닥 확정에는 오늘 밤 미 ETF 유출 둔화·스트래티지 방어·12/9 FOMC가 필수!",
+            "center_label": "6,000만 탈환 · $46K 문턱!\n{{LIVE:btc}} ({{LIVE:btc_chg}})",
+            "badge_text": "6,000만 RECLAIM",
             "nodes": [
-                {"title": "공포 2~8 바닥서 기술적 반등", "metric": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "desc": "누적 청산 $43억+·장중 $40.8K($40,833) 저점·공포지수 2~8점 극단 과매도 직후 주말 숏커버링 반등으로 6,000만 원선 타진!", "color": "#0284c7"},
-                {"title": "파이어블록스 'PQB' 초안 가속", "metric": "오픈소스 양자내성 비트코인", "desc": "기관 수탁사 파이어블록스의 PQB 초안·코어 개발진 2027초 PQC 논의·NIST 격자 표준 신뢰 재확인으로 양자 공포 일부 진정!", "color": "#059669"},
-                {"title": "DWF '스트래티지 생존이 관건'", "metric": "기업 트레저리 · 베이시스 청산", "desc": "DWF랩스: 스트래티지 등 대형 비트코인 보유 기업의 강제 청산 회피와 월요일 헤지펀드 ETF 베이시스 청산 종료가 진바닥 조건!", "color": "#d97706"},
-                {"title": "월요일 ETF · $46K · KRX 금", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "주말 얇은 호가 반등 추격 금지 — 내일 ETF 순유출 중단·12/9 FOMC·일봉 $46K 안착 확인 전 관망(KRX 금 방패 유지)!", "color": "#e11d48"}
+                {"title": "6,000만 원선 탈환 · $46K 육박", "metric": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "desc": "누적 청산 $43억+·$40.8K 저점·공포지수 2~8점 극단 과매도 직후 주말 강반등으로 6,000만 원선 회복 및 $46K 문턱 돌파 시도!", "color": "#0284c7"},
+                {"title": "파이어블록스 'PQB' 초안 가속", "metric": "오픈소스 양자내성 비트코인", "desc": "기관 수탁사 파이어블록스의 PQB 초안·코어 개발진 2027초 PQC 논의·NIST 격자 표준 신뢰 재확인으로 양자 패닉 일부 진정!", "color": "#059669"},
+                {"title": "오늘 밤 미 현물 ETF 수급 시험대", "metric": "헤지펀드 베이시스 잔여물량 주시", "desc": "지난주 ETF 대규모 유출을 촉발한 헤지펀드 베이시스 트레이드 청산이 오늘 밤(12/7) 미국장 개장서 진정되는지 여부가 핵심!", "color": "#d97706"},
+                {"title": "스트래티지 · 12/9 FOMC · KRX 금", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "DWF랩스 '스트래티지 등 기업 보유사 방어 필수' + 12/9 FOMC 통과 확인 전 추격 매수 금지(KRX 금 방패 유지)!", "color": "#e11d48"}
             ]
         },
         "keyMetrics": [
-            {"label": "일요일 저녁 BTC 반등 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "바이낸스 $40.8K 저점·공포지수 2~8점 바닥 찍고 기술적 반등 — 일봉 $46K(6,000만 원선) 안착이 1차 관문!"},
-            {"label": "PQC 대응 vs 기업 재무 변수", "value": "파이어블록스 PQB 초안 / 스트래티지 관전", "change": "기관 수탁·NIST의 PQC 대응 가속 vs DWF랩스 '스트래티지 등 기업 보유사 강제 언와인딩 회피 필수'"},
+            {"label": "월요일 아침 BTC 반등 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "주말 $40.8K 저점·공포지수 2~8점 바닥 찍고 6,000만 원선 탈환 — 일봉 $46K 안착이 1차 안정화 관문!"},
+            {"label": "오늘 밤 미국장 핵심 체크", "value": "미 현물 ETF 유출 둔화 여부", "change": "글래스노드가 지목한 헤지펀드 베이시스 청산 종료 여부 & DWF랩스 지적 스트래티지 재무 건전성 확인 필수"},
             {"label": "실물 금과 분리 관리 원칙", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "양자·파생 청산 리스크 0% 실물 금의 압도적 방어력 ➔ KRX 금현물(10~15%) 방패와 철저 분리 관리"}
         ],
         "facts": [
-            "12월 6일(일) 저녁, 지난 한 주간 26% 가까이 폭락하며 바이낸스 기준 **$40.8K($40,833) 저점·공포탐욕지수 2~8점·누적 청산 $43억+**을 기록했던 비트코인이 주말 숏커버링 반등에 힘입어 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**까지 회복했습니다(FinanceFeeds·Pluang).",
-            "공포의 진원지였던 양자내성암호(PQC) 이슈에 대해 기관 수탁사 **파이어블록스(Fireblocks)의 오픈소스 양자내성 비트코인(PQB) 초안** 공개와 NIST의 격자 기반 PQC 표준 신뢰 재확인이 투자심리를 일부 진정시켰습니다(PostQuantum·CryptoSlate·NIST).",
-            "그러나 **DWF랩스**는 진정한 대바닥이 확인되려면 **스트래티지(Strategy) 등 대형 기업 보유자들의 유동성 방어(강제 청산 회피)**가 필수적이라고 짚었고(Pluang), **글래스노드**가 지목한 **기관 헤지펀드 베이시스 트레이드 잔여 청산 물량**이 내일(12/7) 미국 현물 ETF 개장 직후 다시 출회할 수 있습니다. 주말 반등 추격을 참고 **내일 ETF 수급·12/9 FOMC·$46K 안착**을 먼저 확인해야 합니다."
+            "12월 7일(월) 아침, 지난주 26% 가까이 급락하며 **$40.8K 저점·공포탐욕지수 2~8점·누적 청산 $43억+**을 기록했던 비트코인이 주말 숏커버링 반등에 힘입어 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**까지 올라서며 6,000만 원선을 탈환하고 $46K 저항선 문턱을 두드리고 있습니다.",
+            "공포의 진원지였던 양자내성암호(PQC) 이슈에 대해 기관 수탁사 **파이어블록스(Fireblocks)의 오픈소스 양자내성 비트코인(PQB) 초안**과 NIST의 격자 기반 PQC 표준 신뢰 재확인이 투자심리를 진정시켰습니다(PostQuantum·CryptoSlate).",
+            "그러나 진짜 승부는 **오늘 밤(12/7) 미국 정규장 개장과 함께 재개되는 비트코인 현물 ETF 수급**입니다. **글래스노드**가 지목한 **기관 헤지펀드 베이시스 트레이드 잔여 청산 물량**이 오늘 밤 추가로 쏟아지는지, DWF랩스가 경고한 **스트래티지(Strategy) 등 대형 보유 기업**이 유동성 위기를 넘기는지가 관건입니다. **오늘 밤 ETF 수급·12/9 FOMC·일봉 $46K 안착**을 먼저 확인해야 합니다."
         ],
-        "previousImplication": "아침 누적 청산 $43억+·공포지수 2~8·기관 베이시스 청산에서 월~수 추격 물타기 자제를 권고함 (12/06 모닝).",
-        "newCatalyst": "12/06 일요일 저녁 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 기술적 반등 + 파이어블록스 오픈소스 PQB 초안 + DWF랩스 '스트래티지 생존이 진바닥 관건' 진단.",
-        "updatedImplication": "공포지수 **2~8점** 극단 과매도 직후 **{{LIVE:btc}}({{LIVE:btc_chg}})** 반등이 나왔으나, 주말 얇은 거래량 반등에 올라타는 것은 위험함! **내일(12/7) 미국 현물 ETF 개장 시 베이시스 청산 유출이 눈에 띄게 줄어드는지 + 12/9 FOMC 통과**를 확인한 뒤 무레버리지 현물 분할 매집으로 전환할 것.",
+        "previousImplication": "어제 저녁 일요일 반등에서 주말 얇은 호가 추격을 참고 월요일 ETF 수급 확인을 권고함 (12/06 이브닝).",
+        "newCatalyst": "12/07 월요일 아침 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 탈환 및 $46K 테스트 돌입 — 오늘 밤 미국 현물 ETF 개장 수급 검증 대기.",
+        "updatedImplication": "공포지수 **2~8점** 극단 바닥에서 **{{LIVE:btc}}({{LIVE:btc_chg}})**까지 빠르게 회복했으나, 주말 얇은 거래량 반등 직후 **오늘 밤(12/7) 미국 현물 ETF 개장 시 잔여 베이시스 매도세**가 나올 수 있음! **오늘 밤 ETF 유출이 눈에 띄게 줄어드는지 + 12/9 FOMC 통과**를 확인한 뒤 무레버리지 현물 분할 매집으로 전환할 것.",
         "implicationHistory": [
-            {"time": "12/05 20:00", "text": "🚨 누적 청산 $37~38억(롱 90%)·BTC $42~44K 추락! 일봉 $46K 회복이 진정 관문!"},
             {"time": "12/06 08:00", "text": "🚨 누적 청산 $43억+ · 공포지수 2~8! 간밤 $40.8K 저점 배후 '기관 베이시스 트레이드 청산' 확인!"},
-            {"time": "12/06 20:00", "text": "🟡 일요일 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 반등 시도! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지 시험대!"}
+            {"time": "12/06 20:00", "text": "🟡 일요일 기술적 반등 시도! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지 시험대!"},
+            {"time": "12/07 08:00", "text": "🟡 월요일 아침 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원 탈환·$46K 문턱! 오늘 밤 미 현물 ETF 수급이 진바닥 분수령!"}
         ],
         "actionPoints": [
-            "주말 얇은 호가 반등({{LIVE:btc_chg}}) 추격 매수·선물/2배 ETF/알트코인 영구 배제",
-            "월요일(12/7) 미 현물 ETF 베이시스 청산 종료 여부 · 스트래티지 건전성 · 12/9 FOMC · 일봉 $46K 안착 확인 후 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
+            "6,000만 원 탈환({{LIVE:btc_chg}}) 추격 매수·선물/2배 ETF/알트코인 영구 배제",
+            "오늘 밤(12/7) 미 현물 ETF 베이시스 청산 종료 여부 · 스트래티지 건전성 · 12/9 FOMC · 일봉 $46K 안착 확인 후 분할(KRX 금 {{LIVE:gold}} 유지)"
         ],
-        "sources": ["FinanceFeeds / Pluang / PostQuantum / CryptoSlate / NIST (Dec 6 BTC rebounds off $40,833 Binance low; Fireblocks Post-Quantum Bitcoin PQB open-source draft; DWF Labs flags Strategy/corporate treasuries survival as key to definitive bottom)"]
-    },
-    {
-        "id": "agenda_113",
-        "asOfDate": "2026-12-04",
-        "category": "frontier",
-        "categoryLabel": "미래기술 · 우주 · 로봇 · 원전 · 바이오",
-        "importance": "CRITICAL",
-        "deltaStatus": "NEW",
-        "deltaLabel": "🚀 '양자보안 대지진' 수혜주 대폭발! 팔로알토 네트웍스 '+14%'(52주 신고가)·시스코 '+7.5%' 폭등 vs 레거시 AI SW 붕괴(C3.ai '-34%+') + 로크웰×NVDA 오프라인 공장 AI 에이전트 공개!",
-        "title": "[12/04 모닝·속보] 미 NSA·8대 빅테크 PQC 경고 ➔ 팔로알토 +14%·시스코 +7.5% '양자 사이버보안' 대폭발 vs C3.ai -34% SW 붕괴 & 공장 오프라인 AI 에이전트",
-        "subtitle": "AI 암호 돌파 경고가 크립토엔 악재·사이버보안엔 수십조 원 교체 슈퍼사이클 기폭제! Alice & Bob·HPE 양자동맹 & 로크웰×NVDA 공장 AI 가속!",
-        "chartImage": "assets/charts/agenda_113.svg",
-        "chartConfig": {
-            "type": "bar",
-            "title": "12/03 뉴욕 '양자보안(PQC) vs 레거시 AI SW' 극명한 주가 양극화 (%)",
-            "subtitle": "8대 빅테크 PQC 전환 촉구에 팔로알토(+14%)·시스코(+7.5%)·앤트로픽(+8.3%) 폭등 vs 실적 가이던스 철회한 C3.ai(-34%) 붕괴!",
-            "categories": ["팔로알토(PANW)", "앤트로픽(ANT)", "시스코(CSCO)", "AMD(AI칩)", "비트코인(BTC)", "C3.ai(가이던스철회)"],
-            "series_name_1": "12월 3일 주요 종목·자산 등락률 (%)",
-            "values_1": [14.0, 8.28, 7.5, 7.14, -9.4, -34.0],
-            "color_1": "#0284c7",
-            "unit": "%"
-        },
-        "keyMetrics": [
-            {"label": "양자 사이버보안 대폭발", "value": "팔로알토 +14% · 시스코 +7.5%", "change": "NSA·CISA + 8대 빅테크 PQC 전환 공동성명 직후 크라우드스트라이크·클라우드플레어·지스케일러 동반 급등!"},
-            {"label": "레거시 AI SW 옥석 가리기", "value": "C3.ai -34%+ 폭락 · CRM 약세", "change": "C3.ai 2027 회계연도 가이던스 전격 철회 쇼크 · 세일즈포스(CRM) 부진 전망 ➔ 실적 없는 AI SW 퇴출 가속"},
-            {"label": "양자·피지컬 AI 산업 진전", "value": "Alice & Bob(HPE 동맹) · 로크웰×NVDA", "change": "고양이 큐비트(Alice & Bob) HPE 양자동맹 합류 + 로크웰×NVDA 공장용 100% 오프라인 AI 에이전트 시연!"}
-        ],
-        "facts": [
-            "12월 3일(현지시간) 뉴욕 증시에서 **미국 NSA·CISA·8대 빅테크의 양자내성암호(PQC) 조기 전환 공동성명**은 가상자산에는 악재였지만, **글로벌 사이버보안·네트워크 보안 업종에는 수십조 원 규모의 인프라 교체 슈퍼사이클 기폭제**로 작용했습니다(Nasdaq·Seeking Alpha·TradingKey). **팔로알토 네트웍스(PANW)가 하루 만에 +14% 이상 폭등해 52주 신고가**를 경신했고, **시스코(CSCO +7.5%)·크라우드스트라이크·클라우드플레어·지스케일러**가 일제히 급등했습니다.",
-            "정반대로 실질 매출이 뒷받침되지 않는 구세대 AI 소프트웨어 기업들은 처참한 옥석 가리기를 맞았습니다. **C3.ai(AI)는 2027 회계연도 실적 가이던스를 전격 철회하며 하루 만에 -34% 이상 폭락**했고, **세일즈포스(CRM)** 역시 부진한 전망으로 하락 압력을 받았습니다(Nasdaq·Motley Fool).",
-            "한편 프런티어 테크 현장에서는 양자컴퓨팅 스타트업 **Alice & Bob**이 HPE 주도의 **양자 스케일링 동맹(QSA)**에 합류해 오류내성 고양이 큐비트와 기업용 AI·HPC 결합에 나섰고(The Quantum Insider), GTC 워싱턴에서는 **로크웰 오토메이션과 엔비디아**가 공장 데이터가 외부로 전혀 나가지 않는 **100% 오프라인 산업용 PC 기반 에이전틱 AI(로컬 Nemotron ➔ PLC 코드 자동 생성)**를 시연해 피지컬 AI 제조 도입의 최대 장벽이던 보안 문제를 정면 돌파했습니다(24/7 Wall St)."
-        ],
-        "previousImplication": "러시아 우주·사이버 위협 고조에 전통 K-방산을 넘어 사이버보안으로 안보 포트폴리오를 질적 확장할 것을 권고함 (12/01).",
-        "newCatalyst": "12/3 NSA·8대 빅테크 PQC 전환 촉구 ➔ 팔로알토 +14%·시스코 +7.5% 사이버보안 폭등 vs C3.ai -34% SW 붕괴 & 로크웰×NVDA 오프라인 공장 AI 시연.",
-        "updatedImplication": "어제까지의 추상적 테마였던 **'양자내성암호(PQC) 사이버보안 교체'**가 미국 정부·8대 빅테크 공식 선언으로 **기업 필수 IT 지출(Non-Discretionary CapEx)**로 격상됨! 실체 없는 중소 AI 소프트웨어(C3.ai -34%)는 철저히 배제하고, **사이버보안 글로벌 1등주(PANW·CRWD·CSCO · CIBR/HACK ETF)**를 급등 직후 추격 대신 조정 시 장기 안보 코어로 편입할 최적의 구조적 모멘텀임!",
-        "implicationHistory": [
-            {"time": "12/04 08:00", "text": "🚀 NSA·8대 빅테크 PQC 공동성명 ➔ 팔로알토 +14%·시스코 +7.5% 양자보안 대폭발 vs C3.ai -34% SW 붕괴!"}
-        ],
-        "actionPoints": [
-            "실적·해자 없는 2선 AI 소프트웨어주(C3.ai -34% 교훈) 철저 배제 — AI 하드웨어·보안·클라우드 1등주만 압축",
-            "팔로알토(+14%) 단기 급등 추격 자제, 오늘 밤 NFP·연말 눌림 시 글로벌 사이버보안 대표주/ETF(CIBR) 중장기 분할 편입 검토"
-        ],
-        "sources": ["Nasdaq / Seeking Alpha / TradingKey / 24/7 Wall St (Dec 3 PANW +14% 52-week high & CSCO +7.5% on NSA/8 Big Tech PQC push; C3.ai plunges >34% withdrawing FY27 guidance; Rockwell Automation & NVIDIA demo offline factory-floor AI agents)", "The Quantum Insider (Alice & Bob joins HPE Quantum Scaling Alliance)"]
+        "sources": ["FinanceFeeds / Pluang / PostQuantum / CryptoSlate / XTB (Dec 6-7 BTC rebounds off $40.8K low toward $46K; Fireblocks PQB open-source draft; Dec 7 US spot ETF flows & Dec 9 FOMC key test)"]
     },
     {
         "id": "agenda_115",
@@ -188,52 +145,6 @@ AGENDAS_EXTRA = [
             "월요일(12/7)~수요일(12/9 브로드컴 실적·FOMC) 변동성 활용: 현금 20%로 구글·TSMC·삼성·SK 3~4회 분할 매집"
         ],
         "sources": ["MLQ / BigGo / StockTitan / Forbes (Dec 4 OpenAI revenue stall drags Oracle -9%+, CoreWeave -12%+, Cerebras -17%+, SOX -6.40%)", "Al Jazeera / AA / KTAR (Dec 4 Trump Phoenix TSMC $365B 'Fab Five' groundbreaking)"]
-    },
-    {
-        "id": "agenda_116",
-        "asOfDate": "2026-12-04",
-        "category": "realestate",
-        "categoryLabel": "한국 부동산 · 정책 · 개발",
-        "importance": "HIGH",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 2026 종부세 '82만 명 · 6조 원' 고지(12/15 납부 마감 · 12/12 유예 마감) & 국회 '1주택 실거주 14억 vs 비거주 12억' 차등 공제 통과! ➔ 집주인 실거주 회귀 '전세 매물 잠김' 가속!",
-        "title": "[12/04 이브닝·세제확정] 종부세 82만 명·6조 원 납부(12/15 마감) & '실거주 14억 vs 비거주 12억' 차등 공제 통과: 매매 조정 속 '전세 잠김' vs 월세 공제 1,400만 확대",
-        "subtitle": "주담대 이자 소득공제도 '실거주 요건' 신설 + 청년 청약통장 비과세 2028년 연장… 세제 개편이 매매 냉각·전세난 이중고를 고착!",
-        "chartImage": "assets/charts/agenda_116.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "12/04 확정 '2026 종부세 납부(6조 원) 및 실거주 중심 세제개편안' 4대 핵심 및 시장 파급",
-            "subtitle": "실거주 1주택 공제 14억 상향 vs 비거주 12억 동결이 고가 주택 보유자의 실거주 회귀를 유도해 전세 매물 잠김을 심화시킴",
-            "center_label": "종부세 6조·실거주 차등\n매매 조정 vs 전세 잠김!",
-            "badge_text": "TAX & JEONSE",
-            "nodes": [
-                {"title": "2026 종부세 82만 명·6조 원", "metric": "12/15 납부 · 12/12 유예 마감", "desc": "국세청 올해 종부세 82만 명·총 6조 원 고지 — 300만 원 초과 시 6개월(내년 6/15) 분납, 고령·장기보유 유예는 12/12 신청!", "color": "#e11d48"},
-                {"title": "1주택 '실거주 14억 vs 비거주 12억'", "metric": "국회 세법개정안 본회의 통과", "desc": "1세대 1주택 종부세 기본공제를 실거주 주택만 14억으로 상향, 전세 준 비거주 주택은 12억 유지 ➔ 실거주 차등 과세 확정!", "color": "#d97706"},
-                {"title": "집주인 입주 선회 ➔ 전세 매물 잠김", "metric": "서울 매매 -0.01% vs 전세 +0.09%", "desc": "고가 1주택자들이 종부세 절감을 위해 임대차 만기 후 직접 입주로 선회 + 입주 물량 감소 ➔ 서울 전세난 가중 우려!", "color": "#0284c7"},
-                {"title": "실수요 세제 지원 병행 확정", "metric": "월세 공제 1,400만 · 청년청약 연장", "desc": "무주택 근로자 월세 세액공제 한도 연 1,000만➔1,400만 확대(2027.1~) + 청년 청약 비과세 2028년 연장 + 주담대 공제 실거주 요건 신설", "color": "#059669"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "2026 종부세 납부 일정", "value": "82만 명 · 6조 원 (12/15 납부 마감)", "change": "300만 원 초과 시 내년 6/15까지 6개월 분납 가능 · 고령·장기보유 1주택자 납부유예 신청은 12/12 마감!"},
-            {"label": "종부세·주담대 실거주 차등화", "value": "1주택 실거주 14억 vs 비거주 12억", "change": "국회 본회의 통과 — 주택담보대출 이자 소득공제에도 '대출자 본인 실거주 요건' 신설로 갭투자 세제 차단"},
-            {"label": "무주택 세입자·청년 절세 혜택", "value": "월세 공제 연 1,400만 (2027~) · 청년청약 2028", "change": "월세 세액공제 한도 +400만 원 상향(연 1,000만➔1,400만) · 청년우대 청약통장 이자 비과세 2028년 말까지 연장"}
-        ],
-        "facts": [
-            "12월 본격적인 **2026년 귀속 종합부동산세 납부 시즌**(정기 납부 기한 **12월 15일**, 고령·장기보유 1주택자 납부유예 신청 기한 **12월 12일**)을 맞아 국세청이 약 **82만 명(총 세액 6조 원)**에게 고지서를 발송했습니다(국세청·세정신문). 세액이 300만 원을 초과하는 납세자는 2027년 6월 15일까지 최장 6개월 분납이 가능합니다.",
-            "특히 최근 국회 본회의를 통과한 세법 개정안에서 **1세대 1주택자 종부세 기본공제가 실거주 여부에 따라 차등화(실거주 주택 14억 원 상향 vs 임대·비거주 주택 12억 원 유지)**되고, **주담대 이자 소득공제에도 실거주 요건이 신설**되면서 부동산 시장의 구조적 판도가 바뀌고 있습니다(머니투데이·홈두부).",
-            "세금 부담을 줄이려는 고가 1주택 보유자들이 기존 전세 계약 만기 후 직접 입주로 선회하는 움직임이 커지면서, **서울 매매가는 95주 만에 하락 전환(-0.01%)한 반면 전세 시장은 매물 잠김과 입주 감소가 겹쳐 상승 압박(+0.09%)이 커지는 이중고**가 심화되고 있습니다. 한편 무주택 근로자 **월세 세액공제 한도가 연 1,000만 원에서 1,400만 원으로 확대**(2027년 1월 지급분부터)되고 **청년우대형 청약통장 이자 비과세도 2028년 말까지 연장**됐습니다."
-        ],
-        "previousImplication": "서울 아파트값 95주 만에 하락 전환(-0.01%)·송파 -0.57%·마포 첫 하락을 확인하며 내년 1분기 상급지 절세 급매 대기를 권고함 (12/03 이브닝).",
-        "newCatalyst": "12/4 2026 종부세 82만 명·6조 원 납부(12/15 마감) & 실거주 14억 vs 비거주 12억 차등 과세 통과 ➔ 실거주 회귀 '전세 잠김' & 월세 세액공제 1,400만 확대 확정.",
-        "updatedImplication": "**'실거주 14억 vs 비거주 12억' 종부세 차등화와 주담대 이자 공제 실거주 요건**은 비거주 갭투자 급매를 더 쏟아내게 만드는 동시에(매매 하방 압력 ➔ 내년 1분기 상급지 급매 기회), 전세 공급을 줄이는(전세 상방 압력) 양날의 검임! **유주택자는 12/12 유예·12/15 분납 일정을 반드시 챙기고, 실거주 상급지 대기자는 급매 협상 준비, 무주택 세입자는 계약갱신권·확대된 연 1,400만 원 월세 세액공제**를 최우선 점검해야 함.",
-        "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🚨 2026 종부세 82만 명·6조 원(12/15 마감) & '실거주 14억 vs 비거주 12억' 확정 — 매매 조정 속 전세 매물 잠김 주의!"}
-        ],
-        "actionPoints": [
-            "종부세 대상자: 12/12 고령·장기보유 1주택 납부유예 신청 마감 · 12/15 정기납부(300만 원 초과 시 6개월 분납) 기한 엄수",
-            "무주택 실수요자: 전세 매물 잠김 대비 계약갱신권 선제 점검 + 2027년 월세 세액공제(연 1,400만)·청년 청약통장 비과세 적극 활용"
-        ],
-        "sources": ["국세청 / 세정신문 / 머니투데이 / 조선일보 (12/04 2026 종부세 82만 명·6조 원 12/15 납부 마감·12/12 유예 마감, 1주택 실거주 14억 vs 비거주 12억 차등 공제 통과, 월세 세액공제 연 1,400만 원 확대, 청년 청약 비과세 2028년 연장)"]
     },
     {
         "id": "agenda_117",
@@ -330,51 +241,51 @@ AGENDAS_EXTRA = [
     },
     {
         "id": "agenda_119",
-        "asOfDate": "2026-12-06",
+        "asOfDate": "2026-12-07",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 [오늘(12/6) 이스라엘 정권교체 최종 시한 임박 & 호르무즈 F-16 '아군 오사' 반전!] 아이젠코트 'UTJ 타결 여부 무관하게 헤르초그 대통령에 비상 소수내각 출범 보고' 배수진 vs IRGC 미 무인정(코세어) 나포 주장!",
-        "title": "[12/06 이브닝·D-DAY] 이스라엘 아이젠코트 오늘(12/6) 연정 최종 시한 '비상 소수내각 강행' 배수진! 호르무즈 F-16 '아군 오사' 반전 속 중동 운명의 밤",
-        "subtitle": "초정통파 UTJ 막판 협상 불발 시에도 네타냐후 축출 강행·실패 시 조기총선… 월요일(12/7) 아침 개장 전 이스라엘 결과·WTI({{LIVE:wti}}) 방향타 주시!",
+        "deltaLabel": "🚨 [중동 역사적 정권교체 초읽기!] 이스라엘 가디 아이젠코트, 자정 마감 직전 헤르초그 대통령에 '제38대 새 정부 구성 완료' 전격 통보! — 네타냐후 축출 겨냥 비상 소수내각, 7일 내 크네세트 신임투표 개시!",
+        "title": "[12/07 모닝·속보] 이스라엘 아이젠코트, 마감 직전 '제38대 정부 구성 완료' 공식 통보! 네타냐후 축출 7일 내 의회 신임투표 돌입 — 중동 군사 시계 대격변!",
+        "subtitle": "초정통파 UTJ 불발에도 연장 포기·비상 소수내각 정면 돌파… 트럼프 '이스라엘 새 정부 대이란 재타격 타당' 발언 직후 중동 새 국면!",
         "chartImage": "assets/charts/agenda_119.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/06 일요일 밤 중동 4대 분수령 (이스라엘 아이젠코트 최종 보고 · F-16 아군 오사 · 코세어 USV)",
-            "subtitle": "오늘 밤 이스라엘 새 정부 출범(또는 조기총선) 여부가 트럼프의 '이스라엘 대이란 재타격 용인' 발언과 맞물려 중동 군사 시계를 결정!",
-            "center_label": "오늘 밤 이스라엘 결단!\n& F-16 '아군 오사' 반전",
-            "badge_text": "ISRAEL D-DAY",
+            "title": "12/07 이스라엘 제38대 정부 구성 통보 & 네타냐후 축출 7일 카운트다운 4대 핵심",
+            "subtitle": "야샤르당 가디 아이젠코트가 28일 시한 마감 직전 헤르초그 대통령에 새 정부 구성을 공식 보고하며 7일 내 의회 신임투표 돌입!",
+            "center_label": "이스라엘 제38대 정부!\n7일 내 신임투표 돌입",
+            "badge_text": "ISRAEL 38TH GOVT",
             "nodes": [
-                {"title": "오늘(12/6) 이스라엘 최종 보고", "metric": "아이젠코트 28일 시한 마감!", "desc": "초정통파 UTJ(하레디 징집 절충) 최종 응답 대기 속, 타결 불발 시에도 '비상 소수내각' 출범을 헤르초그 대통령에 보고하는 배수진!", "color": "#7c3aed"},
-                {"title": "새 정부 출범 vs 조기총선 갈림길", "metric": "네타냐후 축출 · 대이란 시계", "desc": "비상내각 인준 성공 시 네타냐후 정권 교체(대이란 군사 재개 변수!), 인준 실패 시 재차 조기총선 정국 돌입!", "color": "#e11d48"},
-                {"title": "호르무즈 F-16 '아군 오사' 반전", "metric": "미 예비조사 · 이란군 동일 주장", "desc": "초기 이란 SAM 격추 의혹에서 '타 미 F-16 오인 사격' 유력으로 급선회 ➔ 내일 아침 국제유가 전면전 갭상승 공포 일부 완화!", "color": "#0284c7"},
-                {"title": "사로닉 코세어(USV) 구조 & 나포설", "metric": "WTI {{LIVE:wti}} · 금 {{LIVE:gold}}", "desc": "미 무인정 코세어가 2번째 조종사 구조에 성공한 직후 IRGC가 통신 교란 나포를 주장 — 해상 무인방산·KRX 금 방패 유효!", "color": "#059669"}
+                {"title": "아이젠코트 '제38대 정부 구성' 통보", "metric": "12/6 자정 직전 헤르초그 보고!", "desc": "'대통령님, 이스라엘 제38대 정부를 크네세트 인준에 부치기로 결정했습니다' 공식 통보! 연장 요청 없이 정면 돌파!", "color": "#7c3aed"},
+                {"title": "비상 소수내각 & UTJ 추후 확장", "metric": "네타냐후 장기 집권 축출 겨냥", "desc": "초정통파 UTJ(하레디 병역 면제) 합의 불발에도 비상 소수내각으로 선(先)출범·취임 후 UTJ 등 추가 협상 개방 전략 선택!", "color": "#0284c7"},
+                {"title": "크네세트 7일 내 신임투표 개시", "metric": "마탄 카하나 의장 7일 시계 작동", "desc": "마탄 카하나 크네세트 의장이 본회의 통보 절차에 돌입 — 향후 7일 내 신임투표 가결 시 네타냐후 퇴진·아이젠코트 총리 취임!", "color": "#d97706"},
+                {"title": "트럼프 '대이란 재타격' 발언 변수", "metric": "금 {{LIVE:gold}} · WTI {{LIVE:wti}} · K-방산", "desc": "트럼프 '이스라엘 새 정부 출범 후 대이란 군사행동 재개 타당' 발언과 맞물려 7일 신임투표 결과에 중동 안보·유가·금 초집중!", "color": "#e11d48"}
             ]
         },
         "keyMetrics": [
-            {"label": "오늘(12/6) 이스라엘 정치 데드라인", "value": "아이젠코트 '비상 소수내각' 배수진", "change": "The Guardian·JPost: UTJ 합류 지연 시에도 문호 열어둔 채 정부 구성 보고 추진(불발 시 조기총선 직행!)"},
-            {"label": "호르무즈 F-16 추락 급반전", "value": "'미군 아군 오사' 가능성 유력", "change": "CBS·ClashReport: 미 예비조사·이란군 모두 타 F-16 오인 사격 거론 ➔ 월요일 아침 유가 패닉 폭등 리스크 진정"},
-            {"label": "내일(12/7) 아침 개장 체크포인트", "value": "WTI {{LIVE:wti}}({{LIVE:wti_chg}}) · 금 {{LIVE:gold}}", "change": "이스라엘 최종 발표 결과 + 아시아장 선물 개장(내일 08:00 KST) 유가·금 반응 확인 후 차분히 대응!"}
+            {"label": "이스라엘 12/6 밤 전격 발표", "value": "아이젠코트 '제38대 정부 구성' 공식 통보", "change": "28일 시한 자정 마감 직전 이츠하크 헤르초그 대통령에게 통보 완료 — 14일 연장 카드 없이 정면 승부!"},
+            {"label": "향후 7일 의회 절차", "value": "7일 내 크네세트 신임투표 확정", "change": "마탄 카하나 의장 통보 ➔ 7일 내 과반 신임 확보 시 네타냐후 장기 집권 종식(실패 시 조기총선 위기)"},
+            {"label": "중동·시장 파급 핵심", "value": "대이란 군사 재개 변수 · 금 {{LIVE:gold}}", "change": "호르무즈 유조선 2척 기뢰 피격과 맞물려 중동 지정학 프리미엄 지속 — KRX 금현물(10~15%)·K-방산 방패 필수!"}
         ],
         "facts": [
-            "12월 6일(일) 저녁(이스라엘 현지 일요일 낮), **야샤르당 대표 가디 아이젠코트(Gadi Eisenkot)의 반(反)네타냐후 연정 구성 28일 대통령 위임 시한이 최종 마감**에 돌입했습니다(The Guardian·Jerusalem Post·TheJournal.ie). 초정통파 **UTJ(유대교토라연합)** 지도부와 신학교 학생 병역 면제 절충안을 두고 막판 마라톤 협상이 이어지는 가운데, 아이젠코트는 UTJ 최종 서명이 늦어지더라도 **확장 가능성을 열어둔 '비상 소수내각'을 출범시켜 네타냐후 내각을 교체하겠다고 헤르초그 대통령에게 통보할 태세**이며, 이마저 실패할 경우 조기총선이 불가피합니다.",
-            "한편 어제 중동 확전 공포를 키웠던 호르무즈 해협 인근 **미 공군 F-16 전투기 추락은 미 국방부 예비검토와 이란 군사령부(카탐 알안비야) 모두 '또 다른 미 F-16에 의한 아군 오사(Friendly Fire)' 가능성**을 거론하며 급반전됐습니다(CBS News·Clash Report).",
-            "다만 조종사를 구출한 **미 무인수상드론정 '사로닉 코세어(Saronic Corsair)'** 1척을 **이란 혁명수비대(IRGC) 해군이 통신 교란으로 나포했다고 주장**(Roya News)하고, CENTCOM의 이란 기뢰 무인정 격파까지 이어져 호르무즈 긴장은 여전히 진행형입니다. **내일 아침(12/7) 개장 전 이스라엘 최종 결과와 국제유가(WTI {{LIVE:wti}})·금({{LIVE:gold}}) 선물 시초가**를 반드시 점검해야 합니다."
+            "12월 6일(일·현지시간) 자정 28일 대통령 위임 시한 마감을 불과 몇 시간 앞두고, 이스라엘 야권 대표 **가디 아이젠코트(Gadi Eisenkot · 야샤르당)가 이츠하크 헤르초그 대통령에게 전화를 걸어 '이스라엘 제38대 정부 구성을 완료해 크네세트(의회) 인준에 부치겠다'고 전격 공식 통보**했습니다(NPR·Times of Israel·Petra).",
+            "아이젠코트는 초정통파 정당 **UTJ(유대교토라연합)**와의 병역 면제 협상이 마감까지 최종 타결되지 못했음에도 14일 연장을 요청하지 않고 **'비상 소수내각'을 먼저 출범시켜 베냐민 네타냐후 총리의 우파 연정을 교체한 뒤, 취임 후 연정을 확대하는 정면 돌파**를 선택했습니다(Time·AA).",
+            "이제 마탄 카하나 크네세트 의장의 본회의 통보와 함께 **향후 7일 이내에 의회 신임투표**가 실시됩니다(Globes). 최근 도널드 트럼프 대통령이 **'이스라엘 새 정부가 출범하면 대이란 군사 행동을 재개하는 것이 타당하다'**고 발언한 바 있어, 향후 7일간 이스라엘 신임투표 성사 여부와 신정부의 대이란 노선이 **국제유가(WTI {{LIVE:wti}})·금({{LIVE:gold}})·K-방산**의 핵심 방향타로 부상했습니다."
         ],
-        "previousImplication": "아침 호르무즈 F-16 '아군 오사' 급반전과 오늘 이스라엘 UTJ 막판 협상을 분석함 (12/06 모닝).",
-        "newCatalyst": "12/06 일요일 저녁 이스라엘 아이젠코트, UTJ 최종 타결 여부와 무관하게 헤르초그 대통령에 '비상 소수내각' 추진 통보 배수진(불발 시 조기총선).",
-        "updatedImplication": "F-16 추락의 아군 오사 반전 덕분에 **월요일(12/7) 아침 국제유가(WTI {{LIVE:wti}}) 전면전 폭등 공포는 크게 누그러짐!** 이제 오늘 밤(한국 새벽) 확정될 **이스라엘 새 정부 출범(또는 조기총선) 결과**가 대이란 군사 시계를 좌우할 핵심 변수이므로, **KRX 금현물({{LIVE:gold}}) 10~15% 안전판**을 유지하며 내일 아침 개장 반응을 차분히 확인한 뒤 K-방산·해상 무인함정(USV) 눌림목을 선별할 것.",
+        "previousImplication": "어제 저녁 아이젠코트의 'UTJ 불발 시 비상 소수내각 강행' 배수진을 짚으며 오늘 아침 최종 결과 확인을 예고함 (12/06 이브닝).",
+        "newCatalyst": "12/06 밤(한국 12/07 새벽) 이스라엘 가디 아이젠코트, 헤르초그 대통령에 '제38대 새 정부 구성 완료' 전격 공식 통보 — 7일 내 크네세트 신임투표 카운트다운 돌입.",
+        "updatedImplication": "이스라엘이 **네타냐후 시대 종식과 새 비상내각 출범(7일 내 신임투표)**이라는 역사적 분기점에 진입함! 같은 밤 터진 **호르무즈 유조선 2척 기뢰 피격 화재**와 맞물려 중동 정세가 안개 속으로 들어간 만큼, **비과세 KRX 금현물({{LIVE:gold}}, 10~15%) 안전판과 K-방산 대장주 눌림목 분할 전략**의 정당성이 더욱 강화됨.",
         "implicationHistory": [
-            {"time": "12/05 20:00", "text": "🚨 호르무즈 미 F-16 추락(이란 SAM 격추 의혹 · 무인 드론정 구조) + 이란 기뢰 무인정 격파 & 내일(12/6) 이스라엘 연정 시한!"},
-            {"time": "12/06 08:00", "text": "🔄 F-16 추락 '미군 아군 오사' 유력 급반전(전면전 갭상승 완화) vs IRGC 코세어 무인정 나포 주장 & 오늘(12/6) 이스라엘 연정 마감!"},
-            {"time": "12/06 20:00", "text": "🚨 이스라엘 아이젠코트 오늘 최종 시한 '비상 소수내각 강행' 배수진(실패 시 조기총선) — 내일 아침 유가·금 개장 체크!"}
+            {"time": "12/06 08:00", "text": "🔄 F-16 추락 '미군 아군 오사' 반전 vs 오늘(12/6) 이스라엘 연정 최종 마감!"},
+            {"time": "12/06 20:00", "text": "🚨 이스라엘 아이젠코트 '비상 소수내각 강행' 배수진(실패 시 조기총선)"},
+            {"time": "12/07 08:00", "text": "🚨 이스라엘 아이젠코트 '제38대 정부 구성 완료' 공식 통보! 네타냐후 축출 7일 내 크네세트 신임투표 개시!"}
         ],
         "actionPoints": [
-            "내일(12/7) 08:00 아시아 선물 개장 전 이스라엘 아이젠코트-헤르초그 최종 결과(비상내각 vs 조기총선) 확인",
-            "아군 오사 반전으로 유가 급등 공포 완화 시 원유 추격 금지 — K-방산·무인함정(USV) 눌림목 선별 & KRX 금({{LIVE:gold}}) 유지"
+            "향후 7일 내 이스라엘 크네세트 신임투표 가결 여부(아이젠코트 총리 취임 vs 조기총선) 및 신정부 대이란 군사 노선 추적",
+            "중동 정치·군사 격변 장기화 대비 비과세 KRX 금현물({{LIVE:gold}}) 10~15% 유지 & K-방산 조정 시 분할 매집"
         ],
-        "sources": ["The Guardian / Jerusalem Post / TheJournal.ie (Dec 6 Israel coalition deadline: Gadi Eisenkot ready to notify President Herzog of government formation, prepared to pursue emergency minority cabinet if UTJ talks stall, with new elections as fallback)", "CBS News / Clash Report / OPB / Roya News (U.S. F-16 crash near Hormuz preliminary review points to friendly fire; Saronic Corsair USV rescue & IRGC seizure claim)"]
+        "sources": ["NPR / Times of Israel / Time / Globes / Petra / AA (Dec 6 Gadi Eisenkot formally notifies President Isaac Herzog he has formed Israel's 38th government as an emergency/minority cabinet without UTJ; Knesset Speaker Matan Kahana initiates 7-day window for confidence vote to oust Netanyahu)"]
     },
     {
         "id": "agenda_120",
@@ -514,5 +425,51 @@ AGENDAS_EXTRA = [
             "12/10(목) 국방반도체법 본격 시행 — 한화시스템·LIG넥스원 및 국내 방산용 시스템반도체·신뢰성 인증 관련주 중장기 수혜 점검"
         ],
         "sources": ["매일경제 / 코리아헤럴드 / 조선일보 (Reagan National Defense Forum: Trump names South Korea, Japan, China, Mexico, Canada; threatens 100%-300% tariffs on companies without U.S. factories, pressuring Samsung & SK Hynix)", "데일리디펜스 / 문화일보 / Seoulz (South Korea Defense Semiconductor Act subordinate legislation takes effect Dec 10: 100% R&D subsidy principle, 3-year certification & priority adoption, liquidated damage waivers)", "Space.com / Longbridge (SpaceX Falcon 9 NROL-132 launch & 21st booster landing; upcoming SpaceX stock lock-up expiration watch)"]
+    },
+    {
+        "id": "agenda_123",
+        "asOfDate": "2026-12-07",
+        "category": "geopolitics",
+        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🚨 [호르무즈 유조선 2척 기뢰 피격 화재 & 미군 F-16 '아군 오사' 공식 확인!] vs 사우디 아람코 '아시아 원유 공식판매가(OSP) 수년래 최저 인하' & 구테흐스 UN 총장 '호르무즈 개방-NPT 농축' 빅딜 타진!",
+        "title": "[12/07 모닝·속보] 호르무즈 유조선 2척 기뢰 피격 화재 & 미 F-16 '아군 오사' 공식 확인! vs 아람코 아시아 원유가 대폭 인하·UN '호르무즈-핵' 빅딜 타진",
+        "subtitle": "해상 기뢰 실전 피해 터졌는데도 WTI {{LIVE:wti}}($83대) 묶인 이유 — 사우디 공급과잉 할인 + 미 아군 오사 확인 + UN 외교 돌파구 탐색!",
+        "chartImage": "assets/charts/agenda_123.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/07 호르무즈 해협·국제유가({{LIVE:wti}}) 초유의 4중 줄다리기 해부",
+            "subtitle": "유조선 2척 기뢰 피격 화재라는 실전 충격과 사우디 아람코 OSP 대폭 인하·F-16 아군 오사 공식 확인이 정면으로 맞서는 복합 장세!",
+            "center_label": "유조선 2척 기뢰 피격!\nvs 아람코 인하·UN 중재",
+            "badge_text": "HORMUZ & OIL",
+            "nodes": [
+                {"title": "호르무즈 유조선 2척 기뢰 피격", "metric": "호르무즈 · 오만해 화재 발생!", "desc": "IRGC·이란군 발표: 호르무즈 해협과 오만해에서 유조선 2척이 해상 기뢰(Naval Mines)에 부딪혀 화재 발생 — 항로 마비 실전 피해!", "color": "#e11d48"},
+                {"title": "미군 F-16 '아군 오사' 공식 확인", "metric": "미군 발표: 타 미군기 오인 표적", "desc": "미 국방부·군 당국이 호르무즈 인근 F-16 추락 원인을 '고강도 작전 스트레스 속 타 미군기의 오인 표적에 따른 아군 오사'로 공식 확인!", "color": "#0284c7"},
+                {"title": "사우디 아람코 아시아 원유가 인하", "metric": "아시아 정유사 OSP 수년래 최저", "desc": "미국 원유 재고 증가·글로벌 공급과잉 우려에 사우디 아람코가 아시아향 공식판매가격(OSP)을 수년래 최저 수준으로 대폭 인하!", "color": "#059669"},
+                {"title": "UN 구테흐스 '호르무즈-NPT' 빅딜론", "metric": "WTI {{LIVE:wti}} · 금 {{LIVE:gold}}", "desc": "퇴임 앞둔 구테흐스 UN 사무총장: '이란이 호르무즈를 재개방하고 미국·국제사회가 NPT 범위 내 농축을 인정하는 외교 돌파구' 거론!", "color": "#d97706"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "호르무즈 실전 피해 vs 아군 오사", "value": "유조선 2척 기뢰 화재 / F-16 아군 오사 확정", "change": "기뢰 실전 피격으로 해운·보험료 비상 vs F-16은 이란 격추가 아닌 미군 아군 오사로 공식 확인돼 즉각 보복전은 회피"},
+            {"label": "국제유가 하방 압력 핵심 배경", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}}) · 아람코 OSP 최저", "change": "사우디 아람코가 아시아 정유사 판매가를 수년래 최저로 낮추고 미 원유 재고까지 늘며 기뢰 충격에도 유가 $80대 중반 억제!"},
+            {"label": "UN 외교 해법 & 투자자 대응", "value": "구테흐스 '호르무즈 개방 ↔ NPT 농축' 제안", "change": "원유 레버리지 추격 절대 금지 — 국내 정유·항공 원가 부담 완화 수혜 확인 & KRX 금({{LIVE:gold}})·K-방산 바벨 유지!"}
+        ],
+        "facts": [
+            "12월 7일(월) 아침, 중동 호르무즈 해협에서 **위험 고조와 확전 완화가 동시에 교차하는 초유의 뉴스 4건**이 쏟아졌습니다. 먼저 이란 혁명수비대(IRGC)와 정규군은 **호르무즈 해협과 오만해에서 유조선 2척이 해상 기뢰(Naval Mines)와 충돌해 화재가 발생했다**고 발표해(Al Arabiya), 해협 기뢰전이 실제 민간 선박 피해로 번졌음이 확인됐습니다.",
+            "반면 미·이란 직접 충돌 도화선이 될 뻔했던 **미 공군 F-16 전투기 추락 사건은 미군이 '고강도 작전 스트레스 속에 다른 미군 항공기가 표적을 오인한 아군 오사(Friendly Fire)'였다고 공식 확인**(LA Times·RFE/RL)하면서 즉각적인 대이란 대규모 보복전 우려는 한풀 꺾였습니다.",
+            "더 주목할 대목은 원유 수급과 외교입니다. **사우디 아람코는 미국 원유 재고·생산 증가와 글로벌 공급과잉 압력에 대응해 아시아 정유사 대상 공식판매가격(OSP)을 수년래 최저 수준으로 전격 인하**했고(Briefs.co·House of Saud), 퇴임을 앞둔 **안토니우 구테흐스 UN 사무총장**은 **'이란의 호르무즈 해협 재개방과 NPT 범위 내 우라늄 농축 인정을 맞바꾸는 외교적 돌파구'** 가능성을 공개 언급했습니다(The Guardian). 기뢰 화재에도 **WTI가 {{LIVE:wti}}($83대)**에 눌려 있는 이유이자, 원유 추격 매수 대신 **국내 정유주 마진(아람코 OSP 인하 수혜)과 KRX 금({{LIVE:gold}})·K-방산**에 집중해야 하는 명확한 근거입니다."
+        ],
+        "previousImplication": "호르무즈 기뢰전과 F-16 아군 오사 가능성을 짚으며 원유 추격 매수 자제 및 K-방산·금 유지를 권고함 (12/06).",
+        "newCatalyst": "12/07 호르무즈·오만해 유조선 2척 기뢰 피격 화재 + 미군 F-16 '아군 오사' 공식 확인 + 사우디 아람코 아시아 OSP 수년래 최저 인하 + 구테흐스 UN 총장 '호르무즈-NPT' 빅딜 거론.",
+        "updatedImplication": "호르무즈 유조선 2척 기뢰 화재라는 자극적 헤드라인만 보고 **원유 ETF를 추격 매수하면 사우디 아람코 OSP 최저 인하와 공급과잉·F-16 아군 오사 확정·UN 중재론에 정면으로 물릴 위험이 큼!** 오히려 **아람코의 아시아 원유가 인하는 한국 정유사(S-Oil·SK이노베이션)의 도입 원가 절감 호재**이며, 지정학 헤지는 변동성이 깨끗한 **비과세 KRX 금현물({{LIVE:gold}})과 K-방산(기뢰제거·해상 무인함정)**으로 대응하는 것이 정석임!",
+        "implicationHistory": [
+            {"time": "12/07 08:00", "text": "🚨 호르무즈 유조선 2척 기뢰 피격 화재 & 미 F-16 '아군 오사' 공식 확인! vs 아람코 아시아 OSP 수년래 최저 인하 & UN 빅딜론!"}
+        ],
+        "actionPoints": [
+            "유조선 기뢰 피격 뉴스에 따른 원유 레버리지 추격 매수 절대 금지 — 사우디 아람코 OSP 인하·미 원유 재고 증가(공급과잉) 상쇄 효과 직시",
+            "지정학 방어는 KRX 금현물({{LIVE:gold}}) 10~15% + K-방산(해상 무인체계·대기뢰전)으로 압축, 아람코 OSP 인하에 따른 국내 정유 마진 개선 점검"
+        ],
+        "sources": ["Al Arabiya (Dec 6-7 two oil tankers catch fire after striking naval mines in Strait of Hormuz and Sea of Oman)", "LA Times / RFE/RL / ISW (U.S. military officially confirms F-16 crash in Middle East was friendly fire caused by incorrect targeting by another U.S. aircraft)", "Briefs.co / House of Saud / AA (Saudi Aramco slashes official selling prices OSP for Asian refiners to multi-year lows amid U.S. crude inventory build & surplus)", "The Guardian (Outgoing UN Secretary-General António Guterres sees possible U.S.-Iran opening: reopening Hormuz in exchange for NPT-bounded domestic enrichment)"]
     }
 ]

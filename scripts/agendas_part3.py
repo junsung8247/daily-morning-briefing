@@ -191,51 +191,51 @@ AGENDAS_PART3 = [
     # ==========================================
     {
         "id": "agenda_31",
-        "asOfDate": "2026-12-06",
+        "asOfDate": "2026-12-07",
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 [일요일 기술적 반등!] 비트코인 $40.8K 저점 찍고 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 반등 시도! — 파이어블록스 '양자내성 비트코인(PQB)' 초안 공개 vs DWF '스트래티지(MSTR) 생존 여부가 진바닥 관건!'",
-        "title": "[12/06 이브닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $40.8K 저점서 기술적 반등! 파이어블록스 PQB 초안 vs '스트래티지 생존 · 내일 ETF 수급' 최종 시험대",
-        "subtitle": "공포지수 '2~8' 극단 바닥 찍고 6,000만 원선($45~46K) 재도전… 내일(월) 미 현물 ETF 베이시스 청산 종료 여부·12/9 FOMC 통과 전 추격 금지!",
+        "deltaLabel": "🟡 [월요일 아침 6,000만 원선 탈환 · $46K 문턱!] 비트코인 $40.8K 저점서 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 반등! — 오늘 밤 미 현물 ETF 개장(헤지펀드 베이시스 잔여물량) & 12/9 FOMC가 진짜 바닥 시험대!",
+        "title": "[12/07 모닝] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 탈환 · $46K 문턱! 오늘 밤 미 현물 ETF 개장·12/9 FOMC '진바닥' 최종 검증",
+        "subtitle": "주말 공포지수 '2~8' 저점($40.8K)서 강반등하며 심리선 회복… 파이어블록스 PQB 초안 vs 오늘 밤 기관 ETF 수급·스트래티지 방어 주목!",
         "chartImage": "assets/charts/agenda_31.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
             "title": "비트코인 원화 시세(BTC-KRW) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · $40.8K 저점·공포지수 2~8 바닥 찍고 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 기술적 반등 중!",
-            "labels": ["12/01PM", "12/02AM", "12/02PM", "12/03AM", "12/03PM", "12/04AM", "12/04PM", "12/05PM", "12/06AM", "12/06PM"],
-            "values": [8145, 7943, 7923, 7840, 6987, 7061, 6751, 5785, 5636, 5915],
+            "subtitle": "실시간 API 연동 차트 · $40.8K 저점 찍고 월요일 아침 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 회복!",
+            "labels": ["12/02AM", "12/02PM", "12/03AM", "12/03PM", "12/04AM", "12/04PM", "12/05PM", "12/06AM", "12/06PM", "12/07AM"],
+            "values": [7943, 7923, 7840, 6987, 7061, 6751, 5785, 5636, 5945, 6034],
             "unit": "만원",
-            "color": "#e11d48",
+            "color": "#0284c7",
             "benchmark_val": 6000.0,
-            "benchmark_label": "핵심 회복선 6,000만원",
+            "benchmark_label": "핵심 분기선 6,000만원",
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "일요일 저녁 실시간 BTC 반등", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 바이낸스 장중 $40.8K($40,833) 저점 찍고 주말 숏커버링 반등으로 6,000만 원선($45~46K) 재도전!"},
-            {"label": "PQC 대응 진전 vs 트레저리 변수", "value": "파이어블록스 PQB 초안 / DWF 경고", "change": "기관 수탁사 파이어블록스가 오픈소스 양자내성 비트코인(PQB) 초안 가속 vs DWF랩스 '스트래티지 등 기업 보유사 강제청산 방어가 진바닥 조건'!"},
-            {"label": "월요일 개장 3대 관문", "value": "미 ETF 베이시스 잔여물량 · $46K · FOMC", "change": "주말 유동성 얇은 반등 추격 금지 — 월요일(12/7) 미 현물 ETF 환매 진정·12/9 FOMC·일봉 $46K 안착 확인 필수!"}
+            {"label": "월요일 아침 BTC 6,000만 원 탈환", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}})", "change": "글로벌 {{LIVE:btc_usd}} · 주말 $40.8K 저점 대비 12%+ 급반등하며 6,000만 원선 회복 · 핵심 저항 $46K 바짝 육박!"},
+            {"label": "PQC 대응 진전 vs 트레저리 변수", "value": "파이어블록스 PQB 초안 / DWF 경고", "change": "오픈소스 양자내성 비트코인(PQB) 초안·NIST 격자 표준 신뢰 재확인 vs DWF '스트래티지 등 기업 보유사 강제청산 방어가 진바닥 조건'!"},
+            {"label": "오늘 밤 미국장 3대 관문", "value": "미 ETF 베이시스 잔여물량 · $46K · FOMC", "change": "주말 반등 추격 금지 — 오늘 밤(12/7) 미 현물 ETF 환매 둔화 + 12/9 FOMC 통과 + 일봉 $46K 안착 확인이 우선!"}
         ],
         "facts": [
-            "12월 6일(일) 저녁 기준 **비트코인은 바이낸스 장중 $40.8K($40,833) 저점과 공포탐욕지수 2~8점이라는 극단 바닥을 찍은 뒤 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 기술적 반등에 나서며 6,000만 원선 회복을 타진하고 있습니다(FinanceFeeds·Pluang).",
-            "양자내성암호(PQC) 공포에 맞선 업계의 기술적 대응도 구체화되고 있습니다. 기관용 디지털자산 수탁사 **파이어블록스(Fireblocks)의 오픈소스 '양자내성 비트코인(PQB)' 초안**과 코어 개발진의 2027년 초 업그레이드 논의가 속도를 내고 있으며, 미 국립표준기술연구소(NIST) 역시 격자 기반 PQC 표준에 대한 신뢰를 재확인했습니다(PostQuantum·CryptoSlate·NIST).",
-            "다만 **DWF랩스** 등 시장 분석가들은 진정한 대바닥 확정의 전제로 **스트래티지(Strategy·옛 마이크로스트래티지) 등 초대형 비트코인 보유 기업들의 재무 건전성 유지(강제 청산 회피)**를 꼽았습니다(Pluang). 주말 얇은 호가에서의 기술적 반등에 섣불리 추격하지 말고, **내일(12/7) 미국 장 개장 시 현물 ETF 헤지펀드 베이시스 청산 종료 여부·12/9 FOMC·일봉 $46K 안착**을 확인한 뒤 여유자금으로 대응해야 합니다."
+            "12월 7일(월) 아침 기준 **비트코인은 주말 장중 $40.8K 저점과 공포탐욕지수 2~8점 극단 과매도에서 강하게 되돌리며 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 심리적 분기선인 **국내 6,000만 원선을 탈환하고 1차 안정화 관문인 $46K 문턱**까지 올라섰습니다.",
+            "양자내성암호(PQC) 공포에 맞선 업계의 기술적 대응도 구체화되고 있습니다. 기관용 수탁사 **파이어블록스(Fireblocks)의 오픈소스 '양자내성 비트코인(PQB)' 초안**과 코어 개발진의 2027년 초 업그레이드 논의가 속도를 내고 있으며, NIST도 격자 기반 PQC 표준에 대한 신뢰를 재확인했습니다(PostQuantum·CryptoSlate).",
+            "다만 **진짜 시험대는 오늘 밤(12/7) 미국 정규장 개장과 함께 재개되는 비트코인 현물 ETF 수급**입니다. 지난주 대규모 유출의 주범이었던 **기관 헤지펀드 베이시스 트레이드 청산**이 마무리됐는지, 그리고 DWF랩스가 짚은 **스트래티지(Strategy) 등 대형 보유 기업의 재무 방어**가 견조한지가 확인돼야 합니다. **선물·알트 0%와 KRX 금({{LIVE:gold}}) 방패**를 지키며 **오늘 밤 ETF 수급과 12/9 FOMC 통과**를 확인한 뒤 여유자금으로 대응해야 합니다."
         ],
-        "previousImplication": "아침 장중 $40.8K 저점·공포지수 2~8·헤지펀드 베이시스 청산에서 바닥 패닉 손절과 섣부른 풀베팅을 모두 경고함 (12/06 모닝).",
-        "newCatalyst": "12/06 일요일 저녁 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 기술적 반등 + 파이어블록스 오픈소스 양자내성 비트코인(PQB) 초안 가속 + DWF랩스 '스트래티지 등 기업 트레저리 생존이 진바닥 관건' 지적.",
-        "updatedImplication": "아침 공포지수 **2~8점·5,636만 원**에서 패닉 손절하지 않고 버텨낸 규율 덕분에 곧바로 **{{LIVE:btc}}({{LIVE:btc_chg}})** 기술적 반등을 확인함! 그러나 주말 얇은 유동성 반등은 **월요일(12/7) 미국 현물 ETF 개장 시 잔여 베이시스 매도세**에 다시 흔들릴 수 있음. **선물·알트 0%와 KRX 금({{LIVE:gold}}) 방패를 유지한 채, 내일 ETF 유출 진정 + 12/9 FOMC 통과 + $46K 안착** 확인 시에만 현물 분할 매수에 나설 것!",
+        "previousImplication": "어제 저녁 일요일 기술적 반등에서 주말 얇은 호가 추격 매수를 자제하고 월요일 미 현물 ETF 수급 확인을 권고함 (12/06 이브닝).",
+        "newCatalyst": "12/07 월요일 아침 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 탈환 및 $46K 저항선 테스트 돌입 — 오늘 밤 미국 현물 ETF 개장 수급 카운트다운.",
+        "updatedImplication": "주말 공포지수 **2~8점·5,636만 원**에서 패닉 손절하지 않고 버텨낸 규율 덕분에 월요일 아침 **{{LIVE:btc}}({{LIVE:btc_chg}})** 6,000만 원선 회복을 확인함! 그러나 $46K 저항선과 **오늘 밤(12/7) 미국 현물 ETF 개장 시 잔여 베이시스 매도세·수요일 12/9 FOMC**가 남아 있으므로 **추격 매수·레버리지 금지**를 유지하고, **ETF 유출 진정 + 12/9 FOMC 통과 + $46K 일봉 안착** 확인 시에만 현물 분할 매수에 나설 것!",
         "implicationHistory": [
-            {"time": "12/05 20:00", "text": "🚨 주말 청산 $38억(롱 83~90%) 확대·$42K~$44K 터치! $46K 안착·2027초 PQC 논의 주시!"},
             {"time": "12/06 08:00", "text": "🚨 간밤 $40.8K 저점 터치! 누적 청산 $43억+ · 공포지수 2~8 · 헤지펀드 베이시스 청산 확인!"},
-            {"time": "12/06 20:00", "text": "🟡 일요일 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 기술적 반등! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지·12/9 FOMC 시험대!"}
+            {"time": "12/06 20:00", "text": "🟡 일요일 기술적 반등! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지·12/9 FOMC 시험대!"},
+            {"time": "12/07 08:00", "text": "🟡 월요일 아침 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 탈환 · $46K 테스트! 오늘 밤 미 현물 ETF 수급이 진바닥 검증!"}
         ],
         "actionPoints": [
-            "주말 얇은 유동성 반등({{LIVE:btc_chg}}) 섣부른 추격 매수·선물 롱 절대 금지 — 월요일 미 현물 ETF 개장 수급 먼저 확인",
-            "파이어블록스 PQB 등 PQC 대응 진전·스트래티지 건전성·12/9 FOMC 통과·일봉 $46K 안착 확인 후 무레버리지 현물 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
+            "6,000만 원선 탈환({{LIVE:btc_chg}}) 추격 매수·선물 롱 절대 금지 — 오늘 밤(12/7) 미 현물 ETF 개장 수급(유출 둔화 여부) 먼저 확인",
+            "ETF 유출 진정 · 12/9 FOMC 통과 · 일봉 $46K 안착 3박자 확인 후 무레버리지 현물 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "FinanceFeeds / Pluang / PostQuantum / CryptoSlate / NIST (Dec 6 BTC rebounds off $40,833 Binance low; Fireblocks open-source Post-Quantum Bitcoin PQB draft accelerates; DWF Labs says definitive bottom depends on Strategy/corporate treasuries avoiding forced unwinds)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) & BTC-USD ({{LIVE:btc_usd}})", "FinanceFeeds / Pluang / PostQuantum / CryptoSlate / XTB (Dec 6-7 BTC rebounds off $40.8K low toward $46K resistance; Fireblocks PQB draft; market awaits Dec 7 US spot ETF flows & Dec 9 FOMC)"]
     },
     {
         "id": "agenda_32",
