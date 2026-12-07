@@ -103,50 +103,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_19",
-        "asOfDate": "2026-12-07",
+        "asOfDate": "2026-12-08",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 WTI 원유 '{{LIVE:wti}}({{LIVE:wti_chg}})' 소폭 반등(브렌트 $93+!) — 호르무즈 유조선 2척 기뢰 피격 화재로 상방 압력 vs 사우디 아람코 아시아 OSP 수년래 최저 인하·미 재고 증가가 $90 폭등 억제!",
-        "title": "[12/07 이브닝] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) · 브렌트 $93+ 반등 공방: 호르무즈 유조선 기뢰 화재 vs 사우디 아람코 아시아 원유가 최저 인하",
-        "subtitle": "해상 기뢰 실전 피격에 월요일 유가 반등했으나 공급과잉·아람코 할인이 상단 억제… 지정학 헤지는 원유 대신 금({{LIVE:gold}})·K-방산 압축!",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟢 WTI 원유 '{{LIVE:wti}}({{LIVE:wti_chg}})' $81대 급락! (미 밴스 부통령 '대규모 전투 작전 단계 아니다' + 미 원유 재고 증가 + 그리스·바레인 주도 UN 항행자유 연합 출범 ➔ 유가 폭등 공포 진정!)",
+        "title": "[12/08 모닝] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) $81대 급락! 미 밴스 부통령 '전면전 아니다' 발언·재고 증가·UN 항행자유 연합에 유가 급진정",
+        "subtitle": "호르무즈 유조선 기뢰 화재에도 유가는 -2.3% 하락하며 인플레 완충… 어제 경고한 '기뢰 뉴스 원유 추격 금지' 하루 만에 대적중!",
         "chartImage": "assets/charts/agenda_19.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/07 국제유가({{LIVE:wti}}) 반등 vs 하방 억제의 4대 힘겨루기 (호르무즈 기뢰 · 아람코 OSP · F-16 아군 오사)",
-            "subtitle": "호르무즈 유조선 2척 기뢰 피격으로 WTI가 소폭 반등했으나, 사우디의 아시아 원유가 할인과 공급과잉이 폭등을 막는 양면 장세!",
-            "center_label": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})\n기뢰 반등 vs 아람코 할인",
-            "badge_text": "WTI {{LIVE:wti}}",
+            "title": "12/08 국제유가 $81대 급락({{LIVE:wti}}, {{LIVE:wti_chg}}) 4대 배경 (밴스 부통령 · 아람코 인하 · UN 항행연합)",
+            "subtitle": "호르무즈 기뢰 피격 뉴스를 딛고 미 행정부 확전 선긋기·공급과잉·국제 해운연합이 유가를 $81대로 끌어내리며 인플레 부담 완화!",
+            "center_label": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})\n$81대 급락 · 인플레 완충!",
+            "badge_text": "WTI $81.23",
             "nodes": [
-                {"title": "WTI 반등 · 브렌트 $93+", "metric": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "desc": "호르무즈·오만해 유조선 2척 해상 기뢰 피격 화재 여파로 월요일 국제유가 소폭 상승(브렌트유 $93대 돌파)!", "color": "#d97706"},
-                {"title": "사우디 아람코 OSP 수년래 최저", "metric": "아시아 정유사 공식판매가 인하", "desc": "미국 원유 재고·생산 증가와 공급과잉 압력에 사우디 아람코가 아시아향 판매가를 수년래 최저로 낮추며 유가 상단 억제!", "color": "#059669"},
-                {"title": "미 F-16 아군 오사 & UN 중재론", "metric": "전면 보복전 공포 완화", "desc": "미군이 F-16 추락을 아군 오사로 공식 확인하고 구테흐스 UN 총장이 호르무즈-NPT 외교 해법을 거론하며 패닉 진정!", "color": "#0284c7"},
-                {"title": "이스라엘 신임투표 & K-방산", "metric": "국제 금 {{LIVE:gold}} · K-방산", "desc": "이스라엘 아이젠코트 제38대 내각 7일 신임투표 변수와 대기뢰전·방공 수요 확대 ➔ 원유보다 KRX 금·K-방산이 우월!", "color": "#e11d48"}
+                {"title": "WTI -2.31% · 브렌트 $91~92", "metric": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}})", "desc": "호르무즈 기뢰 화재 반등 하루 만에 -2.31% 급락하며 $81대 진입! '기뢰 뉴스 원유 추격 금지' 경고가 즉각 적중!", "color": "#059669"},
+                {"title": "미 밴스 부통령 확전 선긋기", "metric": "'대규모 전투 작전 단계 아니다'", "desc": "JD 밴스 미 부통령이 중동 군사 활동에도 '미국은 대규모 전투 작전(major combat operations) 단계가 아니다'며 전면전 공포 진화!", "color": "#0284c7"},
+                {"title": "UN 항행자유 연합 & 재고 증가", "metric": "그리스·바레인 주도 + 미 재고↑", "desc": "그리스·바레인 주도 UN '항행자유 우호국 그룹' 출범·중동 수출로 회복·미 원유 재고 증가·사우디 OSP 인하가 유가 압박!", "color": "#7c3aed"},
+                {"title": "금 $3,805 돌파 vs 원유 하락", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "유가는 $81대로 내린 반면 순수 안전자산 금은 $3,805 돌파 — 지정학 헤지는 원유가 아닌 KRX 금·K-방산이 정답!", "color": "#d97706"}
             ]
         },
         "keyMetrics": [
-            {"label": "12/07 국제유가 소폭 반등", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}}) / 브렌트 $93+", "change": "호르무즈 유조선 2척 기뢰 피격 화재를 반영해 반등했으나 $84선 안팎에서 상단 저항 직면"},
-            {"label": "유가 폭등 막는 2대 방파제", "value": "아람코 아시아 OSP 최저 + 미 재고 증가", "change": "사우디의 공격적 아시아 할인과 미국 증산이 중동 리스크를 상쇄 — 한국 정유사 도입 원가엔 오히려 호재!"},
-            {"label": "지정학 헤지 최적 대안", "value": "국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) · K-방산", "change": "공급과잉에 갇힌 원유 선물 대신 순수 안전자산 KRX 금현물(10~15%)과 해상무인·방공 K-방산 집중!"}
+            {"label": "12/07 국제유가 급반락", "value": "WTI {{LIVE:wti}} ({{LIVE:wti_chg}}) / 브렌트 $91~92", "change": "어제 기뢰 반등 하루 만에 $81대로 뚝! 12/8~9 FOMC 앞 에너지발 인플레 공포를 덜어주는 효자 역할"},
+            {"label": "확전 선긋기 & 국제 해운 공조", "value": "미 밴스 '전면전 아님' · UN 항행연합", "change": "JD 밴스 부통령 발언 + 그리스·바레인 주도 UN 항행자유 우호국 그룹 + 미 원유 재고 증가·사우디 아시아 할인"},
+            {"label": "지정학 헤지 완벽 대조", "value": "원유 -2.31% vs 금 {{LIVE:gold}}({{LIVE:gold_chg}})", "change": "같은 날 원유는 -2.3% 급락, 금은 $3,805(+0.59%) 돌파 — 비과세 KRX 금현물(10~15%) 전략 압승!"}
         ],
         "facts": [
-            "12월 7일(월) 저녁 **WTI 원유 선물은 {{LIVE:wti_chg}} 반등한 {{LIVE:wti}}**(브렌트유 $93대 상회)에서 움직이고 있습니다(TipRanks·XTB). 주말 호르무즈 해협과 오만해에서 **유조선 2척이 해상 기뢰와 충돌해 화재**가 발생하며 항로 차질 우려가 커진 영향입니다.",
-            "그럼에도 유가가 배럴당 $90~$100대로 치솟지 못하고 $83~$84대에 묶여 있는 것은 명확한 하방 억지력 때문입니다. ① **사우디 아람코가 미국 원유 재고 증가와 글로벌 공급과잉에 대응해 아시아 정유사 공식판매가격(OSP)을 수년래 최저 수준으로 전격 인하**했고, ② **미군이 F-16 추락을 '아군 오사'로 공식 확인**해 즉각적인 미-이란 전면 보복전 우려가 가라앉았기 때문입니다.",
-            "유가는 지정학 호재와 공급과잉 악재가 정면충돌하는 박스권 늪에 빠져 있습니다. 따라서 변동성이 거친 원유 레버리지 상품은 배제하고, **아람코 OSP 인하의 수혜를 보는 국내 정유 마진과 지정학·금리 헤지 효과가 깨끗한 KRX 금현물({{LIVE:gold}})·K-방산**에 집중하는 것이 유리합니다."
+            "12월 7일(현지시간) 뉴욕 상품시장에서 **WTI 원유 선물은 {{LIVE:wti_chg}} 급락한 {{LIVE:wti}}**(브렌트유 $91~$92)로 내려앉으며 어제 유조선 기뢰 화재에 따른 소폭 반등을 하루 만에 반납했습니다(FXDailyReport·Mitrade).",
+            "어제 본 브리핑이 **'유조선 기뢰 화재 헤드라인에 원유 추격 매수 절대 금지'**를 경고한 이유가 즉각 입증됐습니다. ① **JD 밴스 미국 부통령이 '미국은 대규모 전투 작전(major combat operations) 단계에 있지 않다'**고 선을 그어 미-이란 전면전 공포를 진정시켰고(Al Arabiya), ② **그리스와 바레인이 주도하는 UN 후원 '항행의 자유 우호국 그룹'**이 상선 항로 보호에 나섰으며(The National), ③ **미국 원유 재고 증가와 사우디 아람코의 아시아 공식판매가(OSP) 최저 인하**가 공급과잉 압력을 유지했기 때문입니다.",
+            "유가가 $81대로 안정되면 오늘 밤 개막하는 FOMC의 에너지발 인플레이션 경계심이 누그러지고 한국 정유·항공·제조업 원가 부담도 덜어집니다. 지정학 보험은 원유가 아니라 **간밤 $3,805를 돌파한 KRX 금현물({{LIVE:gold}})과 K-방산**으로 유지하는 것이 정석입니다."
         ],
-        "previousImplication": "WTI $82대 하락을 확인하며 원유 추격 배제 및 방공 K-방산 저가 매집을 권고함 (12/04 이브닝).",
-        "newCatalyst": "12/07 호르무즈 유조선 2척 기뢰 화재에 WTI {{LIVE:wti}}({{LIVE:wti_chg}})·브렌트 $93+ 반등 vs 사우디 아람코 아시아 OSP 수년래 최저 인하로 상단 억제.",
-        "updatedImplication": "유조선 2척 기뢰 피격이라는 강도 높은 사건에도 WTI가 **{{LIVE:wti}}({{LIVE:wti_chg}})** 소폭 반등에 그친 것은 **사우디 아람코의 아시아 OSP 최저 인하와 글로벌 공급과잉**의 힘이 그만큼 크다는 방증임! 원유 선물 추격 매수는 계속 금지하고, **지정학 보험은 KRX 금현물({{LIVE:gold}}, 10~15%)과 K-방산(방공·대기뢰·무인함정)**으로 깔끔하게 대응할 것.",
+        "previousImplication": "어제 저녁 호르무즈 기뢰 반등에서 사우디 아람코 OSP 인하와 공급과잉을 들어 원유 추격 매수 금지를 경고함 (12/07 이브닝).",
+        "newCatalyst": "12/07~08 미 밴스 부통령 '대규모 전투 작전 아니다' 선긋기 + UN 항행자유 연합 출범 + 미 재고 증가 ➔ WTI {{LIVE:wti}}({{LIVE:wti_chg}}) $81대 급락.",
+        "updatedImplication": "어제 경고한 **'호르무즈 기뢰 뉴스 원유 추격 매수 절대 금지'**가 하루 만의 **WTI -2.31%($81.23) 급락 vs 금 +0.59%($3,805 돌파)**로 100% 적중함! 원유는 $80대 초중반 안정세가 한국 경제·증시에 오히려 호재이며, 지정학 보험은 계속 **KRX 금현물({{LIVE:gold}}, 10~15%)과 K-방산**으로 집중할 것.",
         "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🟢 WTI $82대 안착 vs UN 안보리 상선 150건+ 피격·후티 리야드 공습·NATO 자주국방 압박!"},
-            {"time": "12/07 20:00", "text": "🟡 호르무즈 유조선 2척 기뢰 화재에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 소폭 반등 — 아람코 OSP 최저 인하가 폭등 억제!"}
+            {"time": "12/07 20:00", "text": "🟡 호르무즈 유조선 2척 기뢰 화재에 WTI 소폭 반등 — 아람코 OSP 최저 인하 근거 원유 추격 금지 경고!"},
+            {"time": "12/08 08:00", "text": "🟢 원유 추격 금지 대적중! 미 밴스 '전면전 아님'·UN 항행연합에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) $81대 급락!"}
         ],
         "actionPoints": [
-            "기뢰 피격 반등({{LIVE:wti_chg}}) 추격 원유 선물/ETF 매수 절대 금지 — 공급과잉·아람코 할인으로 상단 제한 구조 직시",
-            "중동·동유럽 지정학 보험은 KRX 금현물({{LIVE:gold}}) 10~15% + K-방산으로 압축하고, 국내 정유사 원가 개선 수혜 점검"
+            "원유 선물 투기 배제 유지 — WTI $81대 안정은 12/9 FOMC 인플레 완화 및 한국 정유·제조업 원가 호재",
+            "지정학 방어는 간밤 $3,805를 돌파한 비과세 KRX 금현물({{LIVE:gold}}) 10~15% + K-방산으로 압축"
         ],
-        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "TipRanks / XTB / Al Arabiya / Briefs.co (Dec 7 WTI ticks up toward $84 & Brent above $93 on Hormuz naval mine tanker fires, capped by Saudi Aramco cutting Asian OSPs to multi-year lows & U.S. friendly-fire confirmation)"]
+        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}})", "Al Arabiya / The National / CaixaBank Research / Mitrade (Dec 7-8 VP JD Vance says U.S. 'not in a stage of major combat operations'; Greece & Bahrain launch UN-backed Group of Friends for Freedom of Navigation; rising U.S. crude inventories push WTI down -2.31% to $81.23)"]
     },
     {
         "id": "agenda_20",
@@ -196,50 +196,50 @@ AGENDAS_PART2 = [
     },
     {
         "id": "agenda_21",
-        "asOfDate": "2026-12-05",
+        "asOfDate": "2026-12-08",
         "category": "geopolitics",
         "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
         "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🟢 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' $5.68 즉각 V자 반등! 미 11월 NFP -6,000명발 DXY 104.94 후퇴·미 10년물 5.02% 하락이 중국 실물 프리미엄과 시너지!",
-        "title": "[12/05 모닝] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 하루 만에 $5.68 즉각 반등! 미 NFP발 강달러 진정(104.94)·금리 하락 속 빛난 중국 실물 구리 하방",
-        "subtitle": "뉴욕 기술주 폭락(SOX -6.4%) 속에서도 금(+1.30%)과 함께 동반 상승 마감… 구리 광산주(COPX)·우라늄(URA) 코어 보유 전략 적중!",
+        "deltaStatus": "MAINTAINED",
+        "deltaLabel": "🟡 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' $5.58 보합권 철벽 방어! SOX -3.96%·WTI -2.31% 동반 하락장서도 DXY 104.68 약세·중국 실물 프리미엄이 하단 사수!",
+        "title": "[12/08 모닝] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.58 보합 방어: SOX -3.96%·WTI -2.31% 투매 속 흔들리지 않은 실물 공급 부족 하방",
+        "subtitle": "미 FOMC 개막(12/8~9) 앞 원유(-2.3%)·기술주(-4%) 동반 하락에도 실물 구리는 보합권 유지… COPX·우라늄(URA) 코어 사수!",
         "chartImage": "assets/charts/agenda_21.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "copper",
             "title": "구리 선물(HG=F) 최근 10거래일 실시간 추이 ({{LIVE:copper}}/lb)",
-            "subtitle": "실시간 API 연동 차트 · 12/4 NFP발 미 금리·달러 하락에 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.68 즉각 반등!",
-            "labels": ["11/24", "11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04PM", "12/05AM"],
-            "values": [5.45, 5.38, 5.42, 5.60, 5.55, 5.61, 5.66, 5.68, 5.58, 5.68],
+            "subtitle": "실시간 API 연동 차트 · 12/7 FOMC 경계·SOX -3.96% 투매 속에서도 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.58 보합권 방어!",
+            "labels": ["11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04", "12/07AM", "12/08AM"],
+            "values": [5.38, 5.42, 5.60, 5.55, 5.61, 5.66, 5.68, 5.66, 5.60, 5.58],
             "unit": "$",
             "color": "#d97706",
-            "benchmark_val": 5.60,
-            "benchmark_label": "안착 지지선 $5.60/lb",
+            "benchmark_val": 5.55,
+            "benchmark_label": "지지선 $5.55/lb",
             "badge_text": "LIVE {{LIVE:copper}}"
         },
         "keyMetrics": [
-            {"label": "구리 V자 즉각 반등 (12/05)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "SOX -6.4%·비트코인 -12.8% 패닉장 속에서도 나홀로 +1%대 반등하며 $5.68 회복!"},
-            {"label": "반등 촉매: 달러·금리 숨통", "value": "DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) · 10년물 {{LIVE:us10y}}", "change": "NFP -6,000명 충격으로 강달러(105.28➔104.94)와 미 10년물(5.08%➔5.02%)이 꺾이자 실물 구리 즉시 반등!"},
+            {"label": "구리 $5.58 보합권 방어 (12/08)", "value": "{{LIVE:copper}} ({{LIVE:copper_chg}})", "change": "SOX -3.96%·WTI -2.31% 하락장서도 $5.58 보합 유지 — 실물 타이트 수급 증명!"},
+            {"label": "거시 우군: 달러·금리 진정", "value": "DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) · 10년물 {{LIVE:us10y}}", "change": "DXY 104.68 약세와 미 10년물 5.00% 진정이 구리·금 실물 원자재 하방을 탄탄히 지지!"},
             {"label": "원자재 코어 전략", "value": "구리 광산 ETF(COPX) · 우라늄(URA)", "change": "중국 양산 프리미엄 ~$400/톤 · 마이너스 제련수수료(TC/RC) 구조적 타이트 불변 ➔ 코어 유지!"}
         ],
         "facts": [
-            "12월 4일(현지시간) 뉴욕·글로벌 상품시장에서 **구리 선물은 {{LIVE:copper_chg}} 반등한 {{LIVE:copper}}/lb**로 올라서며, 불과 몇 시간 전 아시아·유럽장 리스크오프 조정($5.58)을 단숨에 되돌렸습니다.",
-            "뉴욕 기술주(SOX -6.40%)와 비트코인(-12.84%)이 붕괴하는 와중에도 구리가 상승 마감한 결정적 이유는 **미 11월 NFP(-6,000명) 쇼크로 달러 인덱스(DXY {{LIVE:dxy}})가 105선 아래로 내려오고 미 10년물 금리가 {{LIVE:us10y}}로 후퇴**했기 때문입니다.",
-            "중국 양산(Yangshan) 구리 수입 프리미엄(~$400/톤)과 칠레 광산 감산·AI 전력망 장기 수요라는 실물 바닥이 탄탄하게 받쳐주고 있어, **구리 광산주/ETF(COPX)와 우라늄(URA)**을 흔들림 없이 들고 간 전략이 다시 한번 빛을 발했습니다."
+            "12월 7일(현지시간) 뉴욕 금융시장이 FOMC 개막을 앞두고 기술주(SOX -3.96%)와 원유(WTI -2.31%) 동반 하락을 겪은 와중에도, **구리 선물은 {{LIVE:copper_chg}} 보합권인 {{LIVE:copper}}/lb**에 머무르며 놀라운 하방 경직성을 보였습니다.",
+            "달러 인덱스(**DXY {{LIVE:dxy}}**)가 104.68로 약세를 이어가고 미 10년물 금리가 **{{LIVE:us10y}}**에 머문 데다, 중국 양산(Yangshan) 구리 수입 프리미엄(~$400/톤)과 칠레 광산 감산·AI 전력망 장기 수요라는 실물 바닥이 탄탄하게 받쳐주고 있기 때문입니다.",
+            "금($3,805 돌파)과 구리($5.58 보합 방어)가 나란히 위험자산 투매를 이겨내고 있어, **구리 광산주/ETF(COPX)와 우라늄(URA)** 장기 코어를 흔들림 없이 보유해야 합니다."
         ],
-        "previousImplication": "DXY 105.28·NFP 경계에 따른 $5.58 단기 숨고르기에서 공포 매도를 금지하고 COPX·우라늄 코어 유지를 권고함 (12/04 이브닝).",
-        "newCatalyst": "12/4 NFP -6,000명발 DXY 104.94 후퇴·미 10년물 5.02% 하락 속 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.68 즉각 V자 반등.",
-        "updatedImplication": "기술주(-6.4%)와 크립토(-12.8%)가 동시 폭락한 블랙프라이데이에 **금(+1.30% · $3,820)과 구리(+1.04% · $5.68)가 나란히 상승**한 것은 실물 원자재 분산의 강력한 방어력을 증명함! **구리 광산주(COPX)·우라늄(URA)** 장기 코어를 확고히 유지할 것.",
+        "previousImplication": "금요일 NFP발 달러·금리 후퇴 속 구리 반등을 확인하며 COPX·우라늄 코어 유지를 권고함 (12/05 모닝).",
+        "newCatalyst": "12/07 SOX -3.96%·WTI -2.31% 동반 하락 속 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.58 보합권 방어.",
+        "updatedImplication": "기술주(-4%)와 원유(-2.3%)가 동반 약세를 보인 FOMC 전야에 **금($3,805 돌파)과 구리($5.58 보합 방어)**가 포트폴리오 완충재 역할을 완벽히 수행 중임! **구리 광산주(COPX)·우라늄(URA)** 장기 코어를 확고히 유지할 것.",
         "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🟡 DXY 105.28·리스크오프에 구리 $5.58 단기 숨고르기(공포 매도 금지)"},
-            {"time": "12/05 08:00", "text": "🟢 NFP발 달러·금리 후퇴에 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 하루 만에 $5.68 즉각 V자 반등!"}
+            {"time": "12/05 08:00", "text": "🟢 NFP발 달러·금리 후퇴에 구리 $5.68 즉각 V자 반등!"},
+            {"time": "12/08 08:00", "text": "🟡 SOX -3.96%·WTI -2.31% 하락 속 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.58 보합 철벽 방어!"}
         ],
         "actionPoints": [
-            "기술주 폭락장 속 실물 방어력 입증 — 구리 광산주/ETF(COPX) 핵심 코어 유지(제련사 배제)",
-            "원자재 방어축 우라늄(URA · URNM · 카메코) 및 비과세 KRX 금현물 병행 유지"
+            "기술주·원유 동반 약세 속 실물 방어력 입증 — 구리 광산주/ETF(COPX) 핵심 코어 유지(제련사 배제)",
+            "원자재 방어축 우라늄(URA · URNM · 카메코) 및 비과세 KRX 금현물({{LIVE:gold}}) 병행 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Kitco / Morningstar / Moneyweb (Dec 4 Copper rebounds to $5.68/lb as soft NFP pulls DXY below 105 and US 10Y down to 5.02%)"]
+        "sources": ["Yahoo Finance 실시간 HG=F ({{LIVE:copper}})", "Kitco / TradingEconomics (Dec 7-8 Copper holds firm near $5.58/lb amid -3.96% SOX & -2.31% WTI drop as DXY eases to 104.68)"]
     },
 
     # ==========================================

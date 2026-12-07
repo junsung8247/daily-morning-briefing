@@ -8,50 +8,6 @@
 
 AGENDAS_EXTRA = [
     {
-        "id": "agenda_104",
-        "asOfDate": "2026-12-05",
-        "category": "macro",
-        "categoryLabel": "거시경제 · 금리",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 미국 11월 비농업고용(NFP) '-6,000명' 마이너스 쇼크!(예상 +9.2만 대참패 · 9~10월 합산 -7.8만 하향!) ➔ 미 10년물 {{LIVE:us10y}}·DXY {{LIVE:dxy}} 후퇴 & 다음 주 12/9(한국 12/10 새벽) '슈퍼 수요일(FOMC+브로드컴)' D-4!",
-        "title": "[12/05 모닝·대충격] 미 11월 NFP '-6,000명' 마이너스 쇼크(9~10월 -7.8만 하향!) ➔ 12/9 슈퍼 FOMC(2027 점도표)·브로드컴 Q4 실적 D-4 총정리",
-        "subtitle": "레저·운송·정부 고용 위축 vs 근원 PCE 3.3% 끈적한 물가… 베센트-가타야마 공조 속 달러/엔 160.6~161.1엔 숨고르기 & 원화 1,318원 강세!",
-        "chartImage": "assets/charts/agenda_104.svg",
-        "chartConfig": {
-            "type": "bar",
-            "title": "12/04 BLS 확정 '미국 11월 비농업고용(NFP) 쇼크' — 컨센서스 vs 실제 & 직전월 대폭 하향(천 명)",
-            "subtitle": "컨센서스(+92K)를 완전히 뒤엎은 -6K 고용 감소! 9월(+3K)·10월(165K➔144K) 합산 -78K 하향 수정 충격!",
-            "categories": ["10월 속보치", "10월 수정치", "11월 예상치", "9~10월 수정폭", "11월 실제NFP", "레저·숙박감소"],
-            "series_name_1": "고용 증감 / 수정치 (천 명, K)",
-            "values_1": [165.0, 144.0, 92.0, -78.0, -6.0, -31.0],
-            "color_1": "#e11d48",
-            "unit": "K"
-        },
-        "keyMetrics": [
-            {"label": "11월 NFP 마이너스 충격", "value": "-6,000명 (예상 +9.0~9.2만 명!)", "change": "레저·숙박(-3.1만)·운송(-1.3만)·정부(-1.2만)·소매(-6천) 일제 감소! 9~10월 합산 -7.8만 명 대폭 하향!"},
-            {"label": "실업률·임금 & 달러·엔화", "value": "실업률 4.0% · 임금 연 +3.0% / DXY {{LIVE:dxy}}", "change": "미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 후퇴 · 달러/엔 160.6~161.1엔 진정 · 역외 원/달러 {{LIVE:usdkrw}} 초강세!"},
-            {"label": "다음 주 12/9 '슈퍼 수요일'", "value": "FOMC 2027 점도표 + 브로드컴(AVGO) 실적", "change": "한국시간 12/10 새벽 FOMC(파월 2027 금리 경로) + 브로드컴(매출 $348억·AI칩 $217억 가이던스) 동시 출격!"}
-        ],
-        "facts": [
-            "12월 4일(현지시간) 미 노동부(BLS)가 발표한 **11월 비농업고용(NFP)**이 월가 컨센서스(+9.0~9.2만 명)를 완전히 깨고 **-6,000명 순감소**를 기록하는 대충격이 터졌습니다(BLS·FXStreet·TradingEconomics). **9월(+3,000명)과 10월(16.5만➔14.4만 명) 수정치까지 합쳐 직전 두 달 고용이 무려 -7만 8,000명 하향 조정**됐습니다.",
-            "레저·숙박(-31,000명)·운송·창고(-13,000명)·정부(-12,000명)·소매(-6,000명) 등 실물 체감 업종이 일제히 위축됐고 시간당 평균임금 상승률도 연 3.0%로 식었습니다(실업률은 4.0%로 0.1%p 하락). 이에 **미 10년물 국채금리는 {{LIVE:us10y}}({{LIVE:us10y_chg}})**로 떨어지고 **DXY는 {{LIVE:dxy}}(105 하회)**, **역외 원/달러는 {{LIVE:usdkrw}}(1,318원대)**로 내려앉았습니다.",
-            "이제 다음 주 **12월 9일(수, 한국 12/10 새벽)** 올해 최대 빅데이인 **FOMC 금리 결정·2027 점도표(SEP)**와 장 마감 후 **브로드컴(AVGO) Q4 실적(AI 반도체 매출 $217억 가이던스 검증)**이 동시에 몰려옵니다(Broadcom·FedRateCalc). 고용 위축에 따른 연준의 비둘기파 선회 여부와 브로드컴의 AI 수주 확인이 연말 산타랠리 재개 여부를 가를 전망입니다."
-        ],
-        "previousImplication": "베센트-가타야마 화상 회담 후 12/4 NFP 발표 변동성에 대비해 신용 0%·현금 20% 바벨 사수를 강조함 (12/04 모닝).",
-        "newCatalyst": "12/4 미 11월 NFP -6,000명 마이너스 쇼크(9~10월 -7.8만 하향) 확정 & 12/9 FOMC 점도표·브로드컴(AVGO) Q4 실적 슈퍼 수요일 카운트다운.",
-        "updatedImplication": "NFP -6,000명 충격은 단기 경기 둔화 공포를 불러 증시를 눌렀지만, 동시에 **시장을 짓누르던 '2027 연준 초매파 추가 긴축 공포'에 급브레이크**를 걸어 미 10년물(5.02%)·DXY(104.94)를 눌러줌! **연 5% 미국채(20~30%) + 비과세 금($3,820)** 방패가 빛나는 가운데, **월~수요일(12/9 FOMC+브로드컴) 전후 보유 현금 20% 탄약으로 저PER 코어를 3~4회 분할 투입**할 최적의 판이 깔림.",
-        "implicationHistory": [
-            {"time": "12/04 08:00", "text": "🚨 베센트-가타야마 '저평가 엔화 공동우려·긴밀 공조' 완료 & 12/4 NFP D-DAY"},
-            {"time": "12/05 08:00", "text": "🚨 미 11월 NFP -6,000명 마이너스 쇼크(9~10월 -7.8만 하향)! 12/9 FOMC·브로드컴 슈퍼 수요일 카운트다운!"}
-        ],
-        "actionPoints": [
-            "12/9(한국 12/10 새벽) FOMC 2027 점도표 + 브로드컴(AVGO) AI 실적 확인 전까지 레버리지·신용 0% 고수",
-            "고용 쇼크로 금리(5.02%)·환율(1,318원)이 동시에 내려온 기회 활용 — 미국채·금 바벨 유지 + 우량주 3~4회 분할 대응"
-        ],
-        "sources": ["BLS / FXStreet / TradingEconomics / FedRateCalc / Broadcom (Dec 4 Nov NFP -6,000 jobs, Sep-Oct -78K revision, 4.0% unemployment; Dec 9 FOMC SEP/dot plot & Broadcom Q4 earnings $34.8B / AI $21.7B guide)"]
-    },
-    {
         "id": "agenda_112",
         "asOfDate": "2026-12-07",
         "category": "crypto",
@@ -98,99 +54,6 @@ AGENDAS_EXTRA = [
             "오늘 밤(23:30) 미 현물 ETF 유출 둔화 여부 · 12/9 FOMC 통과 · $46K 지지 확인 후 눌림 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
         ],
         "sources": ["머니투데이 / BigGo / CryptoBriefing / TradingKey (Dec 7 BTC surges past $47.5K breaking $46K resistance; BlackRock/Coinbase/Fidelity/Strategy Bitcoin Security Consortium demands NSA transparency; Michael Saylor Quantum Transition roadmap; Elon Musk reiterates BTC support)"]
-    },
-    {
-        "id": "agenda_115",
-        "asOfDate": "2026-12-05",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 WSJ '오픈AI 쇼크' 월가 직격탄! 오라클 '-9%+' · 코어위브 '-12%+' · 세레브라스 '-17%+' · SOX '-6.40%' 연쇄 폭락! vs 트럼프 피닉스 TSMC '$3,650억 · Fab Five 착공' 초대형 투자 확증!",
-        "title": "[12/05 모닝·월가폭락] '오픈AI 매출 $500억 정체'에 오라클 -9%·코어위브 -12%·세레브라스 -17% 연쇄 붕괴 vs 트럼프-TSMC '$3,650억 Fab Five' 미국 투자 확증",
-        "subtitle": "오픈AI 의존 네오클라우드·부채 인프라 기업에 차가운 수익성 검증 칼날… 자체 현금흐름 구글(14.5배)·중립 TSMC(20배)로 자금 압축!",
-        "chartImage": "assets/charts/agenda_115.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "12/05 월가 '오픈AI 쇼크' 연쇄 타격(네오클라우드 붕괴) vs 미국 본토 TSMC $3,650억 실물 증설",
-            "subtitle": "오픈AI 매출 정체($500억)·현금소진($450억) 우려로 오라클·코어위브가 직격탄을 맞았으나, TSMC 미국 $3,650억 착공은 AI 인프라의 생존을 증명",
-            "center_label": "오픈AI 네오클라우드 붕괴\nvs TSMC $3,650억 착공",
-            "badge_text": "OPENAI FALLOUT",
-            "nodes": [
-                {"title": "오픈AI 매출 $500억 2개월 정체", "metric": "4Q 목표 -20% · 소진 $450억", "desc": "WSJ 보도: 11월 연환산 매출 ~$500억 정체 + 올해 현금소진 $450억 확대 ➔ 2030년 대규모 연산 약정 지속성 의구심!", "color": "#e11d48"},
-                {"title": "네오클라우드·AI 파트너 연쇄 붕괴", "metric": "오라클 -9% · 코어위브 -12%", "desc": "오픈AI·엔비디아 벤더 파이낸싱 의존도가 높은 오라클(-9%+)·코어위브(-12%+ · 나스닥100 퇴출 우려)·세레브라스(-17%+) 폭락!", "color": "#d97706"},
-                {"title": "SOX -6.4% · 한국 동시 사이드카", "metric": "NVDA -7.8% · 삼성·SK -6%", "desc": "아시아장 코스피(-5.01%)·코스닥(-5.92%) 동시 사이드카에 이어 뉴욕장 SOX -6.40%로 전 세계 AI 밸류체인 동반 조정!", "color": "#7c3aed"},
-                {"title": "트럼프 × TSMC '$3,650억 착공'", "metric": "피닉스 Fab Five 900에이커", "desc": "트럼프 대통령 12/4 피닉스 직접 방문해 미국 역사상 최대 $3,650억 투자 발표 + 애플·NVDA·AMD·퀄컴·AVGO 수뇌부 집결!", "color": "#059669"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "월가 네오클라우드 직격탄", "value": "오라클 -9%+ · 코어위브 -12%+ · 세레브라스 -17%+", "change": "오픈AI 매출 정체($500억·목표 -20%↓) & 현금소진 $450억 여파로 부채·임차 의존 AI 인프라주 집중 매도!"},
-            {"label": "트럼프-TSMC 역대 최대 착공", "value": "미국 총투자 $3,650억 · 피닉스 Fab Five", "change": "12/4 트럼프 대통령 직접 착공식 주재 — 애플·엔비디아·AMD·퀄컴·브로드컴 총집결로 물리적 증설 확증"},
-            {"label": "냉정한 본질 옥석 가리기", "value": "부채 네오클라우드 배제 ➔ 현금흐름 4대장", "change": "오픈AI 단독 의존주 탈락 vs 자체 현금흐름·초저평가 구글(14.5배)·TSMC(20배)·삼성(4.1배)·SK(4.7배) 분할 매집!"}
-        ],
-        "facts": [
-            "12월 4일(현지시간) 월가 정규장에 상륙한 **WSJ '오픈AI 매출 정체($500억 · 4Q 목표 -20% 미달 · 연간 현금소진 $450억)' 쇼크**는 막대한 부채와 벤더 파이낸싱에 기대온 AI 네오클라우드·인프라 파트너사들을 직격했습니다(MLQ·BigGo·StockTitan). **오라클(ORCL)이 -9% 이상**, **코어위브(CoreWeave)가 -12% 이상(나스닥100 리밸런싱 퇴출 압박 가중)**, AI 칩 스타트업 **세레브라스(Cerebras)가 -17% 이상** 폭락했습니다.",
-            "동시에 엔비디아의 10-Q 제출 연기까지 겹치며 필라델피아 반도체(SOX) 지수가 -6.40%(9,362) 주저앉아, 낮 시간 한국 증시 동시 사이드카에 이어 글로벌 AI 투심이 극심한 스트레스 테스트를 받았습니다.",
-            "그러나 정반대편에서는 물리적 AI 인프라의 흔들리지 않는 확장이 확인됐습니다. 같은 날 **도널드 트럼프 대통령이 애리조나 피닉스를 직접 찾아 TSMC의 미국 총투자 $3,650억(미 역사 최대 산업투자)과 'Fab Five' 착공식**을 열었고, 애플·엔비디아·AMD·퀄컴·브로드컴 수뇌부가 총출동했습니다(Al Jazeera·AA). **부채 의존 네오클라우드는 피하고, 자체 현금흐름과 4~20배 저PER을 갖춘 구글·TSMC·삼성·SK 코어로 압축**할 결정적 분기점입니다."
-        ],
-        "previousImplication": "WSJ 오픈AI 쇼크로 한국 동시 사이드카가 발동되자 부채·적자 테마주 배제 및 뉴욕장 1차 소화 후 저PER 4대장 분할 대응을 예고함 (12/04 이브닝).",
-        "newCatalyst": "12/4 뉴욕장 오픈AI 쇼크 직격 — 오라클 -9%+·코어위브 -12%+·세레브라스 -17%+·SOX -6.40% 폭락 vs 트럼프-TSMC 피닉스 '$3,650억 Fab Five' 착공.",
-        "updatedImplication": "월가가 **'오픈AI 부채 인프라(오라클·코어위브)'와 '현금 창출 1등주(구글·앤트로픽·TSMC·K-메모리)'를 칼같이 갈라내기 시작함**! 월요일 한국장 추가 하락과 수요일 **12/9 FOMC·브로드컴 실적** 구간은 아껴둔 현금 20%로 **구글(4Q 14.5배)·TSMC(1Q×4 20.1배)·삼성(4.1배)·SK(4.7배)**를 가장 싸게 분할 확보할 황금 창구임!",
-        "implicationHistory": [
-            {"time": "12/04 20:00", "text": "🚨 WSJ 오픈AI 매출 $500억 정체·현금소진 $450억 쇼크! 한 증시 동시 사이드카"},
-            {"time": "12/05 08:00", "text": "🚨 월가 오라클 -9%·코어위브 -12%·SOX -6.4% 직격 vs 트럼프-TSMC 피닉스 '$3,650억 Fab Five' 착공!"}
-        ],
-        "actionPoints": [
-            "부채·벤더 파이낸싱 의존 AI 네오클라우드(코어위브 등) 및 오픈AI 단일 의존주 철저 배제",
-            "월요일(12/7)~수요일(12/9 브로드컴 실적·FOMC) 변동성 활용: 현금 20%로 구글·TSMC·삼성·SK 3~4회 분할 매집"
-        ],
-        "sources": ["MLQ / BigGo / StockTitan / Forbes (Dec 4 OpenAI revenue stall drags Oracle -9%+, CoreWeave -12%+, Cerebras -17%+, SOX -6.40%)", "Al Jazeera / AA / KTAR (Dec 4 Trump Phoenix TSMC $365B 'Fab Five' groundbreaking)"]
-    },
-    {
-        "id": "agenda_117",
-        "asOfDate": "2026-12-05",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🚨 엔비디아 'Form NT 10-Q 제출 연기 · 내부통제 중대 결함' 충격(-7.81%) vs 앤트로픽 '나스닥100 패스트트랙 편입'(12/11 발표 · 12/21 발효 · JP모건 $127억 패시브 매수!) +4.10% 극명 대조!",
-        "title": "[12/05 모닝·대조] 엔비디아 10-Q 제출 연기·내부통제 중대 결함(-7.81%) vs 앤트로픽 나스닥100 패스트트랙($127억 패시브!) +4.10%: 월가 AI 수급 지각변동",
-        "subtitle": "엔비디아 이사회 독립조사 미결로 보고서 지연 공시 vs 앤트로픽 편입 시 기존 빅테크(NVDA·MS·구글) 비중 기계적 축소·리밸런싱 파장!",
-        "chartImage": "assets/charts/agenda_117.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "12/05 월가 AI 패권·수급 지각변동 (NVDA Form NT 10-Q 연기 vs 앤트로픽 나스닥100 $127억 편입)",
-            "subtitle": "엔비디아의 거버넌스 위기와 앤트로픽의 나스닥100 패스트트랙 편입이 맞물리며 12월 말 대형 패시브 리밸런싱 격변 예고",
-            "center_label": "NVDA 10-Q 연기 vs\nANT 나스닥100 $127억!",
-            "badge_text": "10-Q vs NDX-100",
-            "nodes": [
-                {"title": "NVDA Form NT 10-Q 공시", "metric": "{{LIVE:nvda}} ({{LIVE:nvda_chg}})", "desc": "이사회 독립조사(메가스피드·대만 출하 수출통제) 미결로 10/25 종료 분기 10-Q 보고서 기한 내 제출 연기!", "color": "#e11d48"},
-                {"title": "내부통제 '중대 결함' 공식 인정", "metric": "재무 재작성은 없음 명시", "desc": "'경영진 준법 분위기(Tone at Top) 실패 · 과거 통제 결론 신뢰 불가' 시인 — 단, 기존 매출·재무 수치 수정은 없다고 강조", "color": "#d97706"},
-                {"title": "앤트로픽 나스닥100 패스트트랙", "metric": "{{LIVE:anthropic}} ({{LIVE:anthropic_chg}})", "desc": "12/11 편입 발표 · 12/21 발효 유력! JP모건은 패시브 지수 추종 펀드서 약 $127억(17조 원) 기계적 매수 유입 추산!", "color": "#059669"},
-                {"title": "기존 빅테크 비중 리밸런싱", "metric": "코어위브 퇴출 압박 · 기계적 매도", "desc": "앤트로픽 편입 자금을 마련하기 위해 패시브 펀드가 기존 대형주(NVDA·MS·아마존) 비중을 미세 축소하는 단기 수급 변화 발생", "color": "#0284c7"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "엔비디아 SEC 공시 핵심", "value": "Form NT 10-Q 지연 + 내부통제 중대 결함", "change": "1Q×4 PER {{LIVE:nvda_per1qx4}}(12.8배) 초저평가에도 10-Q 정상 제출 전까지 기관 매수 유보 불가피"},
-            {"label": "앤트로픽 나스닥100 편입 수급", "value": "12/11 발표 · 12/21 발효 / 패시브 $127억", "change": "JP모건 추산 $127억 패시브 매수 유입 ➔ 폭락장 유일한 +4.10%($126) 6연승 신고가 견인!"},
-            {"label": "포트폴리오 대응 원칙", "value": "NVDA 물타기 유보 · ANT 추격 금지", "change": "12/21 편입 발효 전후 변동성 경계 — 가장 안전한 간접 수혜 구글(14.5배)·TSMC(20.1배) 집중!"}
-        ],
-        "facts": [
-            "12월 4일(현지시간) 월가 기술주 판도를 뒤흔든 두 개의 상반된 뉴스가 정면충돌했습니다. **엔비디아(NVDA)**는 SEC에 **분기보고서 제출 연기 신고서(Form NT 10-Q)**를 내고, 이사회 독립조사(젠슨 황 관계·대만 출하 수출통제 점검) 과정에서 재무보고 내부통제의 **'중대 결함(Material Weaknesses)'**이 발견돼 과거 통제 결론을 신뢰할 수 없다고 공식 시인했습니다(SEC·The Guardian). 비록 재무 실적 재작성은 없다고 밝혔으나 주가는 **{{LIVE:nvda}}({{LIVE:nvda_chg}})**로 급락했습니다.",
-            "정반대로 **앤트로픽(ANT)**은 초대형 상장 직후 나스닥 신규 규정에 따라 **나스닥 100 지수 '패스트트랙 편입'(12월 11일 발표 · 12월 21일 발효 예정)**이 유력시되며 폭락장에서도 홀로 **{{LIVE:anthropic}}({{LIVE:anthropic_chg}})**로 6연승 신고가를 썼습니다(Moomoo·CoinPaper).",
-            "**JP모건**은 앤트로픽 편입 시 패시브 인덱스 펀드에서 약 **$127억(약 17조 원) 규모의 기계적 매수세**가 유입되는 대신 기존 빅테크(엔비디아·MS·구글·아마존) 비중이 미세 리밸런싱되고 코어위브(-12%+) 등의 편출 압박이 커질 것으로 분석했습니다(XTB). 단기 패시브 이벤트에 휘둘리지 말고 **거버넌스 청정 저PER 코어(구글 14.5배·TSMC 20.1배·K-메모리 4배대)** 중심을 지켜야 합니다."
-        ],
-        "previousImplication": "엔비디아 상원 청문회 리스크와 앤트로픽 5연승 과열을 짚으며 TSMC·구글·K-메모리 중심 분산을 권고함 (12/04 모닝).",
-        "newCatalyst": "12/4 엔비디아 Form NT 10-Q 지연·내부통제 중대 결함 공시(-7.81%) vs 앤트로픽 나스닥100 패스트트랙 편입($127억 패시브 추산 · +4.10%).",
-        "updatedImplication": "12/11 나스닥100 발표~12/21 편입 발효까지 **앤트로픽으로의 패시브 자금 쏠림과 엔비디아 10-Q 지연 공백**이 겹치는 특수 수급 장세가 전개됨! **10-Q 정식 제출 전 엔비디아 물타기 금지 + 편입 재료 선반영된 적자 앤트로픽 추격 금지**, 대신 **앤트로픽 $100억 지분 보유 구글(4Q 14.5배)과 피닉스 $3,650억 TSMC(1Q×4 20.1배)**가 리밸런싱 눌림을 줄 때 담는 전략이 완승 공식임!",
-        "implicationHistory": [
-            {"time": "12/05 08:00", "text": "🚨 NVDA 10-Q 제출 연기·내부통제 중대 결함(-7.81%) vs 앤트로픽 나스닥100 패스트트랙($127억 패시브 · +4.10%)!"}
-        ],
-        "actionPoints": [
-            "엔비디아 10-Q 정식 제출 전 단독 물타기 금지 · 앤트로픽(12/21 편입 발효 후 셀온 리스크) 직접 추격 금지",
-            "나스닥100 리밸런싱·FOMC 변동성 구간에서 구글(4Q 14.5배) · TSMC(1Q×4 20.1배) 분할 매집 우선 실행"
-        ],
-        "sources": ["SEC Form NT 10-Q / The Guardian / Motley Fool (Dec 4 Nvidia delays Q3 10-Q filing, discloses material weaknesses in internal controls, no restatement)", "Moomoo / CoinPaper / XTB (Anthropic Nasdaq 100 fast-entry inclusion Dec 11 announcement / Dec 21 effective; JPMorgan estimates $12.7B passive inflows)"]
     },
     {
         "id": "agenda_118",
@@ -563,5 +426,51 @@ AGENDAS_EXTRA = [
             "젠슨 황 녹취 파장·FOMC D-2 경계 속 엔비디아 10-Q(12/9) 확인 전 추격 금지 — 구글(4Q {{LIVE:google_per4q}})·TSMC(1Q×4 {{LIVE:tsm_per1qx4}}) 12/10~11 분할 대기"
         ],
         "sources": ["조선일보 / Nasdaq / The Guardian / AA (Dec 6-7 Nasdaq & NYSE Arca officially launch 23-hour 5-day '23/5' U.S. stock trading; Wall Street warns on off-hours liquidity risks)", "Investing.com / Euronext / Saxo (Dec 7 US futures lower: Nasdaq -0.7~0.8%, S&P -0.4%, Dow -0.3%; Anthropic CEO Dario Amodei reiterates AI slowdown call)", "NPR / House.gov / 파이낸셜뉴스 (Released transcript of Jensen Huang's 12-hour closed-door House committees interview shows 138 'I do not recall' answers on security clearance & China-linked executive)"]
+    },
+    {
+        "id": "agenda_126",
+        "asOfDate": "2026-12-08",
+        "category": "frontier",
+        "categoryLabel": "미래기술 · 우주 · 로봇 · 원전 · 바이오",
+        "importance": "CRITICAL",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "🚨 [테슬라 -10.36% 대폭락!] '테슬라 × 스페이스X 역사적 합병 협상 전격 결렬!' (양사 특별위원회 밸류에이션 이견 공식 공시!) — 스페이스X는 원웹 위성 32기 발사 성공 독자 질주 vs 테슬라 합병 프리미엄 전액 반납!",
+        "title": "[12/08 모닝·충격] 테슬라 -10.36% 대폭락! '테슬라 × 스페이스X 합병 협상 전격 결렬'(밸류에이션 이견) vs 스페이스X 원웹 32기 발사·우주 AI 독자 질주",
+        "subtitle": "합병 기대감으로 붙었던 스페이스X 프리미엄 증발… 오늘 한국 2차전지(LG엔솔 사이버 마비 겹악재)·테슬라 밸류체인 변동성 경보!",
+        "chartImage": "assets/charts/agenda_126.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/08 '테슬라 × 스페이스X 합병 결렬' 4대 충격과 우주·전기차 분리 재평가",
+            "subtitle": "양사 특별위원회가 밸류에이션 이견으로 합병 협상을 공식 종료하면서 테슬라 -10.36% 폭락 및 스페이스X 독자 행보 가속!",
+            "center_label": "테슬라 × 스페이스X\n합병 협상 전격 결렬!",
+            "badge_text": "MERGER OFF -10.4%",
+            "nodes": [
+                {"title": "양사 합병 협상 공식 종료 공시", "metric": "특별위원회 밸류에이션 이견", "desc": "테슬라와 스페이스X 양사 특별협상위원회가 기업가치(밸류에이션) 이견을 좁히지 못해 역사적 합병 논의를 전격 종료 공시!", "color": "#e11d48"},
+                {"title": "테슬라 -10.36% · 나스닥 직격탄", "metric": "합병 프리미엄 일시에 증발", "desc": "스페이스X 궤도 AI(스타마인드)·스타링크 결합을 선반영했던 프리미엄이 빠지며 테슬라 -10.36% 폭락, 나스닥 -1.49% 견인!", "color": "#d97706"},
+                {"title": "스페이스X 원웹 32기 발사 성공", "metric": "독자 상장·우주 AI '스타마인드'", "desc": "스페이스X는 경쟁사 유텔샛/원웹 위성 32기 팔콘9 발사에 성공하며 FCC 100만 위성 궤도 AI 프로젝트 독자 질주!", "color": "#059669"},
+                {"title": "한국 2차전지·우주주 명암 교차", "metric": "LG엔솔 사이버 충격 + 테슬라 악재", "desc": "오늘(12/8) 국내 2차전지주는 LG엔솔 사이버 마비에 테슬라 -10%까지 겹악재 — 우주·AI 파운드리(TSMC)로 차별화 대응!", "color": "#0284c7"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "12/07 테슬라 정규장 충격", "value": "테슬라 -10.36% 폭락!", "change": "양사 합병 협상 공식 결렬 공시 직후 스페이스X 결합 프리미엄 반납 — 간밤 뉴욕 증시 하락 최대 주범!"},
+            {"label": "결렬 핵심 사유", "value": "양사 특별위원회 밸류에이션 이견", "change": "스페이스X FCC 100만 위성 승인·우주 AI 가치 급등으로 교환비율 합의 실패 — 각자 독자 노선 확정!"},
+            {"label": "국내 증시 파장(12/8 개장)", "value": "2차전지 겹악재 vs 우주·AI 파운드리", "change": "어제 LG엔솔 사이버 공격(-2.74%)에 테슬라 -10%까지 겹친 2차전지 추격 금지 — 구글·TSMC·K-방산·우주부품 집중!"}
+        ],
+        "facts": [
+            "12월 7일(현지시간) 월가 최대 충격파는 **테슬라(Tesla)와 스페이스X(SpaceX)의 역사적 합병 협상 전격 결렬**이었습니다(CNN·The Guardian·Electrek). 양사는 동시 규제 공시를 통해 각 사의 **특별협상위원회가 거래 조건, 특히 기업가치(밸류에이션) 이견을 끝내 좁히지 못해 합병 논의를 공식 종료**했다고 발표했습니다.",
+            "합병을 통해 스페이스X의 스타링크·FCC 100만 위성 궤도 AI('스타마인드') 가치를 테슬라 주주와 공유할 것이란 기대감이 일시에 증발하면서 **테슬라 주가는 하루 만에 -10.36% 대폭락**하며 나스닥(-1.49%)과 S&P 500(-1.02%) 하락을 주도했습니다(연합뉴스·뉴스핌).",
+            "반면 **스페이스X는 같은 날 반덴버그 우주군기지에서 경쟁사 유텔샛·원웹(OneWeb) 인터넷 위성 32기를 실은 팔콘9 발사에 완벽히 성공**하며 독자 우주 패권을 과시했습니다(Spaceflight Now·Space.com). 오늘(12/8) 한국 증시에서는 어제 LG에너지솔루션 사이버 공격 충격에 테슬라 -10.4% 급락까지 겹친 **국내 2차전지 섹터의 변동성 확대**를 경계해야 합니다."
+        ],
+        "previousImplication": "스페이스X FCC 100만 위성 궤도 AI 승인을 분석하며 우주 컴퓨팅 수혜축(TSMC·K-메모리·우주부품)을 강조함 (12/05 이브닝).",
+        "newCatalyst": "12/07 테슬라 × 스페이스X 합병 협상 '밸류에이션 이견' 공식 결렬 ➔ 테슬라 -10.36% 대폭락 vs 스페이스X 원웹 32기 발사 성공.",
+        "updatedImplication": "테슬라-스페이스X 합병 결렬은 **'스페이스X 프리미엄을 노리고 테슬라를 매수했던 자금의 강제 청산'**을 의미하며, 오늘(12/8) 한국장에서도 **LG엔솔 사이버 공격 + 테슬라 -10.4% 겹악재**로 국내 2차전지주가 하방 압력을 받을 가능성이 큼! 2차전지·테슬라 성급한 저가 매수를 피하고 **스페이스X 우주 AI(Kyber Galaxy)와 지상 AI를 모두 독점 생산하는 TSMC(1Q×4 19.1배)·구글(+0.90%)·K-메모리(4배대)** 중심을 지킬 것!",
+        "implicationHistory": [
+            {"time": "12/08 08:00", "text": "🚨 테슬라 × 스페이스X 합병 협상 밸류에이션 이견으로 전격 결렬! 테슬라 -10.36% 폭락 vs 스페이스X 원웹 32기 발사 성공!"}
+        ],
+        "actionPoints": [
+            "테슬라 -10.36% 폭락 + LG엔솔 사이버 마비 겹악재 — 오늘(12/8) 국내 2차전지·테슬라 테마 성급한 저가 추격 매수 금지",
+            "우주 AI(스타마인드)·지상 AI 공통 수혜 코어인 TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·구글(4Q {{LIVE:google_per4q}})·우주항공 부품주 집중"
+        ],
+        "sources": ["CNN / The Guardian / Electrek / 연합뉴스 (Dec 7 Tesla & SpaceX formally terminate merger talks in matching filings citing valuation disagreement between special committees; Tesla plunges -10.36%)", "Spaceflight Now / Space.com (SpaceX Falcon 9 successfully launches 32 Eutelsat/OneWeb satellites on OneWeb Launch 21 from Vandenberg)"]
     }
 ]
