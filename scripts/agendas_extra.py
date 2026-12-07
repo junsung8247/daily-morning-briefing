@@ -57,47 +57,47 @@ AGENDAS_EXTRA = [
         "category": "crypto",
         "categoryLabel": "가상화폐 (비트코인 95%+ 집중)",
         "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🟡 [월요일 아침 6,000만 원선 탈환!] 공포 2~8점·$40.8K 저점서 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 강반등! — 오늘 밤 미 현물 ETF 개장 수급 & 12/9 FOMC가 $46K 돌파 진바닥 시험대!",
-        "title": "[12/07 모닝·반등시험] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}}) 6,000만 원선 탈환·$46K 문턱! 오늘 밤 미 현물 ETF 베이시스 청산 종료 여부가 진바닥 분수령",
-        "subtitle": "주말 숏커버링·파이어블록스 PQB 초안에 6,000만 원 회복… 오늘 밤 미국장 기관 ETF 수급·스트래티지 방어·12/9 FOMC 확인 전 추격 금지!",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🟢 [$46K 돌파 · +16% V자 반등!] 비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' $40.8K 저점서 극적 반전! — 블랙록·코인베이스·피델리티 '보안 컨소시엄' NSA 정면 반박 + 세일러 '양자 전환' + 머스크 지지!",
+        "title": "[12/07 이브닝·반격] 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}}) $46K 돌파! 블랙록·피델리티 연합 'NSA 투명성 요구' 정면 반박 + 세일러 양자 로드맵 + 머스크 공개 지지",
+        "subtitle": "공포지수 4점($40.8K)서 +16% 급반등하며 6,200만 원대 복귀… 오늘 밤 미국 현물 ETF 베이시스 청산 종료·12/9 FOMC 최종 관문!",
         "chartImage": "assets/charts/agenda_112.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/07 월요일 아침 비트코인 6,000만 원 탈환({{LIVE:btc}}) 4대 검증 포인트 (ETF · PQB · 스트래티지 · FOMC)",
-            "subtitle": "$40.8K 저점·누적 청산 $43억+ 직후 강반등이 나왔으나 진바닥 확정에는 오늘 밤 미 ETF 유출 둔화·스트래티지 방어·12/9 FOMC가 필수!",
-            "center_label": "6,000만 탈환 · $46K 문턱!\n{{LIVE:btc}} ({{LIVE:btc_chg}})",
-            "badge_text": "6,000만 RECLAIM",
+            "title": "12/07 비트코인 $46K 돌파({{LIVE:btc}}) 4대 반격 촉매 (블랙록 컨소시엄 · 세일러 · 머스크 · ETF)",
+            "subtitle": "양자 공포를 뚫고 월가 거대 기관과 업계 리더들이 총출동해 반격에 나서며 비트코인이 $40.8K 저점 대비 +16% 급반등!",
+            "center_label": "$46K 전격 돌파!\n{{LIVE:btc}} ({{LIVE:btc_chg}})",
+            "badge_text": "$46K BREAKOUT",
             "nodes": [
-                {"title": "6,000만 원선 탈환 · $46K 육박", "metric": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "desc": "누적 청산 $43억+·$40.8K 저점·공포지수 2~8점 극단 과매도 직후 주말 강반등으로 6,000만 원선 회복 및 $46K 문턱 돌파 시도!", "color": "#0284c7"},
-                {"title": "파이어블록스 'PQB' 초안 가속", "metric": "오픈소스 양자내성 비트코인", "desc": "기관 수탁사 파이어블록스의 PQB 초안·코어 개발진 2027초 PQC 논의·NIST 격자 표준 신뢰 재확인으로 양자 패닉 일부 진정!", "color": "#059669"},
-                {"title": "오늘 밤 미 현물 ETF 수급 시험대", "metric": "헤지펀드 베이시스 잔여물량 주시", "desc": "지난주 ETF 대규모 유출을 촉발한 헤지펀드 베이시스 트레이드 청산이 오늘 밤(12/7) 미국장 개장서 진정되는지 여부가 핵심!", "color": "#d97706"},
-                {"title": "스트래티지 · 12/9 FOMC · KRX 금", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "DWF랩스 '스트래티지 등 기업 보유사 방어 필수' + 12/9 FOMC 통과 확인 전 추격 매수 금지(KRX 금 방패 유지)!", "color": "#e11d48"}
+                {"title": "블랙록 연합 NSA 정면 반박", "metric": "비트코인 보안 컨소시엄 성명", "desc": "블랙록·코인베이스·피델리티·스트래티지가 참여한 컨소시엄이 '실전 암호 공격 전무'를 선언하며 NSA에 근거 투명 공개 요구!", "color": "#059669"},
+                {"title": "세일러 '양자 전환' · 머스크 지지", "metric": "취약 서명 단계적 퇴출 로드맵", "desc": "마이클 세일러가 취약 서명 퇴출 양자 전환 전략을 발표했고, 일론 머스크도 주총·SNS서 비트코인 희소성과 현 보안성 공개 지지!", "color": "#0284c7"},
+                {"title": "$40.8K 저점 대비 +16% 급반등", "metric": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "desc": "공포지수 4점·$40.8K 바닥에서 1차 저항선인 6,000만 원($46K)을 깔끔히 돌파하며 6,200만 원대 안착 시도!", "color": "#7c3aed"},
+                {"title": "오늘 밤 미 ETF & 12/9 FOMC", "metric": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "desc": "단기 +16% 급반등 추격 금지 — 오늘 밤(23:30) 미 현물 ETF 유출 둔화 여부·12/9 FOMC 통과 확인 후 눌림 분할(KRX 금 방패 유지)!", "color": "#d97706"}
             ]
         },
         "keyMetrics": [
-            {"label": "월요일 아침 BTC 반등 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "주말 $40.8K 저점·공포지수 2~8점 바닥 찍고 6,000만 원선 탈환 — 일봉 $46K 안착이 1차 안정화 관문!"},
-            {"label": "오늘 밤 미국장 핵심 체크", "value": "미 현물 ETF 유출 둔화 여부", "change": "글래스노드가 지목한 헤지펀드 베이시스 청산 종료 여부 & DWF랩스 지적 스트래티지 재무 건전성 확인 필수"},
-            {"label": "실물 금과 분리 관리 원칙", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "양자·파생 청산 리스크 0% 실물 금의 압도적 방어력 ➔ KRX 금현물(10~15%) 방패와 철저 분리 관리"}
+            {"label": "월요일 저녁 $46K 돌파 시세", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "주말 $40.8K 저점·공포지수 4점 극단 바닥서 +16% V자 급반등 — 6,000만 원($46K) 저항 상향 돌파!"},
+            {"label": "월가 기관·거물 3대 반격", "value": "블랙록 연합 · 세일러 · 일론 머스크", "change": "블랙록·코인베이스·피델리티의 NSA 투명성 요구 + 세일러 '양자 전환' 제안 + 머스크 공개 지지로 PQC 공포 급진정!"},
+            {"label": "실물 금과 분리 관리 원칙", "value": "국제 금 {{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "금($3,793)도 $3,800 재도전 강세 지속 — KRX 금현물(10~15%) 방패와 현물 BTC 철저 분리 운용"}
         ],
         "facts": [
-            "12월 7일(월) 아침, 지난주 26% 가까이 급락하며 **$40.8K 저점·공포탐욕지수 2~8점·누적 청산 $43억+**을 기록했던 비트코인이 주말 숏커버링 반등에 힘입어 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**까지 올라서며 6,000만 원선을 탈환하고 $46K 저항선 문턱을 두드리고 있습니다.",
-            "공포의 진원지였던 양자내성암호(PQC) 이슈에 대해 기관 수탁사 **파이어블록스(Fireblocks)의 오픈소스 양자내성 비트코인(PQB) 초안**과 NIST의 격자 기반 PQC 표준 신뢰 재확인이 투자심리를 진정시켰습니다(PostQuantum·CryptoSlate).",
-            "그러나 진짜 승부는 **오늘 밤(12/7) 미국 정규장 개장과 함께 재개되는 비트코인 현물 ETF 수급**입니다. **글래스노드**가 지목한 **기관 헤지펀드 베이시스 트레이드 잔여 청산 물량**이 오늘 밤 추가로 쏟아지는지, DWF랩스가 경고한 **스트래티지(Strategy) 등 대형 보유 기업**이 유동성 위기를 넘기는지가 관건입니다. **오늘 밤 ETF 수급·12/9 FOMC·일봉 $46K 안착**을 먼저 확인해야 합니다."
+            "12월 7일(월) 저녁, 주말 한때 $40.8K 저점과 공포지수 4점(CMC 기준)까지 무너졌던 비트코인이 **{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 치솟으며 핵심 1차 저항선인 **6,000만 원선($46K)을 전격 돌파**했습니다(머니투데이·TradingKey).",
+            "패닉을 뒤집은 결정타는 크립토·월가 거물들의 동시 반격입니다. **블랙록·코인베이스·피델리티·스트래티지가 후원하는 '비트코인 보안 컨소시엄'**은 공개 데이터상 실전 공격 징후가 없다며 **NSA의 정보 공개를 강력 요구**했고(BigGo), **마이클 세일러 회장**은 취약 서명 방식을 단계적으로 전환하는 **'양자 전환(Quantum Transition)' 로드맵**(미이관 코인 동결 여부 논쟁 포함)을 제시했습니다(CryptoBriefing). **일론 머스크**도 테슬라 주주총회·SNS에서 비트코인의 희소성과 현 서명 안전성을 공개 옹호했습니다(TradingKey).",
+            "양자 종말론 패닉이 진정 국면에 접어들었지만, 이틀간 +16% 급반등 직후이므로 **오늘 밤(23:30) 미국 현물 ETF 유출 둔화 여부와 12/9 FOMC** 확인 전 추격 매수는 금물입니다. **선물·알트 0% + FOMC 눌림 시 무레버리지 현물 분할** 원칙을 고수해야 합니다."
         ],
-        "previousImplication": "어제 저녁 일요일 반등에서 주말 얇은 호가 추격을 참고 월요일 ETF 수급 확인을 권고함 (12/06 이브닝).",
-        "newCatalyst": "12/07 월요일 아침 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원선 탈환 및 $46K 테스트 돌입 — 오늘 밤 미국 현물 ETF 개장 수급 검증 대기.",
-        "updatedImplication": "공포지수 **2~8점** 극단 바닥에서 **{{LIVE:btc}}({{LIVE:btc_chg}})**까지 빠르게 회복했으나, 주말 얇은 거래량 반등 직후 **오늘 밤(12/7) 미국 현물 ETF 개장 시 잔여 베이시스 매도세**가 나올 수 있음! **오늘 밤 ETF 유출이 눈에 띄게 줄어드는지 + 12/9 FOMC 통과**를 확인한 뒤 무레버리지 현물 분할 매집으로 전환할 것.",
+        "previousImplication": "아침 6,000만 원 탈환·$46K 문턱에서 오늘 밤 미 현물 ETF 수급 검증 대기를 권고함 (12/07 모닝).",
+        "newCatalyst": "12/07 BTC {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $46K 저항 돌파 + 블랙록·코인베이스·피델리티 보안 컨소시엄 NSA 반박 + 세일러 양자 전환 + 머스크 지지.",
+        "updatedImplication": "블랙록 연합·세일러·머스크가 총출동하며 양자 패닉의 정점은 통과하는 분위기이나, **이틀 만에 +16% 급반등한 직후이자 오늘 밤 미 현물 ETF 개장·12/9 FOMC 직전**임! 추격 매수·선물 롱을 자제하고 **오늘 밤 ETF 수급 안정 + 12/9 FOMC 통과 확인 후 $46K 지지 눌림 시에만 무레버리지 현물 분할 매집**할 것.",
         "implicationHistory": [
             {"time": "12/06 08:00", "text": "🚨 누적 청산 $43억+ · 공포지수 2~8! 간밤 $40.8K 저점 배후 '기관 베이시스 트레이드 청산' 확인!"},
-            {"time": "12/06 20:00", "text": "🟡 일요일 기술적 반등 시도! 파이어블록스 PQB 초안 vs 내일 ETF·스트래티지 시험대!"},
-            {"time": "12/07 08:00", "text": "🟡 월요일 아침 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만 원 탈환·$46K 문턱! 오늘 밤 미 현물 ETF 수급이 진바닥 분수령!"}
+            {"time": "12/07 08:00", "text": "🟡 월요일 아침 6,051만원 6,000만 원 탈환·$46K 문턱!"},
+            {"time": "12/07 20:00", "text": "🟢 $46K 전격 돌파({{LIVE:btc}} · {{LIVE:btc_usd}})! 블랙록 컨소시엄 NSA 반박 · 세일러 양자 전환 · 머스크 공개 지지!"}
         ],
         "actionPoints": [
-            "6,000만 원 탈환({{LIVE:btc_chg}}) 추격 매수·선물/2배 ETF/알트코인 영구 배제",
-            "오늘 밤(12/7) 미 현물 ETF 베이시스 청산 종료 여부 · 스트래티지 건전성 · 12/9 FOMC · 일봉 $46K 안착 확인 후 분할(KRX 금 {{LIVE:gold}} 유지)"
+            "+16% 단기 급반등({{LIVE:btc_chg}}) 추격 매수·선물/2배 ETF/알트코인 영구 배제",
+            "오늘 밤(23:30) 미 현물 ETF 유출 둔화 여부 · 12/9 FOMC 통과 · $46K 지지 확인 후 눌림 분할(KRX 금 {{LIVE:gold}} 방패 유지)"
         ],
-        "sources": ["FinanceFeeds / Pluang / PostQuantum / CryptoSlate / XTB (Dec 6-7 BTC rebounds off $40.8K low toward $46K; Fireblocks PQB open-source draft; Dec 7 US spot ETF flows & Dec 9 FOMC key test)"]
+        "sources": ["머니투데이 / BigGo / CryptoBriefing / TradingKey (Dec 7 BTC surges past $47.5K breaking $46K resistance; BlackRock/Coinbase/Fidelity/Strategy Bitcoin Security Consortium demands NSA transparency; Michael Saylor Quantum Transition roadmap; Elon Musk reiterates BTC support)"]
     },
     {
         "id": "agenda_115",
@@ -471,5 +471,97 @@ AGENDAS_EXTRA = [
             "지정학 방어는 KRX 금현물({{LIVE:gold}}) 10~15% + K-방산(해상 무인체계·대기뢰전)으로 압축, 아람코 OSP 인하에 따른 국내 정유 마진 개선 점검"
         ],
         "sources": ["Al Arabiya (Dec 6-7 two oil tankers catch fire after striking naval mines in Strait of Hormuz and Sea of Oman)", "LA Times / RFE/RL / ISW (U.S. military officially confirms F-16 crash in Middle East was friendly fire caused by incorrect targeting by another U.S. aircraft)", "Briefs.co / House of Saud / AA (Saudi Aramco slashes official selling prices OSP for Asian refiners to multi-year lows amid U.S. crude inventory build & surplus)", "The Guardian (Outgoing UN Secretary-General António Guterres sees possible U.S.-Iran opening: reopening Hormuz in exchange for NPT-bounded domestic enrichment)"]
+    },
+    {
+        "id": "agenda_124",
+        "asOfDate": "2026-12-07",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🚨 [국내 대기업 사상 초유!] LG에너지솔루션, 랜섬웨어 추정 사이버 공격에 '전 세계 12개 법인·15개 공장(오창 포함)' 전면 가동 중단(오후 미 공장부터 순차 재가동)! ➔ LG엔솔 -2.74% vs 국내 보안주 무더기 상한가 폭발!",
+        "title": "[12/07 이브닝·충격] LG에너지솔루션 사이버 공격에 전 세계 15개 공장 전면 마비(오후 순차 재가동)! 2차전지 동반 약세 vs 보안주 무더기 상한가",
+        "subtitle": "경찰청 국수본 내사·KISA 신고… NSA 양자보안(PQC) 경고 직후 제조 현장 OT 해킹까지 터지며 글로벌·국내 사이버보안 '필수 인프라' 격상!",
+        "chartImage": "assets/charts/agenda_124.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/07 사상 초유 'LG에너지솔루션 글로벌 15개 공장 사이버 마비' 4대 충격과 수혜 지형",
+            "subtitle": "국내 대기업 최초로 사이버 침해로 전 세계 제조 공장이 동시 멈추며 2차전지 투심 위축 vs 정보보안·OT 보안 슈퍼사이클 폭발!",
+            "center_label": "LG엔솔 글로벌 15공장\n사이버 공격 전면 중단!",
+            "badge_text": "CYBER SHOCK",
+            "nodes": [
+                {"title": "전 세계 12법인·15공장 중단", "metric": "국내 대기업 사상 초유 사태", "desc": "12/6 새벽 랜섬웨어 추정 사이버 침해 인지 후 오창 1·2공장 포함 전 세계 15개 공장 전면 차단! 7일 오후 미국부터 순차 재가동!", "color": "#e11d48"},
+                {"title": "KISA 신고 · 경찰 국수본 내사", "metric": "제조 OT·스마트팩토리 보안 경보", "desc": "스마트팩토리·글로벌 네트워크 연결 제조 대기업을 노린 치명적 공급망 공격 — 국내외 제조업 보안 예산 전면 상향 불가피!", "color": "#d97706"},
+                {"title": "국내 보안주 무더기 상한가 폭발", "metric": "파이오링크·지니언스·이글루·아톤 등", "desc": "파이오링크·지니언스·이글루·한국정보인증·아톤·인스피언·휴네시온·아우토크립트 등 코스닥 보안주 대거 상한가 및 폭등!", "color": "#059669"},
+                {"title": "2차전지 약세 vs 글로벌 보안주", "metric": "LG엔솔 -2.74% · 삼성SDI 약세", "desc": "생산 차질 우려에 2차전지주 동반 약세! 단기 국내 테마 상한가 추격 대신 글로벌 1등 보안주(PANW·CRWD·CIBR) 눌림 편입이 정석!", "color": "#0284c7"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "사상 초유 제조업 사이버 마비", "value": "LG엔솔 전 세계 12법인 · 15개 공장 중단", "change": "12/6 새벽 침해 인지 후 네트워크 전면 차단 ➔ 대응 솔루션 적용·안전 점검 뒤 12/7 오후 미국 공장부터 순차 재가동"},
+            {"label": "증시 즉각 양극화 반응", "value": "LG엔솔 -2.74% vs 보안주 무더기 상한가", "change": "파이오링크·지니언스·이글루·한국정보인증·아톤·휴네시온 등 상한가 폭등 & 삼성SDI 등 2차전지 동반 약세"},
+            {"label": "구조적 투자 시사점", "value": "PQC(양자보안) + OT(제조보안) 쌍끌이", "change": "지난주 미 NSA·8대 빅테크 PQC 경고에 이어 제조 현장 마비까지 현실화 ➔ 사이버보안은 필수 IT CapEx로 완전 격상!"}
+        ],
+        "facts": [
+            "12월 7일(월) 국내 산업계와 증시에 사상 초유의 사건이 터졌습니다. **LG에너지솔루션이 랜섬웨어로 추정되는 외부 사이버 공격을 받아 충북 오창 1·2공장을 포함한 전 세계 12개 법인, 15개 글로벌 생산시설의 가동을 전면 중단**했습니다(연합뉴스·매일경제). 국내 대기업이 사이버 공격 때문에 전 세계 공장을 한꺼번에 멈춘 것은 역사상 처음입니다.",
+            "LG에너지솔루션은 6일 새벽 침해 사실을 인지한 직후 피해 확산을 막기 위해 사내 온라인·네트워크 시스템을 선제 차단하고 한국인터넷진흥원(KISA) 신고 및 경찰청 국가수사본부 내사를 받고 있으며, 안전성 점검을 거쳐 **7일 오후부터 미국 내 일부 생산시설을 시작으로 순차 재가동**에 돌입했습니다(조선일보).",
+            "이 여파로 **LG에너지솔루션(-2.74%)과 삼성SDI 등 2차전지주가 동반 약세**를 보인 반면, **파이오링크·지니언스·이글루·한국정보인증·아톤·인스피언·휴네시온·아우토크립트 등 국내 보안주가 무더기 상한가**로 직행했습니다(매일경제·와이드데일리). 지난주 미 NSA·8대 빅테크의 양자내성암호(PQC) 경고에 이어 실물 제조공장(OT) 마비까지 겹치며 사이버보안 산업의 구조적 수혜가 확고해졌습니다."
+        ],
+        "previousImplication": "미 NSA·8대 빅테크 PQC 경고로 사이버보안이 기업 필수 IT 지출로 격상됐음을 분석하며 글로벌 1등 보안주 눌림 편입을 권고함 (12/04).",
+        "newCatalyst": "12/07 LG에너지솔루션 랜섬웨어 추정 사이버 공격으로 전 세계 15개 공장 사상 초유 전면 가동 중단(오후 순차 재가동) ➔ 2차전지 약세 vs 국내 보안주 무더기 상한가.",
+        "updatedImplication": "지난주 **미 NSA·8대 빅테크 PQC 경고(팔로알토 +14%)**에 이어 오늘 **국내 시총 최상위 제조 대기업(LG엔솔) 글로벌 15공장 동시 마비**가 터지며 사이버보안은 일회성 테마가 아닌 **2027년 핵심 안보·제조 인프라 산업**임이 입증됨! 다만 오늘 상한가로 급등한 중소형 국내 보안주를 내일 추격 매수하면 단기 차익 매물에 물릴 수 있으므로, **조정 시 글로벌 1등주(팔로알토·크라우드스트라이크·CIBR ETF) 및 실적 기반 국내 OT 보안 대표주**를 선별 접근할 것.",
+        "implicationHistory": [
+            {"time": "12/07 20:00", "text": "🚨 LG에너지솔루션 사이버 공격에 전 세계 15개 공장 사상 초유 가동 중단(오후 순차 재가동) ➔ 국내 보안주 무더기 상한가!"}
+        ],
+        "actionPoints": [
+            "오늘(12/7) 무더기 상한가 기록한 국내 중소형 보안주 내일 장초반 추격 매수 절대 금지 — 변동성 진정 후 실적 기반 OT·양자보안주만 선별",
+            "중장기 사이버보안 코어는 글로벌 1등주(PANW·CRWD · CIBR ETF)를 12/9 FOMC 눌림 구간서 분할 편입, LG엔솔은 전 공장 정상화 확인 후 접근"
+        ],
+        "sources": ["연합뉴스 / 매일경제 / 조선일보 / 머니투데이 (12/07 LG에너지솔루션 랜섬웨어 추정 사이버 공격으로 오창 포함 전 세계 12개 법인 15개 공장 전면 중단, KISA 신고·국수본 내사, 7일 오후 미국부터 순차 재가동)", "와이드데일리 / 헤럴드경제 (LG엔솔 -2.74%·2차전지 약세 vs 파이오링크·지니언스·이글루·한국정보인증·아톤·인스피언·휴네시온·아우토크립트 등 보안주 무더기 상한가)"]
+    },
+    {
+        "id": "agenda_125",
+        "asOfDate": "2026-12-07",
+        "category": "equities",
+        "categoryLabel": "한·미 증시 · 산업 · 절세 전략",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🚨 [월가 역사적 '23시간 주식거래(23/5)' 오늘 공식 개막!] 나스닥·NYSE Arca 23시간 거래 시대 개시(한국 낮시간 직거래!) + 미 선물 약세(나스닥 -0.7~0.8%) · 젠슨 황 의회 비공개 녹취 '기억 안 남 138회' 파장!",
+        "title": "[12/07 이브닝·개혁] 월가 '하루 23시간(23/5) 주식거래' 오늘 공식 개막! 나스닥 선물 -0.8% 약세 & 젠슨 황 의회 녹취 '기억 안 남 138회'·아모데이 AI 속도조절 경고",
+        "subtitle": "한국 서학개미 낮시간 미 주식 실시간 매매 시대 개막(유동성 얇은 시간대 지정가 필수!)… FOMC(12/9)·브로드컴 앞 미 증시 경계감 고조",
+        "chartImage": "assets/charts/agenda_125.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/07 뉴욕 개장 전 4대 핵심 변수 (월가 23/5 거래 개막 · 미 선물 약세 · 젠슨 황 138회 녹취 · 아모데이)",
+            "subtitle": "월가 거래 시간 혁명(23시간 거래) 첫날부터 FOMC 경계·젠슨 황 의회 녹취·앤트로픽 CEO 발언이 겹치며 뉴욕 선물 약세 출발!",
+            "center_label": "월가 23시간 거래 개막!\n& 젠슨 황 '138회' 파장",
+            "badge_text": "WALL ST 23/5",
+            "nodes": [
+                {"title": "나스닥·NYSE 23시간 거래 개막", "metric": "일 21시~금 20시(미 동부) 23/5", "desc": "12/6~7 나스닥·NYSE Arca가 주 5일 하루 23시간 거래 공식 출범! 한국 낮시간에도 미국 주식 실시간 매매 가능(단, 얇은 호가 주의)!", "color": "#0284c7"},
+                {"title": "월요일 미 선물 약세 출발", "metric": "나스닥 -0.7~0.8% · S&P -0.4%", "desc": "12/9 FOMC(+25bp 인상 90%↑)와 브로드컴 실적·엔비디아 10-Q 마감 앞두고 다우 -0.3%·S&P -0.4%·나스닥 -0.7~0.8% 경계 하락!", "color": "#e11d48"},
+                {"title": "젠슨 황 비공개 녹취 '138회'", "metric": "미 하원 외교위·중국특위 12시간 조사", "desc": "공개된 12시간 비공개 조사 녹취록에서 젠슨 황이 보안인가·중국 정보기관 연루 의혹 인물 질문에 '기억 안 남' 138회 답변 파장!", "color": "#d97706"},
+                {"title": "앤트로픽 CEO 'AI 속도조절' 경고", "metric": "다리오 아모데이 발언 · PQC 공동성명", "desc": "다리오 아모데이 앤트로픽 CEO가 AI 개발 속도조절 필요성을 재차 강조하며 AI 인프라 과열 경계심 자극 — 12/9 브로드컴이 분수령!", "color": "#7c3aed"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "월가 거래시간 역사적 혁명", "value": "나스닥·NYSE Arca '23/5 거래' 공식 개시", "change": "매일 1시간 점검 제외 주 5일 23시간 거래! 아시아 투자자 접근성 혁명 vs 월가 기관 '비정규 시간 유동성·변동성 리스크' 경고"},
+            {"label": "12/07 개장 전 뉴욕 선물 동향", "value": "나스닥100 -0.7~0.8% / S&P500 -0.4%", "change": "다우 -0.3% 약세 — FOMC D-2 관망세 + 젠슨 황 12시간 의회 녹취('기억 안 남 138회')·아모데이 AI 속도조절 발언 부담"},
+            {"label": "서학개미 23시간 시대 필수 수칙", "value": "비정규장 시장가 금지 · 지정가 필수!", "change": "한국 낮시간(야간장) 거래 시 호가가 얇아 급등락 스파이크 위험 극대 — 반드시 지정가(Limit Order) & 정규장 비중 유지!"}
+        ],
+        "facts": [
+            "12월 6~7일(현지시간) 글로벌 금융시장의 역사를 바꾸는 **월가 '주 5일 · 하루 23시간(23/5) 주식거래'**가 **나스닥(Nasdaq)과 NYSE Arca**에서 공식 출범했습니다(조선일보·Nasdaq·The Guardian). 미국 동부시간 일요일 밤 9시부터 금요일 밤 8시까지(매일 1시간 점검 제외) 사실상 24시간 가까이 거래가 열려 한국 투자자도 낮 시간대에 속보에 즉각 대응할 수 있게 됐습니다. 다만 월가 대형 기관들은 거래량이 얇은 비정규 시간대의 **호가 스프레드 확대와 극단 변동성 위험**을 강하게 경고하고 있습니다.",
+            "23시간 거래 첫날인 오늘(12/7) 미국 지수 선물은 **나스닥 100 선물 -0.7~0.8% · S&P 500 선물 -0.4% · 다우 선물 -0.3%**로 약세 흐름을 보이고 있습니다(Investing.com·Euronext). 12/9 FOMC(+25bp 인상 유력) 경계감에 더해 **다리오 아모데이 앤트로픽 CEO가 AI 개발 속도조절 필요성을 재차 언급**하며 빅테크 투심을 눌렀습니다.",
+            "여기에 **젠슨 황 엔비디아 CEO**가 미 하원 외교위원회·중국특위와 진행한 **12시간 비공개 녹취록이 공개되며, 보안인가 및 중국 정보기관 연루 의혹 인사(Alice Huang) 관련 질의에 '기억나지 않는다'고 138회 답변**한 사실이 정치권 파장을 키우고 있습니다(NPR·House.gov·파이낸셜뉴스). 수요일 **12/9 엔비디아 10-Q 마감과 브로드컴 실적**이 지나가기 전까지 엔비디아 개별 추격 대신 거버넌스 청정 코어(**구글·TSMC·K-메모리**) 중심을 유지해야 합니다."
+        ],
+        "previousImplication": "엔비디아 10-Q 12/9 마감과 12/9~10 쿼드러플 슈퍼데이 대비 월~수 현금 20~25% 사수를 권고함 (12/06).",
+        "newCatalyst": "12/07 나스닥·NYSE Arca '23/5 주식거래' 공식 출범 + 미 선물 약세(나스닥 -0.7~0.8%) + 젠슨 황 의회 비공개 녹취 '기억 안 남 138회' 공개 + 아모데이 AI 속도조절 발언.",
+        "updatedImplication": "월가 **23시간 거래 개막**은 한국 서학개미에게 엄청난 편의지만, **유동성이 얇은 한국 낮시간에 뉴스 한 줄로 시장가 주문을 넣으면 역대급 슬리피지(호가 손실)에 당하기 쉬움!** 반드시 **지정가(Limit Order)만 사용**하고, 젠슨 황 녹취 파장과 아모데이 발언으로 눌리는 **오늘~수요일(12/7~9) FOMC·브로드컴 직전 변동성**은 성급히 추격하지 말고 **12/10~11 구글(4Q {{LIVE:google_per4q}})·TSMC(1Q×4 {{LIVE:tsm_per1qx4}})** 분할 매집 기회로 활용할 것!",
+        "implicationHistory": [
+            {"time": "12/07 20:00", "text": "🚨 월가 23/5 주식거래 오늘 공식 개막! 나스닥 선물 -0.8% 약세 + 젠슨 황 의회 녹취 '기억 안 남 138회'·아모데이 AI 속도조절 경고!"}
+        ],
+        "actionPoints": [
+            "월가 23시간(23/5) 거래 개막 — 한국 낮시간(유동성 얇은 비정규장) 시장가 주문 절대 금지, 반드시 지정가 주문 및 정규장 위주 매매",
+            "젠슨 황 녹취 파장·FOMC D-2 경계 속 엔비디아 10-Q(12/9) 확인 전 추격 금지 — 구글(4Q {{LIVE:google_per4q}})·TSMC(1Q×4 {{LIVE:tsm_per1qx4}}) 12/10~11 분할 대기"
+        ],
+        "sources": ["조선일보 / Nasdaq / The Guardian / AA (Dec 6-7 Nasdaq & NYSE Arca officially launch 23-hour 5-day '23/5' U.S. stock trading; Wall Street warns on off-hours liquidity risks)", "Investing.com / Euronext / Saxo (Dec 7 US futures lower: Nasdaq -0.7~0.8%, S&P -0.4%, Dow -0.3%; Anthropic CEO Dario Amodei reiterates AI slowdown call)", "NPR / House.gov / 파이낸셜뉴스 (Released transcript of Jensen Huang's 12-hour closed-door House committees interview shows 138 'I do not recall' answers on security clearance & China-linked executive)"]
     }
 ]
