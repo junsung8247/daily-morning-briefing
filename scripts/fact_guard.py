@@ -88,9 +88,9 @@ def validate_edition_facts(edition_payload, market_data, extra_live=None, unprod
     except Exception:
         edition_date = datetime.date.today()
 
-    # 1. 최소 분량 (40건+) 검증
-    if len(agendas) < 40:
-        errors.append(f"[COUNT] 안건 수 부족: 현재 {len(agendas)}건 (최소 40건 이상 필수)")
+    # 1. 당일 안건 존재 여부 검증 (고정 개수 제한 폐지 — 당일 생성 안건만 유동 편성)
+    if len(agendas) < 1:
+        errors.append("[COUNT] 당일 생성 안건이 0건입니다 (최소 1건 이상 필요)")
 
     # 2. 실시간 API 기준가 맵 구성
     qmap = {m["id"]: m for m in (market_data or []) if m.get("id") and m.get("price") is not None}
@@ -166,16 +166,10 @@ def validate_edition_facts(edition_payload, market_data, extra_live=None, unprod
                         errors.append(
                             f"[FAKE_DATE] {aid}: 제목 날짜({t_month:02d}/{t_day:02d})와 실제 작성 기준일 asOfDate({as_of}) 불일치! 본문 갱신 없이 날짜 꼬리표만 바꾼 위조 금지"
                         )
-                age_days = (edition_date - as_of_dt).days
-                # 기본 코어(agenda_01~agenda_40) 외 확장 속보(agendas_extra.py)가 2일(48시간) 초과 방치되는 무한 누적 방지
-                m_core_id = re.match(r"^agenda_(\d+)$", aid)
-                is_core_agenda = bool(m_core_id and 1 <= int(m_core_id.group(1)) <= 40)
-                if not is_core_agenda and age_days > 2:
+                if as_of_dt != edition_date:
                     errors.append(
-                        f"[STALE_EXTRA] {aid}: 확장 속보 기준일({as_of})이 현재({edition_date_str})보다 {age_days}일 경과! 과거 단발 속보는 보관함에 보존되므로 agendas_extra.py에서 퇴역(제거)하거나 최신 팩트로 갱신 필수"
+                        f"[NOT_TODAY] {aid}: 기준일({as_of})이 당일({edition_date_str})과 불일치! 당일 생성 안건만 편성 가능(과거 안건 이월 금지)"
                     )
-                elif age_days > 7:
-                    warnings.append(f"[OLD_AGENDA] {aid}: 기준일({as_of})이 현재({edition_date_str})보다 {age_days}일 경과")
             except Exception:
                 errors.append(f"[BAD_DATE] {aid}: asOfDate 형식 오류({as_of})")
 

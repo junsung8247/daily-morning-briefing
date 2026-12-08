@@ -652,8 +652,13 @@ def build_briefing_edition():
     print("[2/6] 실시간 국내외 RSS 뉴스 헤드라인 수집 중 (생산성 없는 연예/가십 원천 배제)...")
     rss_headlines = fetch_live_rss_headlines()
 
+    edition_date_str = edition_id.split("_")[0]
+    today_only_agendas = [
+        ag for ag in (AGENDAS_PART1 + AGENDAS_PART2 + AGENDAS_PART3 + AGENDAS_EXTRA)
+        if ag.get("asOfDate") == edition_date_str
+    ]
     agendas = inject_live_market_into_agendas(
-        AGENDAS_PART1 + AGENDAS_PART2 + AGENDAS_PART3 + AGENDAS_EXTRA,
+        today_only_agendas,
         market_data,
         extra_live=extra_live
     )
@@ -664,7 +669,7 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        "[12/08 이브닝 · 51대 실시간 팩트체크 확장안건] "
+        f"[12/08 이브닝 · 당일 {len(agendas)}건 실시간 팩트체크 브리핑] "
         "①[한국 증시 역대급 장중 V자 대반전!] 개장 초 -2%대 공포를 완전히 뒤집고 코스피 '{{LIVE:kospi}}({{LIVE:kospi_chg}}, +104.47p)' 5,300선 탈환 · 코스닥 '{{LIVE:kosdaq}}({{LIVE:kosdaq_chg}}, +22.26p)' 폭등! 외국인 3일 연속 ~1조 원대 투매를 기관·기업 자사주(기타법인)가 통째로 압도! · "
         "②[K-반도체 몬스터 역전극 & 미 선물 반등!] 장초반 -3.97%·-2.7% 급락했던 SK하이닉스(KRX 1,270,000원 +2.92% · 4Q {{LIVE:skhynix_per4q}})·삼성전자(KRX 187,000원 +0.81% · 1Q×4 {{LIVE:samsung_per1qx4}}) 자사주 매수로 전원 역전 + LG엔솔·2차전지까지 급반등! 오늘 밤 FOMC Day 1 개막 속 나스닥100 선물 +0.6~0.9%·반도체 프리마켓 반등! · "
         "③[원/달러 1,320원대 반등 · FOMC 경계 숨고르기!] 외국인 3일째 ~1조 순매도·FOMC 첫날 달러 반등(DXY {{LIVE:dxy}} · {{LIVE:dxy_chg}})에 서울 환율 +5.8원 오른 1,320.2원(실시간 {{LIVE:usdkrw}} · {{LIVE:usdkrw_chg}}) — 여전히 1,320원대 유리한 환전 구간! · "
@@ -683,7 +688,7 @@ def build_briefing_edition():
         "displayDate": slot_info["displayDate"],
         "shortDate": slot_info["shortDate"],
         "slotLabel": slot_info["slotLabel"],
-        "scheduleInfo": f"매일 08:00 / 20:00 정각 발행 · 8대 영역 최소 40건+ (금회 {len(agendas)}건) · 실시간 API 교차검증 완료",
+        "scheduleInfo": f"매일 08:00 / 20:00 정각 발행 · 당일 생성 안건 {len(agendas)}건 · 실시간 API 교차검증 완료",
         "totalAgendas": len(agendas),
         "deltaSummary": delta_counts,
         "executiveHeadline": hydrated_exec,
