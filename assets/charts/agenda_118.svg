@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
     <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
     <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/06 유럽·동북아·중동 4대 글로벌 안보 격변 (CIA 겨울전쟁 경고 · 김정은 방중 · 동중국해 순찰)</text>
-    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">우크라 조기 종전 기대가 꺾이고 북·중 밀착과 동중국해 긴장까지 겹치며 글로벌 방산·금($3,805.70) 슈퍼사이클이 2027년까지 고착!</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">우크라 조기 종전 기대가 꺾이고 북·중 밀착과 동중국해 긴장까지 겹치며 글로벌 방산·금($3,805.50) 슈퍼사이클이 2027년까지 고착!</text>
     <line x1="450" y1="268" x2="190" y2="175" stroke="#e11d48" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#059669" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
     
     <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
@@ -34,7 +34,7 @@
         <g>
             <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="2.4"/>
             <text x="710" y="347" fill="#059669" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">한국 K-방산 & NATO-IP4 수혜</text>
-            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">12/10 국방반도체법 + 금 $3,805.70</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">12/10 국방반도체법 + 금 $3,805.50</text>
             <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">중·러·이란·북(CRINK) 공조 대응 위한 NATO-IP4(한국) 방산 통합 + 12/10 국방반도체법 시행으로 K-방산 중장기 수주 기반 강화!</text>
         </g>
         

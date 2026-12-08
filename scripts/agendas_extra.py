@@ -472,5 +472,51 @@ AGENDAS_EXTRA = [
             "우주 AI(스타마인드)·지상 AI 공통 수혜 코어인 TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·구글(4Q {{LIVE:google_per4q}})·우주항공 부품주 집중"
         ],
         "sources": ["CNN / The Guardian / Electrek / 연합뉴스 (Dec 7 Tesla & SpaceX formally terminate merger talks in matching filings citing valuation disagreement between special committees; Tesla plunges -10.36%)", "Spaceflight Now / Space.com (SpaceX Falcon 9 successfully launches 32 Eutelsat/OneWeb satellites on OneWeb Launch 21 from Vandenberg)"]
+    },
+    {
+        "id": "agenda_127",
+        "asOfDate": "2026-12-08",
+        "category": "macro",
+        "categoryLabel": "거시경제 · 금리 · 슈퍼위크",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🔥 [FOMC Day 1 개막 · 미국 선물 반등!] 나스닥100 선물 +0.6~0.9%·S&P +0.3~0.5% 저가매수 반등(반도체 프리마켓 반등!) vs 테슬라 전일 역사상 최대 단일일 시총 증발($368.12) ➔ 내일 밤(12/9~10) '펜타(5중) 슈퍼데이' 최종 체크리스트!",
+        "title": "[12/08 이브닝·핵심] FOMC 첫날 개막·미국 선물 반등(나스닥 +0.6~0.9%) vs 테슬라 사상 최대 단일일 시총 증발: 내일 밤 '펜타(5중) 슈퍼데이' 최종 작전",
+        "subtitle": "오늘 밤 FOMC 이틀 일정 개시(+25bp 인상 90%↑ 기정사실) — 내일 밤(한국 12/10 새벽) 점도표·브로드컴·NVDA 10-Q·한국 만기일·이스라엘 투표 5대 이벤트 동시 격돌!",
+        "chartImage": "assets/charts/agenda_127.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/08 FOMC Day 1 개막 & 12/9~10 '펜타(5중) 슈퍼데이' 최종 결전 체크리스트",
+            "subtitle": "오늘 밤 미 선물 반등으로 숨 고르기 시작 — 내일 밤(한국 12/10) 5대 대형 변수가 연말 산타랠리 여부를 최종 결정!",
+            "center_label": "12/9~10 펜타(5중)\n슈퍼데이 D-1!",
+            "badge_text": "PENTA SUPERDAY D-1",
+            "nodes": [
+                {"title": "① FOMC +25bp & 2027 점도표", "metric": "기준금리 4.00~4.25% · 10Y {{LIVE:us10y}}", "desc": "+25bp 인상은 이미 선반영! 관건은 수요일(한국 12/10 새벽) 공개될 2027년 점도표(추가 인상 횟수)와 파월·워시 매파 강도!", "color": "#e11d48"},
+                {"title": "② 브로드컴 실적 & NVDA 10-Q", "metric": "AVGO 매출 $34.8B · 10-Q 마감", "desc": "브로드컴(AVGO) AI ASIC 실적이 오픈AI·AI 버블 공포의 최종 심판대! 같은 날 엔비디아 Form 10-Q 5일 연장 최종 마감도 도래!", "color": "#0284c7"},
+                {"title": "③ 미 선물 반등 vs 테슬라 후폭풍", "metric": "나스닥선물 +0.6~0.9% · TSLA $368", "desc": "전일 테슬라(-10.36%, 역대 최대 단일일 시총 증발) 충격 뒤 오늘 프리마켓서 반도체 저가매수·미 선물 반등 유입!", "color": "#059669"},
+                {"title": "④ 한국 만기일·국방반도체법 & ⑤ 이스라엘", "metric": "12/10 네 마녀의 날 · 크네세트 투표", "desc": "12/10(목) 한국 선물·옵션 동시 만기일 + 국방반도체법 발효 + 이스라엘 아이젠코트 38대 내각 크네세트 신임투표 동시 격돌!", "color": "#7c3aed"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "12/08 개장 전 미국 선물 반등", "value": "나스닥100 +0.6~0.9% · S&P +0.3~0.5%", "change": "다우 선물 +0.1~0.3% — 전일 SOX -3.96% 투매 과매도 인식에 반도체 프리마켓 저가 매수세 유입!"},
+            {"label": "FOMC Day 1 금리·채권 스냅샷", "value": "미 2년물 ~4.82% · 10년물 {{LIVE:us10y}}", "change": "12/9 +25bp 인상(4.00~4.25%) 기정사실화 — 시장은 이미 '2027년 점도표와 경제전망(SEP)'에 올인!"},
+            {"label": "12/9~10 펜타(5중) 슈퍼데이", "value": "FOMC · 브로드컴 · 10-Q · 만기일 · 이스라엘", "change": "내일 밤~목요일 5대 변수가 한꺼번에 해소되며 불확실성 정점 통과 ➔ 12/10~11 연말 매집 창구 개방!"}
+        ],
+        "facts": [
+            "12월 8일(화) 밤 미국 연방준비제도(Fed)의 **12월 FOMC 이틀 일정(Day 1)**이 공식 개막하는 가운데, 뉴욕 증시 개장 전 **나스닥 100 선물(+0.6~0.9%) · S&P 500 선물(+0.3~0.5%) · 다우 선물(+0.1~0.3%)**이 동반 반등하며 전일 급락에 따른 저가 매수세를 확인시키고 있습니다(HeyGoTrade·Eurasia Business News·Invezz). 프리마켓에서도 어제 정규장 급락했던 AI 반도체주와 브로드컴에 반발 매수가 유입되고 있습니다.",
+            "한편 전일 스페이스X 합병 결렬로 $368.12(-10.36%)까지 추락한 **테슬라의 하락은 테슬라 역사상 단일 거래일 기준 최대 시가총액 증발 기록**으로 집계됐으며, 스페이스X 역시 상장 전 구주·락업 유동성 부담이 부각되고 있습니다(Rates.my·Invezz). 미 국채 시장은 2년물 ~4.82%·10년물 **{{LIVE:us10y}}** 선에서 **내일(12/9) +25bp 인상(4.00~4.25%)**을 선반영한 채 **2027년 점도표(Dot Plot)와 경제전망(SEP)**에 모든 시선을 집중하고 있습니다.",
+            "이로써 내일 밤부터 모레(한국 12/10 목)까지 글로벌 금융시장은 사상 초유의 **'펜타(5중) 슈퍼데이'**에 진입합니다: ① **연준 FOMC +25bp & 2027 점도표**, ② **브로드컴(AVGO) 분기 실적(컨센서스 $34.8B)**, ③ **엔비디아 Form 10-Q 5일 연장 최종 제출 마감**, ④ **한국 12/10 선물·옵션 동시 만기일(네 마녀의 날) + 국방반도체법 시행**, ⑤ **이스라엘 12/10 아이젠코트 제38대 내각 크네세트 신임투표**입니다. 오늘 밤 프리마켓 반등에 현금을 조기 소진하지 말고 5대 불확실성 해소 직후(**12/10~11**) 핵심 우량주를 분할 매집하는 것이 최상의 승부수입니다."
+        ],
+        "previousImplication": "12/9~10 슈퍼데이 D-2 경계 속 월~수 현금 20~25% 사수 및 과도한 추격 매수 자제를 권고함 (12/07~08).",
+        "newCatalyst": "12/08 FOMC Day 1 개막 · 미국 지수 선물 반등(나스닥 +0.6~0.9%) · 테슬라 역대 최대 단일일 시총 증발 집계 & 12/9~10 '펜타(5중) 슈퍼데이' D-1 진입.",
+        "updatedImplication": "오늘 한국장 V자 대반전(+2.00%)에 이어 미국 선물도 +0.6~0.9% 반등하며 공포의 최정점은 일단 진정되는 흐름임! 그러나 **내일 밤(한국 12/10 새벽) FOMC 점도표·브로드컴 실적·엔비디아 10-Q 마감**이라는 진짜 최종 심판대가 정확히 24시간 뒤 대기 중이므로, **오늘 밤 반등 추격 매수를 참고 아껴둔 현금 20~25%를 12/10~11 불확실성 해소 직후 구글(4Q {{LIVE:google_per4q}})·TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·삼성(1Q×4 {{LIVE:samsung_per1qx4}})·SK(4Q {{LIVE:skhynix_per4q}})에 집중 투입**할 것!",
+        "implicationHistory": [
+            {"time": "12/08 20:00", "text": "🔥 FOMC Day 1 개막·미국 선물 반등(나스닥 +0.6~0.9%) vs 12/9~10 '펜타(5중) 슈퍼데이' D-1 최종 작전 확정!"}
+        ],
+        "actionPoints": [
+            "오늘 밤 FOMC Day 1 프리마켓·선물 반등에 성급한 현금 소진 금지 — 현금 20~25% 마지막 24시간 사수!",
+            "내일 밤(12/10 새벽) ①FOMC 점도표 ②브로드컴 실적 ③NVDA 10-Q ④한국 네 마녀의 날 ⑤이스라엘 투표 5대 변수 통과 직후(12/10~11) 핵심 코어 3회 분할 매집 실행!"
+        ],
+        "sources": ["HeyGoTrade / Eurasia Business News / Invezz (Dec 8 US stock futures rebound ahead of FOMC Day 1: Nasdaq 100 +0.6~0.9%, S&P 500 +0.3~0.5%, Dow +0.1~0.3%; chipmakers bounce premarket; 2Y Treasury ~4.82%, 10Y ~5.00%)", "Rates.my / Invezz (Tesla's Dec 7 drop to $368.12 marks largest single-day market cap loss in company history after SpaceX merger collapse)", "Federal Reserve / MarketWatch / KRX / The Times of Israel (Dec 9-10 Penta Super-Day: FOMC +25bp & 2027 Dot Plot, Broadcom Q4 earnings $34.8B consensus, Nvidia 10-Q deadline, Korea Dec 10 Quadruple Witching & Defense Semiconductor Act, Israel Dec 10 Knesset confidence vote)"]
     }
 ]
