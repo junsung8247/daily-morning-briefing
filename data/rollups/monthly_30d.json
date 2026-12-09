@@ -1,7 +1,7 @@
 {
   "title": "🏆 30일 단위 최중요 브리핑 합산 (Monthly Core)",
   "description": "7일 단위 중요 브리핑들 중에서도 시장의 구조적 방향성을 바꾼 최중요 안건만 다시 추려 합산한 30일 단위 핵심 아카이브입니다.",
-  "updatedAt": "2026-12-09 08:00:00 KST",
+  "updatedAt": "2026-12-09 20:00:00 KST",
   "agendas": [
     {
       "id": "agenda_01",
@@ -2093,6 +2093,195 @@
       "promotedAt": "2026-12-09"
     },
     {
+      "id": "agenda_140",
+      "asOfDate": "2026-12-09",
+      "category": "equities",
+      "categoryLabel": "한·미 증시 · 산업 · 세테크",
+      "importance": "CRITICAL",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🔴 [12/09 마감: 하루 만에 5,300선 반납!] 코스피 '5,260.88(-1.27%, -67.53p)' · 코스닥 '724.63(-0.67%)' 하락 마감! 외인 4거래일 연속 ~1조 매도 + 기관 동반 매도에 삼성 1Q×4 PER '4.0배배(4배 붕괴!)' · SK 4Q '4.6배배' 초저평가 재진입!",
+      "title": "[12/09 마감] 코스피 5,260.88(-1.27%) 하루 만에 5,300선 반납! 외인 4일째 ~1조 투매 속 삼성 1Q×4 4.0배배(4배 붕괴!) · SK 4Q 4.6배배",
+      "subtitle": "오늘 밤 FOMC·브로드컴·NVDA 10-Q + 내일(12/10) 네 마녀의 날 경계에 외인·기관 동반 매도… '추격 금지·12/10 분할 대기' 전략 대적중!",
+      "chartImage": "assets/charts/agenda_140.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "kospi",
+        "title": "코스피(KOSPI) 최근 10거래일 실시간 추이 (5,260.88)",
+        "subtitle": "실시간 API 연동 차트 · 12/9 FOMC·만기일 경계 속 외인 4일 연속 순매도에 5,260.88(-1.27%) 5,260선 조정!",
+        "labels": [
+          "11/26",
+          "11/27",
+          "11/30",
+          "12/01",
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09"
+        ],
+        "values": [
+          4711.21,
+          4915.68,
+          5221.17,
+          5284.58,
+          5348.86,
+          5518.27,
+          5241.55,
+          5223.94,
+          5328.41,
+          5260.88
+        ],
+        "unit": "pt",
+        "color": "#e11d48",
+        "benchmark_val": 5200.0,
+        "benchmark_label": "핵심 방어선 5,200pt",
+        "badge_text": "LIVE 5,260.88 (-1.27%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 5,260.88"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "12/09 KRX 코스피 · 코스닥 마감",
+          "value": "코스피 5,260.88(-1.27%) / 코스닥 724.63(-0.67%)",
+          "change": "전일 +2.00% V자 반등 하루 만에 -67.53p 되돌림! FOMC·브로드컴·내일 만기일('슈퍼 목요일') 앞 경계 매물 출회"
+        },
+        {
+          "label": "투자자별 수급 (유가증권시장)",
+          "value": "외국인 -0.92~1.12조(4일 연속!) · 기관 -0.37~0.52조 vs 개인 방어",
+          "change": "외국인이 4거래일 연속 1조 원대 순매도를 이어갔고 어제 매수했던 기관까지 매도 전환(코스닥은 기관·개인 동반 순매수)"
+        },
+        {
+          "label": "삼성 · SK 초저평가 밸류 재진입",
+          "value": "삼성 182,400원(-2.46% · 1Q×4 4.0배배) / SK 1,232,000원(-2.99% · 4Q 4.6배배)",
+          "change": "삼성전자 최근 1분기×4 PER 마침내 4.0배 하회(4.0배배)! 내일(12/10) 슈퍼 목요일 통과 시 역대급 매집 타점!"
+        }
+      ],
+      "facts": [
+        "12월 9일(수) 국내 증시는 오늘 밤 미국 FOMC·브로드컴 실적·엔비디아 10-Q 마감과 내일(12/10) 한국 선물·옵션 동시 만기일('슈퍼 목요일')을 앞둔 경계감 속에 하루 만에 5,300선을 반납했습니다(머니투데이·뉴스핌·이투데이). **코스피는 -67.53p 내린 5,260.88(-1.27%)**, **코스닥은 -4.90p 하락한 724.63(-0.67%)**에 마감했습니다.",
+        "유가증권시장에서는 **외국인이 약 9,234억~1조 1,159억 원 규모로 4거래일 연속 대규모 순매도**를 이어갔고, 어제 지수를 끌어올렸던 **기관까지 약 3,722억~5,179억 원 동반 순매도**로 돌아서며 개인의 저가 매수만으로 지수를 방어하기엔 역부족이었습니다.",
+        "미국 필라델피아 반도체(SOX -0.65%) 약세 여파가 겹치며 **삼성전자는 182,400원(-2.46% · 1Q×4 PER 4.0배배, 4배 붕괴!)**, **SK하이닉스는 1,232,000원(-2.99% · 4Q PER 4.6배배)**로 밀렸습니다. 어제 +2% 급반등과 오늘 아침 추격 매수를 자제하고 **'현금 20~25% 사수 ➔ 12/10 슈퍼 목요일 분할 투입'**을 고수한 전략이 완벽히 적중했습니다."
+      ],
+      "previousImplication": "어제 +2% 반등 추격 금지 및 오늘 수요일 관망 뒤 내일(12/10) FOMC·브로드컴·네 마녀의 날 분할 투입을 권고함 (12/09 모닝).",
+      "newCatalyst": "12/09 외인 4거래일 연속 ~1조 순매도·기관 동반 매도에 코스피 5,260.88(-1.27%) 5,300선 반납 · 삼성 1Q×4 PER 4.0배배(4배 붕괴!).",
+      "updatedImplication": "추격 매수 금지 전략이 하루 만에 **코스피 -1.27% · 삼성전자 1Q×4 PER 4.0배배(4배 하회!) · SK하이닉스 4Q 4.6배배**라는 더 싼 진입 기회로 돌아왔음! 드디어 **내일 새벽(12/10 04:00) FOMC 2027 점도표 + 아침 브로드컴·NVDA 10-Q 확인 직후, 내일(12/10 목) 선물·옵션 만기일 장중 출렁임**에서 아껴둔 현금 20~25%의 1차~2차 분할 매집을 개시할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/09 20:00",
+          "text": "🔴 코스피 5,260.88(-1.27%) 5,300선 반납! 외인 4일 연속 ~1조 매도에 삼성 1Q×4 4.0배배(4배 붕괴!) ➔ 내일(12/10) 분할 개시 대기!"
+        }
+      ],
+      "actionPoints": [
+        "추격 금지 전략 적중 — 내일 새벽(12/10) FOMC 점도표·브로드컴 실적·NVDA 10-Q 결과 확인 직후 대응",
+        "12/10(목) 선물·옵션 동시 만기일 장중 변동성에서 삼성전자(1Q×4 4.0배배)·SK하이닉스(4Q 4.6배배)·K-방산 분할 매집 개시"
+      ],
+      "sources": [
+        "Naver Finance 공식 KRX KOSPI (5,260.88) / KOSDAQ (724.63) / 삼성전자 (182,400원) / SK하이닉스 (1,232,000원)",
+        "머니투데이 / 뉴스핌 / 이투데이 / 에프오이코노미 (12/09 코스피 5,260.88 -1.27%·코스닥 724.63 -0.67%, 외인 4거래일 연속 9,234억~1.12조 순매도·기관 3,722억~5,179억 순매도 vs 개인 순매수; 삼성 182,400원·SK 1,229,000원)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-09 20:04 KST",
+      "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
+      "importanceScore": 85,
+      "archiveTier": "30일 월간 최중요",
+      "promotedAt": "2026-12-09"
+    },
+    {
+      "id": "agenda_142",
+      "asOfDate": "2026-12-09",
+      "category": "macro",
+      "categoryLabel": "거시경제 · 금리",
+      "importance": "CRITICAL",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🚨 [오늘 밤 04:00 FOMC 최종 카운트다운!] 미국 선물 약세(나스닥100 -0.9% · S&P -0.5% · 다우 -0.4%)! 트럼프 측근 '연준 이사 블랙아웃 직통 이메일' 압박 파문 + 오늘 밤 젠슨 황 미 하원 정보위 기밀 청문회 · NVDA 10-Q 마감 · 브로드컴 실적 4중 격돌!",
+      "title": "[12/09 이브닝·초긴장] 미국 선물 일제 약세(나스닥 -0.9%) 속 오늘 밤 04:00 FOMC! 트럼프 측근 연준 이메일 압박 논란 · 젠슨 황 하원 정보위 기밀 청문회 · NVDA 10-Q · 브로드컴 4중 결전",
+      "subtitle": "미 10년물 5.00% 속 케빈 워시 '+25bp(4.00~4.25%) & 2027 점도표' 발표까지 불과 8시간! NVDA 10-Q 미제출 시 나스닥 상장규정 위반 위험!",
+      "chartImage": "assets/charts/agenda_142.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "12/09 밤~12/10 새벽(KST) 월가 4대 초긴장 이벤트 최종 타임라인",
+        "subtitle": "개장 전 나스닥 선물 -0.9% 약세 속 연준 독립성 논란·젠슨 황 기밀 청문회·10-Q 마감·브로드컴 실적이 한밤중 동시 격돌!",
+        "center_label": "오늘 밤~내일 새벽\n4대 메가 이벤트 D-8H!",
+        "badge_text": "US FUTURES -0.9% / D-8H",
+        "nodes": [
+          {
+            "title": "미 선물 약세 · 10년물 5.0%",
+            "metric": "나스닥 -0.9% · S&P -0.5% · 다우 -0.4%",
+            "desc": "오늘 밤 대형 이벤트를 앞두고 AI 경계심이 재부각되며 뉴욕 선물 일제 하락 출발 · 미 10년물 5.00% 안전자산 수요 유입!",
+            "color": "#e11d48"
+          },
+          {
+            "title": "04:00 FOMC & 백악관 이메일 파문",
+            "metric": "+25bp 유력 · 04:30 워시 회견",
+            "desc": "트럼프 측근 나탈리 하프가 블랙아웃 기간 연준 이사들에게 '인플레 없다·금리 인하' 직통 이메일 발송 논란 속 워시 의장 독립성·점도표 시험!",
+            "color": "#d97706"
+          },
+          {
+            "title": "젠슨 황 기밀 청문회 & 10-Q 마감",
+            "metric": "하원 정보위 비공개 + 10-Q 최종기한",
+            "desc": "젠슨 황 CEO가 오늘 미 하원 정보위 기밀 심문을 받는 가운데, NVDA 10-Q 오늘 미제출 시 나스닥 규정 위반(상장결격 절차) 경보!",
+            "color": "#7c3aed"
+          },
+          {
+            "title": "장마감 후 브로드컴(AVGO) 실적",
+            "metric": "한국 12/10 아침 AI 수요 최종심판",
+            "desc": "엔비디아 악재 직후 장마감 발표되는 브로드컴 실적·맞춤형 AI칩(XPU) 가이던스가 글로벌 AI 인프라 랠리 재개 여부를 최종 결정!",
+            "color": "#0284c7"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "12/09 개장 전 뉴욕 선물",
+          "value": "나스닥100 -0.9% / S&P -0.5% / 다우 -0.4%",
+          "change": "어제 반등 뒤 FOMC·엔비디아 10-Q·브로드컴 실적 직전 경계 매물 출회 — 미 10년물 5.00% 선에서 대기"
+        },
+        {
+          "label": "FOMC 최종 시간표 (한국시간)",
+          "value": "12/10 새벽 04:00 결정 / 04:30 워시 기자회견",
+          "change": "+25bp 인상(4.00~4.25%, 3개월 내 2번째 인상) 선반영 + 트럼프 측근 연준 직통 이메일 압박 논란 속 2027 점도표가 핵심!"
+        },
+        {
+          "label": "엔비디아 2중 압박 (오늘 12/9)",
+          "value": "미 하원 정보위 기밀 심문 + 10-Q 최종 데드라인",
+          "change": "오늘 기한 내 Form 10-Q 미제출 시 나스닥 상장 규정 위반 절차 착수 리스크 + 장마감 후 브로드컴(AVGO) 실적 동시 발표!"
+        }
+      ],
+      "facts": [
+        "12월 9일(현지시간) 뉴욕 증시 개장 전 미국 주가지수 선물은 **나스닥 100 선물 약 -0.9% · S&P 500 선물 -0.5% · 다우 선물 -0.4%**로 일제히 약세를 보이며 초긴장 국면에 진입했습니다(Investing.com·HeyGoTrade). 미 10년물 국채금리는 **5.00%** 선에서 안전자산 대기 수요와 금리 인상 경계가 팽팽히 맞서고 있습니다.",
+        "한국시간 **내일(12/10) 새벽 04:00 FOMC 성명·2027 점도표(SEP) 발표 및 04:30 케빈 워시 연준 의장 기자회견**을 앞두고 연준 독립성 논란까지 불거졌습니다(CNN·Quartz·Benzinga). 트럼프 대통령의 측근 나탈리 하프(Natalie Harp)가 FOMC 블랙아웃 기간이던 지난 주말 **연준 이사회 위원들에게 '인플레이션은 없다·금리를 내려라'는 이메일을 직접 발송**한 사실이 드러나면서, 워시 의장이 시장의 예상대로 **+25bp 인상(4.00~4.25%)**과 단호한 독립성 메시지를 낼지 전 세계가 주시하고 있습니다.",
+        "같은 날 월가의 또 다른 진앙지인 **엔비디아($129.86, -0.77%)**는 **① 젠슨 황 CEO의 미 하원 정보위원회(House Intelligence Committee) 기밀 청문회 출석**과 **② 연장된 분기보고서(Form 10-Q) 최종 제출 마감일(미제출 시 나스닥 상장결격 통보 절차 위험!)**을 동시에 맞습니다(Washington Examiner·FXStreet·ADVFN). 직후 장 마감 후 공개되는 **브로드컴(AVGO) Q4 실적**까지 모두 확인해야 진짜 방향성이 나옵니다."
+      ],
+      "previousImplication": "오늘 밤 FOMC·브로드컴·NVDA 10-Q 최종 확인 전까지 현금 20~25%와 레버리지 0% 고수를 권고함 (12/09 모닝).",
+      "newCatalyst": "12/09 프리마켓 나스닥 선물 -0.9% 약세 + 트럼프 측근 블랙아웃 연준 이사 이메일 압박 파문 + 오늘 젠슨 황 미 하원 정보위 기밀 청문회 & NVDA 10-Q 나스닥 규정 마감 데드라인.",
+      "updatedImplication": "프리마켓 나스닥 선물 -0.9% 약세는 **오늘 밤 FOMC(04:00)·젠슨 황 청문회·10-Q 마감·브로드컴 실적**이라는 4중 불확실성을 앞둔 마지막 공포 구간임! 절대로 발표 전 밤에 도박성 매수·선물 베팅에 나서지 말고, **내일 아침(12/10 08:00 모닝 브리핑) 4대 이벤트 결과를 100% 확인한 직후 한국·미국 핵심 우량주 분할 매집을 실행**할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/09 20:00",
+          "text": "🚨 나스닥 선물 -0.9%! 오늘 밤 04:00 FOMC(+트럼프 측근 이메일 논란) · 젠슨 황 하원 정보위 기밀 청문회 · NVDA 10-Q · 브로드컴 4중 결전!"
+        }
+      ],
+      "actionPoints": [
+        "오늘 밤 23:30~내일 새벽 06:00 극단 변동성 예고 — 야간/23시간 거래 시장가 주문·레버리지 매매 절대 금지",
+        "내일(12/10) 아침 ①FOMC 2027 점도표 ②NVDA 10-Q 제출 확정 ③브로드컴 AI 가이던스 확인 후 핵심 코어(TSMC·구글·삼성·SK) 분할 집행"
+      ],
+      "sources": [
+        "Investing.com / HeyGoTrade / FXStreet / ADVFN (Dec 9 US premarket futures lower: Nasdaq 100 -0.9%, S&P -0.5%, Dow -0.4%; FOMC decision 2:00 PM ET / Chair Kevin Warsh 2:30 PM ET; Nvidia 10-Q final grace deadline risks Nasdaq deficiency notice; Broadcom earnings after close)",
+        "CNN / Quartz / Benzinga (Trump aide Natalie Harp sent direct emails to Fed governors during blackout period pushing for lower rates)",
+        "Washington Examiner / 조선일보 (Nvidia CEO Jensen Huang targeted for classified questioning by House Intelligence Committee on Dec 9)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-09 20:04 KST",
+      "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
+      "importanceScore": 85,
+      "archiveTier": "30일 월간 최중요",
+      "promotedAt": "2026-12-09"
+    },
+    {
       "id": "agenda_97",
       "asOfDate": "2026-11-30",
       "category": "geopolitics",
@@ -2333,189 +2522,6 @@
         "Morningstar / TradingView / Invezz / Motley Fool (Morgan Stanley analyst Joseph Moore swaps Top Semiconductor Pick from Nvidia to Broadcom ahead of Dec 9 earnings; Broadcom targets $115B FY27 / $230B FY28 AI semiconductor revenue)",
         "Dealroom / SemiAnalysis / Ornn / VLSI.kr (Blackwell B200/B300/GB300 GPU rental prices dip ~10% in Nov; Ornn B200 median high-$8/GPU-hr; Elon Musk highlights split between small inference vs scarce mega-training clusters)",
         "NVIDIA Official / Fortune / BigGo (Nvidia creates first-ever Chief Compliance Officer role & permanent board trade compliance committee reporting to Jensen Huang and Board)"
-      ],
-      "factVerified": true,
-      "factVerifiedAt": "2026-12-08 08:09 KST",
-      "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
-      "importanceScore": 80,
-      "archiveTier": "30일 월간 최중요",
-      "promotedAt": "2026-12-09"
-    },
-    {
-      "id": "agenda_122",
-      "asOfDate": "2026-12-06",
-      "category": "tech",
-      "categoryLabel": "반도체 · AI 빅테크",
-      "importance": "CRITICAL",
-      "deltaStatus": "NEW",
-      "deltaLabel": "🚨 [내일(12/7) 개장 K-반도체 초핵심 변수!] 트럼프 레이건 국방포럼 '한국·일본 콕 집어 100~300% 징벌 관세' 압박 vs 한국 12/10(목) '국방반도체법' 전격 시행(R&D 100% 지원·인증제)!",
-      "title": "[12/06 이브닝·신규] 트럼프 '한국·일본 100~300% 반도체 관세' 재압박(미국 공장 증설 요구) vs 한국 12/10 '국방반도체법' 전격 시행: 내일(12/7) 삼성·SK·방산칩 대응법",
-      "subtitle": "TSMC 애리조나 착공과 맞물려 삼성전자·SK하이닉스 대미 투자 압박 극대화… 한편 국내 방산용 반도체는 R&D 전액 지원·3년 인증 혜택 개막!",
-      "chartImage": "assets/charts/agenda_122.svg",
-      "chartConfig": {
-        "type": "infographic",
-        "title": "12/06 한·미 반도체 4대 정책 격돌 (트럼프 100~300% 관세 위협 vs 한국 12/10 국방반도체법 시행)",
-        "subtitle": "미국 내 공장 현지화 압박은 K-메모리 단기 노이즈인 반면, 12/10 국방반도체법 시행은 국내 방산·시스템반도체 생태계에 직통 정책 호재!",
-        "center_label": "트럼프 100~300% 관세!\nvs 12/10 국방반도체법",
-        "badge_text": "CHIP TARIFF & LAW",
-        "nodes": [
-          {
-            "title": "트럼프 한국·일본 정조준 관세",
-            "metric": "미국 비현지화 시 100~300%",
-            "desc": "레이건 국방포럼 기조연설서 한국·일본·중국·멕시코·캐나다를 콕 집어 미국 공장 미건설 기업에 100·200·300% 징벌 관세 경고!",
-            "color": "#e11d48"
-          },
-          {
-            "title": "삼성·SK 대미 공장 압박 vs 초저PER",
-            "metric": "삼성 1Q×4 4.0배 · SK 4Q 4.6배",
-            "desc": "TSMC 애리조나 증설과 맞물려 삼성 테일러·SK 인디애나 투자 확대 압박 가중! 단 양사 모두 이미 미국 거점 확보 & PER 4~5배대 초저평가!",
-            "color": "#d97706"
-          },
-          {
-            "title": "한국 '국방반도체법' 12/10 전격 시행",
-            "metric": "R&D 전액 지원 · 3년 인증·우선 반영",
-            "desc": "12월 10일 하위법령 본격 시행! 연구개발비 전액 지원 원칙·국방반도체 인증제(유효 3년) 및 우선 채택·지체상금 감면까지 전폭 지원!",
-            "color": "#059669"
-          },
-          {
-            "title": "스페이스X NROL-132 & 락업 주시",
-            "metric": "팔콘9 21회 재사용 · 락업 만료 임박",
-            "desc": "스페이스X는 미 정찰위성 NROL-132 발사·21회 착륙 성공! 한편 월가는 스페이스X 주요 주식 보호예수(락업) 만료 수급도 예의주시!",
-            "color": "#0284c7"
-          }
-        ]
-      },
-      "keyMetrics": [
-        {
-          "label": "트럼프 레이건 국방포럼 관세 위협",
-          "value": "한국·일본 등 100%·200%·300% 관세",
-          "change": "미국 공장·미국인 고용 없이 미국 시장 판매 시 업종별 초고율 관세 경고 — 삼성·SK 대미 추가 투자 압박!"
-        },
-        {
-          "label": "한국 12/10 국방반도체법 본격 시행",
-          "value": "R&D 전액 지원 + 3년 인증 + 제재 감면",
-          "change": "첨단 무기체계 핵심 국방반도체 자립화 법안 12/10(목) 발효 ➔ 국내 방산전자·시스템반도체·소부장 직통 수혜!"
-        },
-        {
-          "label": "K-메모리 밸류에이션 안전마진",
-          "value": "삼성전자 1Q×4 4.0배 / SK하이닉스 4Q 4.6배",
-          "change": "관세 수사(修辭)로 내일(12/7) 흔들려도 삼성 테일러·SK 인디애나 미국 거점 + 4배대 PER 안전마진 확고!"
-        }
-      ],
-      "facts": [
-        "내일(12월 7일) 한국 증시 개장을 앞두고 삼성전자·SK하이닉스에 직결되는 **트럼프 대통령의 초강경 관세 발언**이 부각되고 있습니다. 트럼프 대통령은 미 레이건 국방포럼 기조연설에서 **대미 무역흑자국으로 한국·일본·중국·멕시코·캐나다를 직접 거명**하며, 미국 내 공장을 짓고 미국 노동자를 고용하지 않고 미국에 제품을 팔려는 기업에는 **업종에 따라 100%, 200%, 최대 300%의 징벌적 관세**를 매기겠다고 경고했습니다(매일경제·코리아헤럴드·조선일보).",
-        "TSMC의 애리조나 초대형 착공 행보와 맞물린 이번 발언은 **삼성전자(185,500원)와 SK하이닉스(1,234,000원)**에 미국 내 제조·패키징 투자를 더욱 늘리라는 압박입니다. 다만 삼성(텍사스 테일러 팹)과 SK하이닉스(인디애나 HBM 패키징 거점) 모두 이미 대규모 미국 현지 투자를 진행 중이며, AI 데이터센터 필수재인 HBM은 대체 불가 영역이어서 관세 위협은 실제 부과보다 협상 지렛대 성격이 강합니다.",
-        "한편 국내에서는 첨단 무기체계용 반도체의 국산화·생태계 조성을 위한 **'국방반도체 육성 및 지원에 관한 법률(국방반도체법)' 하위법령이 이번 주 목요일(12월 10일) 본격 시행**됩니다(데일리디펜스·문화일보·Seoulz). **연구개발(R&D) 사업비 전액 지원 원칙, 유효기간 3년의 국방반도체 인증제 및 무기체계 우선 반영, 사업 지연 시 지체상금 감면**이 가동돼 방산전자·국방 시스템반도체·소부장 밸류체인에 강력한 정책 모멘텀을 제공합니다."
-      ],
-      "previousImplication": "코스피 사이드카 급락 속에서 삼성전자·SK하이닉스의 4~5배대 극강 저평가를 확인하며 12/9~10 슈퍼데이 분할 매집을 권고함 (12/05).",
-      "newCatalyst": "12/06 트럼프 레이건 국방포럼 '한국·일본 등 비현지화 기업 100~300% 관세' 재압박 부각 + 한국 12/10(목) '국방반도체법'(R&D 전액지원·3년 인증) 전격 시행 확정.",
-      "updatedImplication": "트럼프의 **100~300% 관세 발언**으로 내일(12/7) 장 초반 K-메모리가 출렁이더라도, **삼성(테일러)·SK(인디애나)는 이미 미국 현지화 트랙에 올라탄 데다 1Q×4 4.0배·4Q 4.6배라는 역사적 저평가 방어선**을 보유함! 단기 관세 노이즈에 흔들리지 말고 **12/9~10 FOMC·브로드컴 통과 구간서 K-메모리 분할 매집 + 12/10 국방반도체법 수혜(한화시스템·LIG넥스원·국방 반도체 소부장)**를 병행 주목할 것!",
-      "implicationHistory": [
-        {
-          "time": "12/06 20:00",
-          "text": "🚨 트럼프 레이건 국방포럼 '한국·일본 100~300% 관세' 압박 vs 한국 12/10(목) '국방반도체법(R&D 전액지원)' 전격 시행!"
-        }
-      ],
-      "actionPoints": [
-        "내일(12/7) 트럼프 관세 발언 여파로 삼성전자(185,500원)·SK하이닉스(1,234,000원) 장 초반 변동성 확대 시 공포 매도 금지(12/10~11 분할 매집 대기)",
-        "12/10(목) 국방반도체법 본격 시행 — 한화시스템·LIG넥스원 및 국내 방산용 시스템반도체·신뢰성 인증 관련주 중장기 수혜 점검"
-      ],
-      "sources": [
-        "매일경제 / 코리아헤럴드 / 조선일보 (Reagan National Defense Forum: Trump names South Korea, Japan, China, Mexico, Canada; threatens 100%-300% tariffs on companies without U.S. factories, pressuring Samsung & SK Hynix)",
-        "데일리디펜스 / 문화일보 / Seoulz (South Korea Defense Semiconductor Act subordinate legislation takes effect Dec 10: 100% R&D subsidy principle, 3-year certification & priority adoption, liquidated damage waivers)",
-        "Space.com / Longbridge (SpaceX Falcon 9 NROL-132 launch & 21st booster landing; upcoming SpaceX stock lock-up expiration watch)"
-      ],
-      "factVerified": true,
-      "factVerifiedAt": "2026-12-08 08:09 KST",
-      "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
-      "importanceScore": 80,
-      "archiveTier": "30일 월간 최중요",
-      "promotedAt": "2026-12-09"
-    },
-    {
-      "id": "agenda_123",
-      "asOfDate": "2026-12-07",
-      "category": "geopolitics",
-      "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
-      "importance": "CRITICAL",
-      "deltaStatus": "NEW",
-      "deltaLabel": "🚨 [호르무즈 유조선 2척 기뢰 피격 화재 & 미군 F-16 '아군 오사' 공식 확인!] vs 사우디 아람코 '아시아 원유 공식판매가(OSP) 수년래 최저 인하' & 구테흐스 UN 총장 '호르무즈 개방-NPT 농축' 빅딜 타진!",
-      "title": "[12/07 모닝·속보] 호르무즈 유조선 2척 기뢰 피격 화재 & 미 F-16 '아군 오사' 공식 확인! vs 아람코 아시아 원유가 대폭 인하·UN '호르무즈-핵' 빅딜 타진",
-      "subtitle": "해상 기뢰 실전 피해 터졌는데도 WTI $81.23($83대) 묶인 이유 — 사우디 공급과잉 할인 + 미 아군 오사 확인 + UN 외교 돌파구 탐색!",
-      "chartImage": "assets/charts/agenda_123.svg",
-      "chartConfig": {
-        "type": "infographic",
-        "title": "12/07 호르무즈 해협·국제유가($81.23) 초유의 4중 줄다리기 해부",
-        "subtitle": "유조선 2척 기뢰 피격 화재라는 실전 충격과 사우디 아람코 OSP 대폭 인하·F-16 아군 오사 공식 확인이 정면으로 맞서는 복합 장세!",
-        "center_label": "유조선 2척 기뢰 피격!\nvs 아람코 인하·UN 중재",
-        "badge_text": "HORMUZ & OIL",
-        "nodes": [
-          {
-            "title": "호르무즈 유조선 2척 기뢰 피격",
-            "metric": "호르무즈 · 오만해 화재 발생!",
-            "desc": "IRGC·이란군 발표: 호르무즈 해협과 오만해에서 유조선 2척이 해상 기뢰(Naval Mines)에 부딪혀 화재 발생 — 항로 마비 실전 피해!",
-            "color": "#e11d48"
-          },
-          {
-            "title": "미군 F-16 '아군 오사' 공식 확인",
-            "metric": "미군 발표: 타 미군기 오인 표적",
-            "desc": "미 국방부·군 당국이 호르무즈 인근 F-16 추락 원인을 '고강도 작전 스트레스 속 타 미군기의 오인 표적에 따른 아군 오사'로 공식 확인!",
-            "color": "#0284c7"
-          },
-          {
-            "title": "사우디 아람코 아시아 원유가 인하",
-            "metric": "아시아 정유사 OSP 수년래 최저",
-            "desc": "미국 원유 재고 증가·글로벌 공급과잉 우려에 사우디 아람코가 아시아향 공식판매가격(OSP)을 수년래 최저 수준으로 대폭 인하!",
-            "color": "#059669"
-          },
-          {
-            "title": "UN 구테흐스 '호르무즈-NPT' 빅딜론",
-            "metric": "WTI $81.23 · 금 $3,805.70",
-            "desc": "퇴임 앞둔 구테흐스 UN 사무총장: '이란이 호르무즈를 재개방하고 미국·국제사회가 NPT 범위 내 농축을 인정하는 외교 돌파구' 거론!",
-            "color": "#d97706"
-          }
-        ]
-      },
-      "keyMetrics": [
-        {
-          "label": "호르무즈 실전 피해 vs 아군 오사",
-          "value": "유조선 2척 기뢰 화재 / F-16 아군 오사 확정",
-          "change": "기뢰 실전 피격으로 해운·보험료 비상 vs F-16은 이란 격추가 아닌 미군 아군 오사로 공식 확인돼 즉각 보복전은 회피"
-        },
-        {
-          "label": "국제유가 하방 압력 핵심 배경",
-          "value": "WTI $81.23 (-2.31%) · 아람코 OSP 최저",
-          "change": "사우디 아람코가 아시아 정유사 판매가를 수년래 최저로 낮추고 미 원유 재고까지 늘며 기뢰 충격에도 유가 $80대 중반 억제!"
-        },
-        {
-          "label": "UN 외교 해법 & 투자자 대응",
-          "value": "구테흐스 '호르무즈 개방 ↔ NPT 농축' 제안",
-          "change": "원유 레버리지 추격 절대 금지 — 국내 정유·항공 원가 부담 완화 수혜 확인 & KRX 금($3,805.70)·K-방산 바벨 유지!"
-        }
-      ],
-      "facts": [
-        "12월 7일(월) 아침, 중동 호르무즈 해협에서 **위험 고조와 확전 완화가 동시에 교차하는 초유의 뉴스 4건**이 쏟아졌습니다. 먼저 이란 혁명수비대(IRGC)와 정규군은 **호르무즈 해협과 오만해에서 유조선 2척이 해상 기뢰(Naval Mines)와 충돌해 화재가 발생했다**고 발표해(Al Arabiya), 해협 기뢰전이 실제 민간 선박 피해로 번졌음이 확인됐습니다.",
-        "반면 미·이란 직접 충돌 도화선이 될 뻔했던 **미 공군 F-16 전투기 추락 사건은 미군이 '고강도 작전 스트레스 속에 다른 미군 항공기가 표적을 오인한 아군 오사(Friendly Fire)'였다고 공식 확인**(LA Times·RFE/RL)하면서 즉각적인 대이란 대규모 보복전 우려는 한풀 꺾였습니다.",
-        "더 주목할 대목은 원유 수급과 외교입니다. **사우디 아람코는 미국 원유 재고·생산 증가와 글로벌 공급과잉 압력에 대응해 아시아 정유사 대상 공식판매가격(OSP)을 수년래 최저 수준으로 전격 인하**했고(Briefs.co·House of Saud), 퇴임을 앞둔 **안토니우 구테흐스 UN 사무총장**은 **'이란의 호르무즈 해협 재개방과 NPT 범위 내 우라늄 농축 인정을 맞바꾸는 외교적 돌파구'** 가능성을 공개 언급했습니다(The Guardian). 기뢰 화재에도 **WTI가 $81.23($83대)**에 눌려 있는 이유이자, 원유 추격 매수 대신 **국내 정유주 마진(아람코 OSP 인하 수혜)과 KRX 금($3,805.70)·K-방산**에 집중해야 하는 명확한 근거입니다."
-      ],
-      "previousImplication": "호르무즈 기뢰전과 F-16 아군 오사 가능성을 짚으며 원유 추격 매수 자제 및 K-방산·금 유지를 권고함 (12/06).",
-      "newCatalyst": "12/07 호르무즈·오만해 유조선 2척 기뢰 피격 화재 + 미군 F-16 '아군 오사' 공식 확인 + 사우디 아람코 아시아 OSP 수년래 최저 인하 + 구테흐스 UN 총장 '호르무즈-NPT' 빅딜 거론.",
-      "updatedImplication": "호르무즈 유조선 2척 기뢰 화재라는 자극적 헤드라인만 보고 **원유 ETF를 추격 매수하면 사우디 아람코 OSP 최저 인하와 공급과잉·F-16 아군 오사 확정·UN 중재론에 정면으로 물릴 위험이 큼!** 오히려 **아람코의 아시아 원유가 인하는 한국 정유사(S-Oil·SK이노베이션)의 도입 원가 절감 호재**이며, 지정학 헤지는 변동성이 깨끗한 **비과세 KRX 금현물($3,805.70)과 K-방산(기뢰제거·해상 무인함정)**으로 대응하는 것이 정석임!",
-      "implicationHistory": [
-        {
-          "time": "12/07 08:00",
-          "text": "🚨 호르무즈 유조선 2척 기뢰 피격 화재 & 미 F-16 '아군 오사' 공식 확인! vs 아람코 아시아 OSP 수년래 최저 인하 & UN 빅딜론!"
-        }
-      ],
-      "actionPoints": [
-        "유조선 기뢰 피격 뉴스에 따른 원유 레버리지 추격 매수 절대 금지 — 사우디 아람코 OSP 인하·미 원유 재고 증가(공급과잉) 상쇄 효과 직시",
-        "지정학 방어는 KRX 금현물($3,805.70) 10~15% + K-방산(해상 무인체계·대기뢰전)으로 압축, 아람코 OSP 인하에 따른 국내 정유 마진 개선 점검"
-      ],
-      "sources": [
-        "Al Arabiya (Dec 6-7 two oil tankers catch fire after striking naval mines in Strait of Hormuz and Sea of Oman)",
-        "LA Times / RFE/RL / ISW (U.S. military officially confirms F-16 crash in Middle East was friendly fire caused by incorrect targeting by another U.S. aircraft)",
-        "Briefs.co / House of Saud / AA (Saudi Aramco slashes official selling prices OSP for Asian refiners to multi-year lows amid U.S. crude inventory build & surplus)",
-        "The Guardian (Outgoing UN Secretary-General António Guterres sees possible U.S.-Iran opening: reopening Hormuz in exchange for NPT-bounded domestic enrichment)"
       ],
       "factVerified": true,
       "factVerifiedAt": "2026-12-08 08:09 KST",
