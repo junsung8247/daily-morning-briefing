@@ -669,15 +669,15 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/09 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[코스피 하루 만에 5,300선 반납 · 삼성 1Q×4 PER 3.94배(4배 붕괴!)!] 외인 4거래일 연속 ~1조 매도 + 기관 동반 매도에 코스피 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' · 코스닥 '{{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})'! 삼성 '{{LIVE:samsung}}({{LIVE:samsung_chg}} · 1Q×4 {{LIVE:samsung_per1qx4}}배)' · SK '{{LIVE:skhynix}}({{LIVE:skhynix_chg}} · 4Q {{LIVE:skhynix_per4q}}배)' — 추격 금지 적중 & 내일(12/10) 분할 개시 대기! · "
-        "②[한국 3Q 명목 GDP '+29.7%' 47년 최대 폭증 & 정부 16.4조 AI·반도체 지원(3차)!] 실질 GDP 1.1% 상향 확정 + 당진·울산 7조 AI 데이터센터 용적률 상향·삼성 팹/DB하이텍 규제 완화! 서울 환율 종가 1,319.9원(실시간 {{LIVE:usdkrw}}) 1,320원선 방어! · "
-        "③[오늘 밤 04:00 FOMC 최종 결전 · 미국 선물 -0.9% 초긴장!] 나스닥100 선물 -0.9%·S&P -0.5% 약세 속 트럼프 측근 연준 이사 블랙아웃 이메일 압박 파문 + 오늘 밤 젠슨 황 미 하원 정보위 기밀 청문회 · NVDA 10-Q 마감(나스닥 규정) · 브로드컴 실적 4중 격돌! · "
-        "④[K-방산 AI 칩 동맹 & G7 핵심광물 탈중국!] 내일(12/10) 국방반도체법 시행 앞 KAI·수퍼게이트·가온칩스 '온디바이스 방산 AI 반도체' 개발 협약 체결 + G7 갈륨(90%➔50%)·텅스텐(50%➔30%) 탈중국 감축 합의! · "
-        "⑤[미래기술: 스페이스X 스타십 플로리다 KSC 39A 역사적 첫 이송 & GPU 실시간 양자 오류보정!] 슈퍼헤비 부스터 텍사스➔케네디우주센터 출항 + NASA 2030 달 원자로 가속 + 퀀티넘×엔비디아 qLDPC 실시간 GPU 오류보정 돌파구! · "
-        "⑥[WTI $81대 후퇴 vs 구리 $5.62 강세 & 리오틴토 '$29억' 구리 베팅!] 미 API·EIA 원유 재고 예상 밖 급증에 WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' $81대 하락(사우디 드론 위협 상쇄) vs 리오틴토 유타 케네콧 구리광산 $29억(2041년 연장) 투자 발표 & 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 강세! · "
-        "⑦[국제 금 '$3,800선' 반나절 만에 재돌파 & 미 BTC ETF '2일 연속 +$6.32억' 폭발!] FOMC 당일에도 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,808 안착! 미 비트코인 현물 ETF 화요일 +$4.18억(피델리티 FBTC $2.98억 독주 · 이틀 +$6.32억!) 폭증에 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 6,400만원($48.5K) 돌파! · "
-        "⑧['디에이치 반포124' 12/17 공고·12/28 청약 확정(주담대 2억·전세대출 차단 ➔ 반포 거래 빙하기!) & 내일 09:00 철도 파업 갈림길!] 2027/11 입주까지 전액 현금 장벽에 반포 기존 매매·임대 거래 급감 & 철도노사 최후 본교섭 주목!"
+        f"[12/10 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[FOMC 만장일치 '+25bp(4.00~4.25%)' & 2027 점도표 '4.625%(+2회)' 매파 쇼크 뚫고 미 10년물 {{LIVE:us10y}} 5% 붕괴!] 워시 의장 차분한 '완화 제거' 회견에 롤러코스터 반전 — 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) · DXY {{LIVE:dxy}} 약세 · 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) · SOX '{{LIVE:sox}}({{LIVE:sox_chg}})' 폭등! · "
+        "②[브로드컴(AVGO) AI 매출 '+245%($223억)' · 차기분기 AI만 '$260억' 초특급 어닝폭발!] Q4 매출 $354.4억(+97%)·EPS $3.91(+101%)·Q1 가이던스 $387억으로 'AI 피크론' 완전 분쇄! TSMC(1Q×4 {{LIVE:tsm_per1qx4}})·삼성(1Q×4 {{LIVE:samsung_per1qx4}})·SK(4Q {{LIVE:skhynix_per4q}}) 직결 호재! · "
+        "③[엔비디아 Form 10-Q 기한 내 제출 완료(나스닥 규정 위반 해소!) & 젠슨 황 '$1.89억 주식 몰수·연봉 $1'!] '과거 재무제표 왜곡 없음' 확정에 NVDA '{{LIVE:nvda}}({{LIVE:nvda_chg}})' · AMD '{{LIVE:amd}}({{LIVE:amd_chg}})' · TSM '{{LIVE:tsm}}({{LIVE:tsm_chg}})' · 앤트로픽 '{{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 일제 급반등! · "
+        "④[12/10 슈퍼 목요일 한국장 대폭발 & 철도 총파업 자정 극적 타결!] 코스피 5,424(+3.10%) 갭상승 뒤 실시간 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' · 코스닥 '{{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})'! 삼성 '{{LIVE:samsung}}({{LIVE:samsung_chg}})' · SK '{{LIVE:skhynix}}({{LIVE:skhynix_chg}})' 폭등 + 원/달러 {{LIVE:usdkrw}} 안정 + 코레일 23:50 합의로 전 열차 정상 운행! (오늘 네 마녀의 날 변동성 분할 매집 개시!) · "
+        "⑤[이스라엘 오늘(12/10 현지 17:30) 크네세트 정권교체 신임투표 D-DAY!] 아이젠코트·초정통파 UTJ 막판 연정 타결로 네타냐후 축출 초읽기(국방 리베르만·외무 라피드) · WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' $82대 안정! · "
+        "⑥[매파 점도표 정면 돌파: 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,838 신고점 · 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' $5.67 폭발!] 10년물 5% 하회·끈적한 물가(2027 PCE 2.7%)에 실물 자산 완승 — 비과세 KRX 금현물(10~15%)·COPX 코어 유지! · "
+        "⑦[비트코인 '$50,000' 전격 탈환({{LIVE:btc}} · {{LIVE:btc_chg}} · {{LIVE:btc_usd}})!] 숏포지션 $3.2억 대량 청산 + 미 ETF 2일 연속 +$6.32억 유입 + 양자 FUD 해소 4중 폭발(주말 $40.8K 저점 대비 +22%!) ➔ 단기 급등 추격 금지, $48K~$50K 안착 확인 분할! · "
+        "⑧[서울 매매(-0.01% · 95주 만의 하락) vs 전세(+0.09% · 95주 연속 상승) 완전 디커플링!] 매물 8.3만 건 누적 속 국회 '토허제 폐지법' 발의 vs 서울시 '35일 재급등 트라우마' 신중론 정면충돌 + AI 칩 폭주 속 미 데이터센터 현장 자가발전(가스+SMR) 가속!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
