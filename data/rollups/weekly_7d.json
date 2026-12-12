@@ -1,7 +1,7 @@
 {
   "title": "📌 7일 단위 최중요 브리핑 합산 (Weekly Core)",
   "description": "7일마다 만료되는 일별 브리핑 중에서 중요도가 높은 핵심 안건(CRITICAL 및 시사점 전환·신규·강화)만 걸러내어 합산한 주간 핵심 아카이브입니다.",
-  "updatedAt": "2026-12-11 20:00:00 KST",
+  "updatedAt": "2026-12-12 08:00:00 KST",
   "agendas": [
     {
       "id": "agenda_01",
@@ -107,7 +107,7 @@
       "sourceEdition": "2026년 12월 08일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_02",
@@ -209,7 +209,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_04",
@@ -293,7 +293,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_06",
@@ -394,7 +394,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_08",
@@ -496,7 +496,7 @@
       "sourceEdition": "2026년 12월 08일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_11",
@@ -583,7 +583,7 @@
       "sourceEdition": "2026년 12월 08일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_17",
@@ -672,7 +672,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_19",
@@ -771,7 +771,7 @@
       "sourceEdition": "2026년 12월 08일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_32",
@@ -854,7 +854,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_36",
@@ -934,7 +934,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_37",
@@ -1008,7 +1008,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_104",
@@ -1092,7 +1092,7 @@
       "sourceEdition": "2026년 12월 07일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_110",
@@ -1176,7 +1176,7 @@
       "sourceEdition": "2026년 12월 05일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_111",
@@ -1267,7 +1267,7 @@
       "sourceEdition": "2026년 12월 05일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_115",
@@ -1361,7 +1361,7 @@
       "sourceEdition": "2026년 12월 07일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_117",
@@ -1451,7 +1451,7 @@
       "sourceEdition": "2026년 12월 07일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_119",
@@ -1548,7 +1548,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_120",
@@ -1642,7 +1642,7 @@
       "sourceEdition": "2026년 12월 08일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_126",
@@ -1732,7 +1732,7 @@
       "sourceEdition": "2026년 12월 08일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_131",
@@ -1830,7 +1830,7 @@
       "sourceEdition": "2026년 12월 09일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_135",
@@ -1921,7 +1921,7 @@
       "sourceEdition": "2026년 12월 09일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_139",
@@ -2012,7 +2012,7 @@
       "sourceEdition": "2026년 12월 09일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_140",
@@ -2110,7 +2110,7 @@
       "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_142",
@@ -2201,7 +2201,7 @@
       "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_149",
@@ -2299,7 +2299,7 @@
       "sourceEdition": "2026년 12월 10일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_159",
@@ -2389,7 +2389,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_160",
@@ -2480,7 +2480,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_163",
@@ -2578,7 +2578,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_164",
@@ -2667,7 +2667,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_165",
@@ -2765,7 +2765,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_166",
@@ -2855,7 +2855,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_171",
@@ -2953,7 +2953,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_173",
@@ -3052,7 +3052,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_174",
@@ -3150,7 +3150,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_176",
@@ -3249,7 +3249,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     },
     {
       "id": "agenda_179",
@@ -3348,7 +3348,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-11"
+      "promotedAt": "2026-12-12"
     }
   ]
 }
