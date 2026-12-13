@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
+    <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">2026년 12월 글로벌 AI 인프라 '칩 램프업 · 자체 ASIC · 전력 병목' 4대 축</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">엔비디아 베라 루빈과 오픈AI·구글·앤트로픽의 커스텀 ASIC이 동시 폭증하며 결국 'TSMC 패키징 + K-메모리 + 전력망/SMR'이 승자 독식!</text>
+    <line x1="450" y1="268" x2="190" y2="175" stroke="#16a34a" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#0284c7" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#e11d48" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#d97706" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
+    
+    <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
+    <circle cx="450" cy="268" r="72" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+    <text x="450" y="262" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="900" text-anchor="middle">베</text>
+    <text x="450" y="286" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="14.5" font-weight="800" text-anchor="middle">라</text>
+    
+    
+        <g>
+            <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#16a34a" stroke-width="2.4"/>
+            <text x="190" y="157" fill="#16a34a" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">엔비디아 '베라 루빈 NVL72'</text>
+            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">역대 최속 램프업 · 1Q×4 11.7배배</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">차세대 베라 루빈 NVL72가 사상 최고 속도로 초기 매출을 끌어올리는 중 — DSX AI 팩토리 전력제어·Isaac 로봇 생태계까지 확장!</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-width="2.4"/>
+            <text x="710" y="157" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">오픈AI '할라페뇨(Jalapeno)' ASIC</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">브로드컴 설계 · TSMC 양산</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">오픈AI의 자체 ASIC '할라페뇨'와 앤트로픽($121.64) 자체 칩팀, 구글($268.85, 4Q 13.7배배) TPU가 GPU 편중을 깨는 중!</text>
+        </g>
+        
+        <g>
+            <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#e11d48" stroke-width="2.4"/>
+            <text x="190" y="347" fill="#e11d48" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">AMD 광인터커넥트 Instinct 확장</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">AMD $420.28 · 1Q×4 71.0배배</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">AMD도 첨단 광연결(Optical Interconnect)을 결합한 Instinct 가속기 라인업을 공격 확대 — 추론 효율 경쟁 격화!</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#d97706" stroke-width="2.4"/>
+            <text x="710" y="347" fill="#d97706" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">진짜 병목 = '토지 · 전력망'</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">브로드컴 CEO 혹 탄 경고</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">칩 수요 둔화가 아니라 '전력·부지·데이터센터 실물 완공 속도'가 최대 제약 — 전력기기·SMR·효율 최고 TSMC($330.97) 가치 상승!</text>
+        </g>
+        
+</svg>
