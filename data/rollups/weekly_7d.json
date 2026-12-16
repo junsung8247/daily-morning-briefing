@@ -1,197 +1,8 @@
 {
   "title": "📌 7일 단위 최중요 브리핑 합산 (Weekly Core)",
   "description": "7일마다 만료되는 일별 브리핑 중에서 중요도가 높은 핵심 안건(CRITICAL 및 시사점 전환·신규·강화)만 걸러내어 합산한 주간 핵심 아카이브입니다.",
-  "updatedAt": "2026-12-16 20:00:00 KST",
+  "updatedAt": "2026-12-17 08:00:00 KST",
   "agendas": [
-    {
-      "id": "agenda_140",
-      "asOfDate": "2026-12-09",
-      "category": "equities",
-      "categoryLabel": "한·미 증시 · 산업 · 세테크",
-      "importance": "CRITICAL",
-      "deltaStatus": "CHALLENGED",
-      "deltaLabel": "🔴 [12/09 마감: 하루 만에 5,300선 반납!] 코스피 '5,260.88(-1.27%, -67.53p)' · 코스닥 '724.63(-0.67%)' 하락 마감! 외인 4거래일 연속 ~1조 매도 + 기관 동반 매도에 삼성 1Q×4 PER '4.0배배(4배 붕괴!)' · SK 4Q '4.6배배' 초저평가 재진입!",
-      "title": "[12/09 마감] 코스피 5,260.88(-1.27%) 하루 만에 5,300선 반납! 외인 4일째 ~1조 투매 속 삼성 1Q×4 4.0배배(4배 붕괴!) · SK 4Q 4.6배배",
-      "subtitle": "오늘 밤 FOMC·브로드컴·NVDA 10-Q + 내일(12/10) 네 마녀의 날 경계에 외인·기관 동반 매도… '추격 금지·12/10 분할 대기' 전략 대적중!",
-      "chartImage": "assets/charts/agenda_140.svg",
-      "chartConfig": {
-        "type": "line",
-        "liveChartSymbol": "kospi",
-        "title": "코스피(KOSPI) 최근 10거래일 실시간 추이 (5,260.88)",
-        "subtitle": "실시간 API 연동 차트 · 12/9 FOMC·만기일 경계 속 외인 4일 연속 순매도에 5,260.88(-1.27%) 5,260선 조정!",
-        "labels": [
-          "11/26",
-          "11/27",
-          "11/30",
-          "12/01",
-          "12/02",
-          "12/03",
-          "12/04",
-          "12/07",
-          "12/08",
-          "12/09"
-        ],
-        "values": [
-          4711.21,
-          4915.68,
-          5221.17,
-          5284.58,
-          5348.86,
-          5518.27,
-          5241.55,
-          5223.94,
-          5328.41,
-          5260.88
-        ],
-        "unit": "pt",
-        "color": "#e11d48",
-        "benchmark_val": 5200.0,
-        "benchmark_label": "핵심 방어선 5,200pt",
-        "badge_text": "LIVE 5,260.88 (-1.27%)",
-        "annotations": [
-          {
-            "index": 9,
-            "text": "최신 5,260.88"
-          }
-        ]
-      },
-      "keyMetrics": [
-        {
-          "label": "12/09 KRX 코스피 · 코스닥 마감",
-          "value": "코스피 5,260.88(-1.27%) / 코스닥 724.63(-0.67%)",
-          "change": "전일 +2.00% V자 반등 하루 만에 -67.53p 되돌림! FOMC·브로드컴·내일 만기일('슈퍼 목요일') 앞 경계 매물 출회"
-        },
-        {
-          "label": "투자자별 수급 (유가증권시장)",
-          "value": "외국인 -0.92~1.12조(4일 연속!) · 기관 -0.37~0.52조 vs 개인 방어",
-          "change": "외국인이 4거래일 연속 1조 원대 순매도를 이어갔고 어제 매수했던 기관까지 매도 전환(코스닥은 기관·개인 동반 순매수)"
-        },
-        {
-          "label": "삼성 · SK 초저평가 밸류 재진입",
-          "value": "삼성 182,400원(-2.46% · 1Q×4 4.0배배) / SK 1,232,000원(-2.99% · 4Q 4.6배배)",
-          "change": "삼성전자 최근 1분기×4 PER 마침내 4.0배 하회(4.0배배)! 내일(12/10) 슈퍼 목요일 통과 시 역대급 매집 타점!"
-        }
-      ],
-      "facts": [
-        "12월 9일(수) 국내 증시는 오늘 밤 미국 FOMC·브로드컴 실적·엔비디아 10-Q 마감과 내일(12/10) 한국 선물·옵션 동시 만기일('슈퍼 목요일')을 앞둔 경계감 속에 하루 만에 5,300선을 반납했습니다(머니투데이·뉴스핌·이투데이). **코스피는 -67.53p 내린 5,260.88(-1.27%)**, **코스닥은 -4.90p 하락한 724.63(-0.67%)**에 마감했습니다.",
-        "유가증권시장에서는 **외국인이 약 9,234억~1조 1,159억 원 규모로 4거래일 연속 대규모 순매도**를 이어갔고, 어제 지수를 끌어올렸던 **기관까지 약 3,722억~5,179억 원 동반 순매도**로 돌아서며 개인의 저가 매수만으로 지수를 방어하기엔 역부족이었습니다.",
-        "미국 필라델피아 반도체(SOX -0.65%) 약세 여파가 겹치며 **삼성전자는 182,400원(-2.46% · 1Q×4 PER 4.0배배, 4배 붕괴!)**, **SK하이닉스는 1,232,000원(-2.99% · 4Q PER 4.6배배)**로 밀렸습니다. 어제 +2% 급반등과 오늘 아침 추격 매수를 자제하고 **'현금 20~25% 사수 ➔ 12/10 슈퍼 목요일 분할 투입'**을 고수한 전략이 완벽히 적중했습니다."
-      ],
-      "previousImplication": "어제 +2% 반등 추격 금지 및 오늘 수요일 관망 뒤 내일(12/10) FOMC·브로드컴·네 마녀의 날 분할 투입을 권고함 (12/09 모닝).",
-      "newCatalyst": "12/09 외인 4거래일 연속 ~1조 순매도·기관 동반 매도에 코스피 5,260.88(-1.27%) 5,300선 반납 · 삼성 1Q×4 PER 4.0배배(4배 붕괴!).",
-      "updatedImplication": "추격 매수 금지 전략이 하루 만에 **코스피 -1.27% · 삼성전자 1Q×4 PER 4.0배배(4배 하회!) · SK하이닉스 4Q 4.6배배**라는 더 싼 진입 기회로 돌아왔음! 드디어 **내일 새벽(12/10 04:00) FOMC 2027 점도표 + 아침 브로드컴·NVDA 10-Q 확인 직후, 내일(12/10 목) 선물·옵션 만기일 장중 출렁임**에서 아껴둔 현금 20~25%의 1차~2차 분할 매집을 개시할 것!",
-      "implicationHistory": [
-        {
-          "time": "12/09 20:00",
-          "text": "🔴 코스피 5,260.88(-1.27%) 5,300선 반납! 외인 4일 연속 ~1조 매도에 삼성 1Q×4 4.0배배(4배 붕괴!) ➔ 내일(12/10) 분할 개시 대기!"
-        }
-      ],
-      "actionPoints": [
-        "추격 금지 전략 적중 — 내일 새벽(12/10) FOMC 점도표·브로드컴 실적·NVDA 10-Q 결과 확인 직후 대응",
-        "12/10(목) 선물·옵션 동시 만기일 장중 변동성에서 삼성전자(1Q×4 4.0배배)·SK하이닉스(4Q 4.6배배)·K-방산 분할 매집 개시"
-      ],
-      "sources": [
-        "Naver Finance 공식 KRX KOSPI (5,260.88) / KOSDAQ (724.63) / 삼성전자 (182,400원) / SK하이닉스 (1,232,000원)",
-        "머니투데이 / 뉴스핌 / 이투데이 / 에프오이코노미 (12/09 코스피 5,260.88 -1.27%·코스닥 724.63 -0.67%, 외인 4거래일 연속 9,234억~1.12조 순매도·기관 3,722억~5,179억 순매도 vs 개인 순매수; 삼성 182,400원·SK 1,229,000원)"
-      ],
-      "factVerified": true,
-      "factVerifiedAt": "2026-12-09 20:04 KST",
-      "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
-      "importanceScore": 85,
-      "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
-    },
-    {
-      "id": "agenda_142",
-      "asOfDate": "2026-12-09",
-      "category": "macro",
-      "categoryLabel": "거시경제 · 금리",
-      "importance": "CRITICAL",
-      "deltaStatus": "CHALLENGED",
-      "deltaLabel": "🚨 [오늘 밤 04:00 FOMC 최종 카운트다운!] 미국 선물 약세(나스닥100 -0.9% · S&P -0.5% · 다우 -0.4%)! 트럼프 측근 '연준 이사 블랙아웃 직통 이메일' 압박 파문 + 오늘 밤 젠슨 황 미 하원 정보위 기밀 청문회 · NVDA 10-Q 마감 · 브로드컴 실적 4중 격돌!",
-      "title": "[12/09 이브닝·초긴장] 미국 선물 일제 약세(나스닥 -0.9%) 속 오늘 밤 04:00 FOMC! 트럼프 측근 연준 이메일 압박 논란 · 젠슨 황 하원 정보위 기밀 청문회 · NVDA 10-Q · 브로드컴 4중 결전",
-      "subtitle": "미 10년물 5.00% 속 케빈 워시 '+25bp(4.00~4.25%) & 2027 점도표' 발표까지 불과 8시간! NVDA 10-Q 미제출 시 나스닥 상장규정 위반 위험!",
-      "chartImage": "assets/charts/agenda_142.svg",
-      "chartConfig": {
-        "type": "infographic",
-        "title": "12/09 밤~12/10 새벽(KST) 월가 4대 초긴장 이벤트 최종 타임라인",
-        "subtitle": "개장 전 나스닥 선물 -0.9% 약세 속 연준 독립성 논란·젠슨 황 기밀 청문회·10-Q 마감·브로드컴 실적이 한밤중 동시 격돌!",
-        "center_label": "오늘 밤~내일 새벽\n4대 메가 이벤트 D-8H!",
-        "badge_text": "US FUTURES -0.9% / D-8H",
-        "nodes": [
-          {
-            "title": "미 선물 약세 · 10년물 5.0%",
-            "metric": "나스닥 -0.9% · S&P -0.5% · 다우 -0.4%",
-            "desc": "오늘 밤 대형 이벤트를 앞두고 AI 경계심이 재부각되며 뉴욕 선물 일제 하락 출발 · 미 10년물 5.00% 안전자산 수요 유입!",
-            "color": "#e11d48"
-          },
-          {
-            "title": "04:00 FOMC & 백악관 이메일 파문",
-            "metric": "+25bp 유력 · 04:30 워시 회견",
-            "desc": "트럼프 측근 나탈리 하프가 블랙아웃 기간 연준 이사들에게 '인플레 없다·금리 인하' 직통 이메일 발송 논란 속 워시 의장 독립성·점도표 시험!",
-            "color": "#d97706"
-          },
-          {
-            "title": "젠슨 황 기밀 청문회 & 10-Q 마감",
-            "metric": "하원 정보위 비공개 + 10-Q 최종기한",
-            "desc": "젠슨 황 CEO가 오늘 미 하원 정보위 기밀 심문을 받는 가운데, NVDA 10-Q 오늘 미제출 시 나스닥 규정 위반(상장결격 절차) 경보!",
-            "color": "#7c3aed"
-          },
-          {
-            "title": "장마감 후 브로드컴(AVGO) 실적",
-            "metric": "한국 12/10 아침 AI 수요 최종심판",
-            "desc": "엔비디아 악재 직후 장마감 발표되는 브로드컴 실적·맞춤형 AI칩(XPU) 가이던스가 글로벌 AI 인프라 랠리 재개 여부를 최종 결정!",
-            "color": "#0284c7"
-          }
-        ]
-      },
-      "keyMetrics": [
-        {
-          "label": "12/09 개장 전 뉴욕 선물",
-          "value": "나스닥100 -0.9% / S&P -0.5% / 다우 -0.4%",
-          "change": "어제 반등 뒤 FOMC·엔비디아 10-Q·브로드컴 실적 직전 경계 매물 출회 — 미 10년물 5.00% 선에서 대기"
-        },
-        {
-          "label": "FOMC 최종 시간표 (한국시간)",
-          "value": "12/10 새벽 04:00 결정 / 04:30 워시 기자회견",
-          "change": "+25bp 인상(4.00~4.25%, 3개월 내 2번째 인상) 선반영 + 트럼프 측근 연준 직통 이메일 압박 논란 속 2027 점도표가 핵심!"
-        },
-        {
-          "label": "엔비디아 2중 압박 (오늘 12/9)",
-          "value": "미 하원 정보위 기밀 심문 + 10-Q 최종 데드라인",
-          "change": "오늘 기한 내 Form 10-Q 미제출 시 나스닥 상장 규정 위반 절차 착수 리스크 + 장마감 후 브로드컴(AVGO) 실적 동시 발표!"
-        }
-      ],
-      "facts": [
-        "12월 9일(현지시간) 뉴욕 증시 개장 전 미국 주가지수 선물은 **나스닥 100 선물 약 -0.9% · S&P 500 선물 -0.5% · 다우 선물 -0.4%**로 일제히 약세를 보이며 초긴장 국면에 진입했습니다(Investing.com·HeyGoTrade). 미 10년물 국채금리는 **5.00%** 선에서 안전자산 대기 수요와 금리 인상 경계가 팽팽히 맞서고 있습니다.",
-        "한국시간 **내일(12/10) 새벽 04:00 FOMC 성명·2027 점도표(SEP) 발표 및 04:30 케빈 워시 연준 의장 기자회견**을 앞두고 연준 독립성 논란까지 불거졌습니다(CNN·Quartz·Benzinga). 트럼프 대통령의 측근 나탈리 하프(Natalie Harp)가 FOMC 블랙아웃 기간이던 지난 주말 **연준 이사회 위원들에게 '인플레이션은 없다·금리를 내려라'는 이메일을 직접 발송**한 사실이 드러나면서, 워시 의장이 시장의 예상대로 **+25bp 인상(4.00~4.25%)**과 단호한 독립성 메시지를 낼지 전 세계가 주시하고 있습니다.",
-        "같은 날 월가의 또 다른 진앙지인 **엔비디아($129.86, -0.77%)**는 **① 젠슨 황 CEO의 미 하원 정보위원회(House Intelligence Committee) 기밀 청문회 출석**과 **② 연장된 분기보고서(Form 10-Q) 최종 제출 마감일(미제출 시 나스닥 상장결격 통보 절차 위험!)**을 동시에 맞습니다(Washington Examiner·FXStreet·ADVFN). 직후 장 마감 후 공개되는 **브로드컴(AVGO) Q4 실적**까지 모두 확인해야 진짜 방향성이 나옵니다."
-      ],
-      "previousImplication": "오늘 밤 FOMC·브로드컴·NVDA 10-Q 최종 확인 전까지 현금 20~25%와 레버리지 0% 고수를 권고함 (12/09 모닝).",
-      "newCatalyst": "12/09 프리마켓 나스닥 선물 -0.9% 약세 + 트럼프 측근 블랙아웃 연준 이사 이메일 압박 파문 + 오늘 젠슨 황 미 하원 정보위 기밀 청문회 & NVDA 10-Q 나스닥 규정 마감 데드라인.",
-      "updatedImplication": "프리마켓 나스닥 선물 -0.9% 약세는 **오늘 밤 FOMC(04:00)·젠슨 황 청문회·10-Q 마감·브로드컴 실적**이라는 4중 불확실성을 앞둔 마지막 공포 구간임! 절대로 발표 전 밤에 도박성 매수·선물 베팅에 나서지 말고, **내일 아침(12/10 08:00 모닝 브리핑) 4대 이벤트 결과를 100% 확인한 직후 한국·미국 핵심 우량주 분할 매집을 실행**할 것!",
-      "implicationHistory": [
-        {
-          "time": "12/09 20:00",
-          "text": "🚨 나스닥 선물 -0.9%! 오늘 밤 04:00 FOMC(+트럼프 측근 이메일 논란) · 젠슨 황 하원 정보위 기밀 청문회 · NVDA 10-Q · 브로드컴 4중 결전!"
-        }
-      ],
-      "actionPoints": [
-        "오늘 밤 23:30~내일 새벽 06:00 극단 변동성 예고 — 야간/23시간 거래 시장가 주문·레버리지 매매 절대 금지",
-        "내일(12/10) 아침 ①FOMC 2027 점도표 ②NVDA 10-Q 제출 확정 ③브로드컴 AI 가이던스 확인 후 핵심 코어(TSMC·구글·삼성·SK) 분할 집행"
-      ],
-      "sources": [
-        "Investing.com / HeyGoTrade / FXStreet / ADVFN (Dec 9 US premarket futures lower: Nasdaq 100 -0.9%, S&P -0.5%, Dow -0.4%; FOMC decision 2:00 PM ET / Chair Kevin Warsh 2:30 PM ET; Nvidia 10-Q final grace deadline risks Nasdaq deficiency notice; Broadcom earnings after close)",
-        "CNN / Quartz / Benzinga (Trump aide Natalie Harp sent direct emails to Fed governors during blackout period pushing for lower rates)",
-        "Washington Examiner / 조선일보 (Nvidia CEO Jensen Huang targeted for classified questioning by House Intelligence Committee on Dec 9)"
-      ],
-      "factVerified": true,
-      "factVerifiedAt": "2026-12-09 20:04 KST",
-      "sourceEdition": "2026년 12월 09일 20:00 PM 이브닝 에디션",
-      "importanceScore": 85,
-      "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
-    },
     {
       "id": "agenda_149",
       "asOfDate": "2026-12-10",
@@ -288,7 +99,7 @@
       "sourceEdition": "2026년 12월 10일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_159",
@@ -378,7 +189,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_160",
@@ -469,7 +280,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_163",
@@ -567,7 +378,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_164",
@@ -656,7 +467,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_165",
@@ -754,7 +565,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_166",
@@ -844,7 +655,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_171",
@@ -942,7 +753,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_173",
@@ -1041,7 +852,7 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_174",
@@ -1139,7 +950,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_176",
@@ -1238,7 +1049,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_179",
@@ -1337,7 +1148,7 @@
       "sourceEdition": "2026년 12월 11일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_183",
@@ -1435,7 +1246,7 @@
       "sourceEdition": "2026년 12월 12일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_187",
@@ -1525,7 +1336,7 @@
       "sourceEdition": "2026년 12월 12일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_189",
@@ -1616,7 +1427,7 @@
       "sourceEdition": "2026년 12월 12일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_197",
@@ -1707,7 +1518,7 @@
       "sourceEdition": "2026년 12월 13일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_206",
@@ -1797,7 +1608,7 @@
       "sourceEdition": "2026년 12월 13일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_215",
@@ -1896,7 +1707,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_217",
@@ -1995,7 +1806,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_218",
@@ -2085,7 +1896,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_219",
@@ -2183,7 +1994,7 @@
       "sourceEdition": "2026년 12월 15일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_223",
@@ -2281,7 +2092,7 @@
       "sourceEdition": "2026년 12월 15일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_226",
@@ -2379,7 +2190,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_227",
@@ -2461,7 +2272,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_230",
@@ -2560,7 +2371,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_232",
@@ -2658,7 +2469,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_233",
@@ -2740,7 +2551,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_236",
@@ -2838,7 +2649,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_237",
@@ -2911,7 +2722,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_239",
@@ -3009,7 +2820,7 @@
       "sourceEdition": "2026년 12월 16일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_243",
@@ -3107,7 +2918,105 @@
       "sourceEdition": "2026년 12월 16일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
+    },
+    {
+      "id": "agenda_246",
+      "asOfDate": "2026-12-17",
+      "category": "macro",
+      "categoryLabel": "거시경제 · 금리",
+      "importance": "CRITICAL",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🏦 [슈퍼목요일 D-Day!] 미 11월 소매판매 '헤드라인 0.0% · 주유소 제외 +0.5%' 연말 소비 건재 확인 ➔ S&P500 +1.17%·나스닥 +1.48% 반등! vs 미 10년물 4.89%(+1.16%)·DXY 106.57(+0.80%) 동반 상승 — 오늘 밤 BoE·ECB · 내일 BoJ 결전!",
+      "title": "[12/17 모닝·슈퍼목요일 D-Day!] 미 11월 소매판매 주유소 제외 +0.5% 견조 ➔ S&P +1.17%·나스닥 +1.48% 반등 vs 미 10년물 4.89%·DXY 106.57 재상승! 오늘 밤 BoE·ECB 연쇄 인상 대기",
+      "subtitle": "유가 하락(-5.3% 주유소 매출) 걷어낸 미국 연말 소비는 튼튼했다… 오늘 밤 21:00 BoE(4.25%) · 22:15 ECB(2.75%) · 내일 BoJ(1.5%) G7 동시 긴축 시험대!",
+      "chartImage": "assets/charts/agenda_246.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "us10y",
+        "title": "미국 10년물 국채금리(%) 최근 10거래일 실시간 추이 (4.89%)",
+        "subtitle": "실시간 API 연동 차트 · 견조한 미 근원 소매판매(+0.5%)·G7 긴축 경계에 4.89%(+1.16%)로 4.9%선 근접!",
+        "labels": [
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11",
+          "12/14",
+          "12/15",
+          "12/16"
+        ],
+        "values": [
+          5.08,
+          5.02,
+          5.0,
+          5.0,
+          4.94,
+          4.93,
+          4.88,
+          4.86,
+          4.84,
+          4.89
+        ],
+        "unit": "%",
+        "color": "#e11d48",
+        "benchmark_val": 5.0,
+        "benchmark_label": "경계 저항선 5.00%",
+        "badge_text": "LIVE 4.89% (+1.16%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 4.89%"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "12/16 뉴욕 3대 지수 반등 마감",
+          "value": "S&P500 6,974.08(+1.17%) · 나스닥 23,448.50(+1.48%)",
+          "change": "다우 47,916.42(+0.43%) · 공포지수(VIX) -6% 이상 급락 — 사흘 만의 기술주 주도 강한 반격!"
+        },
+        {
+          "label": "미국 11월 소매판매 확정 (미 상무부)",
+          "value": "헤드라인 0.0%($7,487억 · 전년비 +6.2%) / 주유소 제외 +0.5%",
+          "change": "휘발유가 하락(-5.3% 주유소 매출) 제외 시 연말 소비 체력 건재 확인 ➔ 경기침체 공포 진정!"
+        },
+        {
+          "label": "채권·외환 긴장 & 슈퍼목요일 시간표",
+          "value": "미 10년물 4.89%(+1.16%) · DXY 106.57(+0.80%) · 원/달러 1,354.6원",
+          "change": "오늘 밤 21:00 BoE(4.25% 확률 74%) · 22:15 ECB(2.75%) · 내일(12/18) BoJ(1.5%, 올해 3번째 인상) 3연타!"
+        }
+      ],
+      "facts": [
+        "간밤 미국 상무부 인구조사국이 발표한 **2026년 11월 미국 소매판매**는 전월 대비 **헤드라인 0.0%(7,487억 달러, 전년 동월 대비 +6.2%)**로 시장 예상에 부합했습니다(Census.gov·ABA). 특히 주유소 매출이 유가 하락 여파로 -5.3% 급감한 착시를 걷어낸 **주유소 제외 근원 소매판매는 전월 대비 +0.5%** 증가해, 고금리 속에서도 미국 소비자의 연말 쇼핑 체력이 여전히 튼튼함을 증명했습니다(The Business Journal).",
+        "소비 견조와 반도체 대형 호재가 맞물리며 뉴욕증시는 **S&P 500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 다우 47,916.42(+0.43%)**로 일제히 반등했고 VIX 지수는 6% 넘게 떨어졌습니다(CEO Economy). 다만 강한 근원 소비와 G7 동시 긴축 경계감이 겹치며 **미 10년물 국채금리가 4.89%(+1.16%)**로 올라 4.9% 턱밑에 섰고, **달러인덱스(DXY)도 106.57(+0.80%)**로 강세를 확장했습니다.",
+        "이제 글로벌 금융시장은 **오늘 밤 '슈퍼목요일' 중앙은행 릴레이**에 돌입합니다(BigGo·StoneX). 한국시간 **오늘 밤 21:00 영란은행(BoE, 4.25%로 +25bp 인상 확률 74%·이코노미스트 의견 팽팽)**과 **22:15 유럽중앙은행(ECB, 에너지발 물가 압력 속 예금금리 2.75%로 +25bp 인상 유력)**이 잇따라 금리를 결정하며, 내일(12/18)은 **일본은행(BoJ, 올해 3번째 인상인 1.5% 전망)**이 엔저 방어를 위해 바통을 이어받습니다."
+      ],
+      "previousImplication": "영국 CPI 하회 발 DXY 106 돌파 국면에서 오늘 밤 미 소매판매와 BoE·ECB·BoJ 통과 시 강달러 피크아웃 가능성을 점검할 것을 제시함 (12/16 이브닝).",
+      "newCatalyst": "12/16 미 11월 근원 소매판매(주유소 제외 +0.5%) 견조 ➔ 뉴욕 3대 지수 반등 + 미 10년물 4.89%·DXY 106.57 상승 속 오늘 밤 BoE·ECB 슈퍼목요일 개막.",
+      "updatedImplication": "**'소비 견조(+0.5%) + VIX -6% 급락 + 미 10년물 4.89% 5% 미만 억제'**는 위험자산에 꽤 우호적인 골디락스 조합임! 다만 **DXY 106.57와 미 10년물 4.89%가 5.0% 경계선에 바짝 붙은 상태**이므로, 오늘 밤 **BoE·ECB의 매파/비둘기 톤(추가 인상 종료 시사 여부)**과 내일 **BoJ 1.5% 인상 직후 엔캐리 변동성**을 확인한 뒤 채권·환율 포지션을 조정하는 신중한 리스크 관리가 필수임!",
+      "implicationHistory": [
+        {
+          "time": "12/17 08:00",
+          "text": "🏦 미 11월 주유소 제외 소매판매 +0.5% 견조 ➔ 뉴욕 3대지수 반등 vs 미 10년물 4.89%·DXY 106.57 재상승! 오늘 밤 BoE·ECB 슈퍼목요일 결전!"
+        }
+      ],
+      "actionPoints": [
+        "오늘 밤 21:00 BoE · 22:15 ECB 결정 및 라가르드 기자회견에서 미 10년물(4.89%) 5.0% 돌파 여부 및 DXY(106.57) 꺾임 체크",
+        "원/달러 1,354.6원 고점 권역 추격 환전 자제 — 내일 BoJ(1.5%) 인상 직후 엔화·원화 동반 강세 전환 가능성 주시"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 ^GSPC (6,974.08) / ^IXIC (23,448.50) / ^DJI (47,916.42) / ^TNX (4.89%) / DX-Y.NYB (106.57) / KRW=X (1,354.6원)",
+        "US Census Bureau / ABA / The Business Journal / CEO Economy / StoneX / BigGo (Dec 16 US Nov retail sales headline 0.0% $748.7B, +6.2% YoY, ex-gas stations +0.5% after -5.3% pump drop; S&P 500 +1.17%, Nasdaq +1.48%, VIX -6%+; Dec 17 BoE 4.25% 74% odds & ECB 2.75% hike, Dec 18 BoJ 1.5% hike)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-17 08:04 KST",
+      "sourceEdition": "2026년 12월 17일 08:00 AM 모닝 에디션",
+      "importanceScore": 85,
+      "archiveTier": "7일 주간 핵심",
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_153",
@@ -3198,7 +3107,7 @@
       "sourceEdition": "2026년 12월 10일 08:00 AM 모닝 에디션",
       "importanceScore": 80,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_162",
@@ -3289,7 +3198,7 @@
       "sourceEdition": "2026년 12월 10일 20:00 PM 이브닝 에디션",
       "importanceScore": 80,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
     },
     {
       "id": "agenda_170",
@@ -3380,7 +3289,97 @@
       "sourceEdition": "2026년 12월 11일 08:00 AM 모닝 에디션",
       "importanceScore": 80,
       "archiveTier": "7일 주간 핵심",
-      "promotedAt": "2026-12-16"
+      "promotedAt": "2026-12-17"
+    },
+    {
+      "id": "agenda_188",
+      "asOfDate": "2026-12-12",
+      "category": "macro",
+      "categoryLabel": "거시경제 · 금리",
+      "importance": "CRITICAL",
+      "deltaStatus": "NEW",
+      "deltaLabel": "🚨 [연말 마지막 초거대 변수!] 다음 주(12/14~18) BoE(12/17)·ECB(12/17)·BoJ(12/18) '글로벌 3대 중앙은행 동시 +25bp 인상' 예고 + 미 11월 PPI(12/15)·소매판매 빅매치!",
+      "title": "[12/12 이브닝·중앙은행 슈퍼위크] 다음 주(12/14~18) BoE·ECB·BoJ '3대 중앙은행 동시 인상(+25bp)' 경계령! + 미 11월 PPI(12/15)·소매판매 연말 분수령",
+      "subtitle": "연준 4.00~4.25% 매파 인상 직후 유럽·영국·일본 3연타 긴축 대기… 미 10년물 4.88% · DXY 105.49 · 원/달러 1,323.7원 변동성 경계!",
+      "chartImage": "assets/charts/agenda_188.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "12/14~18 '2026년 마지막 글로벌 중앙은행 슈퍼위크' 4대 핵심 일정",
+        "subtitle": "미 11월 PPI·소매판매에 이어 목·금 영란은행(BoE)·유럽중앙은행(ECB)·일본은행(BoJ)이 연쇄 통화정책 결정을 발표!",
+        "center_label": "12/14~18 슈퍼위크\nPPI + 3대 중앙은행",
+        "badge_text": "12/15~18 BIG WEEK",
+        "nodes": [
+          {
+            "title": "12/15(화) 미 11월 PPI & 소매판매",
+            "metric": "WTI $77.20 하락 반영 여부",
+            "desc": "11월 CPI(3.7%) 쇼크 이후 도매물가(PPI)가 유가 하락으로 진정되는지와 연말 소비(소매판매) 체력을 1차 검증!",
+            "color": "#0284c7"
+          },
+          {
+            "title": "12/17(목) 영란은행(BoE) 결정",
+            "metric": "4.00% ➔ 4.25%(+25bp) 전망",
+            "desc": "UTC 12:00 발표(한국 21:00). 끈적한 영국 물가 속 MPC 6대3 인상 전망 — 이번 인상 후 2027년 동결 전환 여부가 핵심!",
+            "color": "#7c3aed"
+          },
+          {
+            "title": "12/17(목) 유럽중앙은행(ECB)",
+            "metric": "+25bp 인상 & 수정 경제전망",
+            "desc": "UTC 13:15 발표(한국 22:15). 에너지발 인플레 상방 리스크 대응 인상과 함께 공개될 2027년 성장·물가 수정 전망 주목!",
+            "color": "#d97706"
+          },
+          {
+            "title": "12/18(금) 일본은행(BoJ) 결정",
+            "metric": "+25bp 정상화 · 엔화 변동성",
+            "desc": "엔저 방어와 통화 정상화 기조 속 추가 +25bp 인상 유력 — 주말 직전 글로벌 엔캐리·환율(원/달러 1,323.7원) 파장 주의!",
+            "color": "#e11d48"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "글로벌 3대 중앙은행 연쇄 인상 전망",
+          "value": "BoE(12/17) · ECB(12/17) · BoJ(12/18) 각 +25bp",
+          "change": "연준 4.00~4.25%(+25bp) 매파 점도표 직후 주요국 동반 긴축 마무리 테스트!"
+        },
+        {
+          "label": "미국 인플레·소비 2대 지표",
+          "value": "12/15(화) 11월 PPI · 주중 11월 소매판매",
+          "change": "WTI $77.20 급락분이 생산자물가에 반영돼 미 10년물 4.88% 안정세를 지켜줄지가 관건!"
+        },
+        {
+          "label": "실시간 금리·환율 기준선",
+          "value": "미 10년물 4.88% / DXY 105.49 / 원달러 1,323.7원",
+          "change": "유럽·일본 동시 인상 시 강달러(DXY 105선) 압력 완화 가능성 vs 단기 채권금리 출렁임 교차!"
+        }
+      ],
+      "facts": [
+        "미국 연준이 12월 FOMC에서 기준금리를 4.00~4.25%로 25bp 인상하며 2027년 추가 인상 경로를 열어둔 직후, 다가오는 주간(**12월 14~18일**)은 **2026년 마지막 글로벌 중앙은행 슈퍼위크**로 채워집니다(MUFG·FXStreet·Lirunex).",
+        "**12월 15일(화) 미국 11월 생산자물가지수(PPI)**와 주중 **11월 소매판매**가 먼저 포문을 엽니다. 시장에서는 WTI 원유(**$77.20**) 하락이 기업 원가(도매물가) 압력을 덜어주는지와 고금리 속 연말 소비 체력이 버티고 있는지를 집중 점검할 예정입니다(RBC·Schaeffer's).",
+        "이어 **12월 17일(목)**에는 **영란은행(BoE, 한국 21:00)**이 기준금리를 4.00%에서 **4.25%(+25bp, 예상 표결 6:3)**로 올리고, 75분 뒤 **유럽중앙은행(ECB, 한국 22:15)**도 에너지 물가 상방 위험 대응 **+25bp 인상**과 함께 2027년 수정 경제전망을 내놓을 것으로 컨센서스가 모아졌습니다. 마지막으로 **12월 18일(금)** **일본은행(BoJ)**까지 **+25bp 금리 정상화**에 나설 전망이어서 주 후반 엔화·달러(**DXY 105.49**) 및 원/달러(**1,323.7원**) 변동성이 크게 높아질 수 있습니다."
+      ],
+      "previousImplication": "금요일 밤 SOX +4.24%·미 10년물 4.88% 반등으로 월요일 한국장 반격 조건이 갖춰졌으나 화요일 미 11월 PPI 확인 전 갭상승 추격 자제를 권고함 (12/12 모닝).",
+      "newCatalyst": "다음 주(12/14~18) 미 11월 PPI·소매판매에 더해 BoE(12/17)·ECB(12/17)·BoJ(12/18) 3대 중앙은행 동시 +25bp 인상 슈퍼위크 일정 확정.",
+      "updatedImplication": "**월요일(12/14) 반등장에서 서둘러 현금을 소진하면 안 되는 결정적 이유**가 하나 더 추가됨! 화요일(12/15) 미 PPI에 이어 **목·금(12/17~18) BoE·ECB·BoJ 3연타 인상**이 몰려 있어, 특히 **금요일 BoJ 인상과 엔화 변동성**은 단기 차익실현 빌미가 될 수 있음. 반대로 유로·엔화 강세로 **DXY 105선 강달러가 꺾이면 원/달러(1,323.7원)와 한국 증시 외국인 수급에는 중기 호재**로 전환됨!",
+      "implicationHistory": [
+        {
+          "time": "12/12 20:00",
+          "text": "🚨 다음 주(12/14~18) 미 PPI + BoE·ECB·BoJ 3대 중앙은행 동시 +25bp 인상 슈퍼위크! 목·금 엔화·금리 변동성 대비 분할 대응 필수!"
+        }
+      ],
+      "actionPoints": [
+        "월요일(12/14) 갭반등 시 추격 매수 자제 — 화요일(12/15) 미 11월 PPI와 목·금 BoE·ECB·BoJ 3연타 이벤트 변동성 통과 확인",
+        "BoJ 인상 직후 엔화 급등에 따른 단기 엔캐리 흔들림이 발생하면 반도체 초저평가 코어(삼성·SK·TSMC·구글) 분할 매수 기회로 활용"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 ^TNX (4.88%) / DX-Y.NYB (105.49) / KRW=X (1,323.7원) / CL=F ($77.20)",
+        "MUFG Research / FXStreet / Lirunex / RBC / Schaeffer's (Dec 12 week-ahead preview: Dec 15 US Nov PPI & retail sales; Dec 17 BoE +25bp to 4.25% & ECB +25bp + staff projections; Dec 18 BoJ +25bp normalization hike)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-12 20:05 KST",
+      "sourceEdition": "2026년 12월 12일 20:00 PM 이브닝 에디션",
+      "importanceScore": 80,
+      "archiveTier": "7일 주간 핵심",
+      "promotedAt": "2026-12-17"
     }
   ]
 }

@@ -669,14 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/16 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[코스피 장중 4,860 ➔ 5,039 극적 V자 대반전!] 장 초반 -2% 급락 딛고 삼성전자({{LIVE:samsung}}, {{LIVE:samsung_chg}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK하이닉스({{LIVE:skhynix}}, {{LIVE:skhynix_chg}} · 4Q {{LIVE:skhynix_per4q}}) 반격으로 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' 5,000선 사수! 외국인 매도 강도 -2.8조➔-9,418억(9일째) 급감 vs 원/달러 1,350원 돌파(역외 {{LIVE:usdkrw}})! · "
-        "②[달러인덱스(DXY '{{LIVE:dxy}}') 106 돌파!] 영국 11월 CPI 3.6%(전월비 -0.3%) 하회에 파운드 1.28 붕괴 ➔ 강달러 폭풍 재점화! 오늘 밤 22:30 미 11월 소매판매(+0.2% 전망) & 내일(12/17) BoE(4.25%)·ECB(2.75%) · 모레 BoJ(1.5%) G7 3연타 슈퍼위크 돌입! · "
-        "③[TSMC 텍사스 '$226억 2나노' 메가팹 확정 vs 엔비디아 대중 칩 전격 중단!] 텍사스 브라조스 카운티 $226억(보조금 $2.61억)·골드만 TSMC({{LIVE:tsm}}, 1Q×4 {{LIVE:tsm_per1qx4}}) 목표가 상향 vs 엔비디아 중국향 L20·RTX Pro 출하 중단 & 구글-Nscale 자체 칩 지분 논의! · "
-        "④[트럼프-시진핑 2.5시간 만찬 최종 결과 & '도럴 선언'!] 트럼프 '중국에 더 많은 칩 수출 의향·대만 현상유지' 시사(신화통신) vs 브라질 빠진 채 G20 '도럴 선언' 채택 & 브라질·캐나다·멕시코 '미국 배제 광물·무역 협정' 발표(구리 {{LIVE:copper}} {{LIVE:copper_chg}} · WTI {{LIVE:wti}} {{LIVE:wti_chg}} 반등)! · "
-        "⑤[국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 눌림 vs 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}}) 완벽 헤지!] DXY 106 돌파에 국제 금 조정됐으나 원/달러 급등이 국내 금값 완벽 방어! · "
-        "⑥[비트코인 6,000만원 재붕괴 · 달러 {{LIVE:btc_usd}} 추락!] 공포지수 5 극단 바닥 속 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 후퇴! 2011년 15년 휴면 지갑 1,000개($4,580만) 각성 & 사토시 110만 코인 양자 처리 딜레마 격화! · "
-        "⑦[내일(12/17) 올해 최대어 '디에이치 반포124' 모집공고!] 총 5,007가구(일반 1,801)·재초환 면제·평당 9,768만(84㎡ 33.4억·59㎡ 24억) — 12/28 특공·12/29 1순위 확정(84㎡ 현금 32~33억·가점 69점 전망)!"
+        f"[12/17 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[반도체 SOX '{{LIVE:sox_chg}}' 대폭발!] 앤트로픽 $260억 사모배정(AMD·엔비디아·TSMC·구글·마이크론 동시 참여) 8-K 공시 + 엔비디아-골드만-아폴로 $170억 GPU 금융 논의 + 애플-마이크론 $85억 미 본토 메모리 계약 ➔ AMD '{{LIVE:amd_chg}}' · TSM '{{LIVE:tsm_chg}}' · NVDA '{{LIVE:nvda_chg}}' 폭등! · "
+        "②[슈퍼목요일 D-Day!] 미 11월 소매판매 '헤드라인 0.0% · 주유소 제외 +0.5%' 소비 건재 확인 ➔ S&P500 '{{LIVE:sp500_chg}}'·나스닥 '{{LIVE:nasdaq_chg}}' 반등 vs 미 10년물 '{{LIVE:us10y}}'·DXY '{{LIVE:dxy}}' 재상승! 오늘 밤 21:00 BoE(4.25%) · 22:15 ECB(2.75%) · 내일 BoJ(1.5%) 3연타 결전! · "
+        "③[AI 데이터센터 1.92GW SMR 빅딜 & SpaceX '더블 캐치' D-3!] X-energy·Tract 미 서부 데이터센터용 960MW Xe-100 SMR 2기 구속력 협약 체결 + 12/20 SpaceX Starship 16차 부스터+우주선 동시 포획 & Starlink V3 24기 예고! · "
+        "④[WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' 급반등!] 이라크 바스라·호르무즈 유조선 피격 + 미 API 원유재고 -143만 배럴 깜짝 감소에 유가·구리('{{LIVE:copper}}') 동반 상승 vs 강달러 속 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' 약세! · "
+        "⑤[미 BTC 현물 ETF 4~5일 연속 '-$7.8억' 유출!] 블랙록 IBIT·피델리티 FBTC 이탈로 비트코인 '{{LIVE:btc}}({{LIVE:btc_usd}})' 증시 폭등서 소외 vs 코인베이스 미국 주식·ETF 무기한 선물 57종(SPY·QQQ) 전격 출시! · "
+        "⑥[12/17 한국장 개장 & '반포124' 공고 D-Day!] SOX 훈풍 속 삼성({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}}) 외국인 9일 매도 탈출 시험 + 오늘 '디에이치 반포124' 모집공고 공개 · 12/31 토허제 기한 D-14!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
