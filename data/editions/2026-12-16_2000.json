@@ -1,0 +1,1698 @@
+{
+  "editionId": "2026-12-16_2000",
+  "generatedAt": "2026-12-16 20:06:37 KST",
+  "displayDate": "2026년 12월 16일",
+  "shortDate": "12/16 20:00",
+  "slotLabel": "20:00 PM 이브닝 에디션",
+  "scheduleInfo": "매일 08:00 / 20:00 정각 발행 · 당일 생성 안건 7건 · 실시간 API 교차검증 완료",
+  "totalAgendas": 7,
+  "deltaSummary": {
+    "REINFORCED": 3,
+    "CHALLENGED": 3,
+    "NEW": 1,
+    "MAINTAINED": 0
+  },
+  "executiveHeadline": "[12/16 이브닝 · 당일 신규 7건 실시간 팩트체크 브리핑] ①[코스피 장중 4,860 ➔ 5,039 극적 V자 대반전!] 장 초반 -2% 급락 딛고 삼성전자(174,800원, +1.81% · 1Q×4 3.8배)·SK하이닉스(1,179,000원, +2.08% · 4Q 4.4배) 반격으로 '5,039.69(+0.59%)' 5,000선 사수! 외국인 매도 강도 -2.8조➔-9,418억(9일째) 급감 vs 원/달러 1,350원 돌파(역외 1,356.0원)! · ②[달러인덱스(DXY '106.30') 106 돌파!] 영국 11월 CPI 3.6%(전월비 -0.3%) 하회에 파운드 1.28 붕괴 ➔ 강달러 폭풍 재점화! 오늘 밤 22:30 미 11월 소매판매(+0.2% 전망) & 내일(12/17) BoE(4.25%)·ECB(2.75%) · 모레 BoJ(1.5%) G7 3연타 슈퍼위크 돌입! · ③[TSMC 텍사스 '$226억 2나노' 메가팹 확정 vs 엔비디아 대중 칩 전격 중단!] 텍사스 브라조스 카운티 $226억(보조금 $2.61억)·골드만 TSMC($317.41, 1Q×4 17.8배) 목표가 상향 vs 엔비디아 중국향 L20·RTX Pro 출하 중단 & 구글-Nscale 자체 칩 지분 논의! · ④[트럼프-시진핑 2.5시간 만찬 최종 결과 & '도럴 선언'!] 트럼프 '중국에 더 많은 칩 수출 의향·대만 현상유지' 시사(신화통신) vs 브라질 빠진 채 G20 '도럴 선언' 채택 & 브라질·캐나다·멕시코 '미국 배제 광물·무역 협정' 발표(구리 $5.31 +1.18% · WTI $76.84 +1.00% 반등)! · ⑤[국제 금 $3,671.20(-1.79%) 눌림 vs 원/달러 1,356.0원(+2.47%) 완벽 헤지!] DXY 106 돌파에 국제 금 조정됐으나 원/달러 급등이 국내 금값 완벽 방어! · ⑥[비트코인 6,000만원 재붕괴 · 달러 $43,707 추락!] 공포지수 5 극단 바닥 속 '5,929만원(-0.12% · $43,707)' 후퇴! 2011년 15년 휴면 지갑 1,000개($4,580만) 각성 & 사토시 110만 코인 양자 처리 딜레마 격화! · ⑦[내일(12/17) 올해 최대어 '디에이치 반포124' 모집공고!] 총 5,007가구(일반 1,801)·재초환 면제·평당 9,768만(84㎡ 33.4억·59㎡ 24억) — 12/28 특공·12/29 1순위 확정(84㎡ 현금 32~33억·가점 69점 전망)!",
+  "marketQuotes": [
+    {
+      "symbol": "^GSPC",
+      "id": "sp500",
+      "name": "S&P 500",
+      "category": "macro",
+      "unit": "",
+      "color": "#38bdf8",
+      "price": 6893.46,
+      "dayChangePct": -2.44,
+      "monthChangePct": -7.05,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58
+      ]
+    },
+    {
+      "symbol": "^IXIC",
+      "id": "nasdaq",
+      "name": "나스닥 종합",
+      "category": "macro",
+      "unit": "",
+      "color": "#818cf8",
+      "price": 23106.43,
+      "dayChangePct": -2.04,
+      "monthChangePct": -5.73,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        24800.05,
+        24689.01,
+        24773.02,
+        24186.78,
+        23826.04,
+        24026.11,
+        24063.38,
+        23334.34,
+        23587.96,
+        23308.75
+      ]
+    },
+    {
+      "symbol": "^DJI",
+      "id": "dow",
+      "name": "다우존스 산업",
+      "category": "macro",
+      "unit": "",
+      "color": "#0284c7",
+      "price": 47713.51,
+      "dayChangePct": -2.61,
+      "monthChangePct": -7.55,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        50935.33,
+        51257.32,
+        51156.87,
+        50760.79,
+        50420.61,
+        50738.8,
+        50735.17,
+        49148.59,
+        48993.88,
+        48499.55
+      ]
+    },
+    {
+      "symbol": "^SOX",
+      "id": "sox",
+      "name": "필라델피아 반도체",
+      "category": "tech",
+      "unit": "",
+      "color": "#a855f7",
+      "price": 8840.19,
+      "dayChangePct": -3.57,
+      "monthChangePct": -8.02,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        9883.19,
+        9626.8,
+        10002.29,
+        9362.48,
+        8991.85,
+        8933.82,
+        9228.14,
+        8794.95,
+        9167.84,
+        8886.08
+      ]
+    },
+    {
+      "symbol": "^KS11",
+      "id": "kospi",
+      "name": "코스피 (KOSPI)",
+      "category": "equities",
+      "unit": "",
+      "color": "#059669",
+      "price": 5039.69,
+      "dayChangePct": 0.59,
+      "monthChangePct": -1.19,
+      "historyLabels": [
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/16"
+      ],
+      "historyValues": [
+        5348.86,
+        5518.27,
+        5241.55,
+        5223.94,
+        5328.41,
+        5260.88,
+        5351.09,
+        5064.32,
+        5131.24,
+        5039.69
+      ]
+    },
+    {
+      "symbol": "^KQ11",
+      "id": "kosdaq",
+      "name": "코스닥 (KOSDAQ)",
+      "category": "equities",
+      "unit": "",
+      "color": "#14b8a6",
+      "price": 732.52,
+      "dayChangePct": -1.08,
+      "monthChangePct": 10.05,
+      "historyLabels": [
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/16"
+      ],
+      "historyValues": [
+        732.2,
+        756.13,
+        711.39,
+        707.27,
+        729.53,
+        724.63,
+        733.78,
+        707.88,
+        734.17,
+        732.52
+      ]
+    },
+    {
+      "symbol": "^TNX",
+      "id": "us10y",
+      "name": "미 10년물 국채금리",
+      "category": "macro",
+      "unit": "%",
+      "color": "#f43f5e",
+      "price": 4.84,
+      "dayChangePct": -0.9,
+      "monthChangePct": -5.51,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        5.05,
+        5.08,
+        5.08,
+        5.02,
+        5.0,
+        5.0,
+        4.94,
+        4.93,
+        4.88,
+        4.86
+      ]
+    },
+    {
+      "symbol": "KRW=X",
+      "id": "usdkrw",
+      "name": "원/달러 환율",
+      "category": "macro",
+      "unit": "원",
+      "color": "#10b981",
+      "price": 1355.99,
+      "dayChangePct": 2.47,
+      "monthChangePct": 1.71,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        1325.58,
+        1316.39,
+        1315.91,
+        1311.71,
+        1317.26,
+        1317.1,
+        1325.91,
+        1323.32,
+        1323.24,
+        1355.99
+      ]
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "id": "dxy",
+      "name": "달러 인덱스 (DXY)",
+      "category": "macro",
+      "unit": "",
+      "color": "#94a3b8",
+      "price": 106.3,
+      "dayChangePct": 0.35,
+      "monthChangePct": 2.65,
+      "historyLabels": [
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/16"
+      ],
+      "historyValues": [
+        104.84,
+        105.04,
+        104.9,
+        104.64,
+        104.74,
+        104.65,
+        105.67,
+        105.51,
+        105.92,
+        106.3
+      ]
+    },
+    {
+      "symbol": "GC=F",
+      "id": "gold",
+      "name": "금 선물 ($/oz)",
+      "category": "gold",
+      "unit": "$",
+      "color": "#fbbf24",
+      "price": 3671.2,
+      "dayChangePct": -1.79,
+      "monthChangePct": -4.72,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        3770.9,
+        3783.3,
+        3784.8,
+        3797.1,
+        3801.8,
+        3745.8,
+        3743.7,
+        3689.6,
+        3738.1,
+        3671.2
+      ]
+    },
+    {
+      "symbol": "BTC-KRW",
+      "id": "btc",
+      "name": "비트코인 (만원)",
+      "category": "crypto",
+      "unit": "만원",
+      "color": "#f97316",
+      "scale": 0.0001,
+      "price": 5929,
+      "dayChangePct": -0.12,
+      "monthChangePct": -31.57,
+      "historyLabels": [
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/12",
+        "12/13",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        6223,
+        6235,
+        6645,
+        6220,
+        6220,
+        6309,
+        6307,
+        6051,
+        5936,
+        5929
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "id": "nvda",
+      "name": "엔비디아 (NVDA)",
+      "category": "tech",
+      "unit": "$",
+      "color": "#22c55e",
+      "price": 119.22,
+      "dayChangePct": -3.56,
+      "monthChangePct": -23.65,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        156.67,
+        151.72,
+        150.57,
+        138.81,
+        130.87,
+        129.86,
+        132.82,
+        125.57,
+        127.53,
+        123.62
+      ],
+      "marketCap": 2861000000000,
+      "marketCapCurrency": "USD",
+      "netIncome4Q": 226256000000,
+      "netIncome1Q": 65287000000,
+      "netIncomeCurrency": "USD",
+      "latestQuarterDate": "2026-10-31",
+      "quartersUsed": [
+        "2026-01-31",
+        "2026-04-30",
+        "2026-07-31",
+        "2026-10-31"
+      ],
+      "per4Q": 12.64,
+      "per1Qx4": 10.96,
+      "valuationNote": "최근 4Q(Q4'26~Q3'27)"
+    },
+    {
+      "symbol": "TSM",
+      "id": "tsm",
+      "name": "TSMC (TSM)",
+      "category": "tech",
+      "unit": "$",
+      "color": "#06b6d4",
+      "price": 317.41,
+      "dayChangePct": -1.79,
+      "monthChangePct": -15.01,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        378.32,
+        370.61,
+        376.05,
+        358.41,
+        340.8,
+        337.64,
+        341.43,
+        324.26,
+        330.97,
+        323.2
+      ],
+      "marketCap": 1646000000000,
+      "marketCapCurrency": "USD",
+      "netIncome4Q": 76709301214,
+      "netIncome1Q": 23158252564,
+      "netIncomeCurrency": "TWD",
+      "netIncome4QRawTwd": 2527571475000,
+      "netIncome1QRawTwd": 763064422000,
+      "usdTwdRate": 32.95,
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": 21.46,
+      "per1Qx4": 17.77,
+      "valuationNote": "TWD➔USD 환산"
+    },
+    {
+      "symbol": "GOOGL",
+      "id": "google",
+      "name": "구글 (Alphabet 통합)",
+      "category": "tech",
+      "unit": "$",
+      "color": "#4285f4",
+      "price": 262.57,
+      "dayChangePct": -1.51,
+      "monthChangePct": -7.45,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        299.98,
+        291.63,
+        291.71,
+        285.39,
+        287.75,
+        284.55,
+        282.54,
+        271.98,
+        268.85,
+        266.59
+      ],
+      "marketCap": 3149000000000,
+      "marketCapCurrency": "USD",
+      "netIncome4Q": 235694000000,
+      "netIncome1Q": 26468000000,
+      "netIncomeCurrency": "USD",
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": 13.36,
+      "per1Qx4": 29.74,
+      "valuationNote": "알파벳 A+C 합산"
+    },
+    {
+      "symbol": "AMD",
+      "id": "amd",
+      "name": "AMD (AMD)",
+      "category": "tech",
+      "unit": "$",
+      "color": "#ef4444",
+      "price": 415.79,
+      "dayChangePct": 1.78,
+      "monthChangePct": -17.55,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        463.7,
+        457.75,
+        490.43,
+        451.14,
+        428.69,
+        418.96,
+        437.85,
+        407.45,
+        420.28,
+        408.5
+      ],
+      "marketCap": 681932000000,
+      "marketCapCurrency": "USD",
+      "netIncome4Q": 7619000000,
+      "netIncome1Q": 2428000000,
+      "netIncomeCurrency": "USD",
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": 89.5,
+      "per1Qx4": 70.22,
+      "valuationNote": "GAAP 분기순이익"
+    },
+    {
+      "symbol": "ANT",
+      "id": "anthropic",
+      "name": "앤트로픽 (ANT)",
+      "category": "tech",
+      "unit": "$",
+      "color": "#d97706",
+      "price": 129.22,
+      "dayChangePct": 4.88,
+      "monthChangePct": 32.98,
+      "historyLabels": [
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14"
+      ],
+      "historyValues": [
+        110.76,
+        111.78,
+        121.04,
+        126.0,
+        115.68,
+        116.8,
+        118.47,
+        116.2,
+        121.64,
+        123.21
+      ],
+      "marketCap": 1727000000000,
+      "marketCapCurrency": "USD",
+      "netIncome4Q": -120849000000,
+      "netIncome1Q": -23291000000,
+      "netIncomeCurrency": "USD",
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": -14.29,
+      "per1Qx4": -18.54,
+      "valuationNote": "S-1·분기 GAAP(비현금 평가손 포함)"
+    },
+    {
+      "symbol": "005930.KS",
+      "id": "samsung",
+      "name": "삼성전자",
+      "category": "tech",
+      "unit": "원",
+      "color": "#3b82f6",
+      "price": 174800,
+      "dayChangePct": 1.81,
+      "monthChangePct": -11.59,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        201000.0,
+        188800.0,
+        185500.0,
+        187000.0,
+        182400.0,
+        186900.0,
+        175900.0,
+        175500.0,
+        171700.0,
+        174000.0
+      ],
+      "marketCap": 1140439700000000,
+      "marketCapCurrency": "KRW",
+      "netIncome4Q": 212870846000000,
+      "netIncome1Q": 75208134000000,
+      "netIncomeCurrency": "KRW",
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": 5.36,
+      "per1Qx4": 3.79,
+      "valuationNote": "보통주+우선주 합산"
+    },
+    {
+      "symbol": "000660.KS",
+      "id": "skhynix",
+      "name": "SK하이닉스",
+      "category": "tech",
+      "unit": "원",
+      "color": "#ec4899",
+      "price": 1179000,
+      "dayChangePct": 2.08,
+      "monthChangePct": 5.0,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        1337000.0,
+        1253000.0,
+        1234000.0,
+        1270000.0,
+        1229000.0,
+        1268000.0,
+        1165000.0,
+        1191000.0,
+        1155000.0,
+        1176000.0
+      ],
+      "marketCap": 833316100000000,
+      "marketCapCurrency": "KRW",
+      "netIncome4Q": 188904587000000,
+      "netIncome1Q": 39534392000000,
+      "netIncomeCurrency": "KRW",
+      "latestQuarterDate": "2026-09-30",
+      "quartersUsed": [
+        "2025-12-31",
+        "2026-03-31",
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "per4Q": 4.41,
+      "per1Qx4": 5.27,
+      "valuationNote": "연결 분기순이익"
+    },
+    {
+      "symbol": "CL=F",
+      "id": "wti",
+      "name": "WTI 원유 선물",
+      "category": "geopolitics",
+      "unit": "$",
+      "color": "#eab308",
+      "price": 76.84,
+      "dayChangePct": 1.0,
+      "monthChangePct": -10.36,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        84.36,
+        83.15,
+        81.59,
+        82.29,
+        82.01,
+        81.91,
+        77.2,
+        77.52,
+        76.08,
+        76.84
+      ]
+    },
+    {
+      "symbol": "HG=F",
+      "id": "copper",
+      "name": "구리 선물 ($/lb)",
+      "category": "geopolitics",
+      "unit": "$",
+      "color": "#d97706",
+      "price": 5.31,
+      "dayChangePct": 1.18,
+      "monthChangePct": -11.54,
+      "historyLabels": [
+        "12/03",
+        "12/04",
+        "12/07",
+        "12/08",
+        "12/09",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15",
+        "12/16"
+      ],
+      "historyValues": [
+        5.62,
+        5.58,
+        5.47,
+        5.5,
+        5.58,
+        5.47,
+        5.39,
+        5.24,
+        5.24,
+        5.31
+      ]
+    }
+  ],
+  "liveHeadlines": [
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "pubDate": "Wed, 16 Dec 2026 01:30:39"
+    },
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "The economy isn't doing Main Street many favors",
+      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "pubDate": "Tue, 15 Dec 2026 17:00:32"
+    },
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "pubDate": "Tue, 15 Dec 2026 15:45:12"
+    },
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "pubDate": "Tue, 15 Dec 2026 03:30:00"
+    },
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "pubDate": "Mon, 14 Dec 2026 11:07:32"
+    },
+    {
+      "category": "macro",
+      "source": "CNBC Economy",
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "pubDate": "Mon, 14 Dec 2026 14:21:00"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "pubDate": "Wed, 16 Dec 2026 10:21:11"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "pubDate": "Wed, 16 Dec 2026 07:25:17"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "pubDate": "Wed, 16 Dec 2026 02:54:29"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "pubDate": "Tue, 15 Dec 2026 20:25:57"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Oracle pops 10% as analysts applaud earnings momentum",
+      "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "pubDate": "Tue, 15 Dec 2026 21:01:02"
+    },
+    {
+      "category": "tech",
+      "source": "CNBC Tech",
+      "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+      "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+      "pubDate": "Tue, 15 Dec 2026 15:52:18"
+    },
+    {
+      "category": "equities",
+      "source": "Google 뉴스 (증시/밸류업/절세/ISA)",
+      "title": "ETF 이름에 ‘한국형’ 적혀 있는데 해외 과세된다니... 종합소득세 신고 앞두고 또 진통 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0hzMlhOZk5vMHNaR2xpQ0tLZGoxVFdEM0psV3J1bHdZMHpXdHBTZVpsOTBWRlJzenVTTE44NkJBTl9nY0U5NTd4d3FBS1lWa0hvUXN1bEo3SnJ4QnlyNVJQOU5yaHY0Q0Yta0RhY3JDMjRiLVNMQVpmOUZkMVAxZmtQbGdGclVD0gGcAUFVX3lxTE1vQzBlWlJyeGhvRFJyWVNhcTBZeGM3MzVkUE5vV3lac3BnblUtTW9MTHNYSUVvczBuemlRRHZvRXdxa0EyV3B3ZG5UNWdGRlVFMFJlb053MU9Ca3JPQWw1YjVKUTJwNDEzR196SlRjUFhFcms1X3hKU3Z5cmIxcFpTUUhSLWNnSUZicHY3WGpKUzB3Q25MUDZmWGJRRw?oc=5",
+      "pubDate": "Tue, 30 Apr 2024 07:00:00"
+    },
+    {
+      "category": "equities",
+      "source": "Google 뉴스 (증시/밸류업/절세/ISA)",
+      "title": "[2024 세법] 주주환원 늘리면 법인세 공제… 말 많던 금융투자소득세는 폐지 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hREpOWGpKVktDWDhFUDBNUlV0QkNQMEc5SHJraWp4TjJpeVFZVGxzSEl5M2tEbGxSUWx4T19jdHhLaUNzWUVHZEozMXc1b0ItVDloNThIVW1zVmI4OWl2TGxjWFpIMExKZ2ZtVlhlVjR3QXRJQTEw0gGLAUFVX3lxTFBocE9iVU0xbTN2NUNlaUtUNVBvbVNPQXV6UWVfZTBQVDRqZzNlQ0xJckhqYUhNMi1PUXJ0aElNMUpEODlIYVUtam52YWdNUnVhdGFpeHE1SlMxX1p4WXZyNkdhQU1YOFZ2Z25aRklsbzRQaWhDbmxfUUZBNl9fandXNDdkcjJybTNlVzQ?oc=5",
+      "pubDate": "Thu, 25 Jul 2024 07:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "[부동산 인사이트] 3중 규제의 시대, ‘위기 속 기회’ 전략 가이드 - 비즈한국",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qRXlvTnNQZVAxR3JSRWNiT2VxbnlnYWpTTDdRdE9KTG9LUkp0LXMwN05ZQUxLaXpxUG5POWZqOWItSUlNTWtPQ2lKMWN4RXlFQU12bw?oc=5",
+      "pubDate": "Mon, 17 Nov 2025 08:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "청년·신혼부부 위한 공공주택 확대 … 종부세 등 稅규제는 완화할듯 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95MEVaTlRKYURocmNMd3RWeTUtTGdWYmVNRk5saWtYTTRpT2hJcEEtb3ppZ29lVGViU05jX2YzM3FaZXFuRk5GaHNfMHlhSWI2N2lGM2U2a3BlUHFkOUkzc3Q5UkpXb2dkYi1tWkR1eklIZw?oc=5",
+      "pubDate": "Fri, 06 Jun 2025 07:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "GTX도 못 채운 갈증…신도시 부부, 새 정부에선 ‘in서울’ 가능할까?[대선, 내 삶을 바꿀까②] - 한경매거진",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXUDlGdVBha0hvWndibmU4N01Cd3RSdnhUSk5BRXpQd19VclUyaTBNclpyenRwRjFDOXo3VEszbklkNWxYNnJybzdaYjBkLWQ2Z3k4R2Y1NVpXcm1zV1EtRUZNR2kydnY2ejZoRA?oc=5",
+      "pubDate": "Mon, 26 May 2025 07:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "가계부채 무풍지대… “LTV 100% 이주비 대출”의 비밀 - 리얼캐스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03Z29aTHJIcDRUbWljYjdHd0JDODZQU0RtbE9TNlp2aVBVRzRXM3pjOFJudTI5SHZRemdReXJaMThUQUtZbmEzQ2tJakFmUnRRMGVPZXBESktUTndrak9XTTF4dkkxWmZV0gFsQVVfeXFMTkpXRGtyVG15UW5jLUJtNnY4eVN4MWlUQTIzU1cwV3JxakNDUmdHWWFRdHdaN2JTVVpiQ09MSlV0TDRlRkJrODV1VU5fVXJnRDAtMkQxV05makl2aThrQ3l2Q3gwYW5fTnNWQ1d2?oc=5",
+      "pubDate": "Mon, 18 Sep 2023 07:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "공급 늘리고 세금규제 줄인다…이재명표 ‘부동산 정책’ 들여다보니 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TZDU5TjJUTzAxc3ZNU3ZnN0JKaXZpWkFjU1ZPR2l6NDA5RDc2QnhkTWZPTEdCNHhzTkM3cWNTWTFsRnE5NVJPZVNvQW9GZk52RzdXdy10WGQ?oc=5",
+      "pubDate": "Fri, 06 Jun 2025 07:00:00"
+    },
+    {
+      "category": "realestate",
+      "source": "Google 뉴스 (한국 부동산/정책)",
+      "title": "집 사려면 7월 전에 사라? 주택 마련 유형별 알아둬야 하는 부동산 제도 - 리얼캐스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fMXdkQnc1b0IxTmJFUlItRDZ1cjMwd1EyS3Q4TWpNbVBwVUxTNHNTMHhSaG1lc04zMzBjTV9zcnl1b0laUGNCbFdDdzBUMlJoV2J5ZlFDeUxFcGpxNWczUGRQVlJ2RmRh0gFsQVVfeXFMTlh4d0IzREdwajM2bExtVmFKc1Ffa1JRNFJuOENnQXhsMldnTlhuTGllYzl3S3ItRzZCYzV5aTdYcmJsTk8xOXpybHFfc1RYemRmS2lSWnM4SG9GYTd6OUV2TUdQTGt3MUpaQWZj?oc=5",
+      "pubDate": "Thu, 02 Jan 2025 08:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "“금값 떨어진 지금이 기회다”…골드바 쌓기 시작한 한·중 중앙은행 [원자재로 살아남기] - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4aFFzbk1HaXR2Z1pGdE4xNW5SbTg3SEEwQ3B5a3pVLTh5ekVnR0diZGxGMXhjTmtWTkFpd2FHWHhMc3E2dy0wY056dVllNjJKeFE?oc=5",
+      "pubDate": "Sat, 08 Aug 2026 07:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "\"중앙은행 금 매입 지속…금값 추가 상승 여력 여전\" - KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jX0doWkZvamlTdUZuNWlVVlFPb01hSjIweUlJWTVPYXFEOEt5RDVsaU5RTUZKd24tbWFkakFHMEtzd1lQSFU2MHc1VmhWdHBWcEpuUGMyYlNSbzQtZTNFUVhleFo5VEd6MzFsV1B3LWdldw?oc=5",
+      "pubDate": "Fri, 07 Aug 2026 07:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "살아난 국제 금값…국내 금시세는? - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBINmc2TVlRZF9hQjhmTzExX2FYNWNIOWZFdkRfaXEyX3ltTzFXWWs4TE1yekNmbEY0Yk56c3BIWG5qWUx6azdLX3NyMW90V25TZG82Sg?oc=5",
+      "pubDate": "Fri, 03 Jul 2026 07:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "“저점 매수 가자”…중국, 금값 폭락한 6월도 금 보유량 늘려 - edaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0p1TEVzWE50bzFZQ1BwY1VCUlVQRXYwS3lkVTRrTHJHNU13UlNMMUNJVFBxVDdNU1dQVFpMWEJETDRIeW5seXdQWEVLNnAybWQ0eTlKNVlzeTJWWnV1NkZnWWhoNmxfR0c5S1V0NTNIMTdRWURCREVFMXdVa2t6aA?oc=5",
+      "pubDate": "Wed, 08 Jul 2026 07:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "[금 시세] 금값 폭락에도 멈추지 않는다…\"지금이 저가 매수 기회?\" 파격적인 금 매입 행진 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5odzBYZFRMeXU4ZG9oYmVERExveE9tSXJnRUtOOUhtQnByMzJFT0g0VG4wRExlOWk1TF9UMllkNmRqa2dqSFdLc3hPYThYQlRXU1NoaEpoaHU1bl9zQmtrMXM1RjRLZFRh?oc=5",
+      "pubDate": "Sun, 08 Nov 2026 08:00:00"
+    },
+    {
+      "category": "gold",
+      "source": "Google 뉴스 (금 시세/전망)",
+      "title": "중국 인민은행은 2026년 11월에 금 보유량을 늘릴 것으로 예상된다. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYTNnMS1xNEF6M1B5X2k2RFR1dlNsMElKQWNvM01lTWZRRUROLUdUU0pjdFhhZWlja1ZJZ3JYc3c2TjZYNXZFV01ZZjdiZkVxcHNCQ1VaWFNLenozVkxmMlh4elNBM1RyQXNzMUVQcktyTmduN1pOYXJlMmJVYmpVblE0ajBEWTlmaEM4QUY3Ri16RzhHOEc0?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 13:20:06"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "기관들 비트코인 ETF ‘팔자’ 나흘째….이더리움은 하루 만에 순유입 전환 - 블록미디어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95LUNaSE85LUtvVm45TExBN1c3Q0FXWHNiQV9kdnpHOC1rMHMtanBGcXI4eTVxb25BaUZzYVFsbHdDZnp5T3QxQjRiUUNReGh5bTFnWVcwcDM?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 06:12:12"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "4만4천달러까지 떨어진 비트코인…반등 가로막는 악재는 - 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vVFJBX3NwUDJud2k5TEtBckFLalF1VGtkYnVmVDlkb05EY1pPeGo4TzFLNzNQVzJINUUyemIydTBPMUVnNWZqMGo1VkNGWjFqVXFCNXpacW1RM2VQcWQzWWJjQXdzRFJCbmdrLXNB?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 02:22:05"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "국내 코인시장 기관투자 빗장 풀리나…법인 원화 거래·현물 ETF 제도화 과제 - https://www.thedailyeconomy.kr/",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbnBydEVId25pZ0VlNDBMTGVuNEVYYk55R016ZXRCNXB5cGcxMnFxNGdMekgtUTdDWER6enhDc3Z1NUU2Nm42SUtpTHE5ZmdWakJneGZaTG4wUUFRTFBSbzc3S1ZlaEFzZnA0a0xQNmE?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 00:33:21"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "윈터뮤트 \"비트코인·이더리움 ETF 자금 흐름 개선…지속 여부가 관건\" - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OeUN0NWJ4UUdMeWJSTV9PWS0tUWRHVTZ6RFVkNEpLU3daWkpqbXEyVUhTaUJDSTk1WGVUSWl6VzVRU2FEY2dfbHQ0UHRNZFczb1B1VzMtQ3NPdmRnMjJ3eGhtejhiMFF3VEd2ZA?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 20:33:13"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "미국 BTC·ETH 현물 ETF 4.5억달러 순유출에도 엑스알피(리플)XRP 홀로 유입…유럽 상장·미 규제 가속 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54eTlZNWItTWVxeG1kckItOU53Zl9QQ0M5Qk9OTE01UEFtOU4tVTJqNGlzX0dKd013c0Q5VGFlS1J4OFFsck80Y0tWcWtiOU44SjVNY1Jrb2ZZengydUJYRzk5OXltYVU?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:58:43"
+    },
+    {
+      "category": "crypto",
+      "source": "Google 뉴스 (비트코인 ETF)",
+      "title": "국내 코인시장 기관 투자 문턱 낮추려면⋯법인 거래ㆍ현물 ETF 정비 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hUUJVa3J5VWlhTHA1SWlUcHZnVzdYS3J1MDl5bVdkVGEwdk0ydmJlLWRoaklLUnYyWk9LNFFPNWoza0daUU9Xc2docVdBek82Qlpkdg?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 20:00:00"
+    }
+  ],
+  "agendas": [
+    {
+      "id": "agenda_238",
+      "asOfDate": "2026-12-16",
+      "category": "equities",
+      "categoryLabel": "한·미 증시 · 산업 · 세테크",
+      "importance": "CRITICAL",
+      "deltaStatus": "REINFORCED",
+      "deltaLabel": "🔥 [코스피 장중 4,860 ➔ 5,039 극적 V자 대반전!] 장 초반 -2% 급락 딛고 삼성전자 174,800원(+1.81%) · SK하이닉스 1,179,000원(+2.08%) 반격으로 5,039.69(+0.59%) 5,000선 사수! vs 외국인 9거래일 연속 매도(-9,418억) & 원/달러 1,350원 돌파!",
+      "title": "[12/16 마감·4,860➔5,039 대반전!] 삼성전자(+1.34%)·SK하이닉스(+1.82%) 저가 매수 반격으로 코스피 5,039.69(+0.59%) 5,000선 철벽 사수! 단 원/달러 1,350원 돌파·외국인 9일째 매도",
+      "subtitle": "외국인 매도 강도가 어제(-2.8조)의 3분의 1(-9,418억)로 급감하며 바닥 다지기 신호… 코스닥 732.52(-1.08%)은 로봇·바이오 약세로 하락!",
+      "chartImage": "assets/charts/agenda_238.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "kospi",
+        "title": "코스피(KOSPI) 최근 10거래일 실시간 추이 (5,039.69)",
+        "subtitle": "실시간 API 연동 차트 · 장 초반 4,860선까지 밀린 뒤 반도체 투톱 반격으로 5,039.69(+0.59%) V자 상승 반전!",
+        "labels": [
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11",
+          "12/14",
+          "12/16"
+        ],
+        "values": [
+          5348.86,
+          5518.27,
+          5241.55,
+          5223.94,
+          5328.41,
+          5260.88,
+          5351.09,
+          5064.32,
+          5131.24,
+          5039.69
+        ],
+        "unit": "pt",
+        "color": "#059669",
+        "benchmark_val": 5000.0,
+        "benchmark_label": "철벽 방어선 5,000pt",
+        "badge_text": "LIVE 5,039.69 (+0.59%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 5,039.69"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "12/16(수) 국내 양대 지수 마감",
+          "value": "코스피 5,039.69(+0.59%) / 코스닥 732.52(-1.08%)",
+          "change": "장 초반 4,860선(-2%+) 추락 뒤 +180pt 가까이 되돌리며 +29.65p 상승 마감 vs 코스닥은 로봇·바이오 약세!"
+        },
+        {
+          "label": "반도체 투톱 동반 반격 & 분기 PER",
+          "value": "삼성 174,800원(+1.81% · 1Q×4 3.8배) / SK 1,179,000원(+2.08% · 4Q 4.4배)",
+          "change": "정규장 삼성전자 174,000원(+1.34%)·SK하이닉스 +1.82% 반등 — 3~5배대 극저평가 저가 매수 유입!"
+        },
+        {
+          "label": "외국인 수급 & 원/달러 1,350원 돌파",
+          "value": "유가증권 외국인 -9,418억(9일째) / 원·달러 주간 1,350.0원(+5.6원)",
+          "change": "외국인 매도액이 어제(-2.8조) 대비 대폭 축소! 단 역외 환율은 DXY 106.3 급등에 1,356.0원(+2.47%) 상방 압박!"
+        }
+      ],
+      "facts": [
+        "12월 16일(수) 국내 증시는 간밤 뉴욕 2연속 하락과 엔비디아 급락(-3.56%) 여파로 장 초반 2% 넘게 급락하며 **장중 4,860선까지 밀렸으나, 대형 반도체주 중심의 강력한 저가 매수세가 유입되며 5,039.69(+0.59%)**로 극적인 V자 상승 반전 마감에 성공했습니다(뉴데일리·뉴스핌).",
+        "반전을 이끈 주역은 역시 반도체 투톱이었습니다. 정규장에서 **삼성전자가 +1.34% 오른 174,000원(실시간 174,800원, 1Q×4 3.8배)**, **SK하이닉스가 +1.82%(실시간 1,179,000원, 4Q 4.4배)** 상승하며 이틀 연속 5,000선 사수를 완성했습니다(시사저널e). 반면 **코스닥은 732.52(-1.08%)**으로 외국인(-3,132억)·기관 동반 매도와 로봇·바이오주 약세로 하락했습니다.",
+        "수급 측면에서는 유가증권시장 외국인이 **9거래일 연속 순매도**를 이어갔으나 매도 규모가 어제(2.8조 원)의 3분의 1 수준인 **9,418억 원**으로 크게 줄어들며 투매 정점 통과 가능성을 비췄습니다. 다만 서울외환시장 **원·달러 주간종가가 1,350.0원(+5.6원)**을 돌파한 데 이어 역외 환율도 **1,356.0원(+2.47%)**까지 올라 환율 경계감은 남아 있습니다(뉴시스)."
+      ],
+      "previousImplication": "어제 장중 4,899 추락·외국인 2.8조 투매 구간에서 삼성 3.7배·SK 4.3배 패닉 손절을 절대 금지할 것을 권고함 (12/15 이브닝).",
+      "newCatalyst": "12/16 코스피 장중 4,860 ➔ 5,039.69(+0.59%) V자 대반전 + 삼성(+1.34%)·SK(+1.82%) 반격 + 외국인 매도 강도 -2.8조➔-9,418억 급감 vs 원/달러 1,350원 돌파.",
+      "updatedImplication": "이틀 연속 장중 4,860~4,899선까지 밀릴 때마다 강력한 저가 매수가 들어오며 **5,000선 아래는 확실한 진바닥 구간**임이 시장에서 2연속 검증됨! 특히 외국인 매도액이 하루 만에 3분의 1로 쪼그라든 시점에 **내일 밤(12/17 장후) 마이크론 실적($615억 매출·$351.6억 자사주)**과 **미·중 칩 수출 유화 발언**이 겹치므로, **삼성(1Q×4 3.8배)·SK(4Q 4.4배) 현물 코어를 굳건히 쥐고 내일 슈퍼목요일을 돌파**할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🔥 코스피 장중 4,860 ➔ 5,039(+0.59%) 극적 V자 반전! 삼성·SK 동반 반격 & 외국인 매도 강도 1/3 급감(단 원/달러 1,350원 돌파 경계)!"
+        }
+      ],
+      "actionPoints": [
+        "4,860~5,000선 바닥 확인 완료 — 내일(12/17) 밤 마이크론 실적 및 BoE·ECB 발표 통과 시까지 삼성·SK 코어 보유 유지",
+        "원/달러 1,356.0원 1,350원대 급등 구간서 달러 추가 환전 추격 자제, DXY 106.3 피크아웃 시점 관찰"
+      ],
+      "sources": [
+        "Yahoo Finance/Naver 실시간 ^KS11 (5,039.69) / ^KQ11 (732.52) / 삼성전자 (174,800원) / SK하이닉스 (1,179,000원) / KRW=X (1,356.0원)",
+        "뉴데일리 / 뉴스핌 / 시사저널e / 뉴시스 / MyDailyByte (2026.12.16 마감: 코스피 5,039.69 +0.59% 장중 4,860 저점, 코스닥 732.52 -1.08%, 삼성전자 174,000원 +1.34%, SK하이닉스 +1.82%, 외국인 유가증권 -9,418억 9일 연속, 원·달러 주간종가 1,350.0원 +5.6원)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_239",
+      "asOfDate": "2026-12-16",
+      "category": "macro",
+      "categoryLabel": "거시경제 · 금리",
+      "importance": "CRITICAL",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "💵 [달러인덱스(DXY) 마침내 106.30 돌파!] 영국 11월 CPI 3.6%(전월비 -0.3%) 예상 하회에 파운드 1.28 붕괴 ➔ DXY 106.30(+0.35%) 연중 최고권 급등 · 원/달러 1,356.0원 급등! 오늘 밤 미 11월 소매판매 & 내일(12/17) BoE·ECB 슈퍼목요일 대기!",
+      "title": "[12/16 이브닝·DXY 106.3 돌파!] 영국 CPI 3.6%(전월비 -0.3%) 둔화에 파운드 1.28 붕괴 ➔ 강달러 폭풍 재점화! 오늘 밤 미 소매판매 & 내일 BoE(4.25%)·ECB(2.75%) 슈퍼목요일",
+      "subtitle": "G7 이례적 연말 동시 긴축(12/17 BoE·ECB ➔ 12/18 BoJ 1.5%) 앞 유럽·미 선물 약보합 경계… 미 10년물 4.84% 4.84% 안정!",
+      "chartImage": "assets/charts/agenda_239.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "dxy",
+        "title": "미국 달러인덱스(DXY) 106.30 돌파 실시간 추이 (106.30)",
+        "subtitle": "실시간 API 연동 차트 · 영국 11월 CPI 예상 하회로 파운드가 급락하며 DXY 106.30(+0.35%) 106선을 강하게 상향 돌파!",
+        "labels": [
+          "12/02",
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11",
+          "12/14",
+          "12/16"
+        ],
+        "values": [
+          104.84,
+          105.04,
+          104.9,
+          104.64,
+          104.74,
+          104.65,
+          105.67,
+          105.51,
+          105.92,
+          106.3
+        ],
+        "unit": "",
+        "color": "#e11d48",
+        "benchmark_val": 106.0,
+        "benchmark_label": "돌파된 핵심 저항선 106.0",
+        "badge_text": "LIVE 106.30 (+0.35%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 106.30"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "12/16 영국 11월 CPI 확정치 (ONS)",
+          "value": "전년비 3.6% / 전월비 -0.3% (예상 소폭 하회)",
+          "change": "물가 둔화에 GBP/USD가 1.2800선 아래 수개월 최저로 추락 ➔ 달러인덱스 106.30(+0.35%) 106.3 돌파!"
+        },
+        {
+          "label": "오늘 밤 22:30 미국 11월 소매판매",
+          "value": "헤드라인 전월비 +0.2% / 자동차 제외 +0.6% 컨센서스",
+          "change": "연준 4.00~4.25% 인상 이후 미 소비 체력 검증 — 유럽·미 주가지수 선물은 보합~약보합 관망!"
+        },
+        {
+          "label": "내일~모레 G7 중앙은행 3연타 결정",
+          "value": "12/17 BoE(4.25% · 확률 75%) · ECB(2.75%) / 12/18 BoJ(1.5%)",
+          "change": "라가르드 ECB 총재의 2029년 수정 전망 및 긴축 종료 시사 여부가 DXY 106.3 강달러 꺾을 핵심 열쇠!"
+        }
+      ],
+      "facts": [
+        "12월 16일 글로벌 외환시장에서 **달러인덱스(DXY)가 마침내 심리적 저항선 106을 뚫고 106.30(+0.35%)**까지 치솟았습니다(FXStreet·Lirunex). 도화선은 이날 발표된 **영국 11월 소비자물가지수(CPI)**였습니다. 영국 CPI가 전년 대비 **3.6%(전월비 -0.3%)**로 예상을 소폭 밑돌자 영란은행의 최종금리 눈높이가 낮아지며 파운드/달러(GBP/USD)가 1.2800선 아래로 밀렸고, 달러가 급등하며 원/달러 환율(**1,356.0원**)까지 1,350원대 위로 끌어올렸습니다.",
+        "유럽 증시와 미국 주가지수 선물은 내일부터 이틀간 몰아칠 **이례적인 G7 동시 긴축 슈퍼위크**를 앞두고 방어적인 보합~약보합 흐름을 보이고 있습니다(BigGo). **오늘 밤 22:30(13:30 UTC) 미국 11월 소매판매**(헤드라인 +0.2%·자동차 제외 +0.6% 전망)가 먼저 미국 소비의 버팀력을 시험합니다(FXNX·Kaohoon).",
+        "이어 **내일(12/17 목)**에는 **영란은행(BoE, 4.25%로 +25bp 인상 확률 약 75%·박빙 표결 예상)**과 **유럽중앙은행(ECB, 예금금리 2.75%로 +25bp 인상 및 2029년까지 수정 경제전망 발표)**이 연달아 열리고, **모레(12/18 금)**에는 **일본은행(BoJ, 1.5%로 +25bp 인상 전망)**이 뒤를 잇습니다(MUFG·Admiral Markets)."
+      ],
+      "previousImplication": "미 11월 근원 PPI 4.9% 경계 속에서도 미 10년물 4.84% 안정과 내일 BoE·ECB·마이크론 이벤트 통과 대기를 권고함 (12/16 모닝).",
+      "newCatalyst": "12/16 영국 11월 CPI 3.6%(전월비 -0.3%) 하회 ➔ 파운드 1.28 붕괴 & DXY 106.30 돌파 + 오늘 밤 22:30 미 11월 소매판매 & 내일 BoE·ECB 슈퍼목요일.",
+      "updatedImplication": "DXY 106.30 돌파로 단기적으로 금($3,673)·비트코인($43.6K)·원화(1,356원)가 한꺼번에 얻어맞았지만, **미 10년물 국채금리(4.84%)는 4.84%로 오히려 안정**되어 있다는 점이 핵심임! 즉 지금의 달러 급등은 영국 CPI 하락에 따른 **유럽 통화 약세 반사효과** 성격이 짙으므로, **내일 ECB(2.75%)·BoE(4.25%) 및 금요일 BoJ(1.5%) 인상이 실제 단행되는 순간 '뉴스에 팔아라'식 강달러 피크아웃**이 나올 가능성에 대비할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "💵 영국 CPI 3.6%(전월비 -0.3%) 하회 ➔ 파운드 1.28 붕괴 & DXY 106.30 106.3 돌파! 오늘 밤 미 소매판매 · 내일 BoE/ECB 결전!"
+        }
+      ],
+      "actionPoints": [
+        "오늘 밤 22:30 미국 11월 소매판매(+0.2% 예상) 발표 직후 미 10년물(4.84%) 4.8%대 유지 여부 체크",
+        "내일(12/17) 한국시간 21:00 BoE · 22:15 ECB 인상 및 라가르드 기자회견서 DXY 106.3 강달러 꺾임 신호 확인"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 DX-Y.NYB (106.30) / KRW=X (1,356.0원) / ^TNX (4.84%)",
+        "FXStreet / Lirunex / BigGo / MUFG / Admiral Markets / Watchtower (Dec 16 UK Nov CPI 3.6% YoY / -0.3% MoM misses slightly, GBP/USD breaks below 1.2800 pushing DXY past 106.3; US Nov retail sales +0.2% due 13:30 UTC; Dec 17 BoE 4.25% 75% priced & ECB 2.75% + 2029 projections; Dec 18 BoJ 1.5%)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_240",
+      "asOfDate": "2026-12-16",
+      "category": "tech",
+      "categoryLabel": "반도체 · AI 빅테크",
+      "importance": "CRITICAL",
+      "deltaStatus": "NEW",
+      "deltaLabel": "🏭 [TSMC 텍사스 $226억 2나노 메가팹 확정 vs 엔비디아 대중 칩 출하 전격 중단!] 그렉 애벗 주지사 '브라조스 카운티 $226억(보조금 $2.61억)' 발표 & 골드만삭스 TSMC 목표가 상향! vs 엔비디아 L20·RTX Pro 5000/6000D/5500 대중 공급 중단 · 구글-Nscale 지분 논의!",
+      "title": "[12/16 이브닝·TSMC $226억 텍사스 vs 엔비디아 대중 중단] TSMC 텍사스 2나노 $226억 신공장 확정·골드만 목표가 상향! vs 엔비디아 중국향 L20·RTX Pro 전격 중단 & 한국 정부 SMR·양자 SEED 가속",
+      "subtitle": "애리조나 넘어 텍사스까지 미국 2나노 초격차 확장한 TSMC($317.41 · 1Q×4 17.8배) vs 워싱턴 상원 압박에 중국향 합법 칩까지 멈춘 NVDA($119.22)!",
+      "chartImage": "assets/charts/agenda_240.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "12/16 글로벌 AI 반도체·첨단기술 4대 지각변동 (TSMC 텍사스 · NVDA 대중 중단 · 구글-Nscale · 한국 SEED)",
+        "subtitle": "미국의 초미세 파운드리 현지화와 대중 칩 통제 강화가 동시에 가속되는 가운데 TSMC·구글·K-메모리의 구조적 입지가 돋보여!",
+        "center_label": "TSMC 텍사스 $226억(2나노)\nvs NVDA 중국향 칩 중단",
+        "badge_text": "12/16 대형 속보",
+        "nodes": [
+          {
+            "title": "TSMC 텍사스 '$226억 2나노 팹'",
+            "metric": "브라조스 카운티 · 보조금 $2.61억",
+            "desc": "텍사스 주지사 공식 발표! 칼리지스테이션 인근 2나노 이하 첨단 로직 캠퍼스 2027년 착공 + 골드만삭스 TSMC 목표가 상향!",
+            "color": "#059669"
+          },
+          {
+            "title": "엔비디아 대중 AI칩 출하 전격 중단",
+            "metric": "L20 · RTX Pro 5000/6000D/5500",
+            "desc": "미 상원 초당적 압박 속에 기존 수출 규정에 부합하던 중국향 L20·RTX Pro 모델 출하 중단 및 12월 RTX Pro 5500 랙 물량 취소!",
+            "color": "#e11d48"
+          },
+          {
+            "title": "구글-Nscale 지분·자체 칩 딜 논의",
+            "metric": "엔비디아 의존 탈피 가속",
+            "desc": "최근 자금난으로 주목받은 영국 AI 클라우드 Nscale이 구글로부터 지분 투자 및 대규모 구글 자체 AI 칩 도입 계약을 논의 중!",
+            "color": "#0284c7"
+          },
+          {
+            "title": "한국 기재부 'SMR·양자' SEED 가속",
+            "metric": "민관 협의체 상용화 드라이브",
+            "desc": "한국 경제부처도 차기 성장 청사진의 핵심 'SEED 메가프로젝트'로 소형모듈원전(SMR)과 양자기술 상용화를 공식 가속!",
+            "color": "#7c3aed"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "TSMC 미국 제2 거점 (텍사스)",
+          "value": "브라조스 카운티 $226억 투자 (2나노 이하 · 주 보조금 $2.61억)",
+          "change": "애리조나에 이어 텍사스까지 미국 첨단 파운드리 완전 장악 + 골드만삭스 TSMC($317.41, 1Q×4 17.8배) 목표가 상향!"
+        },
+        {
+          "label": "엔비디아 중국향 합법 칩까지 중단",
+          "value": "L20 · RTX Pro 5000 · 6000D 출하 중단 & 5500 12월 취소",
+          "change": "미 의회 허점 차단 압박 직격(NVDA 1Q×4 11.0배) — 단 트럼프가 시진핑 만찬서 '더 많은 칩 수출 의향' 언급해 충돌!"
+        },
+        {
+          "label": "내일 밤(12/17 장후) 마이크론 D-1",
+          "value": "삼성 1Q×4 3.8배 · SK 4Q 4.4배 · TSM 1Q×4 17.8배",
+          "change": "구글-Nscale 자체 칩 제휴 보도 등 커스텀 칩 확산 속에서도 TSMC·HBM 메모리 독점 지위는 오히려 강화!"
+        }
+      ],
+      "facts": [
+        "12월 16일 글로벌 반도체 업계에 두 건의 대형 속보가 동시에 전해졌습니다. 먼저 그렉 애벗 텍사스 주지사는 **TSMC가 텍사스주 브라조스 카운티(칼리지스테이션 인근)에 226억 달러 규모의 최첨단 반도체 제조 캠퍼스**를 짓기로 확정했다고 공식 발표했습니다(연합조보·디지타임스·조선일보). 텍사스주 보조금 2억 6,100만 달러 이상이 지원되며 2027년 착공해 **2나노(2nm) 및 차세대 첨단 로직 칩**을 생산합니다. 골드만삭스도 AI 변동성 속 핵심 버팀목이라며 **TSMC($317.41, 1Q×4 17.8배)** 목표가를 상향했습니다(TradingView).",
+        "반면 **엔비디아($119.22, 1Q×4 11.0배)**는 미국 상원의 초당적 수출통제 허점 조사 압박에 밀려 **기존 미국 수출 규정을 준수하던 중국향 AI 칩(L20, RTX Pro 5000, RTX Pro 6000D) 출하를 전격 중단**하고, 신형 **RTX Pro 5500**의 12월 출하 및 랙 공급도 취소한다고 중국 고객사에 통보했습니다(The Star·Dealroom·Taipei Times).",
+        "한편 영국 AI 클라우드 업체 **Nscale이 구글로부터 지분 투자를 유치하고 대규모 구글 자체 AI 칩을 도입하는 방안**을 논의 중이라는 보도도 나왔고(디지타임스), 한국 정부 역시 차기 성장 청사진의 핵심 **'SEED 메가프로젝트'로 SMR과 양자기술 상용화**를 민관 협의체로 가속하기로 했습니다(뉴스1·SBS)."
+      ],
+      "previousImplication": "오라클 +9.86% 폭등과 엔비디아 외상 결제 논란 속 10~17배대 초저평가 1군 코어(TSMC·구글·삼성·SK·NVDA) 사수를 권고함 (12/16 모닝).",
+      "newCatalyst": "12/16 TSMC 텍사스 $226억(2나노) 신공장 확정·골드만 목표가 상향 + 엔비디아 중국향 L20·RTX Pro 출하 중단 + 구글-Nscale 자체 칩 투자 논의 + 한국 SMR·양자 SEED 가속.",
+      "updatedImplication": "미 의회(대중 칩 차단)와 트럼프 백악관(시진핑에 수출 의향 언급)의 엇박자 속에서 **엔비디아는 단기 정치·규제 변동성**에 계속 노출되는 반면, **TSMC(텍사스 $226억 2나노 + 골드만 목표가 상향 · 1Q×4 17.8배)와 구글(Nscale까지 자체 TPU 영토 확장)**은 어떤 정치 시나리오에서도 이기는 구조임! 내일 밤(12/17 장후) **마이크론 실적**까지 확인되면 **TSMC·구글·삼성·SK**의 4대 핵심 코어 우위가 더욱 선명해질 것!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🏭 TSMC 텍사스 '$226억 2나노' 메가팹 확정·골드만 목표가 상향 vs 엔비디아 중국향 L20·RTX Pro 출하 전격 중단!"
+        }
+      ],
+      "actionPoints": [
+        "TSMC($317.41, 1Q×4 17.8배) 텍사스 2나노 확장·골드만 목표가 상향 ➔ 최우선 글로벌 AI 파운드리 코어 유지",
+        "엔비디아 대중 칩 중단 vs 트럼프 시진핑 유화 발언 간 정책 충돌 주시, 내일 밤(12/17) 마이크론 실적 확인 후 메모리 비중 점검"
+      ],
+      "sources": [
+        "Yahoo Finance/CNBC/Naver 실시간 TSM ($317.41) / NVDA ($119.22) / GOOGL ($262.57) / 삼성전자 (174,800원) / SK하이닉스 (1,179,000원)",
+        "Lianhe Zaobao / DigiTimes / 조선일보 / Brazos County / TradingView (Dec 16 Texas Gov. Greg Abbott announces TSMC $22.6B 2nm+ chip complex in Brazos County backed by $261M+ state grants; Goldman Sachs raises TSMC target; Google-Nscale equity & chip talks)",
+        "The Star / Dealroom / Taipei Times / 뉴스1 / SBS (Dec 16 Nvidia halts China shipments of L20, RTX Pro 5000 & 6000D and cancels Dec RTX Pro 5500 racks amid Senate scrutiny; Korea MOEF fast-tracks SMR & quantum SEED megaprojects)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_241",
+      "asOfDate": "2026-12-16",
+      "category": "geopolitics",
+      "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
+      "importance": "HIGH",
+      "deltaStatus": "REINFORCED",
+      "deltaLabel": "🌐 [트럼프-시진핑 2.5시간 마이애미 만찬 폐막!] 신화통신 '트럼프, 중국에 더 많은 칩 수출 의향·대만 정책 불변 확인' + G20 '도럴 선언(AI·에너지)' 브라질 빠진 채 채택 & 브라질·캐나다·멕시코 '미국 배제 광물·무역 협정' 맞불!",
+      "title": "[12/16 이브닝·트럼프-시진핑 만찬 결과 & 도럴 선언] 트럼프 '대중 칩 수출 확대 의향·대만 현상유지' 시사! vs 브라질 '도럴 선언' 불참 & 캐나다·멕시코와 '탈미국 핵심광물 동맹'",
+      "subtitle": "미·중 4차 회동 유화 기류에 WTI $76.84(+1.00%)·구리 $5.31(+1.18%) 반등… 관세 갈등 속 미주 블록 재편 본격화!",
+      "chartImage": "assets/charts/agenda_241.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "12/16 마이애미 G20 폐막: '트럼프-시진핑 2.5시간 만찬 & 도럴 선언' 4대 핵심 결과",
+        "subtitle": "미·중 관계는 최악을 피하고 유화 톤을 찾았으나, 미국 중심의 무역 규칙 완화에 반발한 브라질·캐나다·멕시코가 독자 광물 연대를 출범!",
+        "center_label": "트럼프-시진핑 2.5h 만찬 &\n브라질 빠진 '도럴 선언'",
+        "badge_text": "G20 폐막 최종 결과",
+        "nodes": [
+          {
+            "title": "트럼프 '대중 칩 수출 확대 의향'",
+            "metric": "2.5시간 만찬 · 올해 4차 회동",
+            "desc": "중국 신화통신·외교부 발표에 따르면 트럼프가 중국에 더 많은 칩을 수출할 의향을 내비치고, 대만 정책 불변·독립 행보 불지지를 재확인!",
+            "color": "#059669"
+          },
+          {
+            "title": "AI 가드레일 '상호주의' 선언",
+            "metric": "베이징 동참 시에만 규제 적용",
+            "desc": "트럼프는 '중국이 AI 안전 가드레일을 하면 우리도 하지만, 안 하면 우리도 묶지 않겠다'며 미국 AI 규제 완화 기조를 명확히 함!",
+            "color": "#0284c7"
+          },
+          {
+            "title": "브라질 빠진 '도럴 선언' 채택",
+            "metric": "AI 발전·에너지 풍요 핵심 명시",
+            "desc": "G20이 AI 가속과 에너지 풍요를 담은 축소판 '도럴 선언'을 채택했으나, 미 무역 규칙 완화에 반발한 브라질은 서명국 명단서 제외!",
+            "color": "#d97706"
+          },
+          {
+            "title": "브라질·캐나다·멕시코 독자 연대",
+            "metric": "미국 배제 무역·핵심광물 협정",
+            "desc": "관세 마찰을 겪은 브라질·캐나다·멕시코 3국이 미국을 우회하는 별도 무역·핵심광물 협력 프레임워크를 전격 공개!",
+            "color": "#7c3aed"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "트럼프-시진핑 2.5시간 만찬 핵심",
+          "value": "대중 칩 수출 확대 의향 · 대만 현상유지 · 1/10 휴전 연장 토대",
+          "change": "중국 관영매체 '양국 관계의 역사적 이정표' 극찬 — 지정학 최악 충돌(대만·전면 관세전) 단기 완화!"
+        },
+        {
+          "label": "G20 '도럴 선언' & 다자 균열",
+          "value": "브라질 불참 속 채택 + 브라질·캐나다·멕시코 독자 광물협정",
+          "change": "미국 일방주의에 맞선 중견국 핵심광물 연대 출범 — 구리·리튬·희토류 등 전략 광물 확보전 장기화!"
+        },
+        {
+          "label": "원자재 실시간 반응",
+          "value": "WTI $76.84(+1.00%) / 구리 $5.31(+1.18%)",
+          "change": "미·중 유화 기류와 도럴 선언의 에너지·AI 드라이브 속에 구리(+1.18%)·WTI(+1.00%) 동반 반등!"
+        }
+      ],
+      "facts": [
+        "마이애미 G20 정상회의가 막을 내리며 **트럼프 미국 대통령과 시진핑 중국 국가주석의 2시간 30분 비공개 만찬 결과**가 공개됐습니다(SCMP·신화통신·중국 외교부·SBS). 중국 외교부와 신화통신 발표에 따르면, 트럼프 대통령은 **미국이 중국에 더 많은 반도체 칩을 수출할 의향('willing')이 있다**고 시사했으며, 대만 문제에 대해서도 **미국의 대만 정책에는 변화가 없고 대만 내 독립 지향 움직임을 지지하지 않는다**고 재확인했습니다.",
+        "또한 트럼프 대통령은 AI 안전장치(가드레일)와 관련해 '중국이 하면 우리도 하지만 중국이 하지 않으면 우리도 할 수 없다'며 **미국 AI 산업의 규제를 철저히 풀겠다는 상호주의 입장**을 못 박았습니다(The Guardian). 베이징 측은 올해 4차례 정상회동을 두고 '양국 관계의 역사적 이정표'라고 호평하며 1월 10일 무역휴전 연장에 청신호를 켰습니다.",
+        "한편 이번 G20은 AI 발전과 에너지 풍요에 집중한 축소판 **'도럴 선언(Doral Declaration)'**을 채택했으나, 미국의 글로벌 무역 규범 완화에 반발한 **브라질이 최종 서명 명단에서 제외**됐습니다(SCMP). 나아가 관세 갈등을 빚은 **브라질·캐나다·멕시코 3국은 미국을 배제한 별도의 무역·핵심광물 협력 협정**을 공개하며 다극화 공급망 재편을 가속했습니다(SABC News)."
+      ],
+      "previousImplication": "트럼프·USTR의 1/10 미·중 무역휴전 연장 예고가 한국장 외국인 투매 진정의 핵심 우군이 될 것임을 제시함 (12/16 모닝).",
+      "newCatalyst": "트럼프-시진핑 2.5시간 만찬 최종 결과('더 많은 칩 수출 의향'·대만 정책 불변) + 브라질 빠진 '도럴 선언' 채택 + 브라질·캐나다·멕시코 탈미국 핵심광물 협정.",
+      "updatedImplication": "**'엔비디아는 의회 압박에 대중 칩을 멈췄는데, 트럼프는 시진핑에게 더 많은 칩 수출 의향을 밝혔다'**는 흥미로운 괴리가 발생함! 이는 백악관이 **1/10 무역휴전 연장 및 대두·희토류 협상 카드로 반도체 수출 유연성을 활용**할 여지가 있음을 뜻하며, 오늘 코스피의 4,860➔5,039 V자 반전과 구리($5.31, +1.18%) 반등에 힘을 보탬! 아울러 **미-중-중남미/캐나다 핵심광물 블록화**로 구리·우라늄 등 전략 원자재의 중장기 가치는 더욱 높아짐!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🌐 트럼프-시진핑 2.5h 만찬: '대중 칩 수출 의향·대만 현상유지' 확인! 브라질 빠진 '도럴 선언' & 브라질·캐나다·멕시코 탈미국 광물협정!"
+        }
+      ],
+      "actionPoints": [
+        "트럼프의 '대중 칩 수출 확대 의향' 발언이 미 의회·상무부(BIS)와 어떻게 조율되는지 반도체 규제 후속 뉴스 주시",
+        "전략 핵심광물(구리·희토류·우라늄) 블록화 가속 ➔ 구리($5.31)·원전 연료 밸류체인 중장기 관심 유지"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 CL=F ($76.84) / HG=F ($5.31)",
+        "SCMP / China MFA(fmprc.gov.cn) / The Guardian / SBS / SABC News (Dec 16 2.5-hour Trump-Xi dinner readout: Trump signals willingness to export more chips to China & unchanged Taiwan policy; G20 adopts scaled-back Doral Declaration without Brazil; Brazil, Canada & Mexico unveil separate trade & critical-minerals framework bypassing US)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_242",
+      "asOfDate": "2026-12-16",
+      "category": "gold",
+      "categoryLabel": "금($/oz) · 안전자산",
+      "importance": "HIGH",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🥇 [달러 106 돌파 속 금 $3,671.20(-1.79%) 눌림 vs 원/달러 1,356.0원(+2.47%) 완벽 상쇄!] 국제 금값 하락분을 환율 급등이 통째로 메워주며 한국 금 투자자 방어력 입증! 내일 BoE·ECB · 모레 BoJ 앞 분할 매수 찬스!",
+      "title": "[12/16 이브닝·금 $3,671.20 & 환율 완벽 헤지] DXY 106 돌파에 국제 금 $3,671.20(-1.79%) 조정! 반면 원/달러 1,356.0원(+2.47%) 급등이 국내 금값 완벽 방어",
+      "subtitle": "어제 $3,726 반등 뒤 영국 CPI 발 강달러 폭풍에 재차 $3,670대 진입… G7 3대 중앙은행 인상 직전 강달러 막바지 분할 타점!",
+      "chartImage": "assets/charts/agenda_242.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "gold",
+        "title": "국제 금 선물($/oz) 최근 10거래일 실시간 추이 ($3,671.20)",
+        "subtitle": "실시간 API 연동 차트 · DXY 106.30 106 돌파 충격에 $3,671.20(-1.79%) $3,670대 재조정 — 원화 환율 급등이 국내 투자자 방어!",
+        "labels": [
+          "12/03",
+          "12/04",
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11",
+          "12/14",
+          "12/15",
+          "12/16"
+        ],
+        "values": [
+          3770.9,
+          3783.3,
+          3784.8,
+          3797.1,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6,
+          3738.1,
+          3671.2
+        ],
+        "unit": "$",
+        "color": "#d97706",
+        "benchmark_val": 3700.0,
+        "benchmark_label": "핵심 회복선 $3,700",
+        "badge_text": "LIVE $3,671.20 (-1.79%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 $3,671.20"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "국제 금 선물 실시간 시세",
+          "value": "$3,671.20 (-1.79%)",
+          "change": "영국 CPI 하회 발 DXY 106.30 급등에 -1.79% 하락하며 최근 2주 최저권인 $3,670대 진입!"
+        },
+        {
+          "label": "한국 투자자 환율 헤지 공식 입증",
+          "value": "국제 금 -1.79% vs 원/달러 1,356.0원(+2.47%)",
+          "change": "달러 강세로 달러 표시 금값이 빠질 때 원/달러 환율이 +2.47% 뛰어 원화 환산 금 가격을 자동으로 방어!"
+        },
+        {
+          "label": "반등 분수령 (내일~모레)",
+          "value": "12/17 BoE·ECB + 12/18 BoJ 3연타 인상 & 미 10년물 4.84%",
+          "change": "미 10년물 금리는 4.84%로 하락 안정 중 — 이번 주 후반 강달러(DXY 106.30) 피크아웃 시 금값 즉각 반탄력!"
+        }
+      ],
+      "facts": [
+        "12월 16일 저녁 **국제 금 선물이 -1.79% 하락한 $3,671.20**로 다시 온스당 3,700달러 아래인 3,670달러대 초반까지 밀렸습니다(Yahoo Finance). 어제 반나절 만에 3,726달러까지 V자 반등했으나, 오늘 영국 11월 CPI 둔화로 파운드가 급락하고 **달러인덱스(DXY)가 106.30(+0.35%)**까지 급등하자 달러 표시 금값이 즉각 압박을 받았습니다.",
+        "하지만 한국 투자자 입장에서는 **금의 '환율 자연 헤지' 효과**가 교과서처럼 작동했습니다. 달러 표시 국제 금값이 -1.79% 밀리는 동안 역외 **원/달러 환율이 +2.47% 급등한 1,356.0원**로 치솟으면서 원화 기준 금 자산의 가치 하락을 사실상 완전히 상쇄해 줬습니다.",
+        "특히 **미 10년물 국채금리가 4.84%(4.84%)로 오히려 하향 안정**되고 있고 내일부터 **BoE·ECB·BoJ 3대 중앙은행의 연쇄 금리 인상**이 예정되어 있어, 지금의 DXY 106.30 강달러는 단기 과열 정점일 가능성이 높습니다."
+      ],
+      "previousImplication": "국제 금 $3,726 V자 탈환 확인 후 KRX 금현물 보유 유지 및 PPI·중앙은행 통과 관망을 권고함 (12/15 이브닝).",
+      "newCatalyst": "12/16 영국 CPI 하회 ➔ DXY 106.30 급등으로 국제 금 -1.79%($3,671.20) 재조정 vs 원/달러 +2.47%(1,356.0원) 완벽 상쇄.",
+      "updatedImplication": "**'국제 금 -1.79% vs 원/달러 +2.47%'** — 왜 한국 투자자가 환오픈 달러 자산·금 현물을 포트폴리오 방패로 쥐어야 하는지 오늘 실시간 숫자가 증명함! 국제 금 **$3,670대**는 미 10년물 4.84% 안정과 중앙은행 매집을 감안할 때 매우 매력적인 단기 과매도 구간이므로, **기존 KRX 금현물 보유 유지 + 달러 보유자는 내일 BoE·ECB 전후 2차 분할 매수** 전략이 유효함!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🥇 DXY 106.30 돌파에 국제 금 $3,671.20(-1.79%) 조정! 단 원/달러 1,356.0원(+2.47%) 급등이 원화 금값 완벽 방어!"
+        }
+      ],
+      "actionPoints": [
+        "보유 중인 KRX 금현물·달러 자산 유지 — 원화 약세(1,356원) 구간에서 포트폴리오 방패 역할 100% 수행 중",
+        "이미 보유한 달러 현금으로 국제 금 $3,650~$3,680 구간(내일 BoE·ECB 변동성) 2차 소액 분할 매수 검토"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 GC=F ($3,671.20) / DX-Y.NYB (106.30) / KRW=X (1,356.0원) / ^TNX (4.84%)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_243",
+      "asOfDate": "2026-12-16",
+      "category": "crypto",
+      "categoryLabel": "비트코인 95%+",
+      "importance": "CRITICAL",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🚨 [비트코인 6,000만원 재붕괴 · 달러 $43.6K 추락!] 공포지수 '5(극단 공포)' 속 5,929만원(-0.12% · $43,707)! 2011년 휴면 지갑 '1,000개(약 $4,580만)' 15년 만에 이동 ➔ '사토시 110만 개' 양자 전환 철학 딜레마 격화!",
+      "title": "[12/16 이브닝·비트코인 5,929만원($43,707) 추락!] 공포지수 5 극단 바닥 & 2011년 휴면 지갑 15년 만에 각성! 전체 공급 32~34% 양자 취약 · '사토시 110만 코인' 처리 딜레마 부각",
+      "subtitle": "DXY 106.30 폭등·ETF 유출 속 국내 6,000만원선 다시 이탈… 2027년 1월 양자내성 업그레이드 초안 앞두고 장기 보유자 이동 가속!",
+      "chartImage": "assets/charts/agenda_243.svg",
+      "chartConfig": {
+        "type": "line",
+        "liveChartSymbol": "btc",
+        "title": "비트코인(BTC-KRW, 만원) 6,000만원 재이탈 실시간 추이 (5,929만원)",
+        "subtitle": "실시간 API 연동 차트 · DXY 106.30 급등·양자 이주 공포 겹치며 5,929만원(-0.12% · $43,707) 6,000만원 하회!",
+        "labels": [
+          "12/07",
+          "12/08",
+          "12/09",
+          "12/10",
+          "12/11",
+          "12/12",
+          "12/13",
+          "12/14",
+          "12/15",
+          "12/16"
+        ],
+        "values": [
+          6223,
+          6235,
+          6645,
+          6220,
+          6220,
+          6309,
+          6307,
+          6051,
+          5936,
+          5929
+        ],
+        "unit": "만원",
+        "color": "#e11d48",
+        "benchmark_val": 6000.0,
+        "benchmark_label": "재이탈된 심리선 6,000만원",
+        "badge_text": "LIVE 5,929만원 (-0.12%)",
+        "annotations": [
+          {
+            "index": 9,
+            "text": "최신 5,929만원"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "비트코인 실시간 시세 (6,000만 재이탈)",
+          "value": "5,929만원 (-0.12% · $43,707)",
+          "change": "달러 가격이 $43,707까지 내려오며 원/달러 1,356.0원 방어에도 국내 6,000만원선이 다시 무너짐!"
+        },
+        {
+          "label": "온체인 양자 이주 & 2011년 고래 각성",
+          "value": "전체 공급 32~34% 양자 취약 주소 · 1주일 $300억+ 대이동",
+          "change": "15년간 잠자던 2011년 지갑에서 1,000개(약 $4,580만 규모)가 돌연 이동하며 시장 경계감 자극!"
+        },
+        {
+          "label": "코어 개발진의 철학적 딜레마",
+          "value": "2027년 1월 양자내성 초안 vs 사토시 110만 개 분실 코인",
+          "change": "공포탐욕지수 5/100(극단 공포) — 소유주가 수동 이주 못 하는 분실·사토시 코인 처리 방식을 두고 논쟁 격화!"
+        }
+      ],
+      "facts": [
+        "비트코인이 12월 16일 저녁 강달러(DXY 106.30)와 기관 유출 압박을 견디지 못하고 **5,929만원(-0.12% · $43,707)**까지 밀리며 원화 6,000만 원선이 다시 무너졌습니다(BusinessKorea·NAI500). 가상자산 공포·탐욕 지수는 **5(극단적 공포)**에 묶여 있으며, 12월 누적 파생 강제청산 규모도 22억~36억 달러에 달해 투심이 극도로 얼어붙었습니다(TradingView·BigGo).",
+        "12월 16일 온체인 업계에서는 단순 시세 하락을 넘어 **'양자 대이주(Quantum Migration)'의 구조적 파장**이 집중 조명됐습니다(Chainalysis·Bitkub). 체이널리시스·글래스노드 집계 결과 **전체 공급량의 약 32~34%**가 공개키가 노출된 양자 취약 주소에 놓여 있으며, 지난 한 주간 300억 달러 이상이 안전 주소로 이동하는 과정에서 **2011년 이후 15년간 잠들어 있던 초기 지갑에서 1,000개(약 4,580만 달러 규모)가 돌연 이동**해 시장을 긴장시켰습니다.",
+        "코어 개발진이 내년 **1월 양자내성 서명 업그레이드 초안**을 준비 중인 가운데, 업계는 **'직접 이주할 수 없는 분실 코인과 사토시 나카모토 추정 물량(약 110만 개)을 동결할 것인가 방치할 것인가'**라는 전례 없는 거버넌스 딜레마에 직면했습니다(Moneyweb)."
+      ],
+      "previousImplication": "블랙록 IBIT·피델리티 FBTC 연말 절세 유출 속 5,500만~6,000만원 구간 극소액 시간 분산을 권고함 (12/16 모닝).",
+      "newCatalyst": "12/16 BTC $43,707·5,929만원 6,000만 재이탈 + 공포지수 5 + 2011년 15년 휴면 지갑 1,000개 이동 & 사토시 110만 개 양자 처리 딜레마 부각.",
+      "updatedImplication": "12월 비트코인 하락이 단순한 매크로 약세가 아니라 **'연말 ETF 절세 매도 + DXY 106.3 + 2027년 1월 양자 소프트포크 거버넌스 불확실성'**이 겹친 복합 악재임이 명확해짐! 1월 초 코어 개발진의 **양자내성 초안이 공개되고 연말 절세 매도가 끝나는 1월 중순**까지는 변동성이 거칠 수밖에 없으므로, **12월 초 저점($40,860 · 약 5,500만 원)까지 열어둔 초보수 현물 분할 원칙**을 지키며 절대 레버리지를 쓰지 말 것!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🚨 비트코인 5,929만원($43,707) 6,000만원 재붕괴! 공포지수 5 & 2011년 휴면 지갑 1,000개 각성 — 사토시 110만 코인 양자 딜레마 심화!"
+        }
+      ],
+      "actionPoints": [
+        "12월 초 저점($40,860 · 약 5,500만 원) 재테스트 가능성까지 열어두고 레버리지·알트코인 전면 금지",
+        "연말 절세 매도 종료(12/31) 및 2027년 1월 양자내성 서명 업그레이드 초안 공개 시점까지 비트코인 현물만 천천히 분할"
+      ],
+      "sources": [
+        "Yahoo Finance 실시간 BTC-KRW (5,929만원) / BTC-USD ($43,707) / DX-Y.NYB (106.30)",
+        "Chainalysis / Bitkub / Moneyweb / BusinessKorea / BigGo (Dec 16 BTC drops to ~$43.6K / Fear & Greed 5; 32-34% supply in quantum-vulnerable addresses, $30B+ migrated in a week including dormant 2011 wallet moving 1,000 BTC; core governance dilemma over ~1.1M Satoshi/lost coins ahead of Jan 2027 draft)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    },
+    {
+      "id": "agenda_244",
+      "asOfDate": "2026-12-16",
+      "category": "realestate",
+      "categoryLabel": "한국 부동산 · 정책",
+      "importance": "HIGH",
+      "deltaStatus": "REINFORCED",
+      "deltaLabel": "🏰 [내일(12/17) 올해 분양 최대어 '디에이치 반포124' 모집공고 확정!] 총 5,007가구(일반 1,801가구) · 평당 9,768만(84㎡ 33.4억·59㎡ 24억) · 재초환 면제! 12/28 특공·12/29 1순위 — 84㎡ 실필요 현금 32~33억 · 예상 커트라인 69점!",
+      "title": "[12/16 이브닝·내일 '디에이치 반포124' 모집공고!] 총 5,007가구(일반 1,801)·재초환 면제·시세차익 20억+! 12/28 특공·12/29 1순위 확정 — 84㎡ 현금 33억·가점 69점 초고액 리그",
+      "subtitle": "59㎡ 약 24억 vs 84㎡ 33.4억(취득세 1.1억+·주담대 최대 2억 제한)… 2027년 하반기 입주 앞 자산 매각·현금 부자 총력 눈치작전!",
+      "chartImage": "assets/charts/agenda_244.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "내일(12/17) 모집공고 '디에이치 반포124' 최종 확정 스펙 & 청약 4대 핵심 허들",
+        "subtitle": "분상제 역대 최고가(평당 9,768만)에도 20억+ 시세차익과 재초환 면제 혜택이 결합된 연말 대한민국 최대 로또 청약!",
+        "center_label": "12/17 '디에이치 반포124'\n일반 1,801가구 모집공고",
+        "badge_text": "12/28 특공 · 12/29 1순위",
+        "nodes": [
+          {
+            "title": "초대형 5,007가구 · 재초환 면제",
+            "metric": "일반분양 1,801가구 · 2027 하반기 입주",
+            "desc": "지하 5층~지상 35층 50개 동 매머드 단지! 2017년 말 관리처분인가 신청으로 재건축초과이익환수제(재초환) 면제 혜택 확보!",
+            "color": "#059669"
+          },
+          {
+            "title": "확정 분양가 & 청약 일정",
+            "metric": "84㎡ 33.4억 · 59㎡ 약 24억",
+            "desc": "평당 9,768만 원 확정(인근 대비 20억+ 차익 기대)! 12/17 모집공고 ➔ 12/28 특별공급 ➔ 12/29 1순위 청약 일정 확정!",
+            "color": "#0284c7"
+          },
+          {
+            "title": "84㎡ 실제 필요 현금 '32~33억'",
+            "metric": "25억 초과 주담대 2억 · 취득세 1.1억+",
+            "desc": "25억 초과 주택 주담대 2억 제한과 취득세(약 1.1억 이상)까지 합치면 84㎡ 당첨 시 2027년 하반기까지 32~33억 현금 필수!",
+            "color": "#e11d48"
+          },
+          {
+            "title": "예상 당첨 가점 '69점 안팎'",
+            "metric": "4인 가구 만점 수준 초경쟁",
+            "desc": "초고가 현금 허들에도 20억 차익에 고연봉 무주택·자산 매각층이 몰려 전용 84㎡ 당첨 커트라인이 69점 안팎으로 전망!",
+            "color": "#7c3aed"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "단지 규모 & 핵심 일정 확정",
+          "value": "총 5,007가구(일반 1,801가구) / 12/17 공고 · 12/28 특공 · 12/29 1순위",
+          "change": "지상 35층 50개 동 초대형 반포 랜드마크 · 2017년 말 관리처분 신청으로 재초환 면제 · 2027년 하반기 입주!"
+        },
+        {
+          "label": "평형별 예상 분양가 (평당 9,768만)",
+          "value": "전용 84㎡ 약 33억 4,000만 원 / 전용 59㎡ 약 24억 원",
+          "change": "분상제 역대 최고가이나 주변 시세 대비 20억 원 이상 안전마진 — 59㎡(25억 이하 여부) 대출 구간 주목!"
+        },
+        {
+          "label": "현금 허들 & 예상 가점 커트라인",
+          "value": "84㎡ 실필요 현금 32~33억(주담대 2억·취득세 1.1억+) / 가점 약 69점",
+          "change": "자금 조달 여력에 따라 59㎡(24억대)와 84㎡(33.4억) 간 고가점 현금 자산가들의 치열한 눈치작전 예고!"
+        }
+      ],
+      "facts": [
+        "올해 대한민국 분양시장 최대어인 **'디에이치 반포124'(반포주공1단지 1·2·4주구 재건축)**가 **내일(12월 17일) 입주자모집공고**를 내고 본격적인 청약 카운트다운에 돌입합니다(뉴스1·뉴스핌·연합인포맥스). 총 **5,007가구(50개 동, 최고 35층)** 매머드급 규모에 **일반분양만 1,801가구**가 풀리며, 청약 일정은 **12월 28일 특별공급, 12월 29일 1순위 접수**로 확정됐습니다.",
+        "서초구 분양가심사위가 확정한 3.3㎡당 평균 분양가는 분양가상한제 역대 최고인 **9,768만 원**으로, **전용 84㎡가 약 33억 4,000만 원, 전용 59㎡가 약 24억 원 안팎**에 책정될 전망입니다. 2017년 말 관리처분인가 신청으로 **재건축초과이익환수제(재초환)까지 면제**된 데다 인근 시세 대비 **20억 원 이상의 시세차익**이 기대돼 관심이 폭발하고 있습니다(한국경제·투데이홈즈).",
+        "다만 분양가 25억 원 초과 주택에 대한 현행 주담대 2억 원 제한 규정과 취득세(84㎡ 기준 약 1억 1,000만 원 이상)를 감안하면, **84㎡ 당첨자는 2027년 하반기 입주까지 실제로 32억~33억 원의 현금**을 동원해야 합니다. 시장에서는 고가 허들에도 84㎡ 당첨 커트라인이 4인 가구 만점 수준인 **69점 안팎**에서 형성될 것으로 내다보고 있습니다."
+      ],
+      "previousImplication": "오늘(12/16) 2027 공시가격안 열람 개시(서울 +5.45%)에 따른 내년 보유세 증가와 내일 반포124 모집공고 점검을 예고함 (12/16 모닝).",
+      "newCatalyst": "12/17 '디에이치 반포124' 모집공고 D-1: 일반 1,801가구 · 12/28 특공/12/29 1순위 확정 · 59㎡ 약 24억/84㎡ 33.4억(실필요 현금 32~33억·예상 가점 69점) · 재초환 면제.",
+      "updatedImplication": "내일(12/17) 모집공고에서 가장 중요하게 볼 체크포인트는 단 두 가지임 — ① **전용 59㎡ 분양가가 '25억 원 이하' 구간에 안착해 주담대 한도 규제를 비켜가는지 여부** ② **계약금·중도금·잔금(2027년 하반기 입주) 납부 일정과 실거주 의무 기간**! 32억 현금과 69점 가점을 동시에 갖춘 극소수 자산가에게는 20억+ 안전마진의 확실한 기회이나, 일반 실수요자는 무리한 차입 대신 2027년 상반기 보유세 압박 급매 시장과 금융투자(ISA·주식)를 병행할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/16 20:00",
+          "text": "🏰 내일(12/17) '디에이치 반포124' 1,801가구 모집공고! 12/28 특공·12/29 1순위 확정 — 84㎡ 현금 33억·69점 vs 59㎡(24억대) 대출 구간 주목!"
+        }
+      ],
+      "actionPoints": [
+        "내일(12/17) 모집공고 공개 즉시 59㎡(25억 이하 대출 구간 여부)·84㎡(33.4억) 확정 분양가 및 중도금/잔금 일정 확인",
+        "12/28 특공·12/29 1순위 청약 자격·가점(69점 안팎 예상) 및 2027년 1월 자금조달계획서 증빙 요건 사전 점검"
+      ],
+      "sources": [
+        "뉴스1 / 뉴스핌 / 연합인포맥스 / 한국경제 / 투데이홈즈 (2026.12.16 '디에이치 반포124' 총 5,007가구·일반 1,801가구·평당 9,768만·84㎡ 약 33.4억·59㎡ 약 24억·재초환 면제; 12/17 모집공고·12/28 특공·12/29 1순위·2027 하반기 입주; 84㎡ 실필요 현금 32~33억·예상 커트라인 69점)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-16 20:06 KST"
+    }
+  ],
+  "factCheckReport": {
+    "passed": true,
+    "checkedAt": "2026-12-16 20:06:48 KST",
+    "checkedAgendas": 7,
+    "liveReferenceCount": 21,
+    "errorCount": 0,
+    "warningCount": 0,
+    "errors": [],
+    "warnings": []
+  }
+}
