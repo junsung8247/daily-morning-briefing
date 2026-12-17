@@ -7,302 +7,302 @@
 
 AGENDAS_EXTRA = [
     # ==========================================
-    # 1. 반도체 · AI: SOX +5.99% 대폭발! 앤트로픽 $260억 빅테크 연합 공시 + 엔비디아 $170억 금융 + 애플-마이크론 $85억 (agenda_245)
+    # 1. 한·미 증시 · 마감: 코스피 5,153.66(+2.26%) 114pt 급반등! 기관 8,400억 폭탄 매수 · 삼성 18만/SK 124만 돌파 시도 (agenda_251)
     # ==========================================
     {
-        "id": "agenda_245",
+        "id": "agenda_251",
         "asOfDate": "2026-12-17",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
+        "category": "equities",
+        "categoryLabel": "한·미 증시 · 산업 · 세테크",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🚀 [필라델피아 반도체(SOX) {{LIVE:sox_chg}} 대폭발!] 앤트로픽 $260억 사모배정(AMD·엔비디아·TSMC·구글·마이크론 동시 참여) 8-K 공시 + 엔비디아-앤트로픽 $170억 칩 금융 협상 + 애플-마이크론 $85억 미 본토 메모리 계약 ➔ AMD {{LIVE:amd_chg}} · TSM {{LIVE:tsm_chg}} · NVDA {{LIVE:nvda_chg}} 폭등!",
-        "title": "[12/17 모닝·반도체 SOX {{LIVE:sox_chg}} 대폭발!] 앤트로픽 $260억 빅테크 연합 8-K 공시 & 애플-마이크론 $85억 계약 ➔ AMD {{LIVE:amd_chg}} · TSM {{LIVE:tsm_chg}} · NVDA {{LIVE:nvda_chg}} 랠리!",
-        "subtitle": "엔비디아·골드만·아폴로의 $170억 GPU 금융 논의까지 가세하며 'AI 자금 경색론' 단숨에 격파… 오늘 밤 마이크론 실적 기대감 최고조!",
-        "chartImage": "assets/charts/agenda_245.svg",
+        "deltaLabel": "🔥 [코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) +114pt 시원한 대반등!] 기관 '8,400억' 매수 폭탄에 삼성전자 정규장 179,000원(실시간 {{LIVE:samsung}}) · SK하이닉스 1,224,000원(실시간 {{LIVE:skhynix}}) 급등! 외국인 매도액 절반(-4,800억) 축소 & 원/달러 1,344.8원(-5.2원) 하락 안착!",
+        "title": "[12/17 마감·코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 급반등!] 기관 8,400억 매수 폭탄에 SK하이닉스 +4.08%(NXT {{LIVE:skhynix}})·삼성 +2.87%(NXT {{LIVE:samsung}}) 반격! 원/달러 1,344.8원 하락 안착",
+        "subtitle": "외국인 순매도가 사흘 만에 -2.8조 ➔ -9,418억 ➔ -4,800억으로 급속 축소… 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})도 동반 반등!",
+        "chartImage": "assets/charts/agenda_251.svg",
         "chartConfig": {
             "type": "line",
-            "liveChartSymbol": "sox",
-            "title": "필라델피아 반도체 지수(SOX) 실시간 추이 ({{LIVE:sox}})",
-            "subtitle": "실시간 API 연동 차트 · 앤트로픽 $260억 연합 공시·애플-마이크론 $85억 계약에 하루 만에 {{LIVE:sox_chg}} 급반등!",
+            "liveChartSymbol": "kospi",
+            "title": "코스피(KOSPI) 최근 10거래일 실시간 추이 ({{LIVE:kospi}})",
+            "subtitle": "실시간 API 연동 차트 · 5,000선 진바닥 다진 뒤 기관 8,400억 매수와 반도체 급등으로 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 5,150선 돌파!",
             "labels": ["12/04", "12/07", "12/08", "12/09", "12/10", "12/11", "12/14", "12/15", "12/16", "12/17"],
-            "values": [9580.0, 9490.0, 9320.0, 9410.0, 9260.0, 9120.0, 9167.0, 8840.2, 8840.2, 9369.9],
+            "values": [5495.0, 5380.0, 5412.0, 5460.0, 5351.0, 5064.3, 5131.2, 5010.0, 5039.7, 5153.7],
             "unit": "pt",
             "color": "#059669",
-            "benchmark_val": 9000.0,
-            "benchmark_label": "돌파 탈환선 9,000pt",
-            "badge_text": "LIVE {{LIVE:sox}}"
+            "benchmark_val": 5100.0,
+            "benchmark_label": "탈환 저항선 5,100pt",
+            "badge_text": "LIVE {{LIVE:kospi}}"
         },
         "keyMetrics": [
-            {"label": "간밤 미국 반도체 주가 대폭발", "value": "SOX {{LIVE:sox}}({{LIVE:sox_chg}}) · AMD {{LIVE:amd}}({{LIVE:amd_chg}}) · TSM {{LIVE:tsm}}({{LIVE:tsm_chg}})", "change": "NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}}, 1Q×4 {{LIVE:nvda_per1qx4}}) · 구글 {{LIVE:google}}({{LIVE:google_chg}}, 4Q {{LIVE:google_per4q}}) · ANT {{LIVE:anthropic}}({{LIVE:anthropic_chg}}) 동반 상승!"},
-            {"label": "앤트로픽 $260억 사모 + $170억 GPU 금융", "value": "SEC 8-K 공시: AMD·엔비디아·TSMC·구글·마이크론·MS·브로드컴 참여", "change": "골드만삭스·아폴로와 $170억 규모 엔비디아 GPU 금융(엔비디아 일부 잔존가치 보증) 논의까지 부각!"},
-            {"label": "애플-마이크론 $85억 미 본토 메모리 계약", "value": "버지니아 매너서스 팹서 맞춤형 LPDDR5X 생산 (2028~2030년+)", "change": "애플 자체 5G 모뎀용 첫 미국 내 첨단 LPDDR5X 생산 확정 — 오늘 밤(12/17 장후) 마이크론 Q1 실적 화룡점정 대기!"}
+            {"label": "12/17(목) 국내 양대 지수 마감", "value": "코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}, +113.97pt) / 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})", "change": "이틀 연속 5,000선 방어 직후 하루 만에 +114pt 급반등하며 5,150선 단숨에 탈환!"},
+            {"label": "반도체 투톱 급등 & 실시간 분기 PER", "value": "삼성 {{LIVE:samsung}}({{LIVE:samsung_chg}} · 1Q×4 {{LIVE:samsung_per1qx4}}) / SK {{LIVE:skhynix}}({{LIVE:skhynix_chg}} · 4Q {{LIVE:skhynix_per4q}})", "change": "정규장 삼성전자 179,000원(+2.87%)·SK하이닉스 1,224,000원(+4.08%) 마감 뒤 애프터마켓 추가 상승!"},
+            {"label": "수급 반전 & 원/달러 1,340원대 복귀", "value": "기관 +8,400억 순매수 vs 외국인 -4,800억(10일째) / 원·달러 주간 1,344.8원(-5.2원)", "change": "외국인 순매도 규모가 이틀 만에 -2.8조 ➔ -9,418억 ➔ -4,800억대로 뚜렷한 매도 고갈 신호!"}
         ],
         "facts": [
-            "12월 16일(현지시간) 뉴욕 반도체 업종이 **필라델피아 반도체 지수(SOX) {{LIVE:sox}}({{LIVE:sox_chg}})**로 폭발적인 반등에 성공했습니다(Nasdaq·StockTitan·QuantiSnow). 기폭제는 나스닥 상장(ANT) 직후 **앤트로픽이 SEC Form 8-K로 공시한 260억 달러 규모의 동시 사모배정(Class N)**이었습니다. 핵심 매수자 명단에 **AMD, 브로드컴, 구글(알파벳), 마이크론, 마이크로소프트, 엔비디아, TSMC 파트너스**가 총출동한 사실이 확인되자, 시장은 AI 생태계 핵심 하드웨어 연합의 결속을 재확인하며 **AMD {{LIVE:amd}}({{LIVE:amd_chg}}), TSMC {{LIVE:tsm}}({{LIVE:tsm_chg}}, 1Q×4 {{LIVE:tsm_per1qx4}}), 엔비디아 {{LIVE:nvda}}({{LIVE:nvda_chg}}, 1Q×4 {{LIVE:nvda_per1qx4}})**를 일제히 끌어올렸습니다.",
-            "여기에 **엔비디아가 골드만삭스·아폴로 글로벌 매니지먼트 등 월가 대형 금융기관과 손잡고 앤트로픽에 약 170억 달러 규모의 AI 칩 판매·금융 패키지**를 논의 중이라는 보도도 나왔습니다(InvestingLive·TradingKey). 엔비디아가 추진 중인 5,000억 달러 규모 제3자 컴퓨팅 인프라 자본 동원 구상의 첫 대형 프로젝트로, 대주단이 앤트로픽 신용을 토대로 자금을 대되 엔비디아가 칩 잔존가치 일부를 보증하는 구조입니다.",
-            "메모리 진영에서도 **애플과 마이크론이 약 85억 달러 규모의 다년 전략 파트너십**을 공식 발표했습니다(Micron·Tom's Hardware). 마이크론은 버지니아주 매너서스 공장에서 애플 자체 5G 셀룰러 모뎀용 맞춤형 **LPDDR5X 저전력 DRAM**을 2028년부터 2030년 이후까지 생산할 예정이며, 이는 미국 본토 최초의 첨단 LPDDR5X 양산 사례로 오늘 밤(12/17 장후) 마이크론 실적 발표를 앞둔 투자 심리에 불을 붙였습니다."
+            "12월 17일(목) 국내 증시는 간밤 미국 필라델피아 반도체(SOX +5.99%) 폭등과 기관의 대규모 순매수에 힘입어 **{{LIVE:kospi}}({{LIVE:kospi_chg}}, 전일 대비 +113.97포인트)**로 강하게 반등 마감했습니다(한국경제·연합뉴스TV). **코스닥 지수도 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})**로 동반 강세를 기록했습니다.",
+            "상승을 주도한 것은 역시 국내 반도체 투톱이었습니다. 정규장에서 **삼성전자가 +2.87%(+5,000원) 오른 179,000원(실시간 {{LIVE:samsung}}, 1Q×4 {{LIVE:samsung_per1qx4}})**, **SK하이닉스가 +4.08%(+48,000원) 급등한 1,224,000원(실시간 {{LIVE:skhynix}}, 4Q {{LIVE:skhynix_per4q}})**으로 마감한 뒤 야간·대체거래소에서도 강세를 이어갔습니다(포커스타임즈·더나은미래).",
+            "수급의 질도 확연히 개선됐습니다. 유가증권시장에서 **기관이 약 8,370억~8,400억 원 이상을 순매수**하며 지수를 끌어올렸고, 외국인은 10거래일 연속 순매도를 이어갔으나 매도 규모가 이틀 전(2.8조 원)·전일(9,418억 원)의 절반 수준인 **4,800억 원대**로 급속 축소됐습니다. 서울외환시장 **원·달러 주간종가도 전일 대비 5.20원 하락한 1,344.80원(실시간 {{LIVE:usdkrw}})**으로 1,350원선 아래로 내려왔습니다(연합인포맥스)."
         ],
-        "previousImplication": "TSMC 텍사스 $226억 2나노 확정과 엔비디아 대중 칩 중단 엇박자 속 TSMC·구글·삼성·SK 코어 유지를 권고함 (12/16 이브닝).",
-        "newCatalyst": "12/16 앤트로픽 $260억 8-K 빅테크 연합 공시 + 엔비디아-골드만-아폴로 $170억 GPU 금융 협의 + 애플-마이크론 $85억 미 본토 LPDDR5X 계약 ➔ SOX +5.99% · AMD +9.30% · TSM +5.04% 폭등.",
-        "updatedImplication": "지난 사흘간 시장을 짓눌렀던 **'AI 데이터센터 자금 경색론'과 '대중 칩 규제 공포'를 앤트로픽 $260억 연합·엔비디아 $170억 금융·애플 $85억 메모리 계약 3연타가 하루 만에 뒤집음!** 특히 급등 뒤에도 **NVDA(1Q×4 {{LIVE:nvda_per1qx4}})·TSM(1Q×4 {{LIVE:tsm_per1qx4}})·구글(4Q {{LIVE:google_per4q}})**은 여전히 10배대 초중반의 압도적 실적 밸류에이션이며, 고PER인 **AMD(1Q×4 {{LIVE:amd_per1qx4}})**나 적자인 **앤트로픽(4Q {{LIVE:anthropic_per4q}})** 추격보다는 **실적·저평가 1군 코어(TSM·NVDA·구글 + 국내 삼성·SK) 중심 보유 전략**이 정석임!",
+        "previousImplication": "SOX +5.99%·애플-마이크론 $85억 훈풍 속 5,000선 진바닥 기반 K-반도체 반격 개장을 예고함 (12/17 모닝).",
+        "newCatalyst": "12/17 코스피 5,153.66(+2.26%) +114pt 급반등 + 기관 +8,400억 매수 + 외국인 매도 절반 축소(-4,800억) + 원/달러 1,344.8원(-5.2원) 하락.",
+        "updatedImplication": "**'외국인 매도액 -2.8조 ➔ -9,418억 ➔ -4,800억 급감 + 기관 +8,400억 반격 + 원/달러 1,344원 하락'** — 교과서적인 바닥 탈출 수급 패턴이 완성 단계에 진입함! 오늘 상승 뒤에도 **삼성전자(1Q×4 {{LIVE:samsung_per1qx4}})·SK하이닉스(4Q {{LIVE:skhynix_per4q}})**는 여전히 3~5배대 초저평가 구간이므로, **오늘 밤(12/17 미 장후) 마이크론 Q1 실적**이 가이던스($615억·GM 86.25%)를 통과해 외국인 순매수 전환의 최종 방아쇠를 당기는지 끝까지 코어 보유로 확인할 것!",
         "implicationHistory": [
-            {"time": "12/17 08:00", "text": "🚀 SOX {{LIVE:sox_chg}} 대폭발! 앤트로픽 $260억 빅테크 연합·엔비디아 $170억 금융·애플-마이크론 $85억 계약으로 AI 공포 완전 반전!"}
+            {"time": "12/17 20:00", "text": "🔥 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) +114pt 급반등! 기관 +8,400억 폭탄 매수 & 외국인 매도 -4,800억 급감 · 원/달러 1,344.8원 하락!"}
         ],
         "actionPoints": [
-            "AMD({{LIVE:amd_chg}}, 1Q×4 {{LIVE:amd_per1qx4}}) 단기 급등 추격보다 실적·저평가 코어인 TSM({{LIVE:tsm_per1qx4}})·NVDA({{LIVE:nvda_per1qx4}})·구글({{LIVE:google_per4q}}) 보유 유지",
-            "오늘 밤(12/17 미 장후 · 내일 새벽 KST) 마이크론 Q1 실적 및 HBM/자사주 가이던스로 글로벌 메모리 랠리 지속 여부 검증"
+            "오늘 밤(내일 새벽 KST) 마이크론 실적 확인 후 내일(12/18) 외국인 10거래일 순매도 종료 및 순매수 전환 여부 주목",
+            "삼성({{LIVE:samsung}}, 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}}, 4Q {{LIVE:skhynix_per4q}}) 급반등 구간 추격보다 기존 현물 코어 보유 유지"
         ],
-        "sources": ["Yahoo Finance/CNBC 실시간 ^SOX ({{LIVE:sox}}) / AMD ({{LIVE:amd}}) / TSM ({{LIVE:tsm}}) / NVDA ({{LIVE:nvda}}) / GOOGL ({{LIVE:google}}) / ANT ({{LIVE:anthropic}})", "SEC Form 8-K / PRNewswire / StockTitan / QuantiSnow / InvestingLive / Micron / Tom's Hardware (Dec 16 Anthropic $26B concurrent private placement with AMD, Broadcom, Google, Micron, Microsoft, Nvidia, TSMC Partners; Nvidia-Goldman-Apollo ~$17B GPU financing talks; Apple-Micron ~$8.5B Virginia LPDDR5X memory deal ahead of Dec 17 earnings)"]
+        "sources": ["Yahoo Finance/Naver 실시간 ^KS11 ({{LIVE:kospi}}) / ^KQ11 ({{LIVE:kosdaq}}) / 삼성전자 ({{LIVE:samsung}}) / SK하이닉스 ({{LIVE:skhynix}}) / KRW=X ({{LIVE:usdkrw}})", "한국경제 / 연합인포맥스 / 연합뉴스TV / 포커스타임즈 / 더나은미래 (2026.12.17 마감: 코스피 5,153.66 +2.26% +113.97pt, 삼성전자 179,000원 +2.87%, SK하이닉스 1,224,000원 +4.08%, 기관 +8,370~8,400억 순매수, 외국인 -4,800억대 10일째 축소, 원·달러 주간종가 1,344.80원 -5.20원)"]
     },
 
     # ==========================================
-    # 2. 거시경제 · 슈퍼목요일 D-Day! 미 11월 소매판매 '주유소 제외 +0.5%' 견조 ➔ 뉴욕 3대지수 반등 vs 미 10년물 4.89% · DXY 106.57 (agenda_246)
+    # 2. 한국 부동산: 부동산원 12/2주 서울 아파트 '-0.10%' 3년 8개월 최대 낙폭(송파 -0.76%·강남 -0.45%) vs 전세 97주 상승 & 반포124 공고 공개! (agenda_252)
     # ==========================================
     {
-        "id": "agenda_246",
+        "id": "agenda_252",
+        "asOfDate": "2026-12-17",
+        "category": "realestate",
+        "categoryLabel": "한국 부동산 · 정책",
+        "importance": "CRITICAL",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "📉 [한국부동산원 12/17 충격 통계!] 서울 아파트값 '-0.10%' 3년 8개월 만에 최대 주간 하락(전주 -0.05%의 2배 확대)! 송파 -0.76% · 강남 -0.45% · 서초 -0.27% 강남3구 급락 주도 vs 서울 전세 +0.06% '97주 연속 상승' & 반포124 공고 공개!",
+        "title": "[12/17 부동산원 속보·서울 '-0.10%' 3년 8개월 최대 낙폭!] 송파 -0.76% · 강남 -0.45% · 서초 -0.27% 강남3구 급락 vs 서울 전세 '97주 연속 상승' & 반포124 84㎡ 1,358가구 공고 공개!",
+        "subtitle": "서울 25개구 중 13개구 하락 확산·전국 보합(0.00%) 전환… 매매 급랭 속 전세 우상향 & '현금 30억+' 반포124 양극화 극대화!",
+        "chartImage": "assets/charts/agenda_252.svg",
+        "chartConfig": {
+            "type": "infographic",
+            "title": "12/17 한국부동산원 12월 2주 아파트 동향 & '디에이치 반포124' 확정 공고 4대 핵심",
+            "subtitle": "강남3구 매매가는 3년 8개월 만에 가장 가파르게 밀리는 반면, 전세는 97주째 오르고 반포124는 현금 부자 전용 청약 개시!",
+            "center_label": "서울 매매 -0.10%(송파 -0.76%)\nvs 전세 97주 상승 · 반포124 공고",
+            "badge_text": "12/17 부동산원 확정",
+            "nodes": [
+                {"title": "서울 매매 '-0.10%' 낙폭 2배 확대", "metric": "3주 연속 하락 · 3년 8개월 최대", "desc": "전주(-0.05%) 대비 낙폭 2배! 2023년 4월 이후 최대 하락폭으로 서울 25개구 중 13개구 하락 전환 · 전국도 보합(0.00%) 정지!", "color": "#e11d48"},
+                {"title": "강남3구 · 마용성 급락 주도", "metric": "송파 -0.76% · 강남 -0.45% · 서초 -0.27%", "desc": "고강도 주담대 2억 제한·2027 공시가 상승(보유세 부담) 직격탄에 송파구가 1주일 새 -0.76% 급락하며 강남권 약세 선도!", "color": "#ea580c"},
+                {"title": "서울 전세 '+0.06%' 97주 연속 상승", "metric": "전주 +0.10%서 둔화 · 매물 부족 지속", "desc": "매매 관망층이 임대 시장에 눌러앉고 전세 매물 부족이 겹치며 매매 하락 속에서도 전셋값은 97주 연속 오름세 유지!", "color": "#0284c7"},
+                {"title": "'반포124' 12/17 공식 공고 상세", "metric": "84㎡ 1,358가구(75%) · 59㎡ 279가구", "desc": "평당 9,768만(종전 최고 래미안 트리니원 8,484만 대비 +15%) 확정! 12/28 특공 · 12/29 1순위 · 2027/1/7 당첨자 발표!", "color": "#7c3aed"}
+            ]
+        },
+        "keyMetrics": [
+            {"label": "한국부동산원 12월 2주 매매 (12/17 발표)", "value": "서울 -0.10%(전주 -0.05% ➔ 2배 확대) / 전국 0.00%(보합)", "change": "2023년 4월 이후 3년 8개월 만의 최대 주간 낙폭 — 서울 25개구 중 13개구 하락 확산!"},
+            {"label": "강남3구 주간 낙폭 & 서울 전세", "value": "송파 -0.76% · 강남 -0.45% · 서초 -0.27% / 서울 전세 +0.06%(97주째)", "change": "대출 규제·보유세 직격탄 맞은 고가 강남권 매매 급락 vs 실거주 수요 몰린 전세는 97주 연속 상승!"},
+            {"label": "'디에이치 반포124' 12/17 공고 물량 확정", "value": "일반 1,801가구 중 84㎡ 1,358가구(75%) · 59㎡ 279가구 · 80㎡ 23가구", "change": "평당 9,768만(종전 최고 래미안 트리니원 8,484만 대비 +15%) · 12/28 특공 · 12/29 1순위 · 1/7 당첨 발표!"}
+        ],
+        "facts": [
+            "12월 17일 한국부동산원이 발표한 **12월 둘째 주(12월 14일 기준) 주간 아파트 가격동향**에서 **서울 아파트 매매가격이 -0.10%**를 기록하며 직전 주(-0.05%) 대비 **하락 폭이 2배로 확대**됐습니다(연합뉴스·조선일보·머니투데이). 서울 아파트값은 3주 연속 하락했으며, 이는 **2023년 4월 이후 약 3년 8개월 만에 가장 큰 주간 낙폭**입니다. 전국 아파트 매매가격도 보합(0.00%)으로 상승 행진을 멈췄습니다.",
+            "하락세를 이끈 진원지는 초고가 밀집지인 **강남 3구와 한강벨트**였습니다. **송파구(-0.76%), 강남구(-0.45%), 서초구(-0.27%)**가 큰 폭으로 미끄러졌고 마포·용산·성동 등을 포함해 서울 **25개 자치구 중 13개 구가 하락**으로 돌아섰습니다(서울신문). 반면 매매 관망세와 매물 부족이 맞물린 **서울 전세가격은 +0.06%** 오르며 **97주 연속 상승세**(전주 +0.10% 대비 둔화)를 이어갔습니다.",
+            "한편 같은 날 입주자모집공고를 정식 공개한 **'디에이치 반포124'**는 일반분양 **1,801가구 중 전용 84㎡가 1,358가구(전체의 약 75%, 분양가 약 33.4억 원), 전용 59㎡가 279가구(약 24억 원), 80㎡ 23가구** 등으로 확정됐습니다(이코노믹시그널·조선일보). 3.3㎡당 9,768만 원은 종전 분상제 최고가였던 '래미안 트리니원'(8,484만 원)보다 약 15% 높은 수준이며, 당첨자 발표는 **2027년 1월 7일**입니다."
+        ],
+        "previousImplication": "반포124 모집공고 당일 공개와 12/31 토허제 기한 D-14 · 집단대출 주담대 금리 압박을 점검함 (12/17 모닝).",
+        "newCatalyst": "12/17 한국부동산원 서울 아파트 매매 -0.10%(3년 8개월 최대 낙폭 · 송파 -0.76% · 강남 -0.45% · 서초 -0.27%) & 서울 전세 +0.06%(97주 연속) + 반포124 공고 세부 물량 확정.",
+        "updatedImplication": "**'송파 -0.76% · 강남 -0.45% 1주일 급락 + 서울 전세 97주 연속 상승'** — 한국 부동산의 2027년 상반기 판도가 선명하게 드러남! 고금리·주담대 2억 제한·2027 공시가 인상이 겹치며 **강남3구 고가 기존 아파트 급매 조정은 최소 내년 1분기까지 더 깊어질 가능성이 매우 높음!** 따라서 무리한 기존 매매 추격은 금물이며, ① **30억+ 현금·고가점 보유자만 반포124 84㎡(1,358가구)·59㎡(279가구) 선별 도전**, ② **일반 실수요자는 전세 97주 상승 리스크에 대비해 갱신권·보증보험을 챙기면서 2027년 상반기 급매 바닥을 기다릴 것!**",
+        "implicationHistory": [
+            {"time": "12/17 20:00", "text": "📉 부동산원 12/2주 서울 아파트 '-0.10%' 3년 8개월 최대 낙폭(송파 -0.76%·강남 -0.45%·서초 -0.27%) vs 전세 97주 상승 & 반포124 1,801가구 공고 확정!"}
+        ],
+        "actionPoints": [
+            "강남3구 매매 하락 가속(송파 -0.76%·강남 -0.45%) 국면 — 12/31 토허제 연장 및 내년 보유세 급매 출회 확인 전까지 추격 매수 보류",
+            "반포124 청약 대상자는 오늘 공개된 84㎡(1,358가구)·59㎡(279가구) 타입별 확정 분양가 및 1/7 당첨 후 자금 납부 스케줄 정밀 검토"
+        ],
+        "sources": ["한국부동산원 / 연합뉴스 / 조선일보 / 머니투데이 / 서울신문 / 이코노믹시그널 (2026.12.17 발표 12월 2주 주간 아파트 동향: 서울 매매 -0.10% 3년 8개월 최대 낙폭·25개구 중 13개구 하락·송파 -0.76%·강남 -0.45%·서초 -0.27%·전국 0.00%·서울 전세 +0.06% 97주 연속; '디에이치 반포124' 12/17 공고 84㎡ 1,358가구·59㎡ 279가구·80㎡ 23가구·당첨발표 2027/1/7)"]
+    },
+
+    # ==========================================
+    # 3. 거시경제 · BoE(21:00)·ECB(22:15) 결전 1시간 전! DXY 106.23 숨고르기 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입선 (agenda_253)
+    # ==========================================
+    {
+        "id": "agenda_253",
         "asOfDate": "2026-12-17",
         "category": "macro",
         "categoryLabel": "거시경제 · 금리",
         "importance": "CRITICAL",
         "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🏦 [슈퍼목요일 D-Day!] 미 11월 소매판매 '헤드라인 0.0% · 주유소 제외 +0.5%' 연말 소비 건재 확인 ➔ S&P500 {{LIVE:sp500_chg}}·나스닥 {{LIVE:nasdaq_chg}} 반등! vs 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}})·DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 동반 상승 — 오늘 밤 BoE·ECB · 내일 BoJ 결전!",
-        "title": "[12/17 모닝·슈퍼목요일 D-Day!] 미 11월 소매판매 주유소 제외 +0.5% 견조 ➔ S&P {{LIVE:sp500_chg}}·나스닥 {{LIVE:nasdaq_chg}} 반등 vs 미 10년물 {{LIVE:us10y}}·DXY {{LIVE:dxy}} 재상승! 오늘 밤 BoE·ECB 연쇄 인상 대기",
-        "subtitle": "유가 하락(-5.3% 주유소 매출) 걷어낸 미국 연말 소비는 튼튼했다… 오늘 밤 21:00 BoE(4.25%) · 22:15 ECB(2.75%) · 내일 BoJ(1.5%) G7 동시 긴축 시험대!",
-        "chartImage": "assets/charts/agenda_246.svg",
+        "deltaLabel": "⏰ [오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 숨고르기 & 미 주가지수 선물 +0.3~1.3% 강세! ECB '2.75% 인상 99%' 기정사실 vs BoE '4.25% 인상·동결' 초박빙 + 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입 경계!",
+        "title": "[12/17 이브닝·BoE·ECB 결전 1시간 전!] DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 숨고르기 속 미 선물 강세! ECB 2.75%(확률 99%) vs BoE 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 분수령",
+        "subtitle": "올해 3번째 인상 나서는 ECB(물가 3.7%)와 내일 31년 최고금리 앞둔 우에다 BoJ 총재의 2027년 힌트가 연말 환율·채권 방향 결정!",
+        "chartImage": "assets/charts/agenda_253.svg",
         "chartConfig": {
             "type": "line",
-            "liveChartSymbol": "us10y",
-            "title": "미국 10년물 국채금리(%) 최근 10거래일 실시간 추이 ({{LIVE:us10y}})",
-            "subtitle": "실시간 API 연동 차트 · 견조한 미 근원 소매판매(+0.5%)·G7 긴축 경계에 {{LIVE:us10y}}({{LIVE:us10y_chg}})로 4.9%선 근접!",
+            "liveChartSymbol": "dxy",
+            "title": "미국 달러인덱스(DXY) 최근 10거래일 실시간 추이 ({{LIVE:dxy}})",
+            "subtitle": "실시간 API 연동 차트 · 오늘 밤 BoE·ECB 금리 결정을 앞두고 과열됐던 강달러가 {{LIVE:dxy}}({{LIVE:dxy_chg}})로 숨고르기 진입!",
             "labels": ["12/04", "12/07", "12/08", "12/09", "12/10", "12/11", "12/14", "12/15", "12/16", "12/17"],
-            "values": [4.95, 4.91, 4.86, 4.89, 4.92, 4.88, 4.87, 4.84, 4.84, 4.89],
-            "unit": "%",
-            "color": "#e11d48",
-            "benchmark_val": 5.00,
-            "benchmark_label": "경계 저항선 5.00%",
-            "badge_text": "LIVE {{LIVE:us10y}}"
+            "values": [104.1, 104.6, 104.9, 105.3, 105.6, 105.5, 105.7, 105.9, 106.57, 106.23],
+            "unit": "",
+            "color": "#0284c7",
+            "benchmark_val": 106.0,
+            "benchmark_label": "강달러 분수령 106.0",
+            "badge_text": "LIVE {{LIVE:dxy}}"
         },
         "keyMetrics": [
-            {"label": "12/16 뉴욕 3대 지수 반등 마감", "value": "S&P500 {{LIVE:sp500}}({{LIVE:sp500_chg}}) · 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}})", "change": "다우 {{LIVE:dow}}({{LIVE:dow_chg}}) · 공포지수(VIX) -6% 이상 급락 — 사흘 만의 기술주 주도 강한 반격!"},
-            {"label": "미국 11월 소매판매 확정 (미 상무부)", "value": "헤드라인 0.0%($7,487억 · 전년비 +6.2%) / 주유소 제외 +0.5%", "change": "휘발유가 하락(-5.3% 주유소 매출) 제외 시 연말 소비 체력 건재 확인 ➔ 경기침체 공포 진정!"},
-            {"label": "채권·외환 긴장 & 슈퍼목요일 시간표", "value": "미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}}) · DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) · 원/달러 {{LIVE:usdkrw}}", "change": "오늘 밤 21:00 BoE(4.25% 확률 74%) · 22:15 ECB(2.75%) · 내일(12/18) BoJ(1.5%, 올해 3번째 인상) 3연타!"}
+            {"label": "오늘 밤 21:00 영란은행(BoE) 결정", "value": "4.00% ➔ 4.25% 인상(시장 75%) vs 크리스마스 전 동결 초박빙", "change": "영국 11월 CPI 3.6% 둔화·성장 감속에 MPC 위원 표결 팽팽 — 동결 서프라이즈 시 파운드 반등·변동성 확대!"},
+            {"label": "오늘 밤 22:15 유럽중앙은행(ECB)", "value": "예금금리 2.75%(+25bp · 올해 3번째 인상 확률 ~99%)", "change": "에너지발 유로존 물가 3.7% 고착화 대응 — 라가르드 기자회견서 2027년 초 추가 인상 여부(포워드 가이던스)가 핵심!"},
+            {"label": "내일(12/18) BoJ & 실시간 외환", "value": "BoJ 1.5%(31년 최고치) 전망 · 엔/달러 162엔 개입 경계 / DXY {{LIVE:dxy}}({{LIVE:dxy_chg}})", "change": "미 선물 +0.3~1.3% 강세 · 원/달러 {{LIVE:usdkrw}} 진정 — 우에다 총재의 2027년 긴축 궤적 발언이 글로벌 변동성 뇌관!"}
         ],
         "facts": [
-            "간밤 미국 상무부 인구조사국이 발표한 **2026년 11월 미국 소매판매**는 전월 대비 **헤드라인 0.0%(7,487억 달러, 전년 동월 대비 +6.2%)**로 시장 예상에 부합했습니다(Census.gov·ABA). 특히 주유소 매출이 유가 하락 여파로 -5.3% 급감한 착시를 걷어낸 **주유소 제외 근원 소매판매는 전월 대비 +0.5%** 증가해, 고금리 속에서도 미국 소비자의 연말 쇼핑 체력이 여전히 튼튼함을 증명했습니다(The Business Journal).",
-            "소비 견조와 반도체 대형 호재가 맞물리며 뉴욕증시는 **S&P 500 {{LIVE:sp500}}({{LIVE:sp500_chg}}), 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}), 다우 {{LIVE:dow}}({{LIVE:dow_chg}})**로 일제히 반등했고 VIX 지수는 6% 넘게 떨어졌습니다(CEO Economy). 다만 강한 근원 소비와 G7 동시 긴축 경계감이 겹치며 **미 10년물 국채금리가 {{LIVE:us10y}}({{LIVE:us10y_chg}})**로 올라 4.9% 턱밑에 섰고, **달러인덱스(DXY)도 {{LIVE:dxy}}({{LIVE:dxy_chg}})**로 강세를 확장했습니다.",
-            "이제 글로벌 금융시장은 **오늘 밤 '슈퍼목요일' 중앙은행 릴레이**에 돌입합니다(BigGo·StoneX). 한국시간 **오늘 밤 21:00 영란은행(BoE, 4.25%로 +25bp 인상 확률 74%·이코노미스트 의견 팽팽)**과 **22:15 유럽중앙은행(ECB, 에너지발 물가 압력 속 예금금리 2.75%로 +25bp 인상 유력)**이 잇따라 금리를 결정하며, 내일(12/18)은 **일본은행(BoJ, 올해 3번째 인상인 1.5% 전망)**이 엔저 방어를 위해 바통을 이어받습니다."
+            "한국시간 오늘 밤 **21:00 영란은행(BoE)**과 **22:15 유럽중앙은행(ECB)**의 올해 마지막 통화정책 결정을 1시간 앞두고 글로벌 외환시장에서 **달러인덱스(DXY)가 {{LIVE:dxy}}({{LIVE:dxy_chg}})**로 숨고르기에 들어갔습니다(FXStreet·Stockopedia). 미국 주가지수 선물도 간밤 반도체 랠리 여운 속에 +0.3%~+1.3% 강세 흐름을 보이며 오늘 밤 미국 주간 신규실업수당 청구건수와 주택 지표 발표를 기다리고 있습니다.",
+            "두 유럽 중앙은행의 분위기는 사뭇 다릅니다. **ECB는 에너지발 인플레이션(약 3.7%)을 잡기 위해 올해 세 번째 금리 인상인 +25bp(예금금리 2.75%)를 단행할 확률이 99%**에 달해 사실상 기정사실화됐으며, 시장은 크리스틴 라가르드 총재의 2027년 초 포워드 가이던스에 촉각을 세우고 있습니다(Morningstar·OANDA). 반면 **BoE는 시장이 4.25% 인상 확률을 75% 반영했음에도 영국 11월 CPI(3.6%) 둔화와 경기 감속 때문에 '연속 인상 vs 성탄 전 동결'을 두고 이코노미스트 의견이 팽팽히 갈린 초박빙 승부**입니다(The Guardian).",
+            "이어 내일(**12월 18일 금요일**)에는 이번 주 슈퍼위크의 대미를 장식할 **일본은행(BoJ)**이 **31년 만의 최고 수준인 1.5%(+25bp)**로 금리를 올릴 전망입니다(FXStreet·TIOmarkets). 엔/달러 환율이 일본 외환당국의 개입 경계선인 **162엔 부근**에 바짝 붙어 있는 만큼, 우에다 가즈오 총재가 2027년 추가 긴축 속도를 얼마나 매파적으로 제시하느냐에 따라 전 자산군 변동성이 크게 출렁일 수 있습니다."
         ],
-        "previousImplication": "영국 CPI 하회 발 DXY 106 돌파 국면에서 오늘 밤 미 소매판매와 BoE·ECB·BoJ 통과 시 강달러 피크아웃 가능성을 점검할 것을 제시함 (12/16 이브닝).",
-        "newCatalyst": "12/16 미 11월 근원 소매판매(주유소 제외 +0.5%) 견조 ➔ 뉴욕 3대 지수 반등 + 미 10년물 4.89%·DXY 106.57 상승 속 오늘 밤 BoE·ECB 슈퍼목요일 개막.",
-        "updatedImplication": "**'소비 견조(+0.5%) + VIX -6% 급락 + 미 10년물 4.89% 5% 미만 억제'**는 위험자산에 꽤 우호적인 골디락스 조합임! 다만 **DXY {{LIVE:dxy}}와 미 10년물 {{LIVE:us10y}}가 5.0% 경계선에 바짝 붙은 상태**이므로, 오늘 밤 **BoE·ECB의 매파/비둘기 톤(추가 인상 종료 시사 여부)**과 내일 **BoJ 1.5% 인상 직후 엔캐리 변동성**을 확인한 뒤 채권·환율 포지션을 조정하는 신중한 리스크 관리가 필수임!",
+        "previousImplication": "미 11월 근원 소매판매 +0.5% 견조 확인 뒤 오늘 밤 BoE·ECB · 내일 BoJ 동시 긴축 리스크 관리를 권고함 (12/17 모닝).",
+        "newCatalyst": "12/17 저녁 BoE(21:00)·ECB(22:15) 직전 DXY 106.23(-0.37%) 하락 전환 & 미 선물 강세 + 내일 BoJ '31년 최고 1.5%'·엔화 162엔 개입 경계 부각.",
+        "updatedImplication": "오늘 밤 **ECB 2.75% 인상 확정과 내일 BoJ 1.5%(31년 최고) 인상**이 연속 단행되면 미국과의 금리차가 좁혀지며 **DXY 106.5 정점 피크아웃 ➔ 유로·엔·원화 강세 전환** 시나리오가 본격 가동될 수 있음! 다만 **BoJ가 예상보다 과격한 매파 발언을 쏟아낼 경우 단기 엔캐리 청산 변동성**이 올 수 있으므로, 오늘 밤과 내일 오후 우에다 기자회견 통과까지는 **레버리지 배제 · 현물 코어 유지** 원칙을 지킬 것!",
         "implicationHistory": [
-            {"time": "12/17 08:00", "text": "🏦 미 11월 주유소 제외 소매판매 +0.5% 견조 ➔ 뉴욕 3대지수 반등 vs 미 10년물 {{LIVE:us10y}}·DXY {{LIVE:dxy}} 재상승! 오늘 밤 BoE·ECB 슈퍼목요일 결전!"}
+            {"time": "12/17 20:00", "text": "⏰ BoE(21:00)·ECB(22:15) 결전 1시간 전! DXY {{LIVE:dxy}}({{LIVE:dxy_chg}}) 숨고르기 & 미 선물 강세 — 내일 BoJ '31년 최고 1.5%'·엔화 162엔 경계!"}
         ],
         "actionPoints": [
-            "오늘 밤 21:00 BoE · 22:15 ECB 결정 및 라가르드 기자회견에서 미 10년물({{LIVE:us10y}}) 5.0% 돌파 여부 및 DXY({{LIVE:dxy}}) 꺾임 체크",
-            "원/달러 {{LIVE:usdkrw}} 고점 권역 추격 환전 자제 — 내일 BoJ(1.5%) 인상 직후 엔화·원화 동반 강세 전환 가능성 주시"
+            "오늘 밤 21:00 BoE(인상 vs 동결 서프라이즈 여부) · 22:15 ECB 라가르드 기자회견서 DXY({{LIVE:dxy}}) 106 하향 돌파 확인",
+            "내일(12/18) 오후 BoJ 1.5% 결정 및 우에다 총재 기자회견 직후 엔/달러(162엔선)·원/달러({{LIVE:usdkrw}}) 동반 하락 여부 점검"
         ],
-        "sources": ["Yahoo Finance 실시간 ^GSPC ({{LIVE:sp500}}) / ^IXIC ({{LIVE:nasdaq}}) / ^DJI ({{LIVE:dow}}) / ^TNX ({{LIVE:us10y}}) / DX-Y.NYB ({{LIVE:dxy}}) / KRW=X ({{LIVE:usdkrw}})", "US Census Bureau / ABA / The Business Journal / CEO Economy / StoneX / BigGo (Dec 16 US Nov retail sales headline 0.0% $748.7B, +6.2% YoY, ex-gas stations +0.5% after -5.3% pump drop; S&P 500 +1.17%, Nasdaq +1.48%, VIX -6%+; Dec 17 BoE 4.25% 74% odds & ECB 2.75% hike, Dec 18 BoJ 1.5% hike)"]
+        "sources": ["Yahoo Finance 실시간 DX-Y.NYB ({{LIVE:dxy}}) / KRW=X ({{LIVE:usdkrw}}) / ^TNX ({{LIVE:us10y}})", "FXStreet / The Guardian / Morningstar / OANDA / Stockopedia / TIOmarkets (Dec 17 BoE 12:00 GMT knife-edge 4.25% vs hold; ECB ~99% priced 25bp hike to 2.75%, 3rd hike of 2026 amid ~3.7% inflation; US futures +0.3~1.3%; Dec 18 BoJ expected to hike +25bp to 31-year high 1.5% with USD/JPY near 162 intervention watch)"]
     },
 
     # ==========================================
-    # 3. 첨단기술 · 우주·SMR·양자·로봇: X-energy·Tract 960MW SMR 2기 구속력 협약 & SpaceX Starship 16차 '더블 캐치' D-3 (agenda_247)
+    # 4. 반도체 · AI: 오늘 밤 '마이크론 Q1 FY27 실적' 결전! 매출 $615억 · GM 86.25% · 옵션 변동폭 ±8~9.8% (agenda_254)
     # ==========================================
     {
-        "id": "agenda_247",
+        "id": "agenda_254",
         "asOfDate": "2026-12-17",
-        "category": "frontier",
-        "categoryLabel": "첨단기술 · 우주 · 로봇 · SMR · 양자",
-        "importance": "HIGH",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "CRITICAL",
         "deltaStatus": "NEW",
-        "deltaLabel": "🛰️ [AI 데이터센터 SMR 1.92GW 빅딜 & SpaceX 사상 첫 '더블 캐치' D-3!] X-energy·Tract 미 서부 AI 데이터센터용 960MW Xe-100 SMR 최대 2기 구속력 협약 체결! SpaceX Starship 16차(12/20) 부스터+우주선 동시 포획 & Starlink V3 24기 탑재 예고!",
-        "title": "[12/17 모닝·우주 & SMR 더블 빅딜!] X-energy·Tract '960MW SMR 2기(1.92GW)' AI 데이터센터 구속력 협약 + SpaceX Starship 16차(12/20) 사상 첫 '더블 캐치' & 양자내성암호(PQC) 전환 가속",
-        "subtitle": "AI 전력 병목을 뚫는 소형모듈원전(SMR) 상용화·차세대 Starlink V3 궤도 대량 배치·NSA 양자보안 지침이 동시에 현실 산업으로 진입!",
-        "chartImage": "assets/charts/agenda_247.svg",
+        "deltaLabel": "💎 [오늘 밤 미 장후 '마이크론(MU) Q1 실적' 결전!] 매출 가이던스 '$615억(컨센서스 $618억)' · 매출총이익률 '86.25%' · EPS '$38.15' · 옵션 예상 변동폭 '±8~9.8%'! 2027 HBM 완판·가격결정력 검증 시 삼성·SK·NVDA·TSMC 연쇄 리레이팅!",
+        "title": "[12/17 이브닝·오늘 밤 마이크론 실적 결전!] 매출 $615억 · 매출총이익률 86.25% · 옵션 ±9.8% 대기! 2027 HBM 가격결정력이 삼성({{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix_per4q}})·TSM({{LIVE:tsm_per1qx4}}) 운명 가른다",
+        "subtitle": "내일 새벽 06:30 KST 실적 콜 — 삼성 HBM 추격 속 86%대 마진 방어 여부와 Q2 가이던스·LPDDR6 엣지 수요가 AI 랠리 지속의 최종 리트머스!",
+        "chartImage": "assets/charts/agenda_254.svg",
         "chartConfig": {
             "type": "infographic",
-            "title": "12/17 4대 차세대 첨단기술(SMR · 우주 · 휴머노이드 · 양자보안) 상용화 이정표",
-            "subtitle": "AI 데이터센터의 전력·통신·물리 자동화·보안 병목을 해결하는 프런티어 기술들이 연말 실전 계약 단계로 도약!",
-            "center_label": "X-energy 1.92GW SMR &\nStarship 16차 '더블 캐치'",
-            "badge_text": "12/17 프런티어 속보",
+            "title": "오늘 밤(12/17 미 장후) 마이크론 Q1 FY27 실적 4대 핵심 관전 포인트",
+            "subtitle": "옵션 시장이 ±8~9.8% 대변동을 예고한 가운데, 글로벌 메모리·AI 반도체 7대 종목의 2027년 실적 신뢰도가 시험대에 오름!",
+            "center_label": "마이크론 Q1 FY27 실적\n매출 $615억 · GM 86.25%",
+            "badge_text": "12/18 새벽 06:30 콜",
             "nodes": [
-                {"title": "X-energy·Tract 'SMR 2기' 구속력 협약", "metric": "960MW Xe-100 × 최대 2기(1.92GW)", "desc": "12/16 공식 발표! 미국 서부 AI 데이터센터 캠퍼스 전용 고온가스로 SMR 배치 협약 체결 — 2026년 글로벌 SMR 시장 $69억 돌파!", "color": "#059669"},
-                {"title": "SpaceX Starship 16차 '더블 캐치' D-3", "metric": "12/20(일) 발사 목표 · Starlink V3 24기", "desc": "15차 상단 첫 포획 성공에 이어 Super Heavy V3 부스터와 상단 우주선 모두 발사탑 로봇팔로 동시 회수하는 역사적 비행 도전!", "color": "#0284c7"},
-                {"title": "휴머노이드 로봇 '공장 실전 배치'", "metric": "시범(파일럿) ➔ 제조·물류 양산 투입", "desc": "UBTECH Walker S2·AgiBot·Agility Digit 등이 제조·물류 현장에 본격 투입되며 Tesla Optimus·Figure AI와 상용화 경쟁 가속!", "color": "#d97706"},
-                {"title": "NSA·글로벌 '양자내성암호(PQC)' 가속", "metric": "12월 보안 지침 갱신 · 선제 이주 권고", "desc": "IBM 모듈형 오류정정 로드맵 진전 속 NSA 및 글로벌 보안기관이 금융·인프라 기업에 양자내성암호 조기 전환을 공식 독려!", "color": "#7c3aed"}
+                {"title": "초대형 실적 눈높이 (Q1 FY27)", "metric": "매출 $615억 · EPS $38.15", "desc": "직전 분기($542.3억) 대비 가파른 연속 성장(월가 컨센서스 $618억)! 옵션 시장은 발표 직후 ±8~9.8% 변동성 반영!", "color": "#059669"},
+                {"title": "마진 하한선 '86.25%' 수성 여부", "metric": "전분기 87.0% vs 삼성 HBM 추격", "desc": "삼성전자의 HBM 진입 확대 속에서 마이크론이 86%대 경이적 매출총이익률(GM) 바닥을 지키느냐가 메모리 가격결정력의 척도!", "color": "#0284c7"},
+                {"title": "2027 HBM 완판 & AI 생태계 직결", "metric": "NVDA·AMD·TSMC CoWoS 동시 검증", "desc": "HBM3e·HBM4 2027년 물량 전량 락인(Lock-in) 확인 시 엔비디아({{LIVE:nvda}})·AMD({{LIVE:amd}})·TSMC({{LIVE:tsm}}) 출하 가시성 직결!", "color": "#7c3aed"},
+                {"title": "하이퍼스케일러 CapEx & Q2 전망", "metric": "구글·앤트로픽 수요 · LPDDR6 확장", "desc": "서버 DRAM·기업용 SSD 및 엣지용 LPDDR6 수요를 담은 Q2 FY27 가이던스가 '고점론 vs 성장 지속' 논쟁에 마침표!", "color": "#d97706"}
             ]
         },
         "keyMetrics": [
-            {"label": "AI 전력 게임체인저 (SMR)", "value": "X-energy · Tract 960MW Xe-100 최대 2기 (총 1.92GW) 구속력 협약", "change": "미국 서부 초대형 AI 데이터센터 전용 무탄소 기저전원 확보 — 원전·전력기기 밸류체인 장기 수주 가시화!"},
-            {"label": "우주항공 역사적 분수령 (D-3)", "value": "SpaceX Starship Flight 16 (12/20 목표 · 예비일 12/21~22)", "change": "부스터+상단 '더블 캐치' 동시 성공 및 Starlink V3 위성 24기 전개 시 우주 발사 단가 혁명 완성!"},
-            {"label": "피지컬 AI & 양자보안(PQC) 상용화", "value": "휴머노이드 제조·물류 실전 투입 + NSA 12월 PQC 전환 가속 지침", "change": "비트코인 양자 이주 논란과 맞물려 2027년 글로벌 보안·방산·양자암호 인프라 투자 본격화!"}
+            {"label": "마이크론 Q1 FY27 가이던스 & 컨센서스", "value": "매출 $615억(±$15억 · 컨센 $618억) / EPS $38.15(±$1.00)", "change": "직전 Q4 FY26($542.3억) 대비 분기 성장 가속 — 옵션 시장 예상 변동폭 ±8.0%~9.8%!"},
+            {"label": "핵심 지표: 매출총이익률(GM) 86.25%", "value": "조정 매출총이익률 86.25% (전분기 87.0% · FY27 수익성 바닥선)", "change": "삼성전자 HBM 경쟁 가세에도 구조적 공급 부족·가격결정력이 유지되는지 판가름할 핵심 숫자!"},
+            {"label": "글로벌 7대 AI·반도체 밸류 비교", "value": "삼성 1Q×4 {{LIVE:samsung_per1qx4}} · SK 4Q {{LIVE:skhynix_per4q}} · NVDA 1Q×4 {{LIVE:nvda_per1qx4}}", "change": "TSMC 1Q×4 {{LIVE:tsm_per1qx4}} · 구글 4Q {{LIVE:google_per4q}} · AMD 1Q×4 {{LIVE:amd_per1qx4}} — K-메모리의 압도적 저평가 재조명 기회!"}
         ],
         "facts": [
-            "12월 16일 차세대 원전 분야에서 초대형 상용화 소식이 전해졌습니다. 소형모듈원전(SMR) 선도기업 **X-energy와 디지털 인프라 개발사 Tract가 미국 서부 데이터센터 캠퍼스에 960MW급 Xe-100 고온가스로 SMR 발전소를 최대 2기(총 1.92GW)까지 배치하기 위한 구속력 있는 전략 파트너십**을 공식 체결했습니다(Morningstar·Business Insider). 글로벌 SMR 시장은 AI 데이터센터 전력 수요 급증에 힘입어 올해 약 69억 달러 규모로 올라서며 2030년대를 향한 핵심 에너지원으로 자리 잡고 있습니다.",
-            "우주 분야에서는 **SpaceX가 이번 주 일요일(12월 20일, 예비일 21~22일) 텍사스 Starbase에서 Starship 16차 시험비행(Flight 16)**을 목표로 최종 카운트다운에 돌입했습니다(SpaceX·Light Reading·India Today). 직전 15차 비행에서 사상 최초로 상단 우주선(Ship) 포획에 성공한 데 이어, 이번 16차 비행에서는 **Super Heavy V3 부스터와 상단 우주선을 모두 발사탑 로봇팔(Mechazilla)로 회수하는 사상 초유의 '더블 캐치(Double Catch)'**를 시도하며 **차세대 Starlink V3 위성 24기**도 궤도에 전개할 예정입니다.",
-            "한편 피지컬 AI·양자 분야에서도 12월 중순 리포트에 따르면 **휴머노이드 로봇(UBTECH Walker S2·AgiBot·Agility Digit 등)이 시범 단계를 넘어 실제 제조·물류 현장 투입**으로 빠르게 넘어가고 있으며(GlobeNewswire), **미국 국가안보국(NSA)과 글로벌 자문사들은 12월 최신 보안 지침을 통해 기업·기관의 양자내성암호(PQC) 조기 전환**을 강력히 권고했습니다(IBM·KPMG)."
+            "오늘 밤(**12월 17일 미국 정규장 마감 후**, 컨퍼런스콜 미 동부 16:30 / 한국시간 내일 새벽 06:30) 글로벌 메모리·AI 반도체의 풍향계인 **마이크론 테크놀로지(MU)가 FY2027 1분기 실적**을 발표합니다(Admiral Markets·Micron·TradingKey). 마이크론이 앞서 제시한 가이던스는 **매출 615억 달러(±15억 달러, 월가 컨센서스 약 618억 달러 · 직전 분기 542.3억 달러 대비 대폭 성장)**, **조정 매출총이익률(GM) 86.25%**, **비GAAP EPS 38.15달러(±1.00달러)**입니다(HeyGoTrade·INDmoney).",
+            "옵션 시장이 실적 직후 **±8%에서 최대 9.8%의 큰 주가 변동**을 가격에 반영할 정도로 이번 발표의 파급력은 막대합니다. 특히 마이크론의 **HBM3e·HBM4 2027년 공급 물량 완전 잠금(Lock-in) 여부와 86.25% 매출총이익률 수성**은 **삼성전자({{LIVE:samsung}})**의 HBM 추격에도 메모리 업황의 구조적 공급 부족과 초고수익성이 흔들리지 않음을 입증하는 핵심 증거가 됩니다.",
+            "나아가 마이크론의 서버 DRAM·기업용 SSD·차세대 엣지용 **LPDDR6** 수요 전망 및 **FY2027 2분기 가이던스**는 **구글({{LIVE:google}})·앤트로픽({{LIVE:anthropic}})** 등 빅테크의 2027년 AI 설비투자 지속성뿐 아니라 **엔비디아({{LIVE:nvda}})·AMD({{LIVE:amd}})·TSMC({{LIVE:tsm}}) CoWoS 패키징** 출하 속도를 한꺼번에 검증하는 바로미터가 될 전망입니다(Markets.com)."
         ],
-        "previousImplication": "한국 기재부의 SMR·양자 'SEED' 메가프로젝트 가속과 비트코인 양자내성 업그레이드 논의를 주목함 (12/16 이브닝).",
-        "newCatalyst": "12/16 X-energy·Tract 미 서부 AI 데이터센터용 960MW SMR 2기(1.92GW) 구속력 협약 + 12/20 SpaceX Starship 16차 '더블 캐치' & Starlink V3 24기 예고 + NSA 12월 PQC 가속 지침.",
-        "updatedImplication": "**'AI 반도체(1막) ➔ 데이터센터 전력 SMR(2막) ➔ 우주 궤도 통신·피지컬 AI·양자보안(3막)'**으로 메가트렌드가 정확히 이어지고 있음! 특히 **X-energy의 1.92GW 구속력 협약**은 SMR이 구호에서 실제 AI 데이터센터 계약으로 넘어왔음을 보여주는 결정적 증거이므로, **한국 원전·SMR 주기기·전력기기(변압기) 및 글로벌 우주·양자보안 코어 밸류체인**을 2027년 핵심 성장 위성 자산으로 추적할 것!",
+        "previousImplication": "간밤 SOX +5.99%·애플-마이크론 $85억 계약으로 AI 공포가 반전된 가운데 오늘 밤 마이크론 실적으로 메모리 랠리 지속 여부를 검증할 것을 권고함 (12/17 모닝).",
+        "newCatalyst": "12/17 장후 마이크론 Q1 FY27 실적 D-Day(매출 $615억·GM 86.25%·EPS $38.15·옵션 ±9.8%) 및 2027 HBM 락인·Q2 가이던스 발표 임박.",
+        "updatedImplication": "오늘 밤 마이크론이 **'매출 $615억+ · GM 86%대 수성 · 2027 HBM 완판 · Q2 추가 성장'** 4박자를 확인시켜 주는 순간, 전 세계에서 **1Q×4 {{LIVE:samsung_per1qx4}}(삼성전자) · 4Q {{LIVE:skhynix_per4q}}(SK하이닉스)**라는 믿기 힘든 3~5배대 PER에 방치된 K-메모리 투톱으로 외국인의 10거래일 매도가 순매수로 단숨에 뒤집힐 강력한 명분이 생김! 내일 아침 **마이크론 Q2 가이던스와 GM 수치**를 최우선으로 확인할 것!",
         "implicationHistory": [
-            {"time": "12/17 08:00", "text": "🛰️ X-energy·Tract 미 서부 데이터센터용 1.92GW SMR 구속력 협약 + 12/20 SpaceX Starship 16차 '더블 캐치' D-3!"}
+            {"time": "12/17 20:00", "text": "💎 오늘 밤 미 장후 마이크론 Q1 실적 결전! 매출 $615억 · GM 86.25% · 옵션 ±9.8% — K-메모리·TSMC·NVDA 2027 리레이팅 시험대!"}
         ],
         "actionPoints": [
-            "X-energy 1.92GW SMR 협약 수혜가 연결되는 한·미 원전 주기기·SMR·초고압 전력기기 밸류체인 조정 시 분할 관심",
-            "12월 20일(일) SpaceX Starship 16차 '더블 캐치' 및 Starlink V3 24기 전개 성공 여부 실시간 체크"
+            "내일 아침(12/18 모닝) 마이크론 Q1 실제 매출·GM 86.25% 수성 여부·Q2 가이던스 및 2027 HBM 계약 발언 최우선 확인",
+            "실적 서프라이즈 시 내일 한국장 외국인 수급 반전과 삼성({{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix_per4q}}) 추세 돌파 점검"
         ],
-        "sources": ["Morningstar / Business Insider (Dec 16 X-energy & Tract binding strategic partnership for up to two 960MW Xe-100 SMR plants powering western US data centers; ~$6.9B 2026 global SMR market)", "SpaceX / Light Reading / India Today (Dec 20 target for Starship Flight 16 historic Super Heavy V3 + Ship double catch & 24 Starlink V3 satellites)", "GlobeNewswire / IBM / KPMG (Mid-Dec 2026 commercial humanoid deployments scaling from pilot to enterprise; NSA & advisory Dec 2026 post-quantum cryptography acceleration guidance)"]
+        "sources": ["Yahoo Finance/CNBC/Naver 실시간 NVDA ({{LIVE:nvda}}) / TSM ({{LIVE:tsm}}) / GOOGL ({{LIVE:google}}) / AMD ({{LIVE:amd}}) / ANT ({{LIVE:anthropic}}) / 삼성전자 ({{LIVE:samsung}}) / SK하이닉스 ({{LIVE:skhynix}})", "Admiral Markets / HeyGoTrade / INDmoney / TradingKey / Micron / Markets.com (Dec 17 after-close Micron Q1 FY27 earnings preview: rev guide $61.5B ±$1.5B vs $61.8B est, GM 86.25%, Non-GAAP EPS $38.15, options-implied move 8-9.8%, 2027 HBM allocation & LPDDR6/Q2 outlook)"]
     },
 
     # ==========================================
-    # 4. 지정학 · 원자재 · 금: WTI $78.72(+3.47%) 급반등! 바스라·호르무즈 유조선 피격 + API 재고 -143만 배럴 vs 금 $3,676(-1.65%) (agenda_248)
+    # 5. 금 · 지정학 · 원자재: 구리 $5.46(+4.49%) 폭등 & 금 $3,696(+1.59%) $3,700 턱밑 반격! 호르무즈 유조선 화재·사우디 미사일 요격 (agenda_255)
     # ==========================================
     {
-        "id": "agenda_248",
+        "id": "agenda_255",
         "asOfDate": "2026-12-17",
-        "category": "geopolitics",
-        "categoryLabel": "전쟁 · 지정학 · 원자재 · 금",
+        "category": "gold",
+        "categoryLabel": "금($/oz) · 지정학 · 원자재",
         "importance": "HIGH",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "🛢️ [WTI 원유 {{LIVE:wti}}({{LIVE:wti_chg}}) 급반등!] 이라크 바스라·호르무즈 동부 유조선 드론/기뢰 피격 + 미 API 원유재고 -143만 배럴 깜짝 감소 ➔ 유가·구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 동반 랠리! vs 강달러(DXY {{LIVE:dxy}})에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 약세 지속!",
-        "title": "[12/17 모닝·WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 급반등!] 바스라·호르무즈 유조선 피격 + API 재고 '-143만 배럴' 쇼크! 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 강세 vs 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 강달러 압박",
-        "subtitle": "4개월 저점(WTI $76 하회)에서 페르시아만 해상 공격과 러 정유설비 타격이 전쟁 프리미엄 재점화… 금은 원/달러 1,354원이 방어!",
-        "chartImage": "assets/charts/agenda_248.svg",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🥇 [금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,700 턱밑 반격 & 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 폭등!] 호르무즈 유조선 화재·이라크 바스라 연료시설 드론·사우디 상공 순항미사일 요격에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) $80 육박(브렌트 $88~89) + 달러 숨고르기에 금·구리 동반 랠리!",
+        "title": "[12/17 이브닝·금 {{LIVE:gold}}({{LIVE:gold_chg}}) 반격 & 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI {{LIVE:wti}} $80 육박! 달러 약세 전환 속 실물자산 동반 랠리",
+        "subtitle": "어제 $3,671 눌림 하루 만에 $3,700 문턱까지 V자 회복한 금… 중동 확전·AI 인프라 구리 수요가 원자재 전반에 불을 지펴!",
+        "chartImage": "assets/charts/agenda_255.svg",
         "chartConfig": {
             "type": "line",
-            "liveChartSymbol": "wti",
-            "title": "WTI 국제 유가($/배럴) 최근 10거래일 실시간 추이 ({{LIVE:wti}})",
-            "subtitle": "실시간 API 연동 차트 · 바스라·호르무즈 유조선 피격 및 API 원유재고 -143만 배럴 깜짝 감소에 {{LIVE:wti}}({{LIVE:wti_chg}}) 반등!",
+            "liveChartSymbol": "gold",
+            "title": "국제 금 선물($/oz) 최근 10거래일 실시간 추이 ({{LIVE:gold}})",
+            "subtitle": "실시간 API 연동 차트 · 중동 지정학 격화와 DXY {{LIVE:dxy}} 숨고르기에 {{LIVE:gold}}({{LIVE:gold_chg}})로 $3,700선 회복 임박!",
             "labels": ["12/04", "12/07", "12/08", "12/09", "12/10", "12/11", "12/14", "12/15", "12/16", "12/17"],
-            "values": [81.4, 80.8, 82.1, 80.5, 79.2, 78.0, 76.9, 76.1, 76.8, 78.72],
+            "values": [3780.0, 3765.0, 3772.0, 3758.0, 3746.0, 3743.7, 3686.5, 3724.9, 3671.2, 3696.8],
             "unit": "$",
-            "color": "#ea580c",
-            "benchmark_val": 80.0,
-            "benchmark_label": "인플레 경계선 $80",
-            "badge_text": "LIVE {{LIVE:wti}}"
+            "color": "#d97706",
+            "benchmark_val": 3700.0,
+            "benchmark_label": "핵심 돌파선 $3,700",
+            "badge_text": "LIVE {{LIVE:gold}}"
         },
         "keyMetrics": [
-            {"label": "국제 유가 급반등 (WTI)", "value": "{{LIVE:wti}} ({{LIVE:wti_chg}})", "change": "주초 4개월 저점($76 하회)에서 이라크 바스라·호르무즈 유조선 피격 + API 재고 -143만 배럴로 단숨에 $78대 후반 회복!"},
-            {"label": "산업금속·전쟁 리스크 겹침", "value": "구리 {{LIVE:copper}}({{LIVE:copper_chg}}) · 러 정유 가동률 수십년 최저", "change": "우크라이나 드론의 러 정유·수출 인프라 타격 지속 vs IEA/EIA 2027년 공급과잉 전망이 $80 상단 제약!"},
-            {"label": "국제 금($/oz) vs 원화 환율 헤지", "value": "국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) / 원/달러 {{LIVE:usdkrw}}({{LIVE:usdkrw_chg}})", "change": "DXY {{LIVE:dxy}}·미 10년물 {{LIVE:us10y}} 상승에 달러 금값은 $3,670대 횡보, 단 원/달러 급등이 국내 금 자산 방어 지속!"}
+            {"label": "국제 금 선물 V자 반격", "value": "{{LIVE:gold}} ({{LIVE:gold_chg}})", "change": "어제 $3,671 눌림에서 하루 만에 +1.59% 반등하며 $3,700 저항선 턱밑까지 단숨에 회복!"},
+            {"label": "구리 폭등 & 원자재 랠리", "value": "구리 {{LIVE:copper}}({{LIVE:copper_chg}}) / WTI {{LIVE:wti}}({{LIVE:wti_chg}})", "change": "유럽·글로벌 산업금속 광산주 +3%+ 동반 강세 · 브렌트유 $88~$89선 회복하며 에너지·금속 전면 상승!"},
+            {"label": "중동 호르무즈·사우디 군사 충돌 격화", "value": "호르무즈 유조선 화재 · 바스라 연료시설 드론 · 사우디 순항미사일 요격", "change": "미 상원 전쟁권한·예산 제한 논쟁 속 페르시아만 해상 수송·방산 리스크 프리미엄 재확대!"}
         ],
         "facts": [
-            "주초 2027년 글로벌 공급과잉 우려로 4개월 저점(76달러 하회)까지 밀렸던 **WTI 국제 유가가 간밤 {{LIVE:wti}}({{LIVE:wti_chg}})**로 강하게 반등했습니다(AA·Nasdaq·Buttondown). 가장 큰 기폭제는 중동 페르시아만의 물리적 충돌 소식이었습니다. **이라크 남부 바스라(Basra) 정박지 인근과 호르무즈 해협 동부 해역에서 유조선이 드론·기뢰 공격**을 받았다는 보도가 전해지며 핵심 원유 수송로 봉쇄 우려가 다시 고개를 들었습니다.",
-            "수급 데이터도 유가 반등에 불을 지폈습니다. **미국석유협회(API) 주간 원유재고가 시장의 증가 예상을 깨고 143만 배럴 깜짝 감소**한 것으로 집계되며 공식 EIA 재고 발표를 앞두고 저가 매수세를 유입시켰습니다. 동시에 **우크라이나의 대러 정유·수출 인프라 드론 타격**이 이어지며 러시아 정유 가동률이 수십 년 만의 최저권에 머물러 있는 점도 하단을 받쳤습니다(IEA).",
-            "다만 IEA·EIA의 **2027년 구조적 공급과잉 경고**와 중국 정제마진 둔화가 80달러 상단을 여전히 누르고 있습니다. 한편 **구리 선물은 AI 데이터센터·전력망 수요에 힘입어 {{LIVE:copper}}({{LIVE:copper_chg}})**로 강세를 이어갔고, **국제 금 선물은 강달러(DXY {{LIVE:dxy}})와 미 10년물({{LIVE:us10y}}) 상승 압박으로 {{LIVE:gold}}({{LIVE:gold_chg}})**에 머물렀습니다."
+            "12월 17일 저녁 **국제 금 선물이 {{LIVE:gold_chg}} 반등한 {{LIVE:gold}}**로 하루 만에 온스당 3,700달러 돌파를 눈앞에 두게 됐습니다(FXStreet). 오늘 밤 BoE·ECB 결정을 앞두고 달러인덱스(DXY)가 **{{LIVE:dxy}}({{LIVE:dxy_chg}})**로 숨고르기에 들어간 데다 중동 지정학 위기가 다시 격화되면서 안전자산 매수세가 재유입됐습니다.",
+            "중동 전선에서는 **호르무즈 해협 일대 유조선 추가 피격 및 화재, 이라크 바스라항 연료 선적 시설 드론 타격, 사우디아라비아 상공 순항미사일 요격** 소식이 잇따르며 해상 수송로 위협이 커졌습니다(Mettis Global·AA). 이에 **브렌트유가 배럴당 88~89달러대**, **WTI가 {{LIVE:wti}}({{LIVE:wti_chg}})**로 80달러 문턱까지 바짝 올라섰습니다(단 2027년 공급과잉 전망과 미 상원의 전쟁권한 논쟁이 상단을 일부 제어 중).",
+            "산업금속 시장의 열기는 더욱 뜨겁습니다. 글로벌 반도체·AI 인프라 투자 기대감과 공급망 지정학 리스크가 맞물리며 **구리 선물이 {{LIVE:copper}}({{LIVE:copper_chg}})**로 급등했고, 유럽·글로벌 산업금속 광산주도 3% 이상 동반 랠리를 펼쳤습니다(Euronext)."
         ],
-        "previousImplication": "트럼프-시진핑 만찬 유화 기류 속 구리·WTI 반등과 DXY 급등에 따른 금 눌림(원/달러 헤지)을 점검함 (12/16 이브닝).",
-        "newCatalyst": "12/16 바스라·호르무즈 유조선 드론/기뢰 피격 + API 원유재고 -143만 배럴 깜짝 감소 ➔ WTI +3.47%($78.72) 반등 · 구리 +1.78%($5.34) · 금 -1.65%($3,676.5).",
-        "updatedImplication": "**WTI {{LIVE:wti}} 반등이 80달러를 뚫느냐 마느냐**가 미 10년물 국채금리({{LIVE:us10y}}) 5% 돌파 여부를 가를 숨은 변수임! 중동 해상 리스크로 유가가 단기 튀었으나 2027년 공급과잉 전망으로 $80 중반 돌파는 쉽지 않으므로 **에너지주 추격보다 구리({{LIVE:copper}})·방산·전력 인프라 비중 유지**가 유리하며, **국제 금 {{LIVE:gold}}($3,670대)**은 오늘 밤 BoE·ECB 통과 후 강달러 진정 시 재반등할 저점 분할 구간으로 유지할 것!",
+        "previousImplication": "바스라·호르무즈 유조선 피격 발 WTI 반등 속 금 $3,670대 분할 매수·구리 및 방산 비중 유지를 권고함 (12/17 모닝).",
+        "newCatalyst": "12/17 호르무즈 유조선 화재·사우디 순항미사일 요격 격화 + DXY 숨고르기 ➔ 금 +1.59%($3,696.8) V자 반격 · 구리 +4.49%($5.46) 폭등 · WTI $79.34.",
+        "updatedImplication": "어제 $3,670대 조정은 정확히 하루짜리 강달러 과열 해프닝으로 끝나고 **국제 금({{LIVE:gold}})이 즉각 $3,700 턱밑까지 되돌림!** 아울러 **구리({{LIVE:copper}}, {{LIVE:copper_chg}})**의 폭발적 강세는 'AI 데이터센터·전력망 증설 + 중남미·지정학 공급 긴장'이 실물 원자재 가격에 본격 반영되고 있음을 입증함! **KRX 금현물 코어 보유 유지 + 구리·전력기기·K-방산(중동 미사일 요격전) 위성 비중**이 지금 매크로 환경의 최적 방패임!",
         "implicationHistory": [
-            {"time": "12/17 08:00", "text": "🛢️ 바스라·호르무즈 유조선 피격 + API 재고 -143만 배럴에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 급반등! 구리 {{LIVE:copper}} 강세 vs 금 {{LIVE:gold}} 강달러 압박!"}
+            {"time": "12/17 20:00", "text": "🥇 금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,700 턱밑 반격 & 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 폭등! 호르무즈 화재·사우디 미사일 요격에 WTI {{LIVE:wti}} $80 육박!"}
         ],
         "actionPoints": [
-            "오늘 밤 발표될 미국 공식 EIA 주간 원유재고 및 페르시아만 유조선 후속 소식으로 WTI({{LIVE:wti}}) $80 돌파 여부 모니터링",
-            "국제 금({{LIVE:gold}})은 원/달러({{LIVE:usdkrw}}) 자연 헤지 작동 중 — KRX 금현물 기존 보유 유지 및 BoE·ECB 직후 변동성 분할 대응"
+            "오늘 밤 BoE·ECB 통과 후 DXY 106 하향 시 국제 금({{LIVE:gold}})의 $3,700 안착 확인 — KRX 금현물 보유 유지",
+            "구리({{LIVE:copper}}) 급등 및 사우디 미사일 요격(중동 방공 수요)에 연동된 K-방산·전력망·구리 관련주 관심 유지"
         ],
-        "sources": ["Yahoo Finance 실시간 CL=F ({{LIVE:wti}}) / HG=F ({{LIVE:copper}}) / GC=F ({{LIVE:gold}}) / DX-Y.NYB ({{LIVE:dxy}})", "Anadolu Agency(aa.com.tr) / Nasdaq / Buttondown / IEA / Commoplast (Dec 16 oil tanker drone/mine attack near Basra Iraq & eastern Strait of Hormuz; API surprise -1.43M bbl crude draw; Ukrainian strikes keeping Russian refinery runs near multi-decade lows vs 2027 surplus outlook)"]
+        "sources": ["Yahoo Finance 실시간 GC=F ({{LIVE:gold}}) / HG=F ({{LIVE:copper}}) / CL=F ({{LIVE:wti}}) / DX-Y.NYB ({{LIVE:dxy}})", "Mettis Global / FXStreet / Euronext / AA / Investing.com (Dec 17 fresh tanker attacks & fires in Strait of Hormuz, Basra fuel-loading drone strike, intercepted cruise missiles over Saudi Arabia; Brent $88-89, WTI near $79-80; industrial metal shares +3%+ & copper surge; gold rebounding near $3,700 on softer DXY)"]
     },
 
     # ==========================================
-    # 5. 비트코인 95%+: 미 현물 ETF 4~5일 연속 '-$7.8억' 순유출 & $44K 하회 공방 vs 코인베이스 미 주식·ETF 무기한 선물 57종 출시! (agenda_249)
+    # 6. 비트코인 95%+: $45,465 · 6,110만원(+2.57%) 6,000만 전격 탈환! 기술주 랠리·달러 약세 속 반격 vs 공포지수·G7 긴축 경계 (agenda_256)
     # ==========================================
     {
-        "id": "agenda_249",
+        "id": "agenda_256",
         "asOfDate": "2026-12-17",
         "category": "crypto",
         "categoryLabel": "비트코인 95%+",
         "importance": "HIGH",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "📉 [미 비트코인 현물 ETF 4~5일 연속 '-$7.8억' 유출!] 나스닥 +1.48%·SOX +5.99% 폭등에도 IBIT·FBTC 이탈에 비트코인 {{LIVE:btc}}({{LIVE:btc_usd}}) $44K 아래 발목! vs 코인베이스 미국 주식·ETF 무기한 선물 57종(SPY·QQQ) 전격 출시!",
-        "title": "[12/17 모닝·BTC ETF '-$7.8억' 연속 유출!] 나스닥·반도체 폭등서 소외된 비트코인 {{LIVE:btc}}({{LIVE:btc_usd}}) $44K 하회 공방! vs 코인베이스 'SPY·QQQ 등 미 주식 무기한 선물 57종' 론칭",
-        "subtitle": "블랙록 IBIT·피델리티 FBTC 연말 환매로 12월 초 유입분 거의 반납… 단 거래소 인프라는 월가 주식과 24시간 융합 가속!",
-        "chartImage": "assets/charts/agenda_249.svg",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "⚡ [비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,100만원 & $45K 전격 탈환!] 주중 저점($42,500대) 딛고 기술주 폭등·DXY 숨고르기에 강한 V자 반격! 단 시장 심리는 여전히 '극단 공포' & BoE·ECB·BoJ 유동성 시험대 대기!",
+        "title": "[12/17 이브닝·비트코인 {{LIVE:btc}}({{LIVE:btc_usd}}) 6,100만원 탈환!] $42.5K 저점 딛고 {{LIVE:btc_chg}} V자 반격! 기술주 훈풍·달러 약세 합작 vs 여전히 '극단 공포' & G7 중앙은행 경계",
+        "subtitle": "오전까지 $44K 아래 묶여 있던 비트코인이 유럽장 들어 단숨에 $45,400대 회복… 연말 ETF 순유입 전환 여부가 진짜 분수령!",
+        "chartImage": "assets/charts/agenda_256.svg",
         "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
-            "title": "비트코인(BTC-KRW, 만원) 최근 10거래일 실시간 추이 ({{LIVE:btc}})",
-            "subtitle": "실시간 API 연동 차트 · 미 현물 ETF -$7.8억 연속 순유출 여파에 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만원 하회 횡보!",
+            "title": "비트코인(BTC-KRW, 만원) 6,100만원 탈환 실시간 추이 ({{LIVE:btc}})",
+            "subtitle": "실시간 API 연동 차트 · $42,500대 저점 확인 후 기술주 훈풍과 DXY 하락에 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 급반등!",
             "labels": ["12/08", "12/09", "12/10", "12/11", "12/12", "12/13", "12/14", "12/15", "12/16", "12/17"],
-            "values": [6410, 6390, 6220, 6259, 6315, 6326, 6214, 6088, 5929, 5944],
+            "values": [6410, 6390, 6220, 6259, 6315, 6326, 6214, 6088, 5929, 6110],
             "unit": "만원",
-            "color": "#e11d48",
+            "color": "#059669",
             "benchmark_val": 6000.0,
-            "benchmark_label": "단기 회복선 6,000만원",
+            "benchmark_label": "재탈환 지지선 6,000만원",
             "badge_text": "LIVE {{LIVE:btc}}"
         },
         "keyMetrics": [
-            {"label": "비트코인 실시간 시세 (증시 디커플링)", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "간밤 SOX +5.99%·나스닥 +1.48% 급등에도 달러 $44,000·원화 6,000만원 문턱서 기관 수급에 발목!"},
-            {"label": "미 현물 BTC ETF 4~5거래일 연속 순유출", "value": "누적 약 -$7.78억 ~ -$7.82억 이탈 (단일일 IBIT·FBTC -$2.52억)", "change": "블랙록 IBIT·피델리티 FBTC가 환매를 주도하며 12월 초 반짝 기관 유입분을 사실상 전액 반납!"},
-            {"label": "코인베이스 월가 침투 (무기한 선물 57종)", "value": "SPY·QQQ 등 미국 전통 주식·ETF 연동 무기한 선물(Perps) 출시", "change": "크립토 고유 상품인 무기한 선물을 미국 규제권 내 주류 주식시장으로 확장하는 구조적 마일스톤!"}
+            {"label": "비트코인 실시간 시세 (6,100만 탈환)", "value": "{{LIVE:btc}} ({{LIVE:btc_chg}} · {{LIVE:btc_usd}})", "change": "주중 저점($42,500대)과 오전 5,951만원에서 하루 만에 $45,400대·6,100만원선 위로 강한 반격!"},
+            {"label": "반등 배경 (하이베타 위험자산 성격)", "value": "글로벌 반도체·기술주 랠리 + 미·중 칩 협력 기대 + DXY {{LIVE:dxy_chg}}", "change": "지정학 안전자산('디지털 금')보다 글로벌 유동성·기술주 투심에 연동되는 '하이베타 탄광 속 카나리아' 성격 뚜렷!"},
+            {"label": "남은 관문 (안착 조건)", "value": "공포탐욕지수 여전히 '극단 공포' · 오늘 밤 BoE/ECB · 내일 BoJ", "change": "4~5거래일 연속 빠져나간 미국 현물 ETF(IBIT·FBTC) 자금이 순유입으로 돌아서야 $48K+ 추세 복귀 가능!"}
         ],
         "facts": [
-            "간밤 뉴욕 기술주와 반도체가 폭발적으로 반등했지만 **비트코인은 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 여전히 44,000달러와 원화 6,000만 원 아래에 묶여 있습니다(Cointelegraph·Motley Fool). 발목을 잡은 핵심 원인은 기관 자금 이탈입니다. **미국 비트코인 현물 ETF는 4~5거래일 연속 순유출을 기록하며 약 7억 7,800만~7억 8,200만 달러**가 빠져나가 12월 초 반짝 유입분을 거의 모두 지웠습니다(The Defiant).",
-            "특히 최근 단일 거래일에서만 **블랙록 IBIT와 피델리티 FBTC 등 대형 ETF에서 2억 5,200만 달러가 동반 이탈**하는 등 연준의 최근 금리 인상, 추가 긴축 경계, 오늘~내일 이어지는 BoE·ECB·BoJ 금리 결정을 앞두고 기관들이 가장 먼저 크립토 비중을 덜어내는 패턴이 뚜렷합니다(Bitcoin.com).",
-            "다만 가격 약세와 별개로 크립토 금융 인프라의 월가 융합은 속도를 내고 있습니다. **코인베이스 파생상품 거래소는 미국 시장에 S&P500(SPY)·나스닥100(QQQ) 등 미국 주류 주식 및 ETF와 연동된 57종의 무기한 선물(Perpetual Futures)을 전격 출시**하며 전통 금융과 24시간 크립토 트레이딩의 경계를 허물었습니다(ETF Express)."
+            "오전까지 5,950만 원대(43,800달러)에 머물며 뉴욕 증시 랠리에서 소외됐던 **비트코인이 12월 17일 저녁 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})**로 힘차게 반등하며 하루 만에 6,100만 원선과 45,000달러 고지를 동시에 탈환했습니다(Cointelegraph·Crypto-Economy).",
+            "주중 장중 저점(약 42,500달러대)에서 빠르게 반격한 배경에는 **글로벌 반도체·AI 기술주 폭등과 미·중 반도체 협력 기대감, 그리고 BoE·ECB 결정을 앞둔 달러인덱스({{LIVE:dxy}}, {{LIVE:dxy_chg}}) 숨고르기**가 맞물려 작용했습니다. 최근 비트코인은 중동 전쟁 국면의 즉각적 안전자산('디지털 금')보다는 **글로벌 유동성과 기술주 리스크 선호를 가장 민감하게 선행하는 하이베타 자산**으로 움직이고 있습니다(FXStreet·SBS).",
+            "다만 외신들은 이번 반등에도 **가상자산 시장 심리가 여전히 '극단적 공포' 영역**에 머물러 있으며, 최근 4~5일간 이어진 대규모 현물 ETF 순유출과 오늘~내일 G7 중앙은행(BoE·ECB·BoJ)의 동시 긴축 결정이 유동성 시험대로 남아 있어 단기 변동성 재확대 가능성을 경고하고 있습니다(BeInCrypto·Weex)."
         ],
-        "previousImplication": "BTC 6,000만원 재이탈과 2011년 휴면 지갑 이동·양자 전환 딜레마 속 12월 초 저점($40,860)까지 열어둔 초보수 분할을 권고함 (12/16 이브닝).",
-        "newCatalyst": "12/16~17 미 현물 BTC ETF 4~5일 연속 -$7.8억 순유출(IBIT·FBTC 주도)로 증시 랠리서 소외 + 코인베이스 미국 주식·ETF 무기한 선물 57종 출시.",
-        "updatedImplication": "**'나스닥 +1.48%·SOX +5.99% 날에도 비트코인만 {{LIVE:btc}}({{LIVE:btc_usd}}) 제자리'**라는 사실이 현재 크립토 약세의 본질(**연말 기관 ETF 절세·위험축소 매도 + G7 긴축 경계 + 양자 이주 불확실성**)을 정확히 보여줌! IBIT·FBTC의 연속 순유출 행진이 순유입으로 돌아서는 날이 진짜 추세 전환점이므로, **그 전까지는 5,500만~6,000만 원 구간에서 현물 극소액 적립만 유지하고 알트코인·레버리지는 일절 배제**할 것!",
+        "previousImplication": "미 현물 BTC ETF 4~5일 연속 -$7.8억 유출로 증시 랠리서 소외된 국면에서 IBIT·FBTC 수급 반전 확인 전까지 소액 현물 분할만 허용할 것을 권고함 (12/17 모닝).",
+        "newCatalyst": "12/17 저녁 비트코인 $42,500대 저점 딛고 $45,465 · 6,110만원(+2.57%) V자 탈환 vs 공포지수 극단 공포·G7 긴축 경계 잔존.",
+        "updatedImplication": "**5,900만 원대($42.5K~$43.8K) 하단에서 반발 매수가 매우 빠르게 유입되며 6,000만 원선을 하루 만에 되찾은 점은 분명한 긍정 신호!** 다만 오늘 밤 ECB(2.75%)·내일 BoJ(1.5%) 직후 엔캐리 흔들림이 나오면 다시 6,000만 원선 테스트가 나올 수 있으므로, **지금 +2.5% 반등에 FOMO 추격 매수하지 말고 기존 현물 보유 유지 + 미국 현물 ETF 일간 순유입 전환 및 내일 BoJ 통과 확인 후 다음 분할 집행**이 정석임!",
         "implicationHistory": [
-            {"time": "12/17 08:00", "text": "📉 미 현물 BTC ETF 4~5일 연속 -$7.8억 유출에 증시 폭등서 소외({{LIVE:btc}} · {{LIVE:btc_usd}})! 코인베이스는 미 주식·ETF 무기한 선물 57종 출시!"}
+            {"time": "12/17 20:00", "text": "⚡ 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,100만원·$45K 전격 탈환! 기술주 랠리·DXY 숨고르기 합작 — 내일 BoJ·ETF 수급 전환 최종 체크!"}
         ],
         "actionPoints": [
-            "블랙록 IBIT·피델리티 FBTC 일간 순유출(-$7.8억 누적)이 순유입으로 반전되는지 매일 수급 확인 전까지 공격적 추격 금지",
-            "비트코인 95%+ 현물 비중 원칙 고수 — 5,500만~6,000만 원 구간 소액 시간 분산만 허용"
+            "6,100만원(+2.5%대) 단기 반등 추격 금지 — 오늘 밤 BoE/ECB 및 내일 BoJ(1.5%) 통과 시 6,000만원 안착 여부 확인",
+            "미국 현물 BTC ETF(IBIT·FBTC) 일간 순유입 반전 시점 확인 전까지 비트코인 95%+ 현물·무레버리지 원칙 고수"
         ],
-        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) / BTC-USD ({{LIVE:btc_usd}})", "Motley Fool / Cointelegraph / The Defiant / Bitcoin.com / ETF Express (Dec 16-17 US spot Bitcoin ETFs 4-5 day losing streak totaling ~$778M-$782M led by BlackRock IBIT & Fidelity FBTC; BTC pinned below $44K; Coinbase launches 57 US equity & ETF perpetual futures including SPY & QQQ)"]
-    },
-
-    # ==========================================
-    # 6. 한국 증시 & 부동산 D-Day: K-반도체 SOX +5.99% 훈풍 개장 + 오늘 '디에이치 반포124' 공고 공개 & 12/31 토허제 연장 기로 (agenda_250)
-    # ==========================================
-    {
-        "id": "agenda_250",
-        "asOfDate": "2026-12-17",
-        "category": "equities",
-        "categoryLabel": "한·미 증시 · 부동산 · 정책",
-        "importance": "HIGH",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🇰🇷 [12/17 한국장 개장 & 부동산 D-Day!] 간밤 SOX +5.99%·애플-마이크론 $85억 훈풍에 삼성({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}}) 반격 시도! 부동산은 오늘 '디에이치 반포124' 모집공고 공개 · 12/31 토허제 기한 D-14 · 집단대출 주담대 증가!",
-        "title": "[12/17 모닝·K-반도체 반격 & '반포124' 공고 D-Day!] 간밤 SOX {{LIVE:sox_chg}}·애플-마이크론 $85억 훈풍 속 코스피({{LIVE:kospi}}) 상승 시도 vs 오늘 반포124 공고·12/31 토허제 기한 D-14",
-        "subtitle": "외국인 9거래일 매도 사슬 끊어낼 절호의 기회! 부동산은 분양·입주 집단대출로 주담대 잔액·금리 동시 상승 압박!",
-        "chartImage": "assets/charts/agenda_250.svg",
-        "chartConfig": {
-            "type": "infographic",
-            "title": "12/17(목) 한국 증시 개장 핵심 변수 & 연말 부동산 2대 관전 포인트",
-            "subtitle": "글로벌 반도체 +5.99% 폭발이 5,000선 바닥을 다진 코스피의 추세 반전을 시험하는 날, 부동산은 반포124 공고와 12/31 토허제 분수령!",
-            "center_label": "12/17 한국장(SOX +5.99%) &\n반포124 공고 · 토허제 D-14",
-            "badge_text": "12/17 개장·부동산 체크",
-            "nodes": [
-                {"title": "K-반도체 훈풍 (삼성·SK 초저평가)", "metric": "삼성 1Q×4 {{LIVE:samsung_per1qx4}} · SK 4Q {{LIVE:skhynix_per4q}}", "desc": "간밤 SOX +5.99% · AMD +9.30% · 애플-마이크론 $85억 메모리 계약! 어제 4,860➔5,039 V자 반전 뒤 외국인 순매수 전환 여부가 핵심!", "color": "#059669"},
-                {"title": "환율·마이크론·BoE/ECB 3대 체크", "metric": "원/달러 {{LIVE:usdkrw}} · 오늘 밤 마이크론", "desc": "역외 환율이 1,354원대로 높아 장중 외국인 수급과 오늘 밤 BoE·ECB·마이크론 Q1 실적 통과가 5,200선 안착의 관건!", "color": "#0284c7"},
-                {"title": "오늘(12/17) '반포124' 공고 공개", "metric": "일반 1,801가구 · 평당 9,768만 원", "desc": "분상제 역대 최고가(84㎡ 약 33억) 단지 모집공고 오늘 공개! 59㎡ 25억 이하 대출 구간 여부와 실거주·계약금 조건 최종 확인!", "color": "#d97706"},
-                {"title": "12/31 토허제 기한 D-14 & 주담대", "metric": "규제 연장 촉각 · 집단대출 잔액 증가", "desc": "서울·수도권 토지거래허가구역·규제지역 12/31 기한 임박! 매매 둔화에도 분양·입주 집단대출 확대와 금리 상승이 차주 압박!", "color": "#7c3aed"}
-            ]
-        },
-        "keyMetrics": [
-            {"label": "오늘(12/17) 코스피·반도체 개장 포인트", "value": "코스피 직전 {{LIVE:kospi}} / 삼성 {{LIVE:samsung}} · SK {{LIVE:skhynix}}", "change": "SOX {{LIVE:sox_chg}} + 애플-마이크론 $85억 호재로 외국인 9거래일 연속 매도 종료 및 5,100선 돌파 시험!"},
-            {"label": "오늘(12/17) '디에이치 반포124' 모집공고", "value": "총 5,007가구(일반 1,801) · 평당 9,768만(84㎡ 약 33억 · 현금 30억+)", "change": "12/28 특별공급 앞두고 오늘 공식 공고문 공개 — 평형별 확정 분양가·계약금·중도금 대출 한도 최종 확인!"},
-            {"label": "연말 부동산 금융·규제 2대 압박", "value": "12/31 수도권 토허제·규제지역 기한 D-14 / 은행 주담대·금리 상승", "change": "고강도 DSR·한도 제한에도 분양·입주 집단대출로 주담대 잔액 소폭 증가 & 기준금리 인상 압박에 이자 부담 확대!"}
-        ],
-        "facts": [
-            "12월 17일(목) 한국 증시는 간밤 **미국 SOX {{LIVE:sox_chg}}·AMD {{LIVE:amd_chg}}·TSMC {{LIVE:tsm_chg}} 폭등과 애플-마이크론 85억 달러 메모리 계약**이라는 초대형 호재를 안고 개장합니다(전자신문·한국금융신문). 어제 장중 4,860선까지 밀렸다가 **{{LIVE:kospi}}**로 V자 반전하며 5,000선 바닥을 재확인한 직후여서, **삼성전자({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})와 SK하이닉스({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}})**를 중심으로 9거래일 연속 이어진 외국인 순매도 사슬을 끊어낼지 주목됩니다.",
-            "부동산 시장에서는 오늘(12월 17일) 올해 최대어인 서초구 **'디에이치 반포124'(총 5,007가구 · 일반분양 1,801가구 · 3.3㎡당 9,768만 원)**의 입주자모집공고가 공식 공개됩니다(머니투데이·한국경제). 전용 84㎡ 약 33억 원 안팎의 역대 최고 분양가와 대출 규제 탓에 현금 30억 원 이상을 자체 조달해야 하는 '현금 부자 리그'로 좁혀진 만큼, 오늘 공개되는 공고문에서 **전용 59㎡의 25억 원 이하 구간 해당 여부와 중도금·잔금 일정**이 최대 관심사입니다.",
-            "한편 수도권 주택금융 시장에서는 매매 거래 위축에도 **분양·입주 관련 집단대출 취급이 늘어나며 은행권 주담대 잔액이 소폭 증가세**를 이어가고 있고, 기준금리 인상 압박과 맞물린 주담대 금리 상승이 차주 이자 부담을 키우고 있습니다(KB금융). 동시에 **서울·수도권 토지거래허가구역 및 규제지역의 12월 31일 한시 지정 기한이 2주 앞으로 다가오면서** 정부의 연장 및 추가 안정화 대책 여부에 시장의 촉각이 곤두서 있습니다."
-        ],
-        "previousImplication": "어제 코스피 4,860➔5,039 V자 반전과 내일 반포124 모집공고 점검을 예고함 (12/16 이브닝).",
-        "newCatalyst": "12/17 개장 전 SOX +5.99%·애플-마이크론 $85억 호재 유입 + '디에이치 반포124' 모집공고 당일 공개 + 12/31 토허제 기한 D-14 및 집단대출 주담대 증가.",
-        "updatedImplication": "오늘 한국장은 **'5,000선 진바닥 확인 + SOX +5.99% + 오늘 밤 마이크론 실적 대기'**가 겹치는 반격의 날임! 단 **원/달러 환율({{LIVE:usdkrw}})이 아직 1,354원대**로 높으므로 장 초반 급등 시 추격 매수보다 **기존 삼성·SK 현물 코어 보유 & 외국인 순매수 전환 확인**이 현명함! 부동산 역시 연말 **토허제 연장 여부(12/31)와 주담대 금리 부담**이 뚜렷하므로, 반포124 현금 청약 대상자가 아니라면 **12월 31일 마감인 ISA·연금저축 연말 절세 한도 채우기**에 우선 집중할 것!",
-        "implicationHistory": [
-            {"time": "12/17 08:00", "text": "🇰🇷 SOX +5.99%·애플-마이크론 $85억 훈풍 속 K-반도체 반격 개장! 오늘 '디에이치 반포124' 공고 공개 & 12/31 토허제 D-14!"}
-        ],
-        "actionPoints": [
-            "오늘 장 초반 반도체 갭상승 시 추격보다 외국인 9일 연속 매도 중단 여부와 원/달러({{LIVE:usdkrw}}) 하락 전환 여부 점검",
-            "오늘 공개되는 '디에이치 반포124' 모집공고 확정가 확인 & 12/31 마감 ISA·연금저축 세액공제 납입 한도 최종 점검"
-        ],
-        "sources": ["Yahoo Finance/Naver 실시간 ^KS11 ({{LIVE:kospi}}) / 삼성전자 ({{LIVE:samsung}}) / SK하이닉스 ({{LIVE:skhynix}}) / ^SOX ({{LIVE:sox}}) / KRW=X ({{LIVE:usdkrw}})", "머니투데이 / 한국경제 / 전자신문 / 한국금융신문 / KB금융 (2026.12.17 '디에이치 반포124' 입주자모집공고 예정·평당 9,768만·일반 1,801가구; 12/31 수도권 토허제·규제지역 기한 임박; 분양·입주 집단대출로 주담대 잔액 증가 및 금리 상승; 코스피 5,039.69 마감 후 SOX +5.99% 반등 유입)"]
+        "sources": ["Yahoo Finance 실시간 BTC-KRW ({{LIVE:btc}}) / BTC-USD ({{LIVE:btc_usd}}) / DX-Y.NYB ({{LIVE:dxy}})", "Cointelegraph / Crypto-Economy / FXStreet / BeInCrypto / Weex / SBS (Dec 17 BTC rebounds above $45,000 from ~$42,500 mid-week low on tech/chip rally & softer DXY, though sentiment remains in extreme fear ahead of BoE/ECB/BoJ decisions)"]
     }
 ]

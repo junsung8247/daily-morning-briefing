@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/17 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[반도체 SOX '{{LIVE:sox_chg}}' 대폭발!] 앤트로픽 $260억 사모배정(AMD·엔비디아·TSMC·구글·마이크론 동시 참여) 8-K 공시 + 엔비디아-골드만-아폴로 $170억 GPU 금융 논의 + 애플-마이크론 $85억 미 본토 메모리 계약 ➔ AMD '{{LIVE:amd_chg}}' · TSM '{{LIVE:tsm_chg}}' · NVDA '{{LIVE:nvda_chg}}' 폭등! · "
-        "②[슈퍼목요일 D-Day!] 미 11월 소매판매 '헤드라인 0.0% · 주유소 제외 +0.5%' 소비 건재 확인 ➔ S&P500 '{{LIVE:sp500_chg}}'·나스닥 '{{LIVE:nasdaq_chg}}' 반등 vs 미 10년물 '{{LIVE:us10y}}'·DXY '{{LIVE:dxy}}' 재상승! 오늘 밤 21:00 BoE(4.25%) · 22:15 ECB(2.75%) · 내일 BoJ(1.5%) 3연타 결전! · "
-        "③[AI 데이터센터 1.92GW SMR 빅딜 & SpaceX '더블 캐치' D-3!] X-energy·Tract 미 서부 데이터센터용 960MW Xe-100 SMR 2기 구속력 협약 체결 + 12/20 SpaceX Starship 16차 부스터+우주선 동시 포획 & Starlink V3 24기 예고! · "
-        "④[WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' 급반등!] 이라크 바스라·호르무즈 유조선 피격 + 미 API 원유재고 -143만 배럴 깜짝 감소에 유가·구리('{{LIVE:copper}}') 동반 상승 vs 강달러 속 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' 약세! · "
-        "⑤[미 BTC 현물 ETF 4~5일 연속 '-$7.8억' 유출!] 블랙록 IBIT·피델리티 FBTC 이탈로 비트코인 '{{LIVE:btc}}({{LIVE:btc_usd}})' 증시 폭등서 소외 vs 코인베이스 미국 주식·ETF 무기한 선물 57종(SPY·QQQ) 전격 출시! · "
-        "⑥[12/17 한국장 개장 & '반포124' 공고 D-Day!] SOX 훈풍 속 삼성({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}}) 외국인 9일 매도 탈출 시험 + 오늘 '디에이치 반포124' 모집공고 공개 · 12/31 토허제 기한 D-14!"
+        f"[12/17 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[코스피 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' +114pt 시원한 급반등!] 기관 +8,400억 매수 폭탄에 삼성전자({{LIVE:samsung}}, {{LIVE:samsung_chg}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK하이닉스({{LIVE:skhynix}}, {{LIVE:skhynix_chg}} · 4Q {{LIVE:skhynix_per4q}}) 급등! 외국인 매도 -2.8조➔-9,418억➔-4,800억 절반 급감 & 원/달러 1,344.8원(-5.2원) 하락! · "
+        "②[부동산원 12/17 충격 통계!] 서울 아파트 매매가 '-0.10%' 3년 8개월 만에 최대 낙폭(송파 -0.76%·강남 -0.45%·서초 -0.27%) vs 서울 전세 '+0.06%' 97주 연속 상승 & '디에이치 반포124' 84㎡ 1,358가구 공식 공고 공개! · "
+        "③[오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY '{{LIVE:dxy}}({{LIVE:dxy_chg}})' 숨고르기 & 미 선물 강세! ECB 2.75%(99%) vs BoE 4.25%·동결 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입선 분수령! · "
+        "④[오늘 밤 미 장후 '마이크론 Q1 실적' 결전!] 매출 $615억·매출총이익률 86.25%·EPS $38.15·옵션 ±9.8% 대기! 2027 HBM 완판 확인 시 K-메모리 외국인 순매수 전환 방아쇠! · "
+        "⑤[금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,700 턱밑 반격 & 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI '{{LIVE:wti}}' $80 육박(브렌트 $88~89) + 달러 약세 전환에 실물자산 동반 랠리! · "
+        "⑥[비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 6,100만원·$45K 전격 탈환!] $42.5K 저점 딛고 기술주 훈풍·DXY 숨고르기에 V자 반격(단 공포지수 극단 공포·G7 긴축 경계 잔존)!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
