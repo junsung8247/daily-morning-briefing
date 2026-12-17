@@ -1,6 +1,6 @@
 {
   "editionId": "2026-12-17_2000",
-  "generatedAt": "2026-12-17 20:03:28 KST",
+  "generatedAt": "2026-12-17 20:04:00 KST",
   "displayDate": "2026년 12월 17일",
   "shortDate": "12/17 20:00",
   "slotLabel": "20:00 PM 이브닝 에디션",
@@ -12,7 +12,7 @@
     "NEW": 1,
     "MAINTAINED": 0
   },
-  "executiveHeadline": "[12/17 이브닝 · 당일 신규 6건 실시간 팩트체크 브리핑] ①[코스피 '5,153.66(+2.26%)' +114pt 시원한 급반등!] 기관 +8,400억 매수 폭탄에 삼성전자(180,800원, +3.91% · 1Q×4 3.9배)·SK하이닉스(1,245,000원, +5.87% · 4Q 4.7배) 급등! 외국인 매도 -2.8조➔-9,418억➔-4,800억 절반 급감 & 원/달러 1,344.8원(-5.2원) 하락! · ②[부동산원 12/17 충격 통계!] 서울 아파트 매매가 '-0.10%' 3년 8개월 만에 최대 낙폭(송파 -0.76%·강남 -0.45%·서초 -0.27%) vs 서울 전세 '+0.06%' 97주 연속 상승 & '디에이치 반포124' 84㎡ 1,358가구 공식 공고 공개! · ③[오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY '106.25(-0.34%)' 숨고르기 & 미 선물 강세! ECB 2.75%(99%) vs BoE 4.25%·동결 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입선 분수령! · ④[오늘 밤 미 장후 '마이크론 Q1 실적' 결전!] 매출 $615억·매출총이익률 86.25%·EPS $38.15·옵션 ±9.8% 대기! 2027 HBM 완판 확인 시 K-메모리 외국인 순매수 전환 방아쇠! · ⑤[금 '$3,696.90(+1.60%)' $3,700 턱밑 반격 & 구리 '$5.46(+4.53%)' 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI '$79.27' $80 육박(브렌트 $88~89) + 달러 약세 전환에 실물자산 동반 랠리! · ⑥[비트코인 '6,128만원(+2.88% · $45,546)' 6,100만원·$45K 전격 탈환!] $42.5K 저점 딛고 기술주 훈풍·DXY 숨고르기에 V자 반격(단 공포지수 극단 공포·G7 긴축 경계 잔존)!",
+  "executiveHeadline": "[12/17 이브닝 · 당일 신규 6건 실시간 팩트체크 브리핑] ①[코스피 '5,153.66(+2.26%)' +114pt 시원한 급반등!] 기관 +8,400억 매수 폭탄에 삼성전자(180,800원, +3.91% · 1Q×4 3.9배)·SK하이닉스(1,245,000원, +5.87% · 4Q 4.7배) 급등! 외국인 매도 -2.8조➔-9,418억➔-4,800억 절반 급감 & 원/달러 1,344.8원(-5.2원) 하락! · ②[부동산원 12/17 충격 통계!] 서울 아파트 매매가 '-0.10%' 3년 8개월 만에 최대 낙폭(송파 -0.76%·강남 -0.45%·서초 -0.27%) vs 서울 전세 '+0.06%' 97주 연속 상승 & '디에이치 반포124' 84㎡ 1,358가구 공식 공고 공개! · ③[오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY '106.24(-0.35%)' 숨고르기 & 미 선물 강세! ECB 2.75%(99%) vs BoE 4.25%·동결 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입선 분수령! · ④[오늘 밤 미 장후 '마이크론 Q1 실적' 결전!] 매출 $615억·매출총이익률 86.25%·EPS $38.15·옵션 ±9.8% 대기! 2027 HBM 완판 확인 시 K-메모리 외국인 순매수 전환 방아쇠! · ⑤[금 '$3,697.10(+1.60%)' $3,700 턱밑 반격 & 구리 '$5.46(+4.55%)' 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI '$79.29' $80 육박(브렌트 $88~89) + 달러 약세 전환에 실물자산 동반 랠리! · ⑥[비트코인 '6,128만원(+2.88% · $45,519)' 6,100만원·$45K 전격 탈환!] $42.5K 저점 딛고 기술주 훈풍·DXY 숨고르기에 V자 반격(단 공포지수 극단 공포·G7 긴축 경계 잔존)!",
   "marketQuotes": [
     {
       "symbol": "^GSPC",
@@ -266,9 +266,9 @@
       "category": "macro",
       "unit": "원",
       "color": "#10b981",
-      "price": 1345.29,
-      "dayChangePct": 0.33,
-      "monthChangePct": 0.72,
+      "price": 1345.44,
+      "dayChangePct": 0.34,
+      "monthChangePct": 0.73,
       "historyLabels": [
         "12/04",
         "12/07",
@@ -291,7 +291,7 @@
         1323.32,
         1323.24,
         1340.89,
-        1345.29
+        1345.44
       ]
     },
     {
@@ -301,9 +301,9 @@
       "category": "macro",
       "unit": "",
       "color": "#94a3b8",
-      "price": 106.25,
-      "dayChangePct": -0.34,
-      "monthChangePct": 2.67,
+      "price": 106.24,
+      "dayChangePct": -0.35,
+      "monthChangePct": 2.66,
       "historyLabels": [
         "12/04",
         "12/07",
@@ -326,7 +326,7 @@
         105.92,
         105.72,
         106.62,
-        106.25
+        106.24
       ]
     },
     {
@@ -336,9 +336,9 @@
       "category": "gold",
       "unit": "$",
       "color": "#fbbf24",
-      "price": 3696.9,
+      "price": 3697.1,
       "dayChangePct": 1.6,
-      "monthChangePct": -4.33,
+      "monthChangePct": -4.32,
       "historyLabels": [
         "12/04",
         "12/07",
@@ -361,7 +361,7 @@
         3689.6,
         3738.1,
         3638.8,
-        3696.9
+        3697.1
       ]
     },
     {
@@ -486,12 +486,12 @@
       ],
       "marketCap": 1729000000000,
       "marketCapCurrency": "USD",
-      "netIncome4Q": 76414773861,
-      "netIncome1Q": 23069335853,
+      "netIncome4Q": 76412463722,
+      "netIncome1Q": 23068638430,
       "netIncomeCurrency": "TWD",
       "netIncome4QRawTwd": 2527571475000,
       "netIncome1QRawTwd": 763064422000,
-      "usdTwdRate": 33.077,
+      "usdTwdRate": 33.078,
       "latestQuarterDate": "2026-09-30",
       "quartersUsed": [
         "2025-12-31",
@@ -760,9 +760,9 @@
       "category": "geopolitics",
       "unit": "$",
       "color": "#eab308",
-      "price": 79.27,
-      "dayChangePct": 1.19,
-      "monthChangePct": -7.84,
+      "price": 79.29,
+      "dayChangePct": 1.21,
+      "monthChangePct": -7.81,
       "historyLabels": [
         "12/04",
         "12/07",
@@ -785,7 +785,7 @@
         77.52,
         76.08,
         78.34,
-        79.27
+        79.29
       ]
     },
     {
@@ -796,8 +796,8 @@
       "unit": "$",
       "color": "#d97706",
       "price": 5.46,
-      "dayChangePct": 4.53,
-      "monthChangePct": -8.65,
+      "dayChangePct": 4.55,
+      "monthChangePct": -8.63,
       "historyLabels": [
         "12/04",
         "12/07",
@@ -922,48 +922,6 @@
       "title": "[2024 세법] 주주환원 늘리면 법인세 공제… 말 많던 금융투자소득세는 폐지 - Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hREpOWGpKVktDWDhFUDBNUlV0QkNQMEc5SHJraWp4TjJpeVFZVGxzSEl5M2tEbGxSUWx4T19jdHhLaUNzWUVHZEozMXc1b0ItVDloNThIVW1zVmI4OWl2TGxjWFpIMExKZ2ZtVlhlVjR3QXRJQTEw0gGLAUFVX3lxTFBocE9iVU0xbTN2NUNlaUtUNVBvbVNPQXV6UWVfZTBQVDRqZzNlQ0xJckhqYUhNMi1PUXJ0aElNMUpEODlIYVUtam52YWdNUnVhdGFpeHE1SlMxX1p4WXZyNkdhQU1YOFZ2Z25aRklsbzRQaWhDbmxfUUZBNl9fandXNDdkcjJybTNlVzQ?oc=5",
       "pubDate": "Thu, 25 Jul 2024 07:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "[부동산 인사이트] 3중 규제의 시대, ‘위기 속 기회’ 전략 가이드 - 비즈한국",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qRXlvTnNQZVAxR3JSRWNiT2VxbnlnYWpTTDdRdE9KTG9LUkp0LXMwN05ZQUxLaXpxUG5POWZqOWItSUlNTWtPQ2lKMWN4RXlFQU12bw?oc=5",
-      "pubDate": "Mon, 17 Nov 2025 08:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "청년·신혼부부 위한 공공주택 확대 … 종부세 등 稅규제는 완화할듯 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95MEVaTlRKYURocmNMd3RWeTUtTGdWYmVNRk5saWtYTTRpT2hJcEEtb3ppZ29lVGViU05jX2YzM3FaZXFuRk5GaHNfMHlhSWI2N2lGM2U2a3BlUHFkOUkzc3Q5UkpXb2dkYi1tWkR1eklIZw?oc=5",
-      "pubDate": "Fri, 06 Jun 2025 07:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "GTX도 못 채운 갈증…신도시 부부, 새 정부에선 ‘in서울’ 가능할까?[대선, 내 삶을 바꿀까②] - 한경매거진",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXUDlGdVBha0hvWndibmU4N01Cd3RSdnhUSk5BRXpQd19VclUyaTBNclpyenRwRjFDOXo3VEszbklkNWxYNnJybzdaYjBkLWQ2Z3k4R2Y1NVpXcm1zV1EtRUZNR2kydnY2ejZoRA?oc=5",
-      "pubDate": "Mon, 26 May 2025 07:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "전세보증 안되면 '파산'... 벼랑 끝 내몰리는 임대사업자 - 리얼캐스트",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4TmR3WldjSUVnbWZucUtCMFhvR2FaWE5va3ZXSWVsalVsM1QtUmRZVGJKU1FiMWduOTdQV29VT2M2R1JtVGYtSkJqUmo5MlE5dllTYmFPUFBDY0R4YkwwQTkxQWJOb3NI0gFsQVVfeXFMTlhVTzhRZEVYd0VnWEliS0xlNlBmRHdPeHg4dTJ3MjR5eUhUNW5HT0NGdlVtWWhKb2p3MG1tN3Bla3l1LUdfbFpwdEhjRUh0Sll5d1FyNGVscWNLVFdESEdic05mYmlFNUpRWG9p?oc=5",
-      "pubDate": "Wed, 28 Jun 2023 07:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "공급 늘리고 세금규제 줄인다…이재명표 ‘부동산 정책’ 들여다보니 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TZDU5TjJUTzAxc3ZNU3ZnN0JKaXZpWkFjU1ZPR2l6NDA5RDc2QnhkTWZPTEdCNHhzTkM3cWNTWTFsRnE5NVJPZVNvQW9GZk52RzdXdy10WGQ?oc=5",
-      "pubDate": "Fri, 06 Jun 2025 07:00:00"
-    },
-    {
-      "category": "realestate",
-      "source": "Google 뉴스 (한국 부동산/정책)",
-      "title": "가계부채 무풍지대… “LTV 100% 이주비 대출”의 비밀 - 리얼캐스트",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03Z29aTHJIcDRUbWljYjdHd0JDODZQU0RtbE9TNlp2aVBVRzRXM3pjOFJudTI5SHZRemdReXJaMThUQUtZbmEzQ2tJakFmUnRRMGVPZXBESktUTndrak9XTTF4dkkxWmZV0gFsQVVfeXFMTkpXRGtyVG15UW5jLUJtNnY4eVN4MWlUQTIzU1cwV3JxakNDUmdHWWFRdHdaN2JTVVpiQ09MSlV0TDRlRkJrODV1VU5fVXJnRDAtMkQxV05makl2aThrQ3l2Q3gwYW5fTnNWQ1d2?oc=5",
-      "pubDate": "Mon, 18 Sep 2023 07:00:00"
     },
     {
       "category": "gold",
@@ -1122,8 +1080,8 @@
       ],
       "facts": [
         "12월 17일(목) 국내 증시는 간밤 미국 필라델피아 반도체(SOX +5.99%) 폭등과 기관의 대규모 순매수에 힘입어 **5,153.66(+2.26%, 전일 대비 +113.97포인트)**로 강하게 반등 마감했습니다(한국경제·연합뉴스TV). **코스닥 지수도 743.46(+1.49%)**로 동반 강세를 기록했습니다.",
-        "상승을 주도한 것은 역시 국내 반도체 투톱이었습니다. 정규장에서 **삼성전자가 +2.87%(+5,000원) 오른 179,000원(실시간 180,800원, 1Q×4 3.9배)**, **SK하이닉스가 +4.08%(+48,000원) 급등한 1,224,000원(실시간 1,245,000원, 4Q 4.7배)**으로 마감한 뒤 야간·대체거래소에서도 강세를 이어갔습니다(포커스타임즈·더나은미래).",
-        "수급의 질도 확연히 개선됐습니다. 유가증권시장에서 **기관이 약 8,370억~8,400억 원 이상을 순매수**하며 지수를 끌어올렸고, 외국인은 10거래일 연속 순매도를 이어갔으나 매도 규모가 이틀 전(2.8조 원)·전일(9,418억 원)의 절반 수준인 **4,800억 원대**로 급속 축소됐습니다. 서울외환시장 **원·달러 주간종가도 전일 대비 5.20원 하락한 1,344.80원(실시간 1,345.3원)**으로 1,350원선 아래로 내려왔습니다(연합인포맥스)."
+        "상승을 주도한 것은 역시 국내 반도체 투톱이었습니다. 정규장에서 **삼성전자가 +2.87%(+5,000원) 오른 179,000원(실시간 180,800원, 1Q×4 3.9배)**, **SK하이닉스가 +4.08%(+48,000원) 급등한 1,224,000원(실시간 1,245,000원, 4Q 4.7배)**으로 마감한 뒤 야간·대체거래소에서도 강세를 이어갔습니다(FocusTimes·더나은미래).",
+        "수급의 질도 확연히 개선됐습니다. 유가증권시장에서 **기관이 약 8,370억~8,400억 원 이상을 순매수**하며 지수를 끌어올렸고, 외국인은 10거래일 연속 순매도를 이어갔으나 매도 규모가 이틀 전(2.8조 원)·전일(9,418억 원)의 절반 수준인 **4,800억 원대**로 급속 축소됐습니다. 서울외환시장 **원·달러 주간종가도 전일 대비 5.20원 하락한 1,344.80원(실시간 1,345.4원)**으로 1,350원선 아래로 내려왔습니다(연합인포맥스)."
       ],
       "previousImplication": "SOX +5.99%·애플-마이크론 $85억 훈풍 속 5,000선 진바닥 기반 K-반도체 반격 개장을 예고함 (12/17 모닝).",
       "newCatalyst": "12/17 코스피 5,153.66(+2.26%) +114pt 급반등 + 기관 +8,400억 매수 + 외국인 매도 절반 축소(-4,800억) + 원/달러 1,344.8원(-5.2원) 하락.",
@@ -1139,11 +1097,11 @@
         "삼성(180,800원, 1Q×4 3.9배)·SK(1,245,000원, 4Q 4.7배) 급반등 구간 추격보다 기존 현물 코어 보유 유지"
       ],
       "sources": [
-        "Yahoo Finance/Naver 실시간 ^KS11 (5,153.66) / ^KQ11 (743.46) / 삼성전자 (180,800원) / SK하이닉스 (1,245,000원) / KRW=X (1,345.3원)",
-        "한국경제 / 연합인포맥스 / 연합뉴스TV / 포커스타임즈 / 더나은미래 (2026.12.17 마감: 코스피 5,153.66 +2.26% +113.97pt, 삼성전자 179,000원 +2.87%, SK하이닉스 1,224,000원 +4.08%, 기관 +8,370~8,400억 순매수, 외국인 -4,800억대 10일째 축소, 원·달러 주간종가 1,344.80원 -5.20원)"
+        "Yahoo Finance/Naver 실시간 ^KS11 (5,153.66) / ^KQ11 (743.46) / 삼성전자 (180,800원) / SK하이닉스 (1,245,000원) / KRW=X (1,345.4원)",
+        "한국경제 / 연합인포맥스 / 연합뉴스TV / FocusTimes / 더나은미래 (2026.12.17 마감: 코스피 5,153.66 +2.26% +113.97pt, 삼성전자 179,000원 +2.87%, SK하이닉스 1,224,000원 +4.08%, 기관 +8,370~8,400억 순매수, 외국인 -4,800억대 10일째 축소, 원·달러 주간종가 1,344.80원 -5.20원)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     },
     {
       "id": "agenda_252",
@@ -1228,7 +1186,7 @@
         "한국부동산원 / 연합뉴스 / 조선일보 / 머니투데이 / 서울신문 / 이코노믹시그널 (2026.12.17 발표 12월 2주 주간 아파트 동향: 서울 매매 -0.10% 3년 8개월 최대 낙폭·25개구 중 13개구 하락·송파 -0.76%·강남 -0.45%·서초 -0.27%·전국 0.00%·서울 전세 +0.06% 97주 연속; '디에이치 반포124' 12/17 공고 84㎡ 1,358가구·59㎡ 279가구·80㎡ 23가구·당첨발표 2027/1/7)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     },
     {
       "id": "agenda_253",
@@ -1237,15 +1195,15 @@
       "categoryLabel": "거시경제 · 금리",
       "importance": "CRITICAL",
       "deltaStatus": "CHALLENGED",
-      "deltaLabel": "⏰ [오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY 106.25(-0.34%) 숨고르기 & 미 주가지수 선물 +0.3~1.3% 강세! ECB '2.75% 인상 99%' 기정사실 vs BoE '4.25% 인상·동결' 초박빙 + 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입 경계!",
-      "title": "[12/17 이브닝·BoE·ECB 결전 1시간 전!] DXY 106.25(-0.34%) 숨고르기 속 미 선물 강세! ECB 2.75%(확률 99%) vs BoE 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 분수령",
+      "deltaLabel": "⏰ [오늘 밤 BoE(21:00)·ECB(22:15) 결전 1시간 전!] DXY 106.24(-0.35%) 숨고르기 & 미 주가지수 선물 +0.3~1.3% 강세! ECB '2.75% 인상 99%' 기정사실 vs BoE '4.25% 인상·동결' 초박빙 + 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 개입 경계!",
+      "title": "[12/17 이브닝·BoE·ECB 결전 1시간 전!] DXY 106.24(-0.35%) 숨고르기 속 미 선물 강세! ECB 2.75%(확률 99%) vs BoE 초박빙 · 내일 BoJ '31년 최고 1.5%' & 엔화 162엔 분수령",
       "subtitle": "올해 3번째 인상 나서는 ECB(물가 3.7%)와 내일 31년 최고금리 앞둔 우에다 BoJ 총재의 2027년 힌트가 연말 환율·채권 방향 결정!",
       "chartImage": "assets/charts/agenda_253.svg",
       "chartConfig": {
         "type": "line",
         "liveChartSymbol": "dxy",
-        "title": "미국 달러인덱스(DXY) 최근 10거래일 실시간 추이 (106.25)",
-        "subtitle": "실시간 API 연동 차트 · 오늘 밤 BoE·ECB 금리 결정을 앞두고 과열됐던 강달러가 106.25(-0.34%)로 숨고르기 진입!",
+        "title": "미국 달러인덱스(DXY) 최근 10거래일 실시간 추이 (106.24)",
+        "subtitle": "실시간 API 연동 차트 · 오늘 밤 BoE·ECB 금리 결정을 앞두고 과열됐던 강달러가 106.24(-0.35%)로 숨고르기 진입!",
         "labels": [
           "12/04",
           "12/07",
@@ -1268,17 +1226,17 @@
           105.92,
           105.72,
           106.62,
-          106.25
+          106.24
         ],
         "unit": "",
         "color": "#0284c7",
         "benchmark_val": 106.0,
         "benchmark_label": "강달러 분수령 106.0",
-        "badge_text": "LIVE 106.25 (-0.34%)",
+        "badge_text": "LIVE 106.24 (-0.35%)",
         "annotations": [
           {
             "index": 9,
-            "text": "최신 106.25"
+            "text": "최신 106.24"
           }
         ]
       },
@@ -1295,12 +1253,12 @@
         },
         {
           "label": "내일(12/18) BoJ & 실시간 외환",
-          "value": "BoJ 1.5%(31년 최고치) 전망 · 엔/달러 162엔 개입 경계 / DXY 106.25(-0.34%)",
-          "change": "미 선물 +0.3~1.3% 강세 · 원/달러 1,345.3원 진정 — 우에다 총재의 2027년 긴축 궤적 발언이 글로벌 변동성 뇌관!"
+          "value": "BoJ 1.5%(31년 최고치) 전망 · 엔/달러 162엔 개입 경계 / DXY 106.24(-0.35%)",
+          "change": "미 선물 +0.3~1.3% 강세 · 원/달러 1,345.4원 진정 — 우에다 총재의 2027년 긴축 궤적 발언이 글로벌 변동성 뇌관!"
         }
       ],
       "facts": [
-        "한국시간 오늘 밤 **21:00 영란은행(BoE)**과 **22:15 유럽중앙은행(ECB)**의 올해 마지막 통화정책 결정을 1시간 앞두고 글로벌 외환시장에서 **달러인덱스(DXY)가 106.25(-0.34%)**로 숨고르기에 들어갔습니다(FXStreet·Stockopedia). 미국 주가지수 선물도 간밤 반도체 랠리 여운 속에 +0.3%~+1.3% 강세 흐름을 보이며 오늘 밤 미국 주간 신규실업수당 청구건수와 주택 지표 발표를 기다리고 있습니다.",
+        "한국시간 오늘 밤 **21:00 영란은행(BoE)**과 **22:15 유럽중앙은행(ECB)**의 올해 마지막 통화정책 결정을 1시간 앞두고 글로벌 외환시장에서 **달러인덱스(DXY)가 106.24(-0.35%)**로 숨고르기에 들어갔습니다(FXStreet·Stockopedia). 미국 주가지수 선물도 간밤 반도체 랠리 여운 속에 +0.3%~+1.3% 강세 흐름을 보이며 오늘 밤 미국 주간 신규실업수당 청구건수와 주택 지표 발표를 기다리고 있습니다.",
         "두 유럽 중앙은행의 분위기는 사뭇 다릅니다. **ECB는 에너지발 인플레이션(약 3.7%)을 잡기 위해 올해 세 번째 금리 인상인 +25bp(예금금리 2.75%)를 단행할 확률이 99%**에 달해 사실상 기정사실화됐으며, 시장은 크리스틴 라가르드 총재의 2027년 초 포워드 가이던스에 촉각을 세우고 있습니다(Morningstar·OANDA). 반면 **BoE는 시장이 4.25% 인상 확률을 75% 반영했음에도 영국 11월 CPI(3.6%) 둔화와 경기 감속 때문에 '연속 인상 vs 성탄 전 동결'을 두고 이코노미스트 의견이 팽팽히 갈린 초박빙 승부**입니다(The Guardian).",
         "이어 내일(**12월 18일 금요일**)에는 이번 주 슈퍼위크의 대미를 장식할 **일본은행(BoJ)**이 **31년 만의 최고 수준인 1.5%(+25bp)**로 금리를 올릴 전망입니다(FXStreet·TIOmarkets). 엔/달러 환율이 일본 외환당국의 개입 경계선인 **162엔 부근**에 바짝 붙어 있는 만큼, 우에다 가즈오 총재가 2027년 추가 긴축 속도를 얼마나 매파적으로 제시하느냐에 따라 전 자산군 변동성이 크게 출렁일 수 있습니다."
       ],
@@ -1310,19 +1268,19 @@
       "implicationHistory": [
         {
           "time": "12/17 20:00",
-          "text": "⏰ BoE(21:00)·ECB(22:15) 결전 1시간 전! DXY 106.25(-0.34%) 숨고르기 & 미 선물 강세 — 내일 BoJ '31년 최고 1.5%'·엔화 162엔 경계!"
+          "text": "⏰ BoE(21:00)·ECB(22:15) 결전 1시간 전! DXY 106.24(-0.35%) 숨고르기 & 미 선물 강세 — 내일 BoJ '31년 최고 1.5%'·엔화 162엔 경계!"
         }
       ],
       "actionPoints": [
-        "오늘 밤 21:00 BoE(인상 vs 동결 서프라이즈 여부) · 22:15 ECB 라가르드 기자회견서 DXY(106.25) 106 하향 돌파 확인",
-        "내일(12/18) 오후 BoJ 1.5% 결정 및 우에다 총재 기자회견 직후 엔/달러(162엔선)·원/달러(1,345.3원) 동반 하락 여부 점검"
+        "오늘 밤 21:00 BoE(인상 vs 동결 서프라이즈 여부) · 22:15 ECB 라가르드 기자회견서 DXY(106.24) 106 하향 돌파 확인",
+        "내일(12/18) 오후 BoJ 1.5% 결정 및 우에다 총재 기자회견 직후 엔/달러(162엔선)·원/달러(1,345.4원) 동반 하락 여부 점검"
       ],
       "sources": [
-        "Yahoo Finance 실시간 DX-Y.NYB (106.25) / KRW=X (1,345.3원) / ^TNX (4.89%)",
+        "Yahoo Finance 실시간 DX-Y.NYB (106.24) / KRW=X (1,345.4원) / ^TNX (4.89%)",
         "FXStreet / The Guardian / Morningstar / OANDA / Stockopedia / TIOmarkets (Dec 17 BoE 12:00 GMT knife-edge 4.25% vs hold; ECB ~99% priced 25bp hike to 2.75%, 3rd hike of 2026 amid ~3.7% inflation; US futures +0.3~1.3%; Dec 18 BoJ expected to hike +25bp to 31-year high 1.5% with USD/JPY near 162 intervention watch)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     },
     {
       "id": "agenda_254",
@@ -1408,7 +1366,7 @@
         "Admiral Markets / HeyGoTrade / INDmoney / TradingKey / Micron / Markets.com (Dec 17 after-close Micron Q1 FY27 earnings preview: rev guide $61.5B ±$1.5B vs $61.8B est, GM 86.25%, Non-GAAP EPS $38.15, options-implied move 8-9.8%, 2027 HBM allocation & LPDDR6/Q2 outlook)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     },
     {
       "id": "agenda_255",
@@ -1417,15 +1375,15 @@
       "categoryLabel": "금($/oz) · 지정학 · 원자재",
       "importance": "HIGH",
       "deltaStatus": "REINFORCED",
-      "deltaLabel": "🥇 [금 $3,696.90(+1.60%) $3,700 턱밑 반격 & 구리 $5.46(+4.53%) 폭등!] 호르무즈 유조선 화재·이라크 바스라 연료시설 드론·사우디 상공 순항미사일 요격에 WTI $79.27(+1.19%) $80 육박(브렌트 $88~89) + 달러 숨고르기에 금·구리 동반 랠리!",
-      "title": "[12/17 이브닝·금 $3,696.90(+1.60%) 반격 & 구리 $5.46(+4.53%) 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI $79.27 $80 육박! 달러 약세 전환 속 실물자산 동반 랠리",
+      "deltaLabel": "🥇 [금 $3,697.10(+1.60%) $3,700 턱밑 반격 & 구리 $5.46(+4.55%) 폭등!] 호르무즈 유조선 화재·이라크 바스라 연료시설 드론·사우디 상공 순항미사일 요격에 WTI $79.29(+1.21%) $80 육박(브렌트 $88~89) + 달러 숨고르기에 금·구리 동반 랠리!",
+      "title": "[12/17 이브닝·금 $3,697.10(+1.60%) 반격 & 구리 $5.46(+4.55%) 폭등!] 호르무즈 유조선 화재·사우디 순항미사일 요격에 WTI $79.29 $80 육박! 달러 약세 전환 속 실물자산 동반 랠리",
       "subtitle": "어제 $3,671 눌림 하루 만에 $3,700 문턱까지 V자 회복한 금… 중동 확전·AI 인프라 구리 수요가 원자재 전반에 불을 지펴!",
       "chartImage": "assets/charts/agenda_255.svg",
       "chartConfig": {
         "type": "line",
         "liveChartSymbol": "gold",
-        "title": "국제 금 선물($/oz) 최근 10거래일 실시간 추이 ($3,696.90)",
-        "subtitle": "실시간 API 연동 차트 · 중동 지정학 격화와 DXY 106.25 숨고르기에 $3,696.90(+1.60%)로 $3,700선 회복 임박!",
+        "title": "국제 금 선물($/oz) 최근 10거래일 실시간 추이 ($3,697.10)",
+        "subtitle": "실시간 API 연동 차트 · 중동 지정학 격화와 DXY 106.24 숨고르기에 $3,697.10(+1.60%)로 $3,700선 회복 임박!",
         "labels": [
           "12/04",
           "12/07",
@@ -1448,29 +1406,29 @@
           3689.6,
           3738.1,
           3638.8,
-          3696.9
+          3697.1
         ],
         "unit": "$",
         "color": "#d97706",
         "benchmark_val": 3700.0,
         "benchmark_label": "핵심 돌파선 $3,700",
-        "badge_text": "LIVE $3,696.90 (+1.60%)",
+        "badge_text": "LIVE $3,697.10 (+1.60%)",
         "annotations": [
           {
             "index": 9,
-            "text": "최신 $3,696.90"
+            "text": "최신 $3,697.10"
           }
         ]
       },
       "keyMetrics": [
         {
           "label": "국제 금 선물 V자 반격",
-          "value": "$3,696.90 (+1.60%)",
+          "value": "$3,697.10 (+1.60%)",
           "change": "어제 $3,671 눌림에서 하루 만에 +1.59% 반등하며 $3,700 저항선 턱밑까지 단숨에 회복!"
         },
         {
           "label": "구리 폭등 & 원자재 랠리",
-          "value": "구리 $5.46(+4.53%) / WTI $79.27(+1.19%)",
+          "value": "구리 $5.46(+4.55%) / WTI $79.29(+1.21%)",
           "change": "유럽·글로벌 산업금속 광산주 +3%+ 동반 강세 · 브렌트유 $88~$89선 회복하며 에너지·금속 전면 상승!"
         },
         {
@@ -1480,29 +1438,29 @@
         }
       ],
       "facts": [
-        "12월 17일 저녁 **국제 금 선물이 +1.60% 반등한 $3,696.90**로 하루 만에 온스당 3,700달러 돌파를 눈앞에 두게 됐습니다(FXStreet). 오늘 밤 BoE·ECB 결정을 앞두고 달러인덱스(DXY)가 **106.25(-0.34%)**로 숨고르기에 들어간 데다 중동 지정학 위기가 다시 격화되면서 안전자산 매수세가 재유입됐습니다.",
-        "중동 전선에서는 **호르무즈 해협 일대 유조선 추가 피격 및 화재, 이라크 바스라항 연료 선적 시설 드론 타격, 사우디아라비아 상공 순항미사일 요격** 소식이 잇따르며 해상 수송로 위협이 커졌습니다(Mettis Global·AA). 이에 **브렌트유가 배럴당 88~89달러대**, **WTI가 $79.27(+1.19%)**로 80달러 문턱까지 바짝 올라섰습니다(단 2027년 공급과잉 전망과 미 상원의 전쟁권한 논쟁이 상단을 일부 제어 중).",
-        "산업금속 시장의 열기는 더욱 뜨겁습니다. 글로벌 반도체·AI 인프라 투자 기대감과 공급망 지정학 리스크가 맞물리며 **구리 선물이 $5.46(+4.53%)**로 급등했고, 유럽·글로벌 산업금속 광산주도 3% 이상 동반 랠리를 펼쳤습니다(Euronext)."
+        "12월 17일 저녁 **국제 금 선물이 +1.60% 반등한 $3,697.10**로 하루 만에 온스당 3,700달러 돌파를 눈앞에 두게 됐습니다(FXStreet). 오늘 밤 BoE·ECB 결정을 앞두고 달러인덱스(DXY)가 **106.24(-0.35%)**로 숨고르기에 들어간 데다 중동 지정학 위기가 다시 격화되면서 안전자산 매수세가 재유입됐습니다.",
+        "중동 전선에서는 **호르무즈 해협 일대 유조선 추가 피격 및 화재, 이라크 바스라항 연료 선적 시설 드론 타격, 사우디아라비아 상공 순항미사일 요격** 소식이 잇따르며 해상 수송로 위협이 커졌습니다(Mettis Global·AA). 이에 **브렌트유가 배럴당 88~89달러대**, **WTI가 $79.29(+1.21%)**로 80달러 문턱까지 바짝 올라섰습니다(단 2027년 공급과잉 전망과 미 상원의 전쟁권한 논쟁이 상단을 일부 제어 중).",
+        "산업금속 시장의 열기는 더욱 뜨겁습니다. 글로벌 반도체·AI 인프라 투자 기대감과 공급망 지정학 리스크가 맞물리며 **구리 선물이 $5.46(+4.55%)**로 급등했고, 유럽·글로벌 산업금속 광산주도 3% 이상 동반 랠리를 펼쳤습니다(Euronext)."
       ],
       "previousImplication": "바스라·호르무즈 유조선 피격 발 WTI 반등 속 금 $3,670대 분할 매수·구리 및 방산 비중 유지를 권고함 (12/17 모닝).",
       "newCatalyst": "12/17 호르무즈 유조선 화재·사우디 순항미사일 요격 격화 + DXY 숨고르기 ➔ 금 +1.59%($3,696.8) V자 반격 · 구리 +4.49%($5.46) 폭등 · WTI $79.34.",
-      "updatedImplication": "어제 $3,670대 조정은 정확히 하루짜리 강달러 과열 해프닝으로 끝나고 **국제 금($3,696.90)이 즉각 $3,700 턱밑까지 되돌림!** 아울러 **구리($5.46, +4.53%)**의 폭발적 강세는 'AI 데이터센터·전력망 증설 + 중남미·지정학 공급 긴장'이 실물 원자재 가격에 본격 반영되고 있음을 입증함! **KRX 금현물 코어 보유 유지 + 구리·전력기기·K-방산(중동 미사일 요격전) 위성 비중**이 지금 매크로 환경의 최적 방패임!",
+      "updatedImplication": "어제 $3,670대 조정은 정확히 하루짜리 강달러 과열 해프닝으로 끝나고 **국제 금($3,697.10)이 즉각 $3,700 턱밑까지 되돌림!** 아울러 **구리($5.46, +4.55%)**의 폭발적 강세는 'AI 데이터센터·전력망 증설 + 중남미·지정학 공급 긴장'이 실물 원자재 가격에 본격 반영되고 있음을 입증함! **KRX 금현물 코어 보유 유지 + 구리·전력기기·K-방산(중동 미사일 요격전) 위성 비중**이 지금 매크로 환경의 최적 방패임!",
       "implicationHistory": [
         {
           "time": "12/17 20:00",
-          "text": "🥇 금 $3,696.90(+1.60%) $3,700 턱밑 반격 & 구리 $5.46(+4.53%) 폭등! 호르무즈 화재·사우디 미사일 요격에 WTI $79.27 $80 육박!"
+          "text": "🥇 금 $3,697.10(+1.60%) $3,700 턱밑 반격 & 구리 $5.46(+4.55%) 폭등! 호르무즈 화재·사우디 미사일 요격에 WTI $79.29 $80 육박!"
         }
       ],
       "actionPoints": [
-        "오늘 밤 BoE·ECB 통과 후 DXY 106 하향 시 국제 금($3,696.90)의 $3,700 안착 확인 — KRX 금현물 보유 유지",
+        "오늘 밤 BoE·ECB 통과 후 DXY 106 하향 시 국제 금($3,697.10)의 $3,700 안착 확인 — KRX 금현물 보유 유지",
         "구리($5.46) 급등 및 사우디 미사일 요격(중동 방공 수요)에 연동된 K-방산·전력망·구리 관련주 관심 유지"
       ],
       "sources": [
-        "Yahoo Finance 실시간 GC=F ($3,696.90) / HG=F ($5.46) / CL=F ($79.27) / DX-Y.NYB (106.25)",
+        "Yahoo Finance 실시간 GC=F ($3,697.10) / HG=F ($5.46) / CL=F ($79.29) / DX-Y.NYB (106.24)",
         "Mettis Global / FXStreet / Euronext / AA / Investing.com (Dec 17 fresh tanker attacks & fires in Strait of Hormuz, Basra fuel-loading drone strike, intercepted cruise missiles over Saudi Arabia; Brent $88-89, WTI near $79-80; industrial metal shares +3%+ & copper surge; gold rebounding near $3,700 on softer DXY)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     },
     {
       "id": "agenda_256",
@@ -1511,15 +1469,15 @@
       "categoryLabel": "비트코인 95%+",
       "importance": "HIGH",
       "deltaStatus": "REINFORCED",
-      "deltaLabel": "⚡ [비트코인 6,128만원(+2.88% · $45,546) 6,100만원 & $45K 전격 탈환!] 주중 저점($42,500대) 딛고 기술주 폭등·DXY 숨고르기에 강한 V자 반격! 단 시장 심리는 여전히 '극단 공포' & BoE·ECB·BoJ 유동성 시험대 대기!",
-      "title": "[12/17 이브닝·비트코인 6,128만원($45,546) 6,100만원 탈환!] $42.5K 저점 딛고 +2.88% V자 반격! 기술주 훈풍·달러 약세 합작 vs 여전히 '극단 공포' & G7 중앙은행 경계",
+      "deltaLabel": "⚡ [비트코인 6,128만원(+2.88% · $45,519) 6,100만원 & $45K 전격 탈환!] 주중 저점($42,500대) 딛고 기술주 폭등·DXY 숨고르기에 강한 V자 반격! 단 시장 심리는 여전히 '극단 공포' & BoE·ECB·BoJ 유동성 시험대 대기!",
+      "title": "[12/17 이브닝·비트코인 6,128만원($45,519) 6,100만원 탈환!] $42.5K 저점 딛고 +2.88% V자 반격! 기술주 훈풍·달러 약세 합작 vs 여전히 '극단 공포' & G7 중앙은행 경계",
       "subtitle": "오전까지 $44K 아래 묶여 있던 비트코인이 유럽장 들어 단숨에 $45,400대 회복… 연말 ETF 순유입 전환 여부가 진짜 분수령!",
       "chartImage": "assets/charts/agenda_256.svg",
       "chartConfig": {
         "type": "line",
         "liveChartSymbol": "btc",
         "title": "비트코인(BTC-KRW, 만원) 6,100만원 탈환 실시간 추이 (6,128만원)",
-        "subtitle": "실시간 API 연동 차트 · $42,500대 저점 확인 후 기술주 훈풍과 DXY 하락에 6,128만원(+2.88% · $45,546) 급반등!",
+        "subtitle": "실시간 API 연동 차트 · $42,500대 저점 확인 후 기술주 훈풍과 DXY 하락에 6,128만원(+2.88% · $45,519) 급반등!",
         "labels": [
           "12/08",
           "12/09",
@@ -1559,12 +1517,12 @@
       "keyMetrics": [
         {
           "label": "비트코인 실시간 시세 (6,100만 탈환)",
-          "value": "6,128만원 (+2.88% · $45,546)",
+          "value": "6,128만원 (+2.88% · $45,519)",
           "change": "주중 저점($42,500대)과 오전 5,951만원에서 하루 만에 $45,400대·6,100만원선 위로 강한 반격!"
         },
         {
           "label": "반등 배경 (하이베타 위험자산 성격)",
-          "value": "글로벌 반도체·기술주 랠리 + 미·중 칩 협력 기대 + DXY -0.34%",
+          "value": "글로벌 반도체·기술주 랠리 + 미·중 칩 협력 기대 + DXY -0.35%",
           "change": "지정학 안전자산('디지털 금')보다 글로벌 유동성·기술주 투심에 연동되는 '하이베타 탄광 속 카나리아' 성격 뚜렷!"
         },
         {
@@ -1574,8 +1532,8 @@
         }
       ],
       "facts": [
-        "오전까지 5,950만 원대(43,800달러)에 머물며 뉴욕 증시 랠리에서 소외됐던 **비트코인이 12월 17일 저녁 6,128만원(+2.88% · $45,546)**로 힘차게 반등하며 하루 만에 6,100만 원선과 45,000달러 고지를 동시에 탈환했습니다(Cointelegraph·Crypto-Economy).",
-        "주중 장중 저점(약 42,500달러대)에서 빠르게 반격한 배경에는 **글로벌 반도체·AI 기술주 폭등과 미·중 반도체 협력 기대감, 그리고 BoE·ECB 결정을 앞둔 달러인덱스(106.25, -0.34%) 숨고르기**가 맞물려 작용했습니다. 최근 비트코인은 중동 전쟁 국면의 즉각적 안전자산('디지털 금')보다는 **글로벌 유동성과 기술주 리스크 선호를 가장 민감하게 선행하는 하이베타 자산**으로 움직이고 있습니다(FXStreet·SBS).",
+        "오전까지 5,950만 원대(43,800달러)에 머물며 뉴욕 증시 랠리에서 소외됐던 **비트코인이 12월 17일 저녁 6,128만원(+2.88% · $45,519)**로 힘차게 반등하며 하루 만에 6,100만 원선과 45,000달러 고지를 동시에 탈환했습니다(Cointelegraph·Crypto-Economy).",
+        "주중 장중 저점(약 42,500달러대)에서 빠르게 반격한 배경에는 **글로벌 반도체·AI 기술주 폭등과 미·중 반도체 협력 기대감, 그리고 BoE·ECB 결정을 앞둔 달러인덱스(106.24, -0.35%) 숨고르기**가 맞물려 작용했습니다. 최근 비트코인은 중동 전쟁 국면의 즉각적 안전자산('디지털 금')보다는 **글로벌 유동성과 기술주 리스크 선호를 가장 민감하게 선행하는 하이베타 자산**으로 움직이고 있습니다(FXStreet·SBS).",
         "다만 외신들은 이번 반등에도 **가상자산 시장 심리가 여전히 '극단적 공포' 영역**에 머물러 있으며, 최근 4~5일간 이어진 대규모 현물 ETF 순유출과 오늘~내일 G7 중앙은행(BoE·ECB·BoJ)의 동시 긴축 결정이 유동성 시험대로 남아 있어 단기 변동성 재확대 가능성을 경고하고 있습니다(BeInCrypto·Weex)."
       ],
       "previousImplication": "미 현물 BTC ETF 4~5일 연속 -$7.8억 유출로 증시 랠리서 소외된 국면에서 IBIT·FBTC 수급 반전 확인 전까지 소액 현물 분할만 허용할 것을 권고함 (12/17 모닝).",
@@ -1584,7 +1542,7 @@
       "implicationHistory": [
         {
           "time": "12/17 20:00",
-          "text": "⚡ 비트코인 6,128만원(+2.88% · $45,546) 6,100만원·$45K 전격 탈환! 기술주 랠리·DXY 숨고르기 합작 — 내일 BoJ·ETF 수급 전환 최종 체크!"
+          "text": "⚡ 비트코인 6,128만원(+2.88% · $45,519) 6,100만원·$45K 전격 탈환! 기술주 랠리·DXY 숨고르기 합작 — 내일 BoJ·ETF 수급 전환 최종 체크!"
         }
       ],
       "actionPoints": [
@@ -1592,23 +1550,21 @@
         "미국 현물 BTC ETF(IBIT·FBTC) 일간 순유입 반전 시점 확인 전까지 비트코인 95%+ 현물·무레버리지 원칙 고수"
       ],
       "sources": [
-        "Yahoo Finance 실시간 BTC-KRW (6,128만원) / BTC-USD ($45,546) / DX-Y.NYB (106.25)",
+        "Yahoo Finance 실시간 BTC-KRW (6,128만원) / BTC-USD ($45,519) / DX-Y.NYB (106.24)",
         "Cointelegraph / Crypto-Economy / FXStreet / BeInCrypto / Weex / SBS (Dec 17 BTC rebounds above $45,000 from ~$42,500 mid-week low on tech/chip rally & softer DXY, though sentiment remains in extreme fear ahead of BoE/ECB/BoJ decisions)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-17 20:03 KST"
+      "factVerifiedAt": "2026-12-17 20:04 KST"
     }
   ],
   "factCheckReport": {
     "passed": true,
-    "checkedAt": "2026-12-17 20:03:39 KST",
+    "checkedAt": "2026-12-17 20:04:09 KST",
     "checkedAgendas": 6,
     "liveReferenceCount": 21,
     "errorCount": 0,
-    "warningCount": 1,
+    "warningCount": 0,
     "errors": [],
-    "warnings": [
-      "[UNPROD] agenda_251.facts[1]: 비생산 키워드 '스타' 감지"
-    ]
+    "warnings": []
   }
 }
