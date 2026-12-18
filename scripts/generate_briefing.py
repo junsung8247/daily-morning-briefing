@@ -669,12 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/18 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[일본은행(BoJ) '31년 최고 1.50%' 인상 확정!] 7 대 2 표결로 1989년 이후 첫 연 3회 인상 · 우에다 '추가 인상 지속' 선언(단 선반영 덕에 엔화 160엔대 강세·닛케이 상승, 엔캐리 발작 회피)! 오늘 밤 2026년 최대 '네 마녀의 날(Quadruple Witching)' 대변동성 대기! · "
-        "②[국토부 12/18 전격 확정!] 서울 25개구 전역 & 경기 12개 지역 '토지거래허가구역' 2027년 6월 30일까지 6개월 연장 + 투기과열·조정대상지역 전면 유지 — 2년 실거주 의무로 내년 상반기까지 '갭투자' 원천 차단! · "
-        "③[코스피 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' 5,150선 철벽 사수 · 코스닥 '{{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})'] BoJ 1.50%·마이크론 시간외 매물 모두 소화! 삼성({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}}) 견조 + 원/달러 주간 1,338.1원(-6.7원) · 외국인 매도 -2,937억으로 90% 급감! · "
-        "④[BoJ 1.50% 직격에 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,666 재조정!] 미 10년물 4.97%·일본 고금리 압박에 금 하루 만에 $3,700 재이탈 & WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' $80 공방 vs 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 견조! · "
-        "⑤[비트코인 '{{LIVE:btc}}({{LIVE:btc_usd}})' 6,000만원선 공방!] BoJ발 엔캐리 경계에 오전 $45.6K➔저녁 $44.6K 후퇴 · 공포지수 '한 자릿수(극단 공포)' 속 주말 유동성 변동성 경계!"
+        f"[12/19 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[뉴욕 3연속 랠리 · S&P500 '7,300' 탈환!] 270억 주 '네 마녀의 날' 속 S&P500 '{{LIVE:sp500}}({{LIVE:sp500_chg}})' · 나스닥 '{{LIVE:nasdaq}}({{LIVE:nasdaq_chg}})'(25,000 턱밑) · 다우 '{{LIVE:dow}}'(+600pt)! 마이크론 -6.2% 차익매물에도 NVDA '{{LIVE:nvda}}({{LIVE:nvda_chg}})' 돌파 & SOX '{{LIVE:sox}}' 1만선 안착! · "
+        "②[앤트로픽 '{{LIVE:anthropic}}({{LIVE:anthropic_chg}})' 폭등 & '$260억 출자 지도' 공개!] 구글 $100억·엔비디아 $100억·AMD $25억·마이크론 $10억·TSMC $5억 순환 공급망 결속 + 구글 코딩 특화 모델 'Gemini Helium' 12/18 전격 출시! · "
+        "③[SpaceX Starship 16차 발사 D-1!] 한국시간 12/21(월) 새벽 06:00 발사창 개시 — '6분 30초 부스터 + 22시간 30분 우주선' 사상 첫 더블 캐치 & Starlink V3 24기 전개 카운트다운! · "
+        "④[미 10년물 '{{LIVE:us10y}}'(4.98%) '5%' 2bp 육박 & WTI '{{LIVE:wti}}'($81) 돌파!] DXY '{{LIVE:dxy}}' 강세에 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,675 지지선 테스트 vs 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 강세 — 다음 주 성탄 전 미 PCE 물가 분수령! · "
+        "⑤[비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 재반등!] 어제 BoJ 1.50% 눌림(6,010만원)을 하룻밤 만에 털고 6,000만원 바닥 신뢰도 강화! · "
+        "⑥[주말 실전·토허제 연장 후폭풍 & 연말 세테크 D-12!] 정부 '바닥 오신호 차단' 2027/6/30 연장 ➔ 일시적 2주택 2년 처분 기한 & 12/31 마감 ISA(2,000만)·연금저축·IRP 최종 점검!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
