@@ -669,14 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/18 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[마이크론 Q1 FY27 역대급 어닝 서프라이즈!] 매출 '$636.1억(+366%)'·EPS '$39.93'·GM '87.0%' 전 부문 완승 + Q2 매출 '$680억'·'$360억' 자사주 증액 & CEO '2028년까지 HBM 완판·공급부족' 선언(단 정규장 +7% 뒤 시간외 -4~6% 차익실현)! · "
-        "②[뉴욕증시 역사적 대폭발!] SOX '{{LIVE:sox}}({{LIVE:sox_chg}})' 사상 첫 10,000pt 돌파 · NVDA '{{LIVE:nvda_chg}}' · AMD '{{LIVE:amd_chg}}' · TSM '{{LIVE:tsm_chg}}' · S&P500 '{{LIVE:sp500}}({{LIVE:sp500_chg}})' · 나스닥 '{{LIVE:nasdaq_chg}}' · 다우 +1,057pt 숏스퀴즈 폭등! · "
-        "③[BoE 5:4 깜짝 동결 & ECB '인상 종료 시사'!] 영란은행 4.0% 서프라이즈 동결·ECB 2.75% 인상 뒤 라가르드 '동결 가능' 발언 ➔ DXY '{{LIVE:dxy}}'·원/달러 '{{LIVE:usdkrw}}'(1,339원) 하락 vs 미 10년물 '{{LIVE:us10y}}'(4.97%) & 오늘 BoJ 1.50%(31년 최고) 결전! · "
-        "④[삼성 텍사스 '$1,330억(180조)' 5개 팹 대확장 & SpaceX-브로드컴 자체 AI 칩!] 삼성 테일러 3개 팹 추가(2나노·HBM 베이스다이) + SpaceX·브로드컴 2028~2029년 맞춤형 AI 프로세서 착수 + AI 칩 담보 부채 '$2,300억' 돌파! · "
-        "⑤[금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,700 돌파 · 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 폭발 · WTI '{{LIVE:wti}}' $80 돌파!] 유럽 비둘기 전환·달러 약세·중동 리스크에 3대 실물자산 동반 랠리! · "
-        "⑥[비트코인 '{{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}})' 6,000만원선 안착!] 기술주 폭등 속 $45K대 방어 성공 vs 2026 연간 미 현물 BTC·ETH ETF '-$93억' 순유출 경고! · "
-        "⑦[강남4구 2026년 연간 상승률 '0.01%' 전액 증발!] 일주일 만에 0.46%➔0.01% 반납 + 국토부 실태조사 부동산서비스업 사업체·매출 동반 후퇴(부정 43%)!"
+        f"[12/18 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[일본은행(BoJ) '31년 최고 1.50%' 인상 확정!] 7 대 2 표결로 1989년 이후 첫 연 3회 인상 · 우에다 '추가 인상 지속' 선언(단 선반영 덕에 엔화 160엔대 강세·닛케이 상승, 엔캐리 발작 회피)! 오늘 밤 2026년 최대 '네 마녀의 날(Quadruple Witching)' 대변동성 대기! · "
+        "②[국토부 12/18 전격 확정!] 서울 25개구 전역 & 경기 12개 지역 '토지거래허가구역' 2027년 6월 30일까지 6개월 연장 + 투기과열·조정대상지역 전면 유지 — 2년 실거주 의무로 내년 상반기까지 '갭투자' 원천 차단! · "
+        "③[코스피 '{{LIVE:kospi}}({{LIVE:kospi_chg}})' 5,150선 철벽 사수 · 코스닥 '{{LIVE:kosdaq}}({{LIVE:kosdaq_chg}})'] BoJ 1.50%·마이크론 시간외 매물 모두 소화! 삼성({{LIVE:samsung}} · 1Q×4 {{LIVE:samsung_per1qx4}})·SK({{LIVE:skhynix}} · 4Q {{LIVE:skhynix_per4q}}) 견조 + 원/달러 주간 1,338.1원(-6.7원) · 외국인 매도 -2,937억으로 90% 급감! · "
+        "④[BoJ 1.50% 직격에 국제 금 '{{LIVE:gold}}({{LIVE:gold_chg}})' $3,666 재조정!] 미 10년물 4.97%·일본 고금리 압박에 금 하루 만에 $3,700 재이탈 & WTI '{{LIVE:wti}}({{LIVE:wti_chg}})' $80 공방 vs 구리 '{{LIVE:copper}}({{LIVE:copper_chg}})' 견조! · "
+        "⑤[비트코인 '{{LIVE:btc}}({{LIVE:btc_usd}})' 6,000만원선 공방!] BoJ발 엔캐리 경계에 오전 $45.6K➔저녁 $44.6K 후퇴 · 공포지수 '한 자릿수(극단 공포)' 속 주말 유동성 변동성 경계!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
