@@ -1,99 +1,8 @@
 {
   "title": "🏛️ 120일 단위 최중요 브리핑 합산 (Quarterly 120-Day Core)",
   "description": "30일 단위 최중요 브리핑들을 모아 120일 동안의 거시경제·반도체·금·비트코인·한국 부동산 대세 흐름을 집대성한 분기 아카이브입니다.",
-  "updatedAt": "2026-12-19 20:00:00 KST",
+  "updatedAt": "2026-12-20 08:00:00 KST",
   "agendas": [
-    {
-      "id": "agenda_189",
-      "asOfDate": "2026-12-12",
-      "category": "tech",
-      "categoryLabel": "반도체 · AI 빅테크",
-      "importance": "CRITICAL",
-      "deltaStatus": "CHALLENGED",
-      "deltaLabel": "⚡ [12/12 반도체 2대 대형 속보!] 미 상무부(BIS) '후면전력(BSPD)·양자컴' 초강력 수출통제 전격 발표! + 젠슨 황 '베라 루빈(Vera Rubin) 해외 클라우드 소유권 유지' 모델 공개 ➔ 네오클라우드 담보 금융 직격!",
-      "title": "[12/12 이브닝·반도체/규제] 미 상무부(BIS) '후면전력(BSPD)·양자컴' 수출통제 전격 발표! & 젠슨 황 '베라 루빈 해외 클라우드 소유권 유지' 파격 선언",
-      "subtitle": "GPU 담보 대출 의존 네오클라우드 지형 격변 vs 삼성·브로드컴 2030년 HBM4/2나노 협약 등 빅테크 직거래 공급망 결속 강화!",
-      "chartImage": "assets/charts/agenda_189.svg",
-      "chartConfig": {
-        "type": "infographic",
-        "title": "12/12 글로벌 AI 반도체 규제·사업모델 4대 지각변동",
-        "subtitle": "미 BIS 차세대 공정(BSPD)·양자 수출통제와 엔비디아 베라 루빈 소유권 직할 모델이 글로벌 AI 생태계를 '초대형 빅테크 중심'으로 재편!",
-        "center_label": "BIS 수출통제 강화 &\n베라 루빈 소유권 직할",
-        "badge_text": "12/12 BREAKING",
-        "nodes": [
-          {
-            "title": "미 상무부(BIS) 12/12 신규 통제",
-            "metric": "후면전력(BSPD)·EDA·양자장비",
-            "desc": "2나노 이하 핵심인 후면전력공급(BSPD) 제조·EDA 소프트웨어와 대형 헬륨 냉각기·극저온 칩 설계 등 양자 핵심 장비 수출 허가제 전격 도입!",
-            "color": "#e11d48"
-          },
-          {
-            "title": "젠슨 황 '베라 루빈' 소유권 유지",
-            "metric": "미 하원 정보위 서면 발언",
-            "desc": "해외 일부 지역 클라우드에 AI 시스템을 공급하되 장비 소유권을 엔비디아가 직접 보유 — 중국 우회 유출 원천 차단 전략!",
-            "color": "#0284c7"
-          },
-          {
-            "title": "네오클라우드 담보 금융 직격탄",
-            "metric": "GPU 담보 자금조달 불가",
-            "desc": "GPU 소유권을 담보로 차입하던 중소 네오클라우드는 직격탄(Nscale 중단과 맞물림) — 자본력 압도적인 1군 빅테크로 쏠림 가속!",
-            "color": "#d97706"
-          },
-          {
-            "title": "K-메모리·TSMC '빅테크 다변화'",
-            "metric": "삼성·브로드컴 2030 협약",
-            "desc": "엔비디아($127.53, 1Q×4 11.7배) 외 구글($268.85, 4Q 13.7배)·브로드컴(삼성 HBM4/2나노 2030 협약)·TSMC($330.97, 1Q×4 18.6배) 결속 강화!",
-            "color": "#059669"
-          }
-        ]
-      },
-      "keyMetrics": [
-        {
-          "label": "12/12 미 상무부(BIS) 수출통제",
-          "value": "후면전력(BSPD) · EDA · 양자 극저온 장비",
-          "change": "중국향 차세대 2나노 이하 공정·양자컴 핵심 소재·장비·설계툴 봉쇄선 한 단계 더 격상!"
-        },
-        {
-          "label": "엔비디아 공급 모델 대개편",
-          "value": "차세대 '베라 루빈(Vera Rubin)' 소유권 유지",
-          "change": "젠슨 황 미 하원 정보위 서면 공개 — GPU 담보 차입 네오클라우드 옥석 가리기 본격화!"
-        },
-        {
-          "label": "7대 반도체·AI 실시간 분기 PER",
-          "value": "삼성 1Q×4 3.9배 · SK 4Q 4.5배 · 구글 4Q 13.7배",
-          "change": "NVDA 1Q×4 11.7배 · TSM 1Q×4 18.6배 · AMD 1Q×4 71.0배 · ANT $121.64(적자(-13.4배))!"
-        }
-      ],
-      "facts": [
-        "12월 12일 미국 상무부 산업안보국(BIS)이 첨단 반도체와 양자컴퓨팅을 겨냥한 **신규 초강력 수출통제 조치**를 전격 발표했습니다(The Edge Singapore·KuCoin). 차세대 2나노 이하 초미세 공정의 핵심 기술인 **후면전력공급(BSPD) 제조 공정 및 관련 EDA 설계 소프트웨어**와 함께, **대형 헬륨 극저온 냉각시스템·극저온 칩 설계 소프트웨어·초안정 광학 공진기 등 양자컴퓨팅 핵심 하드웨어·소프트웨어**에 엄격한 수출 허가 요건이 부과됩니다.",
-        "같은 날 국내외 보도로 공개된 **젠슨 황 엔비디아 CEO의 미국 하원 정보위원회 청문회 서면 발언**도 반도체 업계에 큰 파장을 일으켰습니다(Daily25News). 엔비디아는 첨단 AI 칩의 중국 우회 유출을 원천 차단하기 위해 향후 해외 일부 지역 클라우드 사업자에 AI 통합 시스템을 공급할 때 **장비의 소유권을 엔비디아가 계속 보유하는 방식**으로 사업 모델을 전환하며, 이를 차세대 플랫폼 **'베라 루빈(Vera Rubin)'**부터 본격 적용할 계획입니다.",
-        "이 조치로 GPU를 담보 자산으로 활용해 부채를 일으켜 온 중소형 네오클라우드들의 자금조달 구조가 크게 흔들릴 전망입니다. 반면 **삼성전자(1Q×4 3.9배배)**는 브로드컴과 **2030년까지 HBM4·HBM4E 및 2나노 이하 파운드리 협력 협약**을 체결하며 고객사를 다변화하고 있고(머니투데이·조선일보), 자체 현금흐름이 압도적인 **구글(4Q 13.7배배)·TSMC(1Q×4 18.6배배)·SK하이닉스(4Q 4.5배배)** 등 1군 핵심 공급망의 지위는 오히려 공고해지고 있습니다."
-      ],
-      "previousImplication": "브로드컴 +8.72%·마이크론 +6.62% 반등과 FC-BGA 기판 쟁탈전 속 구글(4Q 13.6배)·TSMC·K-메모리 코어 유지를 권고함 (12/12 모닝).",
-      "newCatalyst": "12/12 미 상무부 BIS 후면전력(BSPD)·양자 장비 신규 수출통제 발표 + 젠슨 황 '베라 루빈 해외 클라우드 소유권 유지' 모델 공개.",
-      "updatedImplication": "**'차입형 중소 네오클라우드 퇴출 vs 자체 현금흐름·초미세 공정 독점 1군 빅테크 집중'** 구도가 12/12 하루 만에 결정적으로 굳어짐! GPU 담보 대출이 막히는 중소 AI 인프라주와 적자 AI 기업(앤트로픽 4Q 적자(-13.4배)배)은 변동성이 극심할 수밖에 없는 반면, **삼성전자(브로드컴 2030 HBM4/2나노 협약 · 1Q×4 3.9배배)·SK하이닉스(4Q 4.5배배)·TSMC(1Q×4 18.6배배)·구글(4Q 13.7배배)**의 해자는 더욱 두터워짐!",
-      "implicationHistory": [
-        {
-          "time": "12/12 20:00",
-          "text": "⚡ 12/12 미 BIS 후면전력(BSPD)·양자 수출통제 발표 + 젠슨 황 '베라 루빈 소유권 유지' 공개! 차입형 네오클라우드 배제·1군 빅테크 집중 강화!"
-        }
-      ],
-      "actionPoints": [
-        "부채·GPU 담보 의존형 중소 네오클라우드 및 적자 AI 종목 추격 절대 금지 — 현금흐름 1군(TSMC·구글·삼성·SK·엔비디아)에 집중",
-        "미 BIS BSPD·양자 수출통제 발효에 따른 중국발 단기 보복 뉴스 여부 주시하며, 눌림목 시 K-메모리·TSMC 코어만 선별 대응"
-      ],
-      "sources": [
-        "Yahoo Finance/CNBC/Naver 실시간 7대 반도체·AI 시세 및 분기 PER (NVDA/TSM/GOOGL/AMD/ANT/삼성전자/SK하이닉스)",
-        "The Edge Singapore / KuCoin (Dec 12 US Commerce BIS new export controls on backside power delivery BSPD, EDA tools & quantum cryogenic/optical systems)",
-        "Daily25News / 머니투데이 / 조선일보 (Dec 12 Jensen Huang House Intelligence written statement on Vera Rubin retained-ownership model for regional overseas clouds; Samsung-Broadcom 2030 HBM4/HBM4E & sub-2nm foundry pact)"
-      ],
-      "factVerified": true,
-      "factVerifiedAt": "2026-12-12 20:05 KST",
-      "sourceEdition": "2026년 12월 12일 20:00 PM 이브닝 에디션",
-      "importanceScore": 85,
-      "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
-    },
     {
       "id": "agenda_197",
       "asOfDate": "2026-12-13",
@@ -183,7 +92,7 @@
       "sourceEdition": "2026년 12월 13일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_206",
@@ -273,7 +182,7 @@
       "sourceEdition": "2026년 12월 13일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_215",
@@ -372,7 +281,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_217",
@@ -471,7 +380,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_218",
@@ -561,7 +470,7 @@
       "sourceEdition": "2026년 12월 14일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_219",
@@ -659,7 +568,7 @@
       "sourceEdition": "2026년 12월 15일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_223",
@@ -757,7 +666,7 @@
       "sourceEdition": "2026년 12월 15일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_226",
@@ -855,7 +764,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_227",
@@ -937,7 +846,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_230",
@@ -1036,7 +945,7 @@
       "sourceEdition": "2026년 12월 15일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_232",
@@ -1134,7 +1043,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_233",
@@ -1216,7 +1125,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_236",
@@ -1314,7 +1223,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_237",
@@ -1387,7 +1296,7 @@
       "sourceEdition": "2026년 12월 16일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_239",
@@ -1485,7 +1394,7 @@
       "sourceEdition": "2026년 12월 16일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_243",
@@ -1583,7 +1492,7 @@
       "sourceEdition": "2026년 12월 16일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_246",
@@ -1681,7 +1590,7 @@
       "sourceEdition": "2026년 12월 17일 08:00 AM 모닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_252",
@@ -1770,7 +1679,7 @@
       "sourceEdition": "2026년 12월 17일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_253",
@@ -1868,7 +1777,7 @@
       "sourceEdition": "2026년 12월 17일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_264",
@@ -1959,7 +1868,7 @@
       "sourceEdition": "2026년 12월 18일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_265",
@@ -2048,7 +1957,7 @@
       "sourceEdition": "2026년 12월 18일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
       "id": "agenda_276",
@@ -2138,97 +2047,188 @@
       "sourceEdition": "2026년 12월 19일 20:00 PM 이브닝 에디션",
       "importanceScore": 85,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     },
     {
-      "id": "agenda_188",
-      "asOfDate": "2026-12-12",
-      "category": "macro",
-      "categoryLabel": "거시경제 · 금리",
+      "id": "agenda_280",
+      "asOfDate": "2026-12-20",
+      "category": "geopolitics",
+      "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
       "importance": "CRITICAL",
-      "deltaStatus": "NEW",
-      "deltaLabel": "🚨 [연말 마지막 초거대 변수!] 다음 주(12/14~18) BoE(12/17)·ECB(12/17)·BoJ(12/18) '글로벌 3대 중앙은행 동시 +25bp 인상' 예고 + 미 11월 PPI(12/15)·소매판매 빅매치!",
-      "title": "[12/12 이브닝·중앙은행 슈퍼위크] 다음 주(12/14~18) BoE·ECB·BoJ '3대 중앙은행 동시 인상(+25bp)' 경계령! + 미 11월 PPI(12/15)·소매판매 연말 분수령",
-      "subtitle": "연준 4.00~4.25% 매파 인상 직후 유럽·영국·일본 3연타 긴축 대기… 미 10년물 4.88% · DXY 105.49 · 원/달러 1,323.7원 변동성 경계!",
-      "chartImage": "assets/charts/agenda_188.svg",
+      "deltaStatus": "CHALLENGED",
+      "deltaLabel": "🚨 [이란 '이스라엘 기항 선박 2년 호르무즈 진입 금지' 선포 & 미 상원 이란전 진상조사 착수!] IRGC 해군 '호르무즈 신관리 국면(2027/1/1 발효)' 선언·오만 해역 기뢰/드론 공격 + 차기 미 상원 외교위원장 '트럼프 행정부 이란전 개입 전면 조사' 공식화!",
+      "title": "[12/20 속보·이란 '2027/1/1 호르무즈 2년 선박 금지' 선포!] IRGC 해군 봉쇄 규정 강행 · 미 상원 외교위 이란전 진상조사 착수 + EU 브뤼셀 젤렌스키 결집·러 정유 타격",
+      "subtitle": "주간 유가 +5% 반등(WTI $80.69) 뒤 2027년 1월 1일 해상 봉쇄 발효 임박… 미국 내 전쟁 권한 갈등과 중동·유럽 이중 안보 리스크 격화!",
+      "chartImage": "assets/charts/agenda_280.svg",
       "chartConfig": {
         "type": "infographic",
-        "title": "12/14~18 '2026년 마지막 글로벌 중앙은행 슈퍼위크' 4대 핵심 일정",
-        "subtitle": "미 11월 PPI·소매판매에 이어 목·금 영란은행(BoE)·유럽중앙은행(ECB)·일본은행(BoJ)이 연쇄 통화정책 결정을 발표!",
-        "center_label": "12/14~18 슈퍼위크\nPPI + 3대 중앙은행",
-        "badge_text": "12/15~18 BIG WEEK",
+        "title": "12/20 글로벌 지정학·에너지 4대 긴급 변화 (호르무즈 2년 금지 · 미 상원 조사 · EU 브뤼셀)",
+        "subtitle": "중동의 물리적 기뢰·드론 공격이 2027년 제도적 해상 봉쇄 선포와 워싱턴 의회의 전쟁 진상조사로 확산!",
+        "center_label": "호르무즈 2027/1/1 선박 금지\n& 미 상원 이란전 진상조사",
+        "badge_text": "12/20 지정학 속보",
         "nodes": [
           {
-            "title": "12/15(화) 미 11월 PPI & 소매판매",
-            "metric": "WTI $77.20 하락 반영 여부",
-            "desc": "11월 CPI(3.7%) 쇼크 이후 도매물가(PPI)가 유가 하락으로 진정되는지와 연말 소비(소매판매) 체력을 1차 검증!",
-            "color": "#0284c7"
+            "title": "IRGC '2027/1/1 호르무즈 2년 금지'",
+            "metric": "이스라엘 항구 기항 선박 전면 차단",
+            "desc": "이란 혁명수비대(IRGC) 해군이 '새 관리 국면'을 선포하며 1월 1일부터 이스라엘 기항 선박의 호르무즈 통항을 2년간 금지한다고 위협!",
+            "color": "#e11d48"
           },
           {
-            "title": "12/17(목) 영란은행(BoE) 결정",
-            "metric": "4.00% ➔ 4.25%(+25bp) 전망",
-            "desc": "UTC 12:00 발표(한국 21:00). 끈적한 영국 물가 속 MPC 6대3 인상 전망 — 이번 인상 후 2027년 동결 전환 여부가 핵심!",
-            "color": "#7c3aed"
+            "title": "미 상원, 트럼프 이란전 개입 조사",
+            "metric": "차기 외교위원장 크리스 쿤스 선언",
+            "desc": "크리스 쿤스 상원의원이 트럼프 행정부의 이란 군사 충돌 경위에 대한 전면 상원 조사를 예고! 케슘섬 인근 미 드론 격추설도 긴장 자극!",
+            "color": "#ea580c"
           },
           {
-            "title": "12/17(목) 유럽중앙은행(ECB)",
-            "metric": "+25bp 인상 & 수정 경제전망",
-            "desc": "UTC 13:15 발표(한국 22:15). 에너지발 인플레 상방 리스크 대응 인상과 함께 공개될 2027년 성장·물가 수정 전망 주목!",
+            "title": "IEA: 중동·러 동시 에너지 공급 충격",
+            "metric": "주간 유가 +5% 반등 · WTI $80.69",
+            "desc": "IEA 12월 보고서는 중동 유조선 공격과 우크라이나의 러 정유시설 드론 타격(러 정제량 수십년 최저)이 글로벌 공급을 이중 압박한다고 경고!",
             "color": "#d97706"
           },
           {
-            "title": "12/18(금) 일본은행(BoJ) 결정",
-            "metric": "+25bp 정상화 · 엔화 변동성",
-            "desc": "엔저 방어와 통화 정상화 기조 속 추가 +25bp 인상 유력 — 주말 직전 글로벌 엔캐리·환율(원/달러 1,323.7원) 파장 주의!",
-            "color": "#e11d48"
+            "title": "EU 브뤼셀 젤렌스키 결집 vs 공습",
+            "metric": "성탄 임시휴전 논의 · 자포리자 타격",
+            "desc": "트럼프 G20 갈등 뒤 EU 정상들이 브뤼셀서 젤렌스키 지지를 과시! 흑해 임시휴전 논의 속에서도 러 공습이 자포리자·하르키우를 강타!",
+            "color": "#7c3aed"
           }
         ]
       },
       "keyMetrics": [
         {
-          "label": "글로벌 3대 중앙은행 연쇄 인상 전망",
-          "value": "BoE(12/17) · ECB(12/17) · BoJ(12/18) 각 +25bp",
-          "change": "연준 4.00~4.25%(+25bp) 매파 점도표 직후 주요국 동반 긴축 마무리 테스트!"
+          "label": "이란 혁명수비대(IRGC) 해상 봉쇄 선포",
+          "value": "2027년 1월 1일 발효 · 이스라엘 기항 선박 2년간 호르무즈 진입 금지",
+          "change": "페르시아만·바스라·오만 해역 기뢰·드론 타격에 이어 해운사 전체를 겨냥한 장기 통항 통제 압박!"
         },
         {
-          "label": "미국 인플레·소비 2대 지표",
-          "value": "12/15(화) 11월 PPI · 주중 11월 소매판매",
-          "change": "WTI $77.20 급락분이 생산자물가에 반영돼 미 10년물 4.88% 안정세를 지켜줄지가 관건!"
+          "label": "워싱턴 정치 충돌 & 유럽 안보",
+          "value": "미 상원 외교위 이란전 전면 조사 착수 / EU 브뤼셀 우크라이나 결속",
+          "change": "미국 의회 내부의 전쟁 권한 견제와 유럽의 독자 방위 부담 증대가 K-방산·안전자산 프리미엄 지지!"
         },
         {
-          "label": "실시간 금리·환율 기준선",
-          "value": "미 10년물 4.88% / DXY 105.49 / 원달러 1,323.7원",
-          "change": "유럽·일본 동시 인상 시 강달러(DXY 105선) 압력 완화 가능성 vs 단기 채권금리 출렁임 교차!"
+          "label": "에너지·금 실시간 지표",
+          "value": "WTI $80.69(-1.01%) / 국제 금 $3,677.90(-1.52%) / 구리 $5.45",
+          "change": "주초 4개월 저점에서 주간 +5% 급반등한 유가와 지정학 최후 방패 금 현물의 연말 방어력 주목!"
         }
       ],
       "facts": [
-        "미국 연준이 12월 FOMC에서 기준금리를 4.00~4.25%로 25bp 인상하며 2027년 추가 인상 경로를 열어둔 직후, 다가오는 주간(**12월 14~18일**)은 **2026년 마지막 글로벌 중앙은행 슈퍼위크**로 채워집니다(MUFG·FXStreet·Lirunex).",
-        "**12월 15일(화) 미국 11월 생산자물가지수(PPI)**와 주중 **11월 소매판매**가 먼저 포문을 엽니다. 시장에서는 WTI 원유(**$77.20**) 하락이 기업 원가(도매물가) 압력을 덜어주는지와 고금리 속 연말 소비 체력이 버티고 있는지를 집중 점검할 예정입니다(RBC·Schaeffer's).",
-        "이어 **12월 17일(목)**에는 **영란은행(BoE, 한국 21:00)**이 기준금리를 4.00%에서 **4.25%(+25bp, 예상 표결 6:3)**로 올리고, 75분 뒤 **유럽중앙은행(ECB, 한국 22:15)**도 에너지 물가 상방 위험 대응 **+25bp 인상**과 함께 2027년 수정 경제전망을 내놓을 것으로 컨센서스가 모아졌습니다. 마지막으로 **12월 18일(금)** **일본은행(BoJ)**까지 **+25bp 금리 정상화**에 나설 전망이어서 주 후반 엔화·달러(**DXY 105.49**) 및 원/달러(**1,323.7원**) 변동성이 크게 높아질 수 있습니다."
+        "12월 20일 외신에 따르면 **이란 혁명수비대(IRGC) 해군이 호르무즈 해협의 '새로운 관리 국면'을 선언**하며, **2027년 1월 1일부터 이스라엘 항구에 기항한 모든 선박에 대해 2년간 호르무즈 해협 통항을 금지**하겠다고 공식 위협했습니다(TNFX·Indian Express). 오만 해역과 바스라 인근에서 기뢰·드론 공격이 잇따르고 케슘섬 인근 미군 드론 격추설까지 돌면서 글로벌 해운·에너지 보험료와 운임 긴장이 극도로 높아졌습니다.",
+        "워싱턴 정가에서도 거센 파장이 일고 있습니다. 차기 미국 상원 외교위원장으로 내정된 **크리스 쿤스(Chris Coons) 상원의원은 트럼프 행정부가 어떻게 이란과의 군사 충돌에 깊숙이 개입하게 됐는지 상원 차원의 전면 진상조사에 착수**하겠다고 발표했습니다(UNN).",
+        "에너지 공급 측면에서는 **국제에너지기구(IEA) 12월 보고서**가 중동 유조선 공격과 우크라이나 드론의 러시아 정유시설 연쇄 타격(러시아 정제 가동률 수십 년 최저)이 동시에 글로벌 공급을 흔들고 있다고 짚었습니다(IEA·The Star). 한편 유럽에서는 G20 직후 브뤼셀에 모인 **EU 정상들이 젤렌스키 우크라이나 대통령에 대한 전폭 지지를 재확인**했으며, 성탄절 흑해 임시 휴전 타진 속에서도 러시아의 자포리자·하르키우 공습이 이어지고 있습니다(FDD·Just Security)."
       ],
-      "previousImplication": "금요일 밤 SOX +4.24%·미 10년물 4.88% 반등으로 월요일 한국장 반격 조건이 갖춰졌으나 화요일 미 11월 PPI 확인 전 갭상승 추격 자제를 권고함 (12/12 모닝).",
-      "newCatalyst": "다음 주(12/14~18) 미 11월 PPI·소매판매에 더해 BoE(12/17)·ECB(12/17)·BoJ(12/18) 3대 중앙은행 동시 +25bp 인상 슈퍼위크 일정 확정.",
-      "updatedImplication": "**월요일(12/14) 반등장에서 서둘러 현금을 소진하면 안 되는 결정적 이유**가 하나 더 추가됨! 화요일(12/15) 미 PPI에 이어 **목·금(12/17~18) BoE·ECB·BoJ 3연타 인상**이 몰려 있어, 특히 **금요일 BoJ 인상과 엔화 변동성**은 단기 차익실현 빌미가 될 수 있음. 반대로 유로·엔화 강세로 **DXY 105선 강달러가 꺾이면 원/달러(1,323.7원)와 한국 증시 외국인 수급에는 중기 호재**로 전환됨!",
+      "previousImplication": "이란의 하루 유조선 8척 공격과 호르무즈 통항 -80% 급감 속 K-방산·KRX 금현물·해운 관점의 방어막 유지를 권고함 (12/19 이브닝).",
+      "newCatalyst": "12/20 IRGC '2027/1/1 이스라엘 기항 선박 2년 호르무즈 금지' 선포 + 미 상원 외교위 이란전 전면 조사 선언 + IEA 중동·러 동시 공급 충격 경고.",
+      "updatedImplication": "**'2027년 1월 1일 호르무즈 선박 2년 금지' 발효까지 딱 12일!** 글로벌 대형 선사들이 새해 첫날부터 우회 항로·보험료 할증에 나설 경우, **2027년 1월 해상 운임과 에너지 물가가 다시 튀며 연준의 금리 경로를 꼬이게 만들 수 있음!** 동시에 미 상원의 이란전 조사로 워싱턴 정책 불확실성까지 커지므로, **포트폴리오 내 KRX 금현물($3,677.90)·K-방산 방패를 유지하고 월요일 아시아 원유 선물 개장 반응을 최우선 확인**할 것!",
       "implicationHistory": [
         {
-          "time": "12/12 20:00",
-          "text": "🚨 다음 주(12/14~18) 미 PPI + BoE·ECB·BoJ 3대 중앙은행 동시 +25bp 인상 슈퍼위크! 목·금 엔화·금리 변동성 대비 분할 대응 필수!"
+          "time": "12/20 08:00",
+          "text": "🚨 이란 IRGC '2027/1/1부터 이스라엘 기항 선박 2년 호르무즈 금지' 선포 & 미 상원 외교위 이란전 진상조사 착수!"
         }
       ],
       "actionPoints": [
-        "월요일(12/14) 갭반등 시 추격 매수 자제 — 화요일(12/15) 미 11월 PPI와 목·금 BoE·ECB·BoJ 3연타 이벤트 변동성 통과 확인",
-        "BoJ 인상 직후 엔화 급등에 따른 단기 엔캐리 흔들림이 발생하면 반도체 초저평가 코어(삼성·SK·TSMC·구글) 분할 매수 기회로 활용"
+        "월요일(12/21) 아시아 원유 선물 개장 시 이란 1/1 해상 금지 선포에 따른 WTI($80.69)·브렌트 갭상승 여부 체크",
+        "중동·유럽 이중 안보 위기 장기화 대비 — KRX 금현물($3,677.90) 및 K-방산·해운 선별 보유 유지"
       ],
       "sources": [
-        "Yahoo Finance 실시간 ^TNX (4.88%) / DX-Y.NYB (105.49) / KRW=X (1,323.7원) / CL=F ($77.20)",
-        "MUFG Research / FXStreet / Lirunex / RBC / Schaeffer's (Dec 12 week-ahead preview: Dec 15 US Nov PPI & retail sales; Dec 17 BoE +25bp to 4.25% & ECB +25bp + staff projections; Dec 18 BoJ +25bp normalization hike)"
+        "Indian Express / TNFX / UNN / IEA / The Star / FDD / Just Security (Dec 20 IRGC declares 'new phase of management' & 2-year Strait of Hormuz ban starting Jan 1, 2027 for ships calling at Israeli ports; incoming Senate Foreign Relations Chair Chris Coons announces investigation into US Iran conflict; IEA flags twin Middle East & Russian refinery supply shocks; EU leaders back Zelenskyy in Brussels amid Zaporizhzhia & Kharkiv strikes)",
+        "Yahoo Finance 실시간 CL=F ($80.69) / GC=F ($3,677.90) / HG=F ($5.45)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-12 20:05 KST",
-      "sourceEdition": "2026년 12월 12일 20:00 PM 이브닝 에디션",
+      "factVerifiedAt": "2026-12-20 08:02 KST",
+      "sourceEdition": "2026년 12월 20일 08:00 AM 모닝 에디션",
+      "importanceScore": 85,
+      "archiveTier": "120일 빅픽처",
+      "promotedAt": "2026-12-20"
+    },
+    {
+      "id": "agenda_195",
+      "asOfDate": "2026-12-13",
+      "category": "tech",
+      "categoryLabel": "반도체 · AI 빅테크",
+      "importance": "CRITICAL",
+      "deltaStatus": "NEW",
+      "deltaLabel": "🔥 [이번 주 AI 반도체 최대 분수령!] 내일(12/14 장후) 오라클(OCI +122%·RPO $6,640억 현금흐름 검증) & 12/17(목 장후) 마이크론(매출 $615억·마진 86.25%·CHIPS법 자사주 $351.6억 봉인 해제) 연쇄 등판!",
+      "title": "[12/13 모닝·AI 실적 빅매치] 내일(12/14 장후) 오라클 · 목(12/17 장후) 마이크론 결전! 마이크론 'CHIPS법 자사주 $351.6억' 봉인 해제 & 매출 $615억·마진 86.25% 시험대",
+      "subtitle": "오라클 부채·현금흐름 우려(AI 돈맥경화)를 마이크론 초호황 실적과 2027년 HBM 완판 가이던스가 돌파할지 주목 — 삼성·SK 직접 방향타!",
+      "chartImage": "assets/charts/agenda_195.svg",
+      "chartConfig": {
+        "type": "infographic",
+        "title": "12/14~18 글로벌 AI·메모리 운명을 가를 '오라클·마이크론' 4대 핵심 체크포인트",
+        "subtitle": "월요일 오라클의 AI 데이터센터 자금력 검증과 목요일 마이크론의 HBM 슈퍼사이클·대규모 자사주 매입 발표가 연말 증시 방향을 결정!",
+        "center_label": "오라클(12/14) &\n마이크론(12/17) 빅매치",
+        "badge_text": "MU $61.5B / $35.1B 자사주",
+        "nodes": [
+          {
+            "title": "12/14(월 장후) 오라클 Q2 실적",
+            "metric": "OCI +122%($90.8억) · 매출 $213억",
+            "desc": "RPO(잔여이행의무) $6,640억 성장 지속 여부보다 급증한 AI 데이터센터 CapEx·마이너스 FCF 자금조달 해법이 핵심 시험대!",
+            "color": "#d97706"
+          },
+          {
+            "title": "12/17(목 장후) 마이크론 Q1 실적",
+            "metric": "가이던스 매출 $615억 · 마진 86.25%",
+            "desc": "직전 분기 $542.3억을 넘어서는 매출 $615억(±$15억)·EPS $38.15·매출총이익률 86.25% 달성 여부 및 2027년 HBM 완판 재확인!",
+            "color": "#059669"
+          },
+          {
+            "title": "마이크론 CHIPS법 자사주 봉인 해제",
+            "metric": "12/9 제한 만료 · $351.6억 한도",
+            "desc": "미 반도체법 보조금 조건으로 2년간 묶였던 자사주 매입 제한이 12/9 공식 해제 — 분기 FCF $300억+ 기반 $351.6억 자사주 폭탄 대기!",
+            "color": "#0284c7"
+          },
+          {
+            "title": "삼성·SK·빅칩 실시간 PER 비교",
+            "metric": "삼성 1Q×4 3.9배 · SK 4Q 4.5배",
+            "desc": "마이크론 호실적·자사주 집행이 확인되면 3~5배대 PER에 머문 K-메모리와 TSMC($330.97, 1Q×4 18.6배)·구글($268.85, 4Q 13.7배) 동반 재평가 촉매!",
+            "color": "#7c3aed"
+          }
+        ]
+      },
+      "keyMetrics": [
+        {
+          "label": "오라클 Q2 FY27 (12/14 장후)",
+          "value": "매출 컨센 $213.2억 / OCI $90.8억(+122% YoY)",
+          "change": "고점 대비 50% 넘게 조정받은 주가 반등 열쇠는 $6,640억 RPO 현금화 속도와 부채·CapEx 통제력!"
+        },
+        {
+          "label": "마이크론 Q1 FY27 (12/17 장후)",
+          "value": "매출 $615억(±15억) · EPS $38.15 · 마진 86.25%",
+          "change": "12/9 CHIPS법 자사주 제한 만료 ➔ $351.6억 자사주 매입 한도 공식 개방 + 2027년 HBM 물량 완판!"
+        },
+        {
+          "label": "7대 반도체·AI 실시간 분기 PER",
+          "value": "NVDA 1Q×4 11.7배 · TSM 18.6배 · 구글 4Q 13.7배",
+          "change": "AMD 1Q×4 71.0배 · 삼성 1Q×4 3.9배 · SK 4Q 4.5배 · ANT 4Q 적자(-13.4배)!"
+        }
+      ],
+      "facts": [
+        "다가오는 주간 글로벌 AI 반도체·클라우드 시장의 최대 분수령은 **12월 14일(월) 장 마감 후 오라클(ORCL)**과 **12월 17일(목) 장 마감 후 마이크론(MU)**의 연쇄 실적 발표입니다(Morningstar·Longbridge·TheStreet).",
+        "먼저 **오라클(한국시간 15일 새벽)**은 클라우드 인프라(OCI) 매출이 전년 대비 122% 급증한 90억 8,000만 달러, 전체 매출은 213억 2,000만 달러에 달할 전망입니다(Binance·FXLeaders). 다만 최근 Nscale 데이터센터 중단과 텍사스 대형 프로젝트 자금조달 우려로 'AI 돈맥경화' 경계감이 커진 만큼, 시장은 6,640억 달러에 달하는 수주잔고(RPO)보다 **마이너스 잉여현금흐름(FCF)과 데이터센터 차입 구조에 대한 경영진의 해법**을 집중 검증할 예정입니다.",
+        "이어 **마이크론(한국시간 18일 새벽)**은 직전 분기 매출 542억 3,000만 달러를 뛰어넘는 **분기 매출 615억 달러(±15억 달러), 조정 EPS 38.15달러, 비GAAP 매출총이익률 86.25%**라는 경이적 가이던스 달성 여부에 나섭니다(Micron·TheStreet). 특히 **12월 9일부로 미 반도체법(CHIPS Act)의 2년 자사주 매입 제한이 공식 만료**되며 이사회가 확대한 **최대 351억 6,000만 달러 규모 자사주 매입 창구**가 열렸고(Nasdaq·TradingView), 2027년 HBM 물량 완판 전망까지 재확인될 경우 **삼성전자(1Q×4 3.9배배)·SK하이닉스(4Q 4.5배배)**의 강력한 재평가 촉매가 될 전망입니다."
+      ],
+      "previousImplication": "12/12 미 BIS BSPD·양자 수출통제 및 엔비디아 베라 루빈 소유권 모델 속 현금흐름 1군 빅테크·K-메모리 집중을 권고함 (12/12 이브닝).",
+      "newCatalyst": "12/14(월 장후) 오라클 Q2 실적(OCI +122%·CapEx/현금흐름 검증) + 12/17(목 장후) 마이크론 Q1 실적(매출 $615억·마진 86.25%·CHIPS법 만료 $351.6억 자사주).",
+      "updatedImplication": "**'월요일 오라클(AI 데이터센터 자금력 테스트) ➔ 목요일 마이크론(HBM 슈퍼마진 86% + $351.6억 자사주 폭탄)'**의 2단 시험대가 이번 주 K-메모리(삼성·SK)와 미국 반도체의 연말 방향을 결정함! 오라클의 CapEx 부담 발언에 화요일(12/15) 단기 흔들림이 나오더라도, **마이크론의 실물 메모리 마진과 $351.6억 자사주 매입**이 확인되면 메모리 슈퍼사이클의 펀더멘털이 재입증될 구조이므로 1군 현물 코어를 흔들리지 말고 유지할 것!",
+      "implicationHistory": [
+        {
+          "time": "12/13 08:00",
+          "text": "🔥 내일 오라클(12/14 장후)·목 마이크론(12/17 장후) AI 실적 결전! 마이크론 CHIPS법 만료 $351.6억 자사주 & 매출 $615억·마진 86.25% 주목!"
+        }
+      ],
+      "actionPoints": [
+        "한국시간 12/15(화) 새벽 오라클 실적(CapEx·부채 가이던스) 직후 단기 변동성 출현 시 패닉 매도 금지",
+        "한국시간 12/18(금) 새벽 마이크론 HBM 2027 가이던스 및 $351.6억 자사주 집행 속도 확인 후 삼성·SK·TSMC 비중 점검"
+      ],
+      "sources": [
+        "Yahoo Finance/CNBC/Naver 실시간 7대 반도체·AI 시세 및 분기 PER",
+        "Morningstar / TradingKey / FXLeaders (Dec 14 after-close Oracle Q2 FY27 preview: OCI +122% YoY to $9.08B, total rev $21.32B, $664B RPO vs negative FCF scrutiny)",
+        "Micron / TheStreet / Nasdaq / Longbridge / TradingView (Dec 17 after-close Micron Q1 FY27 preview: rev guidance $61.5B ±$1.5B, EPS $38.15, GM 86.25%, $35.16B buyback unlocked after Dec 9 CHIPS Act expiration)"
+      ],
+      "factVerified": true,
+      "factVerifiedAt": "2026-12-13 08:04 KST",
+      "sourceEdition": "2026년 12월 13일 08:00 AM 모닝 에디션",
       "importanceScore": 80,
       "archiveTier": "120일 빅픽처",
-      "promotedAt": "2026-12-19"
+      "promotedAt": "2026-12-20"
     }
   ]
 }
