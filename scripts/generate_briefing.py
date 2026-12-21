@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/21 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[12/1~20 한국 수출 '역대 최대 $789억(+83.5%)' · 반도체 $393억(+237.3%, 비중 49.8%) · 무역흑자 $288억 폭발!] 기관 1.3~1.4조 폭풍 매수에 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}, 장중 5,300 터치)·삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·원/달러 {{LIVE:usdkrw}} 안착! · "
-        "②[미 상원, 대중 AI칩 '수출통제 현대화법(S.6088)' 만장일치 통과!] 칩 위치추적 의무·ASML 동맹 장비통제·AI 증류 차단 일괄 하원 이송 vs 앤트로픽({{LIVE:anthropic}}) NVDA 칩 매입 $170억 차입 협상! · "
-        "③[중국 PBOC LPR '19개월 연속 동결(3.0%/3.5%)' vs 일본 BoJ 1.50% 발효!] 아시아 증시 일제 급등(대만 +2.82%·닛케이 +1.58% 피지컬 AI) & 뉴욕 선물 강세(다우 선물 50,044) vs 미 10년물 {{LIVE:us10y}}! · "
-        "④[호르무즈 상선 2척 피격 화재 & 후티, 사우디 제다항·동서 송유관 타격!] 브렌트 $88대·WTI {{LIVE:wti}}·국제 금 {{LIVE:gold}} 안전자산 방어 & 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 급반등! · "
-        "⑤[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '6,000만원' 방어선 정면 시험!] 주간 미 현물 ETF -$9.02억(연간 -$70억+) 순유출 직격탄 & 12/25 $95억 옵션 만기 카운트다운! · "
-        "⑥[2027/1/1 '비거주 1주택자 전세대출 금지' 9.3조 충격 D-11!] 서울 평균 월세 사상 첫 170만원 돌파·전월세 상승률 매매 역전 속 정부 12월 임대 대책과 '정책 엇박자' 논란!"
+        f"[12/22 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[SpaceX Starship 16차 발사 성공 & 'V3 Super Heavy 부스터' 인류 최초 메카질라 포획 쾌거!] 이륙 6.5분 만에 발사탑 완벽 포획 + Ship 43 궤도 진입(Starlink V3 24기) ➔ 오늘(12/22) 사상 첫 '2단 상단 귀환·포획(더블 캐치)' 최종 도전! · "
+        "②[미 하원까지 대중 AI칩 '수출통제 현대화법(S.6088)' 331 대 0 만장일치 통과 → 트럼프 서명 직행!] 60일 내 원격 클라우드 접속 규제·1년 내 위치추적 확정 속 구글 {{LIVE:google_chg}}·TSMC {{LIVE:tsm_chg}}·NVDA {{LIVE:nvda_chg}} 상승 vs AMD {{LIVE:amd_chg}}·앤트로픽 {{LIVE:anthropic_chg}}·SOX {{LIVE:sox_chg}} 차별화! · "
+        "③[미 10년물 국채금리 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 마침내 '5.00%' 공식 돌파!] 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 후퇴 vs 나스닥 {{LIVE:nasdaq}} 사상 첫 25,000 돌파(뉴욕 4연승) — 오늘 밤 미 소비자신뢰지수 · 내일 Q3 GDP·11월 PCE 대기! · "
+        "④[오늘(12/22) 트럼프–이스라엘 아이젠코트 총리 마러라고 정상회담(이란전 분수령!) & 우크라 '케르치 대교' 철도 교각 타격!] 사우디 자잔항 후티 피격 인명피해 · 젤렌스키 러 본토 심층타격 확대 승인 속 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 재상승! · "
+        "⑤[스트래티지 '1,500 BTC(평단 $45,551)' 주간 매입 3배 확대 → 총 855,000 BTC 돌파!] 현금 $2.33억 확보에도 미 10년물 5% 충격에 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만원 턱밑 사수전! · "
+        "⑥[12/22 한국장·코스피 {{LIVE:kospi}} '5,300 안착' 재도전!] 나스닥 25,000 돌파·원/달러 {{LIVE:usdkrw}} 안정 vs 미 10Y 5% 소화 — 국세청 35개사 2.8조 역외탈세 조사 & 국토부 '안심신탁–주택연금' 본격 접수!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
