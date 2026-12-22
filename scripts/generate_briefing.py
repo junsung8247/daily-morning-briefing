@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/22 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 붕괴!] 미 S.6088 직격에 외국인 1.13조(13거래일 연속) 투매 — 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·SK하이닉스 {{LIVE:skhynix}}({{LIVE:skhynix_chg}})·한미반도체 -6.51% 급락 & 원/달러 {{LIVE:usdkrw}} 반등! · "
-        "②[미국 프리마켓 반도체 전방위 쇼크!] S.6088 서명 앞두고 나스닥100 선물 -1%대 · 프리마켓 NVDA -4~5% · AMD -5% · TSMC -3.7% · 마이크론 -4% 매도 폭탄 vs 다우 선물(+0.17%)·빅테크 플랫폼 선방! · "
-        "③[정부 '35조 투입 2027 민생·전월세 대책' 전격 발표!] 청년 전세대출 만 34세→39세·수도권 보증금 3억→4억 상향 + '월세→전세 전환' 임대인 소득세 50% 감면·보증보험 면제! · "
-        "④[SpaceX Starship 'Ship 43' 스타링크 V3 24기 전원 전개 완료!] 22.5시간 궤도 정상 ➔ 내일 새벽 04:46 KST 인류 최초 '2단 메카질라 포획(더블 캐치)' 역사적 최종 도전! · "
-        "⑤[트럼프–이스라엘 총리 마러라고 4대 의제 담판 개막!] 중동 공급 우려에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 추가 상승 vs 미 10년물 5% 직격에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) '$3,600' 턱밑 테스트! · "
-        "⑥[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 5,999만원 이탈 위기 딛고 6,100만원대 반등!] vs 미 현물 BTC ETF '출시 이래 사상 첫 연간 순유출(-$70억+)' 경고등!"
+        f"[12/23 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[인류 최초 '1·2단 완전 더블 캐치' 대성공!] SpaceX Starship 16차 'Ship 43' 2단 우주선까지 22.5시간 궤도 비행·스타링크 V3 24기 전개 뒤 메카질라 발사탑 완벽 포획 — 100% 재사용 우주 시대 공식 개막! · "
+        "②[S&P 글로벌, 엔비디아 신용등급 'AA → AA-(부정적)' 전격 강등 + S.6088 블랙웰 18개월 법정 금지!] SOX {{LIVE:sox}}({{LIVE:sox_chg}})·NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}})·AMD {{LIVE:amd_chg}}·앤트로픽 {{LIVE:anthropic_chg}} 급락 vs 구글 {{LIVE:google_chg}} 홀로 방어! · "
+        "③[미 12월 소비자신뢰지수 '92.2' 쇼크 추락(직전 103.3) vs 10년물 {{LIVE:us10y}} 고착!] 뉴욕 4연승 종료(나스닥 {{LIVE:nasdaq_chg}} vs 다우 {{LIVE:dow_chg}} 방어주 피신) — 오늘 밤 22:30 KST Q3 GDP·11월 PCE 최종 심판대! · "
+        "④[호르무즈 유조선 재피격에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) '$84.5' 급등 돌파!] 트럼프–아이젠코트 마러라고 비공개 담판($38억 방위지원·이란 정밀 봉쇄) 진행 속 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,600 지지 방어! · "
+        "⑤[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '6,500만원·$48K' 숏스퀴즈 급등 돌파!] 직전 ETF -$2.17억 유출(12월 -$19억) 딛고 $48K~$50K 숏 청산 구간 폭주 — 12/25 $96억(미결제 43%+) 옵션 만기 앞 추격 금지! · "
+        "⑥[12/23 한국장·코스피 {{LIVE:kospi}} SOX 여진 속 바닥 확인전!] 증권가 2027 코스피 전망 상단 7,500~9,000 제시 & 3기 신도시 부천대장 933가구(1,311억) 12/30 착공 확정!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
