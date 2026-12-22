@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/22 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[SpaceX Starship 16차 발사 성공 & 'V3 Super Heavy 부스터' 인류 최초 메카질라 포획 쾌거!] 이륙 6.5분 만에 발사탑 완벽 포획 + Ship 43 궤도 진입(Starlink V3 24기) ➔ 오늘(12/22) 사상 첫 '2단 상단 귀환·포획(더블 캐치)' 최종 도전! · "
-        "②[미 하원까지 대중 AI칩 '수출통제 현대화법(S.6088)' 331 대 0 만장일치 통과 → 트럼프 서명 직행!] 60일 내 원격 클라우드 접속 규제·1년 내 위치추적 확정 속 구글 {{LIVE:google_chg}}·TSMC {{LIVE:tsm_chg}}·NVDA {{LIVE:nvda_chg}} 상승 vs AMD {{LIVE:amd_chg}}·앤트로픽 {{LIVE:anthropic_chg}}·SOX {{LIVE:sox_chg}} 차별화! · "
-        "③[미 10년물 국채금리 {{LIVE:us10y}}({{LIVE:us10y_chg}}) 마침내 '5.00%' 공식 돌파!] 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 후퇴 vs 나스닥 {{LIVE:nasdaq}} 사상 첫 25,000 돌파(뉴욕 4연승) — 오늘 밤 미 소비자신뢰지수 · 내일 Q3 GDP·11월 PCE 대기! · "
-        "④[오늘(12/22) 트럼프–이스라엘 아이젠코트 총리 마러라고 정상회담(이란전 분수령!) & 우크라 '케르치 대교' 철도 교각 타격!] 사우디 자잔항 후티 피격 인명피해 · 젤렌스키 러 본토 심층타격 확대 승인 속 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 재상승! · "
-        "⑤[스트래티지 '1,500 BTC(평단 $45,551)' 주간 매입 3배 확대 → 총 855,000 BTC 돌파!] 현금 $2.33억 확보에도 미 10년물 5% 충격에 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,000만원 턱밑 사수전! · "
-        "⑥[12/22 한국장·코스피 {{LIVE:kospi}} '5,300 안착' 재도전!] 나스닥 25,000 돌파·원/달러 {{LIVE:usdkrw}} 안정 vs 미 10Y 5% 소화 — 국세청 35개사 2.8조 역외탈세 조사 & 국토부 '안심신탁–주택연금' 본격 접수!"
+        f"[12/22 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 붕괴!] 미 S.6088 직격에 외국인 1.13조(13거래일 연속) 투매 — 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·SK하이닉스 {{LIVE:skhynix}}({{LIVE:skhynix_chg}})·한미반도체 -6.51% 급락 & 원/달러 {{LIVE:usdkrw}} 반등! · "
+        "②[미국 프리마켓 반도체 전방위 쇼크!] S.6088 서명 앞두고 나스닥100 선물 -1%대 · 프리마켓 NVDA -4~5% · AMD -5% · TSMC -3.7% · 마이크론 -4% 매도 폭탄 vs 다우 선물(+0.17%)·빅테크 플랫폼 선방! · "
+        "③[정부 '35조 투입 2027 민생·전월세 대책' 전격 발표!] 청년 전세대출 만 34세→39세·수도권 보증금 3억→4억 상향 + '월세→전세 전환' 임대인 소득세 50% 감면·보증보험 면제! · "
+        "④[SpaceX Starship 'Ship 43' 스타링크 V3 24기 전원 전개 완료!] 22.5시간 궤도 정상 ➔ 내일 새벽 04:46 KST 인류 최초 '2단 메카질라 포획(더블 캐치)' 역사적 최종 도전! · "
+        "⑤[트럼프–이스라엘 총리 마러라고 4대 의제 담판 개막!] 중동 공급 우려에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 추가 상승 vs 미 10년물 5% 직격에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) '$3,600' 턱밑 테스트! · "
+        "⑥[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 5,999만원 이탈 위기 딛고 6,100만원대 반등!] vs 미 현물 BTC ETF '출시 이래 사상 첫 연간 순유출(-$70억+)' 경고등!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
