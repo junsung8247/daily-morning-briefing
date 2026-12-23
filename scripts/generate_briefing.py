@@ -669,13 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/23 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[트럼프 대통령 '이란 즉각적 신규 타격 계획 없다' 전격 선언!] 마러라고 회담 확전 제동에 직전 $84.5까지 뛰었던 WTI 유가 {{LIVE:wti}}({{LIVE:wti_chg}}) 급락 반전 · 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 반등! · "
-        "②[코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 탈환 & 외국인 '14거래일 만에' 순매수 전환!] 간밤 미 SOX -4.57% 악재 소화 — 기관 ~1조 매집 · 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·원전·희토류 반등! · "
-        "③[트럼프 'S.6088' 서명 공개 주저(10일 딜레마) vs 중국 '희토류 수출통제' 보복 경고!] 의회 331-0 거부권 무력화 위기 속 NVDA 중국향 L20·RTX 출하 중단 & 한국 HBM/본딩 장비 150일 압박! · "
-        "④[오늘 밤 22:30 '11월 근원 PCE(+0.2% 예상)·Q3 GDP(4.3%)' 2026 마지막 빅데이터 투하!] 미 10년물 {{LIVE:us10y}} 고착 · 나스닥100 선물 -1.0% 긴장 속 유가 급락이 완충재! · "
-        "⑤[앤트로픽 '클로드 양자보안 연구 노트' 공개로 비트코인 장중 $49.3K 숏스퀴즈 급등!] $50K 저항 벽 앞 차익 매물 소화하며 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 숨고르기! · "
-        "⑥[한은 '수도권 월세 비중 50% 돌파 · 전월세 40개월 연속 상승' & 주산연 '2027 전국 -0.6% vs 서울 매매 +0.5%(상저하고) · 서울 전세 +3.7%' 공식 발표!]"
+        f"[12/24 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[다우존스 사상 최초 '50,000' 공식 돌파({{LIVE:dow}}, {{LIVE:dow_chg}}) · 나스닥 {{LIVE:nasdaq}} 25,000 탈환!] 11월 근원 PCE MoM +0.2%(YoY 3.4% 3년 최고 · 1월 연준 인상 확률 85%)·Q3 GDP +4.3% 확정에도 유가 급락이 성탄 산타랠리 점화 · 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 반등! · "
+        "②[미·중 '부산 합의' 무역휴전 6개월 전격 연장(2027/7/10) & 중국 희토류 통제 완화!] 베선트·그리어 공동성명 직후 엔비디아 {{LIVE:nvda}}({{LIVE:nvda_chg}})·앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}})·AMD {{LIVE:amd_chg}}·TSMC {{LIVE:tsm_chg}} 일제 급반등! · "
+        "③[러시아, '48시간 성탄 휴전' 발효 직전 우크라 전역 대규모 폭격(17~20명 사망) 후 휴전 돌입!] 트럼프 대이란 재경고·호르무즈 기뢰 지속 속 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 급락 · 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 급등! · "
+        "④[오늘 CME · 내일(12/25) 데리빗 '$96억~$100억' 비트코인 옵션 만기 2연타 D-1!] 1월 금리 인상 85% 압박에 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $47K 공방 숨고르기! · "
+        "⑤[12/24 성탄 이브 한국장·코스피 {{LIVE:kospi}} 5,250~5,300 재도전!] 외국인 2일 연속 순매수 시험 vs 한은 12월 소비자심리지수(CCSI) 102.0(3개월 연속 하락) & 새해 전세대출 보증비율 80%→70% 축소 D-8!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
