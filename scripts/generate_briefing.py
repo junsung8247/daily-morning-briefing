@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/23 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[인류 최초 '1·2단 완전 더블 캐치' 대성공!] SpaceX Starship 16차 'Ship 43' 2단 우주선까지 22.5시간 궤도 비행·스타링크 V3 24기 전개 뒤 메카질라 발사탑 완벽 포획 — 100% 재사용 우주 시대 공식 개막! · "
-        "②[S&P 글로벌, 엔비디아 신용등급 'AA → AA-(부정적)' 전격 강등 + S.6088 블랙웰 18개월 법정 금지!] SOX {{LIVE:sox}}({{LIVE:sox_chg}})·NVDA {{LIVE:nvda}}({{LIVE:nvda_chg}})·AMD {{LIVE:amd_chg}}·앤트로픽 {{LIVE:anthropic_chg}} 급락 vs 구글 {{LIVE:google_chg}} 홀로 방어! · "
-        "③[미 12월 소비자신뢰지수 '92.2' 쇼크 추락(직전 103.3) vs 10년물 {{LIVE:us10y}} 고착!] 뉴욕 4연승 종료(나스닥 {{LIVE:nasdaq_chg}} vs 다우 {{LIVE:dow_chg}} 방어주 피신) — 오늘 밤 22:30 KST Q3 GDP·11월 PCE 최종 심판대! · "
-        "④[호르무즈 유조선 재피격에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) '$84.5' 급등 돌파!] 트럼프–아이젠코트 마러라고 비공개 담판($38억 방위지원·이란 정밀 봉쇄) 진행 속 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,600 지지 방어! · "
-        "⑤[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '6,500만원·$48K' 숏스퀴즈 급등 돌파!] 직전 ETF -$2.17억 유출(12월 -$19억) 딛고 $48K~$50K 숏 청산 구간 폭주 — 12/25 $96억(미결제 43%+) 옵션 만기 앞 추격 금지! · "
-        "⑥[12/23 한국장·코스피 {{LIVE:kospi}} SOX 여진 속 바닥 확인전!] 증권가 2027 코스피 전망 상단 7,500~9,000 제시 & 3기 신도시 부천대장 933가구(1,311억) 12/30 착공 확정!"
+        f"[12/23 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[트럼프 대통령 '이란 즉각적 신규 타격 계획 없다' 전격 선언!] 마러라고 회담 확전 제동에 직전 $84.5까지 뛰었던 WTI 유가 {{LIVE:wti}}({{LIVE:wti_chg}}) 급락 반전 · 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 반등! · "
+        "②[코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 탈환 & 외국인 '14거래일 만에' 순매수 전환!] 간밤 미 SOX -4.57% 악재 소화 — 기관 ~1조 매집 · 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·원전·희토류 반등! · "
+        "③[트럼프 'S.6088' 서명 공개 주저(10일 딜레마) vs 중국 '희토류 수출통제' 보복 경고!] 의회 331-0 거부권 무력화 위기 속 NVDA 중국향 L20·RTX 출하 중단 & 한국 HBM/본딩 장비 150일 압박! · "
+        "④[오늘 밤 22:30 '11월 근원 PCE(+0.2% 예상)·Q3 GDP(4.3%)' 2026 마지막 빅데이터 투하!] 미 10년물 {{LIVE:us10y}} 고착 · 나스닥100 선물 -1.0% 긴장 속 유가 급락이 완충재! · "
+        "⑤[앤트로픽 '클로드 양자보안 연구 노트' 공개로 비트코인 장중 $49.3K 숏스퀴즈 급등!] $50K 저항 벽 앞 차익 매물 소화하며 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 숨고르기! · "
+        "⑥[한은 '수도권 월세 비중 50% 돌파 · 전월세 40개월 연속 상승' & 주산연 '2027 전국 -0.6% vs 서울 매매 +0.5%(상저하고) · 서울 전세 +3.7%' 공식 발표!]"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
