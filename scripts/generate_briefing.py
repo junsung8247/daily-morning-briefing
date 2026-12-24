@@ -669,13 +669,13 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/24 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[한국부동산원 주간 충격·서울 아파트 매매가 '-0.11%' 3년 8개월 만에 최대 낙폭!] 4주 연속 하락 · 송파 -0.73%·강남 -0.46%·서초 -0.31% 급락 & 하락구 12곳 확산(양천·영등포 합류) — 서울 전세 오름폭도 절반 둔화(+0.03%)! · "
-        "②[성탄 이브 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 이틀 연속 상승 마감!] 기관 '1조 5,422억'(미래대응기금 유입) 폭풍 방어 · 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·현대차 +3.16%(피지컬 AI/CES) 강세 vs 외국인 하루 만에 -4,093억 매도 재전환! · "
-        "③[국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 5% 미 10년물 뚫고 '$3,650' 단숨에 재돌파!] 1개월 수익률 +2.86% 플러스 전환 — WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 미 원유재고 증가에 진정 · 뉴욕증시 성탄 이브 13:00 ET 조기 폐장! · "
-        "④[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$48K · 6,430만원' 전격 재돌파!] 오늘 CME 만기 & 내일(12/25) 데리빗 '$96억~$100억' 초대형 분기 옵션 만기 직전 상방 휩소 경계! · "
-        "⑤[러-우 3차례 연휴 휴전 중 1차 '48시간 성탄 휴전' 발효 & 젤렌스키 '2주 연속 휴전' 제안!] 미 유럽사령부 합동 감시 가동 · 사우디 후티 미사일 요격 & 걸프 방위산업 다변화 가속! · "
-        "⑥[SpaceX 더블캐치 ➔ '궤도 AI 데이터센터' 대규모 칩 조달(엔비디아·인텔) 부각!] 트럼프 S.6088 서명 대기 속 미국 AI IP 보호(BLADE) vs HBM 본딩 장비 규제(MATCH) 양면성!"
+        f"[12/25 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[성탄 이브 뉴욕 3대 지수 사상 최고 산타랠리!] 다우 {{LIVE:dow}}({{LIVE:dow_chg}} · 50,500 돌파) · S&P {{LIVE:sp500}}({{LIVE:sp500_chg}}) · 나스닥 {{LIVE:nasdaq}}({{LIVE:nasdaq_chg}}) 신고가 마감 — 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 강세 · WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 추가 진정! · "
+        "②[트럼프 대통령, NBC 뉴스서 대중 AI칩 통제법 'S.6088' 거부권 없이 서명 전격 선언!] 기존 주저 입장 180도 선회 ➔ 성탄 이브 SOX {{LIVE:sox_chg}}·AMD {{LIVE:amd_chg}}·TSMC {{LIVE:tsm_chg}} 약세 vs 구글 {{LIVE:google_chg}}·앤트로픽 {{LIVE:anthropic_chg}}·NVDA {{LIVE:nvda_chg}} 상승 차별화! · "
+        "③[12/25 성탄절 '$100억+' 초대형 분기 옵션 만기 D-Day!] 데리빗 $93억~$96.3억(합산 최대 $126억) 결제 직전, 전통 시장 휴장 속 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$49K · 6,540만원' 전격 돌파! · "
+        "④[중국, 12/29 발효 '고속 보행·휴머노이드 로봇(시속 20km 초과)' 수출통제 전격 발표!] 피지컬 AI로 번진 미-중 기술전 — 2027 SMR·핵융합 전략 R&D & EU 양자법(Quantum Act) 가속! · "
+        "⑤[후티, 사우디 리야드·얀부 에너지 시설 타격 ➔ 사우디 예멘 즉각 보복 공습!] 러-우 48시간 성탄 휴전 오늘(12/25) 만료 앞 크렘린 '2주 연속 휴전' 일축! · "
+        "⑥[12/25 한·미 성탄 휴장 · 2026 연말 실전 캘린더!] 12/28 배당 막차('고배당 분리과세' 첫 연말) · 12/29 배당락 · 12/30 최종 폐장(2027/1/4 10시 개장) & 1/1 전세대출 보증 70% 축소 D-7!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
