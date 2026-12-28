@@ -669,12 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/28 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[초긴급·미국 F-35 스텔스 전투기, 쿠바 아바나항 군사시설·조선소 전격 정밀 공습!] 트럼프 '드론·미사일 시설 완전 파괴 · 보복 시 강력 대응' — 러 우크라 200대 드론 공습·사우디 제다 변전소 피격 속 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 상승! · "
-        "②[트럼프, 대중 AI칩 통제법 '서명 거부·거부권 미행사(자동 발효 허용)' 전격 선회 & '대만은 중국 일부' 폭탄 발언!] 대만 외교부 '대만은 대만' 정면 반박 · 미 나스닥100 선물 -0.5~0.6% 약세! · "
-        "③[코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 5,200 붕괴 급락 마감!] 개인 2.16조 대주주 양도세 회피 투매로 삼성전자 {{LIVE:samsung}}({{LIVE:samsung_chg}})·SK하이닉스 {{LIVE:skhynix}}({{LIVE:skhynix_chg}}) 급락 vs 기관 1.7조·외국인 막판 5,000억 순매수 전격 전환! · "
-        "④[마운트곡스 7개월 만에 '34,358 BTC($16.6억)' 전량급 대량 이동 & 쿠바 공습 쇼크!] 비트코인 장중 $47,650 급락 후 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $48K 공방 — 잠시 후(23:30) 미 ETF 재개장 결전! · "
-        "⑤[BoJ 의견요약 직후 엔/달러 '162엔 돌파(5개월 최저 · 개입 경계)' & 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) $3,610선 하락!] 달러({{LIVE:dxy}}) 반등 속 연말 현금화 압박!"
+        f"[12/29 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[초긴급·쿠바, 미 F-35 아바나 공습(소구경 폭탄 32발 · 피그스만 이후 최대)에 '대미 외교관계 전면 단절·미 외교관 전원 추방·이민자 송환 중단' 전격 선언!] 트럼프 '1단계(Phase 1)' 발언 & 중국 외교부 '반도체법 희토류 보복' 경고! · "
+        "②[간밤 뉴욕증시 쿠바 공습 뚫고 S&P 500 {{LIVE:sp500}}({{LIVE:sp500_chg}}) 선방 & 필라델피아 반도체(SOX) {{LIVE:sox}}({{LIVE:sox_chg}}) 반등!] 미 대중 칩법 최종본 '기존 공장 예외(삼성 시안·SK 우시/다롄)' 확인 · 오늘(12/29) 한국 배당락일! · "
+        "③[12/30 FOMC 의사록 D-1 긴축 압박! 미 10년물 {{LIVE:us10y}}·달러 {{LIVE:dxy}} 상승에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) · WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 동반 후퇴!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 플러스 방어! · "
+        "④[미국 현물 BTC ETF, 2024년 출시 후 '사상 첫 연간 순유출(-$75억)' 확정 눈앞!] 마운트곡스 물량 CEX 미유입 확인 속 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,500만 원대($48.6K) 방어! · "
+        "⑤['세 낀 아파트' LH 공공 매입(양도세 최대 25%·2억 감면) & 대통령 '경착륙 시에도 인위적 부양 안 해' 천명!] 1/1(D-2) 미거주 1주택 전세대출 전면 제한 비상!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
