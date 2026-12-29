@@ -669,12 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/29 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[배당락 완벽 돌파! 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 탈환 & 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}}) 급등!] 개인 +5,248억 재매수 귀환 · 삼성전자 {{LIVE:samsung}}(18만 원 회복) · SK하이닉스 {{LIVE:skhynix}}(+2.03%) · 환율 1,330.3원(-5.5원) 하락! · "
-        "②[긴급·호르무즈 해협서 카타르 초대형 LNG선 '부 삼라(Bu Samra)' 피격 파손(이달만 4번째 LNG선 피격)!] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 반등 · UN/영국/캐나다 미 쿠바 공습 지지 거부 · 푸틴 핀란드 영공 침범 이례적 유감! · "
-        "③[정부, '부동산 PF 한시적 금융규제 완화 6건' 2027년 6월 말까지 6개월 연장 & 캠코 펀드 확대!] 서울 전셋값 98주 연속·11년 최대(9.8%) 국회 공방 속 국토부 추가 전월세 대책 검토! · "
-        "④[미국 현물 BTC ETF '+$1.48억' 3거래일 연속 순유입(합산 $4.49억 · IBIT +$7,810만·FBTC +$6,760만)!] 기관 저가 매집 복귀 vs 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $48K 초반 숨고르기! · "
-        "⑤[내일 밤 미 FOMC 의사록 D-1!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.50 돌파 & 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) '$3,600' 심리적 지지선 사수!"
+        f"[12/30 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[12/30 FOMC 의사록 D-Day 매크로 충격! 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}})·달러 {{LIVE:dxy}}({{LIVE:dxy_chg}}) 급등에 국제 금 {{LIVE:gold}}('$3,600' 붕괴) · WTI {{LIVE:wti}}('$80' 붕괴) 동시 이탈!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 홀로 플러스 방어! · "
+        "②[간밤 뉴욕 필라델피아 반도체(SOX) {{LIVE:sox}}({{LIVE:sox_chg}}) 급락 & 나스닥 {{LIVE:nasdaq}} 25,000선 붕괴!] NVDA·TSM·AMD·구글 일제 하락 · 오늘(12/30) 한국 증시 폐장일 & 내일(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-1 미발표 긴장! · "
+        "③[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$48,000' 턱밑 압박 & 무기한 선물 미결제약정 '53.9만 BTC(수개월 최고)' 레버리지 청산 경보!] 오늘 밤 FOMC 의사록 변동성 주의! · "
+        "④[유엔 안보리 '미 쿠바 공습' 긴급회의 격돌 & 오늘~내일 벨라루스서 러-우 '1,400명(각 700명)' 전쟁 최대 포로 교환!] 호르무즈 기뢰 화재에 브렌트유 '$91'선 고공행진! · "
+        "⑤[경기 외곽(여주·이천·동두천) 전세가율 '80% 초과' 깡통전세 경고등 & 금융당국 '고위험 주담대 위험가중치 상향' 예고!] 2027년 '상저하고' 전망 확산!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)

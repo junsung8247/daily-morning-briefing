@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="100%" height="100%">
+    <rect width="900" height="480" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="32" y="44" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="22" font-weight="900">12/30(수) 유엔 안보리 · 벨라루스 1,400명 포로교환 · 호르무즈 브렌트 $91 · 대만 선례 파장 4대 좌표</text>
+    <text x="32" y="72" fill="#475569" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="600">2026년 마지막 이틀을 앞두고 미-쿠바 외교 충돌, 러-우 최대 포로교환, 호르무즈 해상 봉쇄가 동시 전개!</text>
+    <line x1="450" y1="268" x2="190" y2="175" stroke="#dc2626" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="175" stroke="#0284c7" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="190" y2="365" stroke="#ea580c" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/><line x1="450" y1="268" x2="710" y2="365" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="6,5" opacity="0.7"/>
+    
+    <circle cx="450" cy="268" r="82" fill="#eff6ff" stroke="#0284c7" stroke-width="3.5"/>
+    <circle cx="450" cy="268" r="72" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+    <text x="450" y="262" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="900" text-anchor="middle">1</text>
+    <text x="450" y="286" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="14.5" font-weight="800" text-anchor="middle">2</text>
+    
+    
+        <g>
+            <rect x="40" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#dc2626" stroke-width="2.4"/>
+            <text x="190" y="157" fill="#dc2626" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">유엔 안보리 '미 쿠바 공습' 긴급회의</text>
+            <text x="190" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">미·쿠바 정면 충돌 · FAA 비행제한 주시</text>
+            <text x="190" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">유엔 안보리 긴급회의서 미국 '자위적 선제 타격' vs 쿠바·우방국 '국제법 위반' 격돌! 마이애미·마드리드 찬반 시위 확산!</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="125" width="300" height="100" rx="12" fill="#f8fafc" stroke="#0284c7" stroke-width="2.4"/>
+            <text x="710" y="157" fill="#0284c7" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">오늘~내일 러-우 '1,400명' 최대 포로교환</text>
+            <text x="710" y="184" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">벨라루스서 각 700명 · 미국 중재</text>
+            <text x="710" y="208" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">12/30~31 이틀간 양측 700명씩 총 1,400명 교환(5년 전쟁 최대 시퀀스 마무리)! 단 키이우는 연휴 전 러 미사일 대공습 경고!</text>
+        </g>
+        
+        <g>
+            <rect x="40" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#ea580c" stroke-width="2.4"/>
+            <text x="190" y="347" fill="#ea580c" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">호르무즈 동쪽 유조선 기뢰 화재 지속</text>
+            <text x="190" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">브렌트유 $91 구간 vs WTI $78.75</text>
+            <text x="190" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">호르무즈 해협 동쪽 유조선 기뢰 피격 화재와 미군의 이란 드론·해군 자산 타격이 이어지며 글로벌 해상 원유(브렌트) 프리미엄 고착!</text>
+        </g>
+        
+        <g>
+            <rect x="560" y="315" width="300" height="100" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2.4"/>
+            <text x="710" y="347" fill="#7c3aed" font-family="Pretendard, sans-serif" font-size="16.5" font-weight="900" text-anchor="middle">미 쿠바 타격의 '중국·대만 선례' 우려</text>
+            <text x="710" y="374" fill="#0f172a" font-family="Pretendard, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle">중 대만 인근 회색지대 압박 지속</text>
+            <text x="710" y="398" fill="#475569" font-family="Pretendard, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">국제 안보 전문가들 '미국의 인접국 단독 무력개입이 중국의 대만 압박 명분·선례로 악용될 위험' 경고 — 대만해협 경계 지속!</text>
+        </g>
+        
+</svg>
