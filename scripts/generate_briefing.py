@@ -669,12 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/29 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[초긴급·쿠바, 미 F-35 아바나 공습(소구경 폭탄 32발 · 피그스만 이후 최대)에 '대미 외교관계 전면 단절·미 외교관 전원 추방·이민자 송환 중단' 전격 선언!] 트럼프 '1단계(Phase 1)' 발언 & 중국 외교부 '반도체법 희토류 보복' 경고! · "
-        "②[간밤 뉴욕증시 쿠바 공습 뚫고 S&P 500 {{LIVE:sp500}}({{LIVE:sp500_chg}}) 선방 & 필라델피아 반도체(SOX) {{LIVE:sox}}({{LIVE:sox_chg}}) 반등!] 미 대중 칩법 최종본 '기존 공장 예외(삼성 시안·SK 우시/다롄)' 확인 · 오늘(12/29) 한국 배당락일! · "
-        "③[12/30 FOMC 의사록 D-1 긴축 압박! 미 10년물 {{LIVE:us10y}}·달러 {{LIVE:dxy}} 상승에 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) · WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 동반 후퇴!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 플러스 방어! · "
-        "④[미국 현물 BTC ETF, 2024년 출시 후 '사상 첫 연간 순유출(-$75억)' 확정 눈앞!] 마운트곡스 물량 CEX 미유입 확인 속 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 6,500만 원대($48.6K) 방어! · "
-        "⑤['세 낀 아파트' LH 공공 매입(양도세 최대 25%·2억 감면) & 대통령 '경착륙 시에도 인위적 부양 안 해' 천명!] 1/1(D-2) 미거주 1주택 전세대출 전면 제한 비상!"
+        f"[12/29 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[배당락 완벽 돌파! 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}}) 하루 만에 5,200 탈환 & 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}}) 급등!] 개인 +5,248억 재매수 귀환 · 삼성전자 {{LIVE:samsung}}(18만 원 회복) · SK하이닉스 {{LIVE:skhynix}}(+2.03%) · 환율 1,330.3원(-5.5원) 하락! · "
+        "②[긴급·호르무즈 해협서 카타르 초대형 LNG선 '부 삼라(Bu Samra)' 피격 파손(이달만 4번째 LNG선 피격)!] WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 반등 · UN/영국/캐나다 미 쿠바 공습 지지 거부 · 푸틴 핀란드 영공 침범 이례적 유감! · "
+        "③[정부, '부동산 PF 한시적 금융규제 완화 6건' 2027년 6월 말까지 6개월 연장 & 캠코 펀드 확대!] 서울 전셋값 98주 연속·11년 최대(9.8%) 국회 공방 속 국토부 추가 전월세 대책 검토! · "
+        "④[미국 현물 BTC ETF '+$1.48억' 3거래일 연속 순유입(합산 $4.49억 · IBIT +$7,810만·FBTC +$6,760만)!] 기관 저가 매집 복귀 vs 비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) $48K 초반 숨고르기! · "
+        "⑤[내일 밤 미 FOMC 의사록 D-1!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.50 돌파 & 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) '$3,600' 심리적 지지선 사수!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
