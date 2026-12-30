@@ -2,7 +2,7 @@
 window.BRIEFING_PORTAL_DATA = {
   "currentEdition": {
     "editionId": "2026-12-31_0800",
-    "generatedAt": "2026-12-31 08:03:55 KST",
+    "generatedAt": "2026-12-31 08:04:59 KST",
     "displayDate": "2026년 12월 31일",
     "shortDate": "12/31 08:00",
     "slotLabel": "08:00 AM 모닝 에디션",
@@ -14,7 +14,7 @@ window.BRIEFING_PORTAL_DATA = {
       "NEW": 2,
       "MAINTAINED": 0
     },
-    "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
+    "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
     "marketQuotes": [
       {
         "symbol": "^GSPC",
@@ -374,9 +374,9 @@ window.BRIEFING_PORTAL_DATA = {
         "unit": "만원",
         "color": "#f97316",
         "scale": 0.0001,
-        "price": 6627,
-        "dayChangePct": 3.63,
-        "monthChangePct": -15.98,
+        "price": 6634,
+        "dayChangePct": 3.73,
+        "monthChangePct": -15.91,
         "historyLabels": [
           "12/21",
           "12/22",
@@ -399,7 +399,7 @@ window.BRIEFING_PORTAL_DATA = {
           6567,
           6552,
           6395,
-          6627
+          6634
         ]
       },
       {
@@ -488,12 +488,12 @@ window.BRIEFING_PORTAL_DATA = {
         ],
         "marketCap": 1771000000000,
         "marketCapCurrency": "USD",
-        "netIncome4Q": 76461005990,
-        "netIncome1Q": 23083293160,
+        "netIncome4Q": 76463319065,
+        "netIncome1Q": 23083991469,
         "netIncomeCurrency": "TWD",
         "netIncome4QRawTwd": 2527571475000,
         "netIncome1QRawTwd": 763064422000,
-        "usdTwdRate": 33.057,
+        "usdTwdRate": 33.056,
         "latestQuarterDate": "2026-09-30",
         "quartersUsed": [
           "2025-12-31",
@@ -1033,16 +1033,16 @@ window.BRIEFING_PORTAL_DATA = {
       {
         "category": "crypto",
         "source": "Google 뉴스 (비트코인 ETF)",
-        "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 06:30:02"
+        "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
+        "pubDate": "Sat, 26 Dec 2026 05:45:14"
       },
       {
         "category": "crypto",
         "source": "Google 뉴스 (비트코인 ETF)",
-        "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
-        "pubDate": "Sat, 26 Dec 2026 05:45:14"
+        "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
+        "pubDate": "Tue, 29 Dec 2026 06:30:02"
       }
     ],
     "agendas": [
@@ -1139,7 +1139,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 시장 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST"
+        "factVerifiedAt": "2026-12-31 08:04 KST"
       },
       {
         "id": "agenda_396",
@@ -1148,14 +1148,14 @@ window.BRIEFING_PORTAL_DATA = {
         "categoryLabel": "가상자산 · 비트코인",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,627만원(+3.63% · $49,688)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
-        "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
+        "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,634만원(+3.73% · $49,719)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
+        "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
         "subtitle": "2025년 말 $87,500 기준 반토막 가까운 연간 부진·현물 ETF -72억 달러 첫 순유출 딛고 연말 숏커버링·저가매수 폭발!",
         "chartImage": "assets/charts/agenda_396.svg",
         "chartConfig": {
           "type": "line",
           "liveChartSymbol": "btc",
-          "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,627만원(+3.63%) 디커플링 반등 실시간 추이",
+          "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,634만원(+3.73%) 디커플링 반등 실시간 추이",
           "subtitle": "실시간 API 연동 차트 · $48K 바닥 확인 후 나스닥·금 약세를 역행하며 $50K 저항선(6,650만원) 턱밑 급반등!",
           "labels": [
             "12/21",
@@ -1179,24 +1179,24 @@ window.BRIEFING_PORTAL_DATA = {
             6567,
             6552,
             6395,
-            6627
+            6634
           ],
           "unit": "만원",
           "color": "#f59e0b",
           "benchmark_val": 6650.0,
           "benchmark_label": "$50K 저항선 6,650만원",
-          "badge_text": "LIVE 6,627만원 (+3.63%)",
+          "badge_text": "LIVE 6,634만원 (+3.73%)",
           "annotations": [
             {
               "index": 9,
-              "text": "최신 6,627만원"
+              "text": "최신 6,634만원"
             }
           ]
         },
         "keyMetrics": [
           {
             "label": "비트코인 실시간 시세 (원화 · 달러 기준)",
-            "value": "6,627만원 (+3.63%) · 달러 환산 $49,688",
+            "value": "6,634만원 (+3.73%) · 달러 환산 $49,719",
             "change": "나스닥(-0.83%)·금(-0.76%) 동반 하락 속 나홀로 +3%대 강세 디커플링!"
           },
           {
@@ -1211,17 +1211,17 @@ window.BRIEFING_PORTAL_DATA = {
           }
         ],
         "facts": [
-          "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.63% 오른 6,627만원(달러 기준 $49,688)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
+          "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.73% 오른 6,634만원(달러 기준 $49,719)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
           "다만 2026년 마지막 날을 맞아 집계된 **연간 성적표는 역사상 유례없는 혹독한 조정장**으로 기록될 전망입니다(Nasdaq·MLQ·KuCoin). 2025년 말 약 **$87,500 기준 대비 연간 약 -44%~-45% 하락**한 상태로 마감할 가능성이 높아, 비트코인 역사상 처음으로 **2년 연속 연간 하락(Back-to-back annual decline)**을 기록하게 됐습니다. 미국 비트코인 현물 ETF 역시 2024~2025년 누적 560억 달러 이상 순유입을 기록했던 것과 달리, **2026년 한 해 동안 약 -71억~-73억 달러의 사상 첫 연간 순유출**을 기록 중입니다.",
           "코인베이스 비트코인 프리미엄 지수가 마이너스권에 머무는 등 미국 기관의 연말 세금손실 확정 매도(Tax-Loss Harvesting)가 12월 내내 시세를 짓눌렀으나, 연말 마지막 24시간을 앞두고 과매도 구간에서의 **숏커버링과 2027년 1월 리밸런싱 선취매**가 유입되며 강한 반등이 나타났습니다. 폴리마켓·로빈후드 등 글로벌 예측시장은 2026년 최종 종가가 **$48,000~$50,000 구간**에서 결정될 확률을 가장 높게 반영하고 있습니다."
         ],
         "previousImplication": "비트코인이 $48K 바닥을 딛고 6,500만 원대로 반등했으나 FOMC 의사록과 미 법원의 단일주식 무기한 선물 제동으로 단기 변동성이 크므로 6,300만~6,650만 원 박스권 분할 대응을 제시함 (12/30 이브닝).",
-        "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,627만원(+3.63% · $49,688) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
-        "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,623만 원($49,688)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
+        "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,634만원(+3.73% · $49,719) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
+        "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,634만원($49,719)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
         "implicationHistory": [
           {
             "time": "12/31 08:00",
-            "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
+            "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
           }
         ],
         "actionPoints": [
@@ -1229,12 +1229,12 @@ window.BRIEFING_PORTAL_DATA = {
           "1월 첫 주 미국 비트코인 현물 ETF 순유출(-72억 달러) 추세 반전 및 코인베이스 프리미엄 양전환 신호 모니터링"
         ],
         "sources": [
-          "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,623만원·$49,628 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
+          "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,634만원·$49,719 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
           "Nasdaq / KuCoin / MLQ (2026.12.30~31 비트코인 2026년 연간 약 -44%~-45% 하락 및 사상 첫 2년 연속 연간 하락 마감권, 미 비트코인 현물 ETF 2026년 첫 연간 순유출 -71억~-73억 달러·코인베이스 프리미엄 마이너스 지속)",
           "Upbit / Yahoo Finance 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST"
+        "factVerifiedAt": "2026-12-31 08:04 KST"
       },
       {
         "id": "agenda_397",
@@ -1321,7 +1321,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 네이버 금융 실시간 PER"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST"
+        "factVerifiedAt": "2026-12-31 08:04 KST"
       },
       {
         "id": "agenda_398",
@@ -1408,7 +1408,7 @@ window.BRIEFING_PORTAL_DATA = {
           "InvestingLive / Crux Investor / Invezz (2026.12.30 미 EIA 주간 원유 재고 +496만 배럴 공식 급증, WTI $77선 하락·브렌트 $87~$88 구간)"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST"
+        "factVerifiedAt": "2026-12-31 08:04 KST"
       },
       {
         "id": "agenda_399",
@@ -1495,12 +1495,12 @@ window.BRIEFING_PORTAL_DATA = {
           "통계청 / 금융위 / 기재부 (2026.12.31 한국 12월 소비자물가 발표 예정 및 2027.1.1 부동산·생산적금융 ISA 제도 전면 시행)"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST"
+        "factVerifiedAt": "2026-12-31 08:04 KST"
       }
     ],
     "factCheckReport": {
       "passed": true,
-      "checkedAt": "2026-12-31 08:04:05 KST",
+      "checkedAt": "2026-12-31 08:05:10 KST",
       "checkedAgendas": 5,
       "liveReferenceCount": 21,
       "errorCount": 0,
@@ -1512,7 +1512,7 @@ window.BRIEFING_PORTAL_DATA = {
   "recent7dEditions": [
     {
       "editionId": "2026-12-31_0800",
-      "generatedAt": "2026-12-31 08:03:55 KST",
+      "generatedAt": "2026-12-31 08:04:59 KST",
       "displayDate": "2026년 12월 31일",
       "shortDate": "12/31 08:00",
       "slotLabel": "08:00 AM 모닝 에디션",
@@ -1524,7 +1524,7 @@ window.BRIEFING_PORTAL_DATA = {
         "NEW": 2,
         "MAINTAINED": 0
       },
-      "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
+      "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
       "marketQuotes": [
         {
           "symbol": "^GSPC",
@@ -1884,9 +1884,9 @@ window.BRIEFING_PORTAL_DATA = {
           "unit": "만원",
           "color": "#f97316",
           "scale": 0.0001,
-          "price": 6627,
-          "dayChangePct": 3.63,
-          "monthChangePct": -15.98,
+          "price": 6634,
+          "dayChangePct": 3.73,
+          "monthChangePct": -15.91,
           "historyLabels": [
             "12/21",
             "12/22",
@@ -1909,7 +1909,7 @@ window.BRIEFING_PORTAL_DATA = {
             6567,
             6552,
             6395,
-            6627
+            6634
           ]
         },
         {
@@ -1998,12 +1998,12 @@ window.BRIEFING_PORTAL_DATA = {
           ],
           "marketCap": 1771000000000,
           "marketCapCurrency": "USD",
-          "netIncome4Q": 76461005990,
-          "netIncome1Q": 23083293160,
+          "netIncome4Q": 76463319065,
+          "netIncome1Q": 23083991469,
           "netIncomeCurrency": "TWD",
           "netIncome4QRawTwd": 2527571475000,
           "netIncome1QRawTwd": 763064422000,
-          "usdTwdRate": 33.057,
+          "usdTwdRate": 33.056,
           "latestQuarterDate": "2026-09-30",
           "quartersUsed": [
             "2025-12-31",
@@ -2543,16 +2543,16 @@ window.BRIEFING_PORTAL_DATA = {
         {
           "category": "crypto",
           "source": "Google 뉴스 (비트코인 ETF)",
-          "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
-          "pubDate": "Tue, 29 Dec 2026 06:30:02"
+          "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 05:45:14"
         },
         {
           "category": "crypto",
           "source": "Google 뉴스 (비트코인 ETF)",
-          "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
-          "pubDate": "Sat, 26 Dec 2026 05:45:14"
+          "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 06:30:02"
         }
       ],
       "agendas": [
@@ -2649,7 +2649,7 @@ window.BRIEFING_PORTAL_DATA = {
             "Yahoo Finance / 시장 실시간 API"
           ],
           "factVerified": true,
-          "factVerifiedAt": "2026-12-31 08:03 KST"
+          "factVerifiedAt": "2026-12-31 08:04 KST"
         },
         {
           "id": "agenda_396",
@@ -2658,14 +2658,14 @@ window.BRIEFING_PORTAL_DATA = {
           "categoryLabel": "가상자산 · 비트코인",
           "importance": "CRITICAL",
           "deltaStatus": "REINFORCED",
-          "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,627만원(+3.63% · $49,688)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
-          "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
+          "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,634만원(+3.73% · $49,719)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
+          "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
           "subtitle": "2025년 말 $87,500 기준 반토막 가까운 연간 부진·현물 ETF -72억 달러 첫 순유출 딛고 연말 숏커버링·저가매수 폭발!",
           "chartImage": "assets/charts/agenda_396.svg",
           "chartConfig": {
             "type": "line",
             "liveChartSymbol": "btc",
-            "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,627만원(+3.63%) 디커플링 반등 실시간 추이",
+            "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,634만원(+3.73%) 디커플링 반등 실시간 추이",
             "subtitle": "실시간 API 연동 차트 · $48K 바닥 확인 후 나스닥·금 약세를 역행하며 $50K 저항선(6,650만원) 턱밑 급반등!",
             "labels": [
               "12/21",
@@ -2689,24 +2689,24 @@ window.BRIEFING_PORTAL_DATA = {
               6567,
               6552,
               6395,
-              6627
+              6634
             ],
             "unit": "만원",
             "color": "#f59e0b",
             "benchmark_val": 6650.0,
             "benchmark_label": "$50K 저항선 6,650만원",
-            "badge_text": "LIVE 6,627만원 (+3.63%)",
+            "badge_text": "LIVE 6,634만원 (+3.73%)",
             "annotations": [
               {
                 "index": 9,
-                "text": "최신 6,627만원"
+                "text": "최신 6,634만원"
               }
             ]
           },
           "keyMetrics": [
             {
               "label": "비트코인 실시간 시세 (원화 · 달러 기준)",
-              "value": "6,627만원 (+3.63%) · 달러 환산 $49,688",
+              "value": "6,634만원 (+3.73%) · 달러 환산 $49,719",
               "change": "나스닥(-0.83%)·금(-0.76%) 동반 하락 속 나홀로 +3%대 강세 디커플링!"
             },
             {
@@ -2721,17 +2721,17 @@ window.BRIEFING_PORTAL_DATA = {
             }
           ],
           "facts": [
-            "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.63% 오른 6,627만원(달러 기준 $49,688)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
+            "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.73% 오른 6,634만원(달러 기준 $49,719)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
             "다만 2026년 마지막 날을 맞아 집계된 **연간 성적표는 역사상 유례없는 혹독한 조정장**으로 기록될 전망입니다(Nasdaq·MLQ·KuCoin). 2025년 말 약 **$87,500 기준 대비 연간 약 -44%~-45% 하락**한 상태로 마감할 가능성이 높아, 비트코인 역사상 처음으로 **2년 연속 연간 하락(Back-to-back annual decline)**을 기록하게 됐습니다. 미국 비트코인 현물 ETF 역시 2024~2025년 누적 560억 달러 이상 순유입을 기록했던 것과 달리, **2026년 한 해 동안 약 -71억~-73억 달러의 사상 첫 연간 순유출**을 기록 중입니다.",
             "코인베이스 비트코인 프리미엄 지수가 마이너스권에 머무는 등 미국 기관의 연말 세금손실 확정 매도(Tax-Loss Harvesting)가 12월 내내 시세를 짓눌렀으나, 연말 마지막 24시간을 앞두고 과매도 구간에서의 **숏커버링과 2027년 1월 리밸런싱 선취매**가 유입되며 강한 반등이 나타났습니다. 폴리마켓·로빈후드 등 글로벌 예측시장은 2026년 최종 종가가 **$48,000~$50,000 구간**에서 결정될 확률을 가장 높게 반영하고 있습니다."
           ],
           "previousImplication": "비트코인이 $48K 바닥을 딛고 6,500만 원대로 반등했으나 FOMC 의사록과 미 법원의 단일주식 무기한 선물 제동으로 단기 변동성이 크므로 6,300만~6,650만 원 박스권 분할 대응을 제시함 (12/30 이브닝).",
-          "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,627만원(+3.63% · $49,688) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
-          "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,623만 원($49,688)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
+          "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,634만원(+3.73% · $49,719) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
+          "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,634만원($49,719)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
           "implicationHistory": [
             {
               "time": "12/31 08:00",
-              "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
+              "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
             }
           ],
           "actionPoints": [
@@ -2739,12 +2739,12 @@ window.BRIEFING_PORTAL_DATA = {
             "1월 첫 주 미국 비트코인 현물 ETF 순유출(-72억 달러) 추세 반전 및 코인베이스 프리미엄 양전환 신호 모니터링"
           ],
           "sources": [
-            "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,623만원·$49,628 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
+            "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,634만원·$49,719 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
             "Nasdaq / KuCoin / MLQ (2026.12.30~31 비트코인 2026년 연간 약 -44%~-45% 하락 및 사상 첫 2년 연속 연간 하락 마감권, 미 비트코인 현물 ETF 2026년 첫 연간 순유출 -71억~-73억 달러·코인베이스 프리미엄 마이너스 지속)",
             "Upbit / Yahoo Finance 실시간 API"
           ],
           "factVerified": true,
-          "factVerifiedAt": "2026-12-31 08:03 KST"
+          "factVerifiedAt": "2026-12-31 08:04 KST"
         },
         {
           "id": "agenda_397",
@@ -2831,7 +2831,7 @@ window.BRIEFING_PORTAL_DATA = {
             "Yahoo Finance / 네이버 금융 실시간 PER"
           ],
           "factVerified": true,
-          "factVerifiedAt": "2026-12-31 08:03 KST"
+          "factVerifiedAt": "2026-12-31 08:04 KST"
         },
         {
           "id": "agenda_398",
@@ -2918,7 +2918,7 @@ window.BRIEFING_PORTAL_DATA = {
             "InvestingLive / Crux Investor / Invezz (2026.12.30 미 EIA 주간 원유 재고 +496만 배럴 공식 급증, WTI $77선 하락·브렌트 $87~$88 구간)"
           ],
           "factVerified": true,
-          "factVerifiedAt": "2026-12-31 08:03 KST"
+          "factVerifiedAt": "2026-12-31 08:04 KST"
         },
         {
           "id": "agenda_399",
@@ -3005,12 +3005,12 @@ window.BRIEFING_PORTAL_DATA = {
             "통계청 / 금융위 / 기재부 (2026.12.31 한국 12월 소비자물가 발표 예정 및 2027.1.1 부동산·생산적금융 ISA 제도 전면 시행)"
           ],
           "factVerified": true,
-          "factVerifiedAt": "2026-12-31 08:03 KST"
+          "factVerifiedAt": "2026-12-31 08:04 KST"
         }
       ],
       "factCheckReport": {
         "passed": true,
-        "checkedAt": "2026-12-31 08:04:05 KST",
+        "checkedAt": "2026-12-31 08:05:10 KST",
         "checkedAgendas": 5,
         "liveReferenceCount": 21,
         "errorCount": 0,
@@ -22487,96 +22487,6 @@ window.BRIEFING_PORTAL_DATA = {
     "updatedAt": "2026-12-31 08:00:00 KST",
     "agendas": [
       {
-        "id": "agenda_328",
-        "asOfDate": "2026-12-24",
-        "category": "geopolitics",
-        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "⚔️ [12/24 안보 긴급·러시아, 미 중재 '48시간 성탄 휴전' 발효 불과 수 시간 전 키이우 등 우크라 전역 대규모 미사일·드론 폭격(17~20명 사망 · 수력발전소 댐 위협)!] 현재 48시간 성탄 휴전 공식 돌입 + 트럼프 '이란이 얌전히 있길, 아니면 끝장낼 것' 재경고 · 호르무즈 기뢰/선박 나포 지속 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40(+0.95%) 반등!",
-        "title": "[12/24 모닝·러, '48시간 성탄 휴전' 발효 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입!] 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등",
-        "subtitle": "휴전 직전까지 민간·전력망 초토화한 러시아와 호르무즈 기뢰·봉쇄 지속되는 중동… 단기 유가는 식었지만 2027년 K-방산·금 안전자산 명분은 더 공고!",
-        "chartImage": "assets/charts/agenda_328.svg",
-        "chartConfig": {
-          "type": "infographic",
-          "title": "12/24 성탄절 양대 전선(우크라 48시간 휴전 · 이란/호르무즈) & 원자재(유가·금·구리) 현황",
-          "subtitle": "러시아의 휴전 직전 막판 공습과 호르무즈 기뢰 긴장이 이어지는 가운데, 즉각 대이란 공습 보류로 WTI 유가는 $81대로 급락 진정!",
-          "center_label": "48h 성탄 휴전 · 이란 경고\nWTI $81.18 · 금 $3,641.40",
-          "badge_text": "12/24 성탄 휴전·유가",
-          "nodes": [
-            {
-              "title": "러시아, 휴전 직전 우크라 대규모 폭격",
-              "metric": "사망 17~20명 · 키이우 수력댐 위협",
-              "desc": "미국이 중재한 48시간 성탄 휴전 발효 직전 러시아가 수십 발의 미사일과 수백 대 드론으로 키이우·하르키우·자포리자 전력·민간시설을 강타!",
-              "color": "#e11d48"
-            },
-            {
-              "title": "48시간 성탄 휴전 공식 돌입 · 살얼음판",
-              "metric": "크렘린 '위반 시 대규모 보복' 경고",
-              "desc": "현재 임시 휴전이 발효됐으나 젤렌스키 대통령이 막판 민간 폭격을 강력 규탄하고 러시아도 대규모 보복을 경고해 휴전 유지가 불투명!",
-              "color": "#ea580c"
-            },
-            {
-              "title": "트럼프 대이란 재경고 · 미 의회 청문회",
-              "metric": "'안 따르면 끝장낼 것' · 헤그세스 소환",
-              "desc": "트럼프가 즉각 타격 보류 하루 만에 '끝장내겠다'고 경고했고 호르무즈 기뢰·봉쇄 충돌도 계속! 차기 미 상원 군사위는 1월 헤그세스 국방 소환 예고!",
-              "color": "#7c3aed"
-            },
-            {
-              "title": "원자재: 유가 급락 · 금/구리 동반 반등",
-              "metric": "WTI $81.18(-3.75%) · 금 $3,641.40 · 구리 $5.51",
-              "desc": "대이란 즉각 공습 보류 여파로 WTI 유가가 이틀째 하락해 $81.1대로 안정된 반면, 국제 금(+0.95%)과 구리(+2.23%)는 동반 강세!",
-              "color": "#059669"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "우크라이나 48시간 성탄 휴전 & 직전 폭격 (Guardian)",
-            "value": "발효 직전 러 대규모 미사일·드론 폭격(17~20명 사망) ➔ 현재 48시간 임시 휴전 돌입",
-            "change": "키이우 외교·인도주의 공관 인근 및 수력발전소 댐 위협 — 휴전 연장보다 성탄 이후 재격화 우려 우세!"
-          },
-          {
-            "label": "중동 · 미국 국내 정치 변수 (Anadolu Agency)",
-            "value": "트럼프 '이란 안 따르면 끝장낼 것' 재경고 · 호르무즈 기뢰/봉쇄 위반 선박 무력화 지속",
-            "change": "차기 미 상원 군사위원장, 내년 1월 피트 헤그세스 국방장관 소환해 이란전 전략 집중 추궁 예고!"
-          },
-          {
-            "label": "에너지 · 귀금속 · 산업금속 실시간 마감",
-            "value": "WTI $81.18(-3.75%) · 국제 금 $3,641.40(+0.95%) · 구리 $5.51(+2.23%)",
-            "change": "유가 급락은 글로벌 증시·물가에 청신호, 금($3,641)과 구리($5.51) 동반 반등은 안전자산·경기회복 동시 반영!"
-          }
-        ],
-        "facts": [
-          "미국이 중재한 **우크라이나–러시아 48시간 성탄절 임시 휴전**이 발효되기 불과 수 시간 전, 러시아군이 수십 발의 탄도·순항미사일과 수백 대의 자폭 드론을 동원해 키이우·자포리자·하르키우 전역에 대규모 공습을 퍼부었습니다(The Guardian·Times of Israel·ANI). 이 공격으로 **약 17~20명이 숨지고 수십 명이 다쳤으며 키이우 수력발전소 댐과 외교·인도주의 공관 인근까지 위협**받았습니다. 현재 48시간 휴전이 공식 발효됐으나 크렘린궁은 우크라이나 위반 시 대규모 보복을 경고했고, 젤렌스키 대통령은 막판 민간 표적 공격을 강력히 규탄했습니다.",
-          "중동에서도 아슬아슬한 대치가 이어지고 있습니다(Anadolu Agency). 전날 '이란에 대한 즉각적 신규 타격 계획은 없다'고 밝혔던 트럼프 대통령은 12월 24일(현지) 다시 테헤란을 향해 **'얌전히 처신하길 바란다. 그렇지 않으면 끝장내 버릴 것(finish it off)'**이라고 강경 경고했고, 호르무즈 해협 인근에서는 기뢰·유조선 화재와 미군의 봉쇄 위반 선박 무력화 작전이 계속됐습니다. 미국 의회에서는 차기 상원 군사위원장이 내년 1월 **피트 헤그세스 국방장관을 소환해 이란전 전략 청문회**를 열겠다고 예고했습니다.",
-          "다만 단기 전면 공습이 보류된 안도감이 유지되며 **WTI 원유 선물은 -3.75% 급락한 배럴당 $81.18**로 내려앉아 인플레이션 압력을 크게 덜어냈습니다(TheStreet). 반대로 **국제 금(Gold)은 +0.95% 반등한 온스당 $3,641.40**, **구리는 미·중 휴전 연장 호재까지 겹쳐 +2.23% 급등한 $5.51**를 기록했습니다."
-        ],
-        "previousImplication": "트럼프의 즉각 타격 보류 선언에 따른 WTI 유가 급락이 인플레 우려를 덜어주는 호재이나 중동·동유럽 화약고가 건재하므로 금·방산 중장기 헤지를 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/24 러 48시간 성탄 휴전 직전 우크라 대규모 공습(17~20명 사망) 후 휴전 돌입 + 트럼프 대이란 재경고 · 호르무즈 기뢰 지속 + WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등.",
-        "updatedImplication": "**'48시간 성탄 휴전 직전 막판 초토화 폭격 + 호르무즈 기뢰·트럼프 재경고'**는 2027년에도 동유럽과 중동의 근본적 종전이 쉽지 않음을 보여줌! 단기적으로는 **WTI $81.18(-3.75%) 하락이 주식시장에 훈풍**을 주고 있으나, **국제 금($3,641.40, +0.95%)이 $3,600 지지선에서 즉각 반등하고 구리($5.51, +2.23%)까지 뛴 점**에 주목해 **금(5~10%)·K-방산·전력/구리 3대 실물 헤지**를 새해 핵심 방패로 변함없이 유지할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "⚔️ 러 '48시간 성탄 휴전' 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입! 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등!"
-          }
-        ],
-        "actionPoints": [
-          "48시간 성탄 휴전 종료(12/26 전후) 이후 우크라·중동 전선 재격화 여부 및 유가($81.18) $80 지지력 주시",
-          "국제 금($3,641.40 · $3,600 지지 후 반등) 및 K-방산·구리($5.51) 실물 헤지 비중 유지"
-        ],
-        "sources": [
-          "The Guardian / Times of Israel / ANI / Anadolu Agency (Dec 23-24 Russia unleashes massive missile & drone barrage across Ukraine killing 17-20 and threatening Kyiv hydroelectric dam hours before US-brokered 48-hour Christmas ceasefire takes effect; Trump warns Iran 'we'll just finish it off' if it fails to behave; Hormuz sea mine/tanker incidents continue; Senate Armed Services to summon DefSec Hegseth in Jan)",
-          "Yahoo Finance 실시간 CL=F ($81.18) / GC=F ($3,641.40) / HG=F ($5.51)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 85,
-        "archiveTier": "7일 주간 핵심",
-        "promotedAt": "2026-12-31"
-      },
-      {
         "id": "agenda_338",
         "asOfDate": "2026-12-25",
         "category": "tech",
@@ -24176,7 +24086,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 시장 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "7일 주간 핵심",
@@ -24267,7 +24177,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 네이버 금융 실시간 PER"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "7일 주간 핵심",
@@ -24822,195 +24732,6 @@ window.BRIEFING_PORTAL_DATA = {
         "factVerifiedAt": "2026-12-30 20:03 KST",
         "sourceEdition": "2026년 12월 30일 20:00 PM 이브닝 에디션",
         "importanceScore": 80,
-        "archiveTier": "7일 주간 핵심",
-        "promotedAt": "2026-12-31"
-      },
-      {
-        "id": "agenda_326",
-        "asOfDate": "2026-12-24",
-        "category": "macro",
-        "categoryLabel": "거시경제 · 금리",
-        "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🏆 [12/24 성탄 이브 역사적 돌파·다우존스 사상 최초 '50,000' 돌파 마감(50,106.46, +0.62%) · 나스닥 25,028.96 25,000 탈환 · S&P 7,378.44!] 11월 근원 PCE 전월비 +0.2%(연율 3.4% 3년 최고)·Q3 GDP +4.3% 확정으로 1월 연준 25bp 인상 확률 85% · 미 10년물 5.03% 고착에도 유가 -3.75% 급락 & 미·중 휴전 연장이 산타랠리 점화!",
-        "title": "[12/24 모닝·다우 사상 첫 '50,000' 공식 돌파(50,106.46) · 나스닥 25,000 탈환!] 11월 근원 PCE +0.2%(연율 3.4% · 1월 인상 확률 85%) 뚫고 성탄 산타랠리 · 국제 금 $3,641.40(+0.95%) 반등",
-        "subtitle": "미 10년물 5.03% 고금리에도 에너지발 헤드라인 PCE 둔화(+0.1%)와 Q3 GDP +4.3% 고성장, 유가 급락이 맞물리며 뉴욕 3대 지수 일제 랠리!",
-        "chartImage": "assets/charts/agenda_326.svg",
-        "chartConfig": {
-          "type": "line",
-          "liveChartSymbol": "dow",
-          "title": "다우존스 산업평균지수(^DJI) 사상 최초 50,000선 돌파 마감 실시간 추이 (50,106.46)",
-          "subtitle": "실시간 API 연동 차트 · 11월 PCE 소화·유가 급락·미중 무역휴전 6개월 연장에 힘입어 50,106.46(+0.62%) 안착!",
-          "labels": [
-            "12/09",
-            "12/10",
-            "12/11",
-            "12/14",
-            "12/15",
-            "12/16",
-            "12/17",
-            "12/18",
-            "12/21",
-            "12/23"
-          ],
-          "values": [
-            50735.17,
-            49148.59,
-            48993.88,
-            48499.55,
-            47713.51,
-            47916.42,
-            48973.79,
-            49574.63,
-            49799.83,
-            50106.46
-          ],
-          "unit": "pt",
-          "color": "#059669",
-          "benchmark_val": 50000.0,
-          "benchmark_label": "역사적 50,000pt 돌파",
-          "badge_text": "LIVE 50,106.46 (+0.62%)",
-          "annotations": [
-            {
-              "index": 9,
-              "text": "최신 50,106.46"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "12/23 미국 3대 핵심 거시지표 최종 결과",
-            "value": "11월 근원 PCE MoM +0.2% · YoY +3.4%(3년 최고) / 헤드라인 +0.1% · YoY +3.8% / Q3 GDP +4.3%",
-            "change": "GDP 물가지수 +2.0% · 휘발유/에너지 하락으로 헤드라인 둔화(10월 3.9%→3.8%)했으나 근원은 3.3%→3.4% 반등!"
-          },
-          {
-            "label": "뉴욕 3대 지수 역사적 마감 (12/23)",
-            "value": "다우 50,106.46(+0.62% · 사상 첫 50,000 돌파) · S&P 7,378.44(+0.40%) · 나스닥 25,028.96(+0.05%)",
-            "change": "오늘 밤(12/24) 뉴욕증시 미 동부 오후 1시 조기 폐장 · 내일(12/25) 성탄절 전면 휴장!"
-          },
-          {
-            "label": "미 10년물 · 1월 FOMC 인상 확률 & 금·구리",
-            "value": "미 10년물 5.03%(+0.36% · 1월 25bp 인상 확률 ~85%) / 국제 금 $3,641.40(+0.95%) · 구리 $5.51(+2.23%)",
-            "change": "국제 금은 5% 금리 부담 속에서도 저가매수 유입으로 $3,640대 반등, 구리는 미·중 휴전 연장에 +2%대 급등!"
-          }
-        ],
-        "facts": [
-          "성탄절 연휴를 앞두고 간밤 공개된 2026년 마지막 미국 대형 거시지표들이 **'끈적한 근원 물가 + 탄탄한 고성장'**을 동시에 확인시켰습니다(Newsquawk·TradingView·ABA). **3분기 GDP 최종치는 연율 +4.3%**(GDP 물가지수 +2.0%)로 견조함이 재확인됐고, 연준이 가장 중시하는 **11월 근원 PCE 물가지수는 전월비 +0.2%**로 시장 예상에 부합했으나 **전년비 +3.4%(10월 3.3%에서 상승 · 3년 만의 최고치)**로 끈적한 물가 압력을 드러냈습니다. 반면 에너지 가격 하락에 힘입어 **헤드라인 PCE는 전월비 +0.1%, 전년비 +3.8%(10월 3.9%에서 둔화)**로 숨을 돌렸습니다.",
-          "끈적한 근원 물가(3.4%)와 4.3% 고성장 탓에 **미국 10년물 국채금리는 5.03%(+0.36%)**의 고점권을 지켰고, 채권시장은 **2027년 1월 FOMC에서 연준이 기준금리를 25bp 추가 인상할 확률을 약 85%**까지 반영했습니다(Motley Fool). 그럼에도 월가는 근원 PCE 전월비(+0.2%)가 쇼크를 피한 데다 **WTI 유가 급락($81.18, -3.75%)**과 **미·중 무역휴전 6개월 연장** 소식까지 겹치자 강력한 성탄 산타랠리로 화답했습니다.",
-          "결국 **다우존스 산업평균지수가 50,106.46(+0.62%)에 마감하며 사상 최초로 '50,000선' 고지를 공식 정복**했고, **S&P 500은 7,378.44(+0.40%)**, **나스닥은 25,028.96(+0.05%)**으로 하루 만에 25,000선을 되찾았습니다. 안전자산인 **국제 금(Gold)도 저가 매수세가 유입되며 +0.95% 반등한 온스당 $3,641.40**, 경기 선행 지표인 **구리 선물은 +2.23% 급등한 $5.51**를 기록했습니다."
-        ],
-        "previousImplication": "근원 PCE가 전월비 +0.2% 이하로만 안착해도 유가 급락과 맞물려 저PER 반도체·구글·국제 금의 동반 안도 반등이 가능하다고 진단함 (12/23 이브닝).",
-        "newCatalyst": "12/23 미 11월 근원 PCE MoM +0.2%(예상 부합 · YoY +3.4%) · Q3 GDP +4.3% 확정 + 유가 급락(-3.75%) ➔ 다우 사상 첫 50,000 돌파(50,106.46) · 나스닥 25,000 탈환 · 국제 금 $3,641.40 반등.",
-        "updatedImplication": "어제 저녁 예측한 **'근원 PCE MoM +0.2% 안도 + 유가 급락 ➔ 주식·금 동반 반등'** 시나리오가 다우 50,000 사상 첫 돌파로 화려하게 적중함! 다만 **기쁨에 취해 간과해선 안 될 핵심 경고등은 '11월 근원 PCE 연율 3.4%(3년 최고) · 미 10년물 5.03% · 2027년 1월 FOMC 25bp 추가 인상 확률 85%'**임! 2027년 초 금리 인상 사이클이 실제 현실화될 경우 **고부채·적자 테마주와 장기 국채**는 직격탄을 맞을 수 있으므로, 연말 랠리 구간에서도 **현금흐름이 확실한 저PER 대형 실적주 + 국제 금($3,641.40)·구리($5.51) 실물 헤지** 원칙을 절대 흐트러뜨리지 말 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "🏆 다우존스 사상 첫 '50,000' 공식 돌파(50,106.46) · 나스닥 25,000 탈환! 11월 근원 PCE +0.2%(연율 3.4% · 1월 인상 확률 85%) 뚫고 성탄 산타랠리 · 국제 금 $3,641.40 반등!"
-          }
-        ],
-        "actionPoints": [
-          "2027년 1월 FOMC 25bp 금리 인상 가능성(시장 85% 반영) 및 미 10년물 5.03% 고금리 장기화 전제로 새해 포트폴리오 점검",
-          "오늘 밤(12/24) 뉴욕장 미 동부 13:00 조기 폐장 · 내일(12/25) 성탄 휴장 유동성 축소 구간 무리한 단타 자제"
-        ],
-        "sources": [
-          "Motley Fool / Newsquawk / TradingView / ABA / TheStreet (Dec 23 US Final Q3 GDP +4.3%, Nov Core PCE +0.2% MoM / +3.4% YoY [3-yr high], Headline PCE +0.1% MoM / +3.8% YoY; Dow closes above historic 50,000 milestone at 50,106, S&P 500 7,378, Nasdaq 25,029; US 10Y holds ~5.03% with ~85% odds priced for Jan 2027 25bp Fed hike; Gold rebounds ~0.95%, WTI drops >3%)",
-          "Yahoo Finance 실시간 ^DJI (50,106.46) / ^GSPC (7,378.44) / ^IXIC (25,028.96) / ^TNX (5.03%) / GC=F ($3,641.40) / HG=F ($5.51) / CL=F ($81.18)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 70,
-        "archiveTier": "7일 주간 핵심",
-        "promotedAt": "2026-12-31"
-      },
-      {
-        "id": "agenda_327",
-        "asOfDate": "2026-12-24",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🤝 [12/24 특급 호재·미·중 무역휴전('부산 합의') 6개월 전격 연장 확정(2027/1/10 → 2027/7/10)!] 베선트 재무·그리어 USTR 공동성명 — 저율 관세 유지 & 중국 희토류 수출통제 완화 합의! 트럼프의 S.6088 회의론과 맞물리며 엔비디아 $140.81(+4.36%)·앤트로픽 $152.91(+10.92%)·AMD $487.62(+2.52%)·TSMC $349.85(+0.80%) 일제 급반등!",
-        "title": "[12/24 모닝·미·중 무역휴전 '6개월 전격 연장(2027/7/10)' & 희토류 통제 완화!] 엔비디아 +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 일제 급반등",
-        "subtitle": "G20 정상회담 후속 '부산 합의' 연장 발표로 미-중 관세·희토류 전면전 공포 진화… S.6088 입법 압박 속에서도 빅테크 저가 매수세 폭발!",
-        "chartImage": "assets/charts/agenda_327.svg",
-        "chartConfig": {
-          "type": "infographic",
-          "title": "12/24 미·중 '부산 합의' 6개월 연장(2027/7/10) 핵심 내용 & 미국 AI·반도체 급반등",
-          "subtitle": "전일 중국 희토류 보복 경고를 단 하루 만에 뒤집은 백악관-베이징 전격 합의 — 글로벌 AI·반도체 공급망 안도 랠리!",
-          "center_label": "미·중 무역휴전 6개월 연장\nNVDA +4.36% · ANT +10.92%",
-          "badge_text": "12/24 무역휴전 연장",
-          "nodes": [
-            {
-              "title": "'부산 합의' 2027/7/10까지 6개월 연장",
-              "metric": "베선트 재무 · 그리어 USTR 공동성명",
-              "desc": "내년 1월 10일 만료 예정이던 미·중 무역휴전을 2027년 7월 10일까지 전격 연장하며 '불필요한 경제 충격 회피'를 공식 선언!",
-              "color": "#059669"
-            },
-            {
-              "title": "저율 관세 유지 & 중국 희토류 통제 완화",
-              "metric": "어제 희토류 보복 공포 즉각 해소",
-              "desc": "기존 저율 관세 기조를 이어가는 동시에 중국의 핵심 희토류 수출 제한 등 일부 수출통제를 완화하기로 합의해 공급망 안도감 확산!",
-              "color": "#0284c7"
-            },
-            {
-              "title": "NVDA +4.36% · 앤트로픽 +10.92%",
-              "metric": "NVDA 1Q×4 12.9배 · ANT $152.91",
-              "desc": "트럼프 대통령의 S.6088 강경 규제 회의론과 휴전 연장이 맞물리며 전일 급락했던 엔비디아($140.81)와 앤트로픽이 강하게 반등!",
-              "color": "#7c3aed"
-            },
-            {
-              "title": "TSMC +0.80% · AMD +2.52% 동반 회복",
-              "metric": "TSM 19.6배 · 구글 4Q 14.7배",
-              "desc": "TSMC($349.85)가 오픈AI·앤트로픽 지분 투자로 장기 AI 수요를 묶어둔 가운데 AMD($487.62)까지 반등(구글 $289.42 숨고르기)!",
-              "color": "#d97706"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "미·중 무역휴전 6개월 연장 공식 발표 (12/23)",
-            "value": "만료일 2027/1/10 ➔ 2027/7/10 연장 ('부산 합의' · 베선트·그리어 공동성명)",
-            "change": "현행 저율 관세 유지 및 중국 희토류 수출통제 완화 포함 — 2027년 상반기 관세 절벽 리스크 제거!"
-          },
-          {
-            "label": "12/23 뉴욕장 반도체·AI 5대 빅테크 반등 성적",
-            "value": "앤트로픽 $152.91(+10.92%) · NVDA $140.81(+4.36%) · AMD $487.62(+2.52%) · TSM $349.85(+0.80%)",
-            "change": "구글 $289.42(-0.17% · 4Q 14.7배) 숨고르기 · 필라델피아 반도체지수 9,831.26 회복세!"
-          },
-          {
-            "label": "글로벌 7대 반도체·AI 최신 분기 PER 현황",
-            "value": "NVDA 1Q×4 12.9배 · TSM 19.6배 · 구글 4Q 14.7배 · 삼성 3.9배 · SK 4.4배",
-            "change": "S.6088(의회 331-0 통과 · 백악관 서명 대기) 불확실성 속에서도 미·중 타협 의지가 확인되며 실적주 매력 재부각!"
-          }
-        ],
-        "facts": [
-          "트럼프 행정부가 12월 23일 **미국과 중국이 '부산 합의(Busan Agreement)'로 알려진 무역휴전을 6개월 전격 연장해 만료 시한을 기존 2027년 1월 10일에서 2027년 7월 10일로 늦추기로 공식 합의했다**고 발표했습니다(조선일보·Farm Progress·WCNC). 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표는 공동성명을 통해 불필요한 경제 혼란을 막기 위해 현행 저율 관세를 유지하고 **중국의 희토류 품목 등 일부 수출통제를 완화**한다고 밝혔습니다.",
-          "불과 하루 전 중국의 희토류 보복 경고가 불거졌던 상황에서 나온 이번 전격 연장은 G20 정상회의 계기 트럼프–시진핑 회담의 후속 조치로, 의회가 331-0으로 통과시킨 반도체 수출통제법(S.6088)에 대해 트럼프 대통령이 공개적 회의론을 표한 직후 나와 시장에 강한 안도감을 안겼습니다(SBS).",
-          "이 훈풍에 간밤 뉴욕 정규장에서 전일 급락했던 AI·반도체 빅테크에 대규모 저가 매수세가 쏟아졌습니다. **엔비디아($140.81)가 +4.36% 급반등**하며 S&P 신용등급 강등 낙폭을 하루 만에 거의 만회했고, **앤트로픽($152.91)이 +10.92% 급등**, **AMD($487.62) +2.52%**, **TSMC($349.85) +0.80%**로 일제히 반등했습니다(Motley Fool·TokenPost). 한편 TSMC는 오픈AI·앤트로픽 등 프런티어 AI 기업에 직접 투자를 확대하며 장기 첨단 파운드리 수요 기반을 한층 공고히 하고 있습니다(AI타임스)."
-        ],
-        "previousImplication": "트럼프 대통령의 S.6088 서명 주저와 중국 희토류 보복 경고로 향후 열흘간 극심한 뉴스 변동성이 예고되므로 미국 빅테크향 5대 저PER 코어 중심 원칙을 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/23 미·중 '부산 합의' 무역휴전 6개월 전격 연장(2027/7/10 · 저율 관세 유지 및 중국 희토류 수출통제 완화) 발표 ➔ NVDA +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 급반등.",
-        "updatedImplication": "어제 **'S&P 엔비디아 강등 + S.6088 + 중국 희토류 보복' 공포에서 공포 투매를 막았던 전략이 단 24시간 만에 NVDA +4.36% · 앤트로픽 +10.92% 대반격으로 100% 승리**함! 특히 **2027년 7월 10일까지 관세 휴전 및 중국 희토류 통제 완화**가 확정돼 내년 상반기 한국 수출과 글로벌 반도체 공급망의 최대 꼬리 위험이 제거됨! 다만 **의회 331-0 S.6088 서명 시한(10일)**은 여전히 남아 있으므로, 고PER·적자주(앤트로픽·AMD 82.3배) 급등 추격은 삼가고 **NVDA(1Q×4 12.9배)·TSMC(19.6배)·구글(4Q 14.7배)·삼성(3.9배)·SK(4.4배) 5대 실적 코어**를 확고히 보유할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "🤝 미·중 '부산 합의' 무역휴전 6개월 전격 연장(2027/7/10 · 희토류 통제 완화)! NVDA +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 일제 급반등!"
-          }
-        ],
-        "actionPoints": [
-          "중국 희토류 통제 완화에 따라 어제 급등했던 단기 희토류 테마주 차익 매물 출회 주의 — 실물 반도체 실적 코어로 중심 복귀",
-          "트럼프 대통령의 S.6088 최종 서명·거부권 결정(10일 기한) 및 한국 반도체(삼성·SK) 오늘 장중 외국인 연속 매수 확인"
-        ],
-        "sources": [
-          "조선일보 / SBS / Farm Progress / WCNC / Motley Fool / TokenPost (Dec 23 US Treasury Sec. Bessent & USTR Greer announce 6-month extension of US-China 'Busan Agreement' trade truce from Jan 10 to July 10, 2027 keeping low tariffs and easing rare-earth curbs; NVDA rebounds +4.36%, Anthropic surges +10.92%, AMD +2.52%, TSM +0.80%)",
-          "AI타임스 (TSMC deepens direct investments into frontier AI labs Anthropic & OpenAI to secure long-term foundry demand)",
-          "Yahoo Finance 실시간 NVDA ($140.81) / ANT ($152.91) / AMD ($487.62) / TSM ($349.85) / GOOGL ($289.42) / ^SOX (9,831.26) / 삼성전자 (180,800원) / SK하이닉스 (1,177,000원)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 70,
         "archiveTier": "7일 주간 핵심",
         "promotedAt": "2026-12-31"
       },
@@ -25601,14 +25322,14 @@ window.BRIEFING_PORTAL_DATA = {
         "categoryLabel": "가상자산 · 비트코인",
         "importance": "CRITICAL",
         "deltaStatus": "REINFORCED",
-        "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,627만원(+3.63% · $49,688)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
-        "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
+        "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,634만원(+3.73% · $49,719)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
+        "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
         "subtitle": "2025년 말 $87,500 기준 반토막 가까운 연간 부진·현물 ETF -72억 달러 첫 순유출 딛고 연말 숏커버링·저가매수 폭발!",
         "chartImage": "assets/charts/agenda_396.svg",
         "chartConfig": {
           "type": "line",
           "liveChartSymbol": "btc",
-          "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,627만원(+3.63%) 디커플링 반등 실시간 추이",
+          "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,634만원(+3.73%) 디커플링 반등 실시간 추이",
           "subtitle": "실시간 API 연동 차트 · $48K 바닥 확인 후 나스닥·금 약세를 역행하며 $50K 저항선(6,650만원) 턱밑 급반등!",
           "labels": [
             "12/21",
@@ -25632,24 +25353,24 @@ window.BRIEFING_PORTAL_DATA = {
             6567,
             6552,
             6395,
-            6627
+            6634
           ],
           "unit": "만원",
           "color": "#f59e0b",
           "benchmark_val": 6650.0,
           "benchmark_label": "$50K 저항선 6,650만원",
-          "badge_text": "LIVE 6,627만원 (+3.63%)",
+          "badge_text": "LIVE 6,634만원 (+3.73%)",
           "annotations": [
             {
               "index": 9,
-              "text": "최신 6,627만원"
+              "text": "최신 6,634만원"
             }
           ]
         },
         "keyMetrics": [
           {
             "label": "비트코인 실시간 시세 (원화 · 달러 기준)",
-            "value": "6,627만원 (+3.63%) · 달러 환산 $49,688",
+            "value": "6,634만원 (+3.73%) · 달러 환산 $49,719",
             "change": "나스닥(-0.83%)·금(-0.76%) 동반 하락 속 나홀로 +3%대 강세 디커플링!"
           },
           {
@@ -25664,17 +25385,17 @@ window.BRIEFING_PORTAL_DATA = {
           }
         ],
         "facts": [
-          "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.63% 오른 6,627만원(달러 기준 $49,688)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
+          "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.73% 오른 6,634만원(달러 기준 $49,719)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
           "다만 2026년 마지막 날을 맞아 집계된 **연간 성적표는 역사상 유례없는 혹독한 조정장**으로 기록될 전망입니다(Nasdaq·MLQ·KuCoin). 2025년 말 약 **$87,500 기준 대비 연간 약 -44%~-45% 하락**한 상태로 마감할 가능성이 높아, 비트코인 역사상 처음으로 **2년 연속 연간 하락(Back-to-back annual decline)**을 기록하게 됐습니다. 미국 비트코인 현물 ETF 역시 2024~2025년 누적 560억 달러 이상 순유입을 기록했던 것과 달리, **2026년 한 해 동안 약 -71억~-73억 달러의 사상 첫 연간 순유출**을 기록 중입니다.",
           "코인베이스 비트코인 프리미엄 지수가 마이너스권에 머무는 등 미국 기관의 연말 세금손실 확정 매도(Tax-Loss Harvesting)가 12월 내내 시세를 짓눌렀으나, 연말 마지막 24시간을 앞두고 과매도 구간에서의 **숏커버링과 2027년 1월 리밸런싱 선취매**가 유입되며 강한 반등이 나타났습니다. 폴리마켓·로빈후드 등 글로벌 예측시장은 2026년 최종 종가가 **$48,000~$50,000 구간**에서 결정될 확률을 가장 높게 반영하고 있습니다."
         ],
         "previousImplication": "비트코인이 $48K 바닥을 딛고 6,500만 원대로 반등했으나 FOMC 의사록과 미 법원의 단일주식 무기한 선물 제동으로 단기 변동성이 크므로 6,300만~6,650만 원 박스권 분할 대응을 제시함 (12/30 이브닝).",
-        "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,627만원(+3.63% · $49,688) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
-        "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,623만 원($49,688)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
+        "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,634만원(+3.73% · $49,719) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
+        "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,634만원($49,719)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
         "implicationHistory": [
           {
             "time": "12/31 08:00",
-            "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
+            "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
           }
         ],
         "actionPoints": [
@@ -25682,112 +25403,14 @@ window.BRIEFING_PORTAL_DATA = {
           "1월 첫 주 미국 비트코인 현물 ETF 순유출(-72억 달러) 추세 반전 및 코인베이스 프리미엄 양전환 신호 모니터링"
         ],
         "sources": [
-          "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,623만원·$49,628 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
+          "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,634만원·$49,719 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
           "Nasdaq / KuCoin / MLQ (2026.12.30~31 비트코인 2026년 연간 약 -44%~-45% 하락 및 사상 첫 2년 연속 연간 하락 마감권, 미 비트코인 현물 ETF 2026년 첫 연간 순유출 -71억~-73억 달러·코인베이스 프리미엄 마이너스 지속)",
           "Upbit / Yahoo Finance 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 70,
-        "archiveTier": "7일 주간 핵심",
-        "promotedAt": "2026-12-31"
-      },
-      {
-        "id": "agenda_329",
-        "asOfDate": "2026-12-24",
-        "category": "crypto",
-        "categoryLabel": "비트코인 95%+",
-        "importance": "HIGH",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "⏳ [12/24~25 비트코인 초거대 파생 결제 2연타!] 오늘(12/24) CME 월간 선물·옵션 만기 ➔ 내일(12/25 성탄절) 데리빗 '$96억~$100억' 초대형 분기 옵션 만기 D-1! 미 1월 금리 인상 확률 85%·12월 ETF 수십억 달러 유출 압박에 비트코인 6,276만원(-2.20% · $46,888) $47K 공방 숨고르기!",
-        "title": "[12/24 모닝·오늘 CME · 내일 데리빗 '$100억' 옵션 만기 2연타 카운트다운!] 1월 금리 인상 85% 압박에 비트코인 6,276만원(-2.20% · $46,888) $47K 공방 숨고르기",
-        "subtitle": "앤트로픽·코인베이스 양자보안 해명 발 $49.5K 숏청산($2억+) 이후 성탄절 얇은 호가창 속 옵션 '맥스 페인' 변동성 경계 최고조!",
-        "chartImage": "assets/charts/agenda_329.svg",
-        "chartConfig": {
-          "type": "line",
-          "liveChartSymbol": "btc",
-          "title": "비트코인(BTC-KRW, 만원) 12/24 CME · 12/25 $100억 데리빗 옵션 만기 앞 추이 (6,276만원)",
-          "subtitle": "실시간 API 연동 차트 · 미 10년물 5.03% 및 대형 옵션 결제 대기 속 6,276만원(-2.20% · $46,888) 숨고르기!",
-          "labels": [
-            "12/14",
-            "12/15",
-            "12/16",
-            "12/17",
-            "12/18",
-            "12/19",
-            "12/20",
-            "12/21",
-            "12/22",
-            "12/23"
-          ],
-          "values": [
-            6051,
-            5936,
-            5957,
-            5999,
-            6140,
-            6321,
-            6238,
-            5994,
-            6417,
-            6276
-          ],
-          "unit": "만원",
-          "color": "#ea580c",
-          "benchmark_val": 6300.0,
-          "benchmark_label": "옵션 만기 공방선 6,300만원",
-          "badge_text": "LIVE 6,276만원 (-2.20%)",
-          "annotations": [
-            {
-              "index": 9,
-              "text": "최신 6,276만원"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "비트코인 성탄 이브 아침 실시간 시세",
-            "value": "6,276만원 (-2.20% · $46,888) · 최근 1개월 -23.57%",
-            "change": "직전 장중 고점 $49,500(6,522만원) 숏스퀴즈 이후 6,300만원($47K) 부근에서 숨 고르며 옵션 만기 대기!"
-          },
-          {
-            "label": "12/24~25 초대형 파생상품 2연속 결제 (TradingView)",
-            "value": "오늘(12/24) CME 월간 선물·옵션 만기 ➔ 내일(12/25) 데리빗 $96억~$100억 분기 옵션 만기",
-            "change": "성탄절 얇은 호가창에서 미결제약정 대량 청산·롤오버가 겹쳐 현물 가격과 무관한 단기 급등락(휩소) 위험 극대화!"
-          },
-          {
-            "label": "거시 · 현물 ETF 수급 현실",
-            "value": "미 1월 25bp 금리 인상 확률 85% · 미 10년물 5.03% · 12월 현물 ETF 수십억 달러 유출",
-            "change": "다우 50,000 돌파 산타랠리에도 크립토는 '금리 5%+ETF 이탈+옵션 만기' 3중 벽에 갇혀 디커플링 지속!"
-          }
-        ],
-        "facts": [
-          "뉴욕증시가 다우 50,000선을 뚫으며 성탄 산타랠리를 즐긴 반면, **비트코인은 12월 24일 아침 -2.20% 내린 6,276만원($46,888)**로 6,300만 원($47,000선) 부근에서 숨을 고르고 있습니다(Yahoo Finance·TipRanks). 간밤 11월 근원 PCE 전년비 3.4% 발표로 **2027년 1월 연준 금리 인상 확률이 약 85%로 치솟고 미 10년물 국채금리가 5.03%에 고착**된 점이 무이자 위험자산인 크립토의 발목을 잡았습니다.",
-          "단기적으로 시장의 모든 눈은 **48시간 연속으로 도래하는 역대급 파생상품 만기**에 쏠려 있습니다(TradingView·CryptoSlate·CoinGabbar). **오늘(12월 24일) 시카고상품거래소(CME) 월간 비트코인 선물·옵션 만기**에 이어 **내일(12월 25일 성탄절) 데리빗(Deribit)에서 약 96억~100억 달러 규모의 초대형 분기 비트코인 옵션**이 일괄 만기 결제됩니다.",
-          "앞서 앤트로픽과 코인베이스의 양자컴퓨터 보안 위협 해명 노트에 힘입어 2억 달러 이상의 숏 청산이 터지며 장중 고점 $49,500까지 급반등했던 여운은 남았으나(FXLeaders), **12월 누적 수십억 달러에 달하는 미국 현물 비트코인 ETF 자금 이탈**이 지속되는 한 본격적인 추세 반전은 성탄절 옵션 만기와 연초 기관 자금 복귀 이후에나 가늠할 수 있을 전망입니다."
-        ],
-        "previousImplication": "앤트로픽 양자보안 연구 노트로 양자 FUD는 진화됐으나 미 PCE와 12/25 옵션 만기 통과 전까지 레버리지·알트코인을 금지하고 비트코인 95%+ 현물 코어만 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/24 CME 월간 만기 당일 & 12/25 데리빗 $96억~$100억 초대형 분기 옵션 만기 D-1 + 미 1월 금리 인상 확률 85% 반영 ➔ 비트코인 6,276만원(-2.20% · $46,888) $47K 공방.",
-        "updatedImplication": "어제 **6,522만 원($49K대) 숏스퀴즈 추격을 차단한 판단이 연속 적중**함! 이제 **오늘(CME)과 내일(데리빗 $100억) 48시간**은 성탄절 초박막 유동성 속에서 파생 마켓메이커의 헤지 물량 때문에 이유 없는 급등락이 가장 빈번한 위험 구간임! **선물·레버리지·알트코인은 100% 금지**하고, **12/25 옵션 만기 결제가 완전히 종료되는 12/26(토) 이후 방향성과 1월 초 ETF 자금 유입 전환을 확인한 뒤** 비트코인 95%+ 현물 비중의 추가 대응을 결정할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "⏳ 오늘 CME · 내일(12/25) 데리빗 '$100억' 옵션 만기 2연타 D-1! 1월 금리 인상 85% 압박에 비트코인 6,276만원(-2.20% · $46,888) $47K 숨고르기!"
-          }
-        ],
-        "actionPoints": [
-          "오늘(12/24 CME)과 내일(12/25 데리빗 $100억) 48시간 옵션 결제 변동성 구간 — 레버리지·알트코인 전면 금지",
-          "12/26(토) 성탄절 옵션 만기 해소 이후 $47K(6,300만원) 안착 여부 및 연초 미 현물 ETF 순유입 전환 확인"
-        ],
-        "sources": [
-          "TradingView / CryptoSlate / CoinGabbar / CryptoTimes / TipRanks / FXLeaders (Dec 24 CME monthly futures/options expiry followed by Dec 25 Deribit $9.6B-$10B quarterly BTC options expiry; BTC consolidates near $46K-$47.5K after $200M+ short squeeze to ~$49.5K sparked by Anthropic/Coinbase quantum security relief notes amid persistent Dec spot ETF outflows)",
-          "Yahoo Finance 실시간 BTC-KRW (6,276만원) / BTC-USD ($46,888) / ^TNX (5.03%)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 65,
         "archiveTier": "7일 주간 핵심",
         "promotedAt": "2026-12-31"
       },
@@ -25881,6 +25504,369 @@ window.BRIEFING_PORTAL_DATA = {
         "importanceScore": 65,
         "archiveTier": "7일 주간 핵심",
         "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_345",
+        "asOfDate": "2026-12-25",
+        "category": "tech",
+        "categoryLabel": "반도체 · AI 빅테크",
+        "importance": "HIGH",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "📉 [12/25 성탄절 아시아 반도체 직격!] 트럼프의 S.6088 서명 선언 여파로 크리스마스 정상 개장한 중국 상하이종합 '-0.73%(3,557.74 · 대형주 2개월 만에 최악 주간)' 하락 & 일본 닛케이 반도체 장비·메모리(도쿄일렉트론·어드반테스트·키옥시아) 일제 약세! 중국은 '희토류·핵심 자석 전면 통제' 맞불 카드 검토!",
+        "title": "[12/25 이브닝·트럼프 S.6088 서명 선언에 성탄절 중·일 반도체 직격!] 상하이 -0.73%(2개월 최악 주간) · 도쿄일렉트론/어드반테스트/키옥시아 동반 약세 — 중국 희토류 자석 보복 카드 경계",
+        "subtitle": "미·중 부산 무역휴전(내년 7월)과 별개로 첨단 반도체·장비(MATCH Act) 봉쇄가 현실화… 반면 NVDA는 이미 가이던스서 중국 매출 분리 완료!",
+        "chartImage": "assets/charts/agenda_345.svg",
+        "chartConfig": {
+          "type": "infographic",
+          "title": "12/25 성탄절 개장 중·일 증시 'S.6088 서명 선언' 직격파 & 글로벌 반도체 옥석 가리기",
+          "subtitle": "한국·미국이 휴장한 성탄절, 열려 있던 중국과 일본 증시에서 S.6088(MATCH Act 동맹 장비 통제) 충격이 고스란히 표출!",
+          "center_label": "중·일 반도체 성탄 직격\n상하이 -0.73% · TEL/키옥시아 약세",
+          "badge_text": "12/25 중·일 반도체 충격",
+          "nodes": [
+            {
+              "title": "중국 상하이 '-0.73%' (3,557.74)",
+              "metric": "대형주 2개월 만에 최악 주간 성적",
+              "desc": "무역휴전 6개월 연장 호재에도 트럼프의 S.6088 서명 선언과 당국의 추가 증시 부양책 부재가 겹치며 중국 테크·반도체주 급락!",
+              "color": "#e11d48"
+            },
+            {
+              "title": "일본 반도체 장비·메모리 동반 부진",
+              "metric": "도쿄일렉트론 · 어드반테스트 · 키옥시아",
+              "desc": "S.6088 내 MATCH Act가 일본·네덜란드·한국 장비사의 대중 수출 동조를 법적으로 강제함에 따라 일본 대표 반도체주들이 직격탄!",
+              "color": "#ea580c"
+            },
+            {
+              "title": "중국 '희토류 · 핵심 자석' 보복 카드",
+              "metric": "S.6088 서명 시 미 핵심 산업 맞불 검토",
+              "desc": "홍콩 더스탠다드 등 보도: 중국이 S.6088 발효 시 미국 산업계 핵심 소재인 희토류와 영구자석 제한·금지 카드를 저울질 중!",
+              "color": "#7c3aed"
+            },
+            {
+              "title": "미국 본토 실적주 vs 중국 의존주 차별화",
+              "metric": "NVDA 13.0배 · 삼성 4.0배 · SK 4.4배",
+              "desc": "엔비디아($141.83)는 이미 핵심 데이터센터 가이던스에서 중국 매출을 분리 완료! 12/28 한국장서도 대미 빅테크 직결주 vs 대중 장비주 양극화 예고!",
+              "color": "#059669"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "12/25 성탄절 개장 아시아 2대 증시 마감",
+            "value": "중국 상하이종합 3,557.74(-0.73% · 2개월 최악 주간) / 일본 닛케이 60,215~60,245(-0.3~0.6%)",
+            "change": "한·미 휴장 속 열린 중·일 시장에서 트럼프의 S.6088 서명 선언이 반도체·장비주에 즉각 하방 압력으로 작용!"
+          },
+          {
+            "label": "직격탄 맞은 아시아 대표 반도체 & 보복 리스크",
+            "value": "일본 도쿄일렉트론·어드반테스트·키옥시아 약세 / 중국 희토류·핵심 자석 보복 검토",
+            "change": "MATCH Act의 동맹국(네덜란드·일본·한국) 150일 장비 통제 압박이 글로벌 소부장 밸류체인의 새 변수!"
+          },
+          {
+            "label": "글로벌 7대 반도체·AI 휴장 기준 밸류에이션",
+            "value": "NVDA $141.83(1Q×4 13.0배) · 구글 $292.91(4Q 14.9배) · TSM $348.11(19.5배)",
+            "change": "삼성전자 183,900원(1Q×4 4.0배) · SK하이닉스 1,175,000원(4Q 4.4배) — 12/28 개장 시 수급 차별화 주시!"
+          }
+        ],
+        "facts": [
+          "한국과 미국 증시가 성탄절 휴장에 들어간 12월 25일, 정상 개장한 중국과 일본 증시에서는 **트럼프 대통령의 대중 AI 반도체 수출통제법(S.6088) 서명 선언 충격이 반도체·장비주를 정면 강타**했습니다(The Edge Malaysia·신화통신·Trading Economics). **중국 상하이종합지수는 -0.73% 하락한 3,557.74**로 마감하며 대형주 지수가 2개월 만에 최악의 주간 성적을 기록했습니다.",
+          "일본 증시에서도 **도쿄일렉트론(Tokyo Electron), 어드반테스트(Advantest), 키옥시아(Kioxia)** 등 핵심 반도체 장비·메모리 종목들이 일제히 약세를 면치 못하며 닛케이225 지수를 끌어내렸습니다. S.6088에 포함된 **MATCH Act가 일본·네덜란드·한국 등 동맹국에 노광·HBM 제조장비의 대중 수출 통제 동조를 법적으로 강제**하고 있기 때문입니다(TheLec).",
+          "이에 맞서 베이징은 미·중 '부산 합의' 6개월 무역휴전 연장과는 별개로 **S.6088 최종 발효 시 미국 핵심 산업에 필수적인 희토류 원소와 영구자석 수출 제한·금지 등 보복 카드**를 검토 중인 것으로 전해졌습니다(The Standard). 반면 시장은 **엔비디아($141.83)가 이미 단기 핵심 데이터센터 매출 가이던스에서 중국 본토를 사실상 분리해 둔 상태**여서 실제 실적 타격은 중국 의존도가 높은 장비·중소 부품사에 집중될 것으로 보고 있습니다(Markets.com)."
+        ],
+        "previousImplication": "트럼프 대통령의 S.6088 서명 선언으로 정치 불확실성은 해소됐으나 12/28 한국장 개장 시 MATCH Act 영향권 중소 반도체 장비주를 경계할 것을 권고함 (12/25 모닝).",
+        "newCatalyst": "12/25 성탄절 정상 개장한 중국 상하이(-0.73% · 2개월 최악 주간)와 일본 도쿄일렉트론·어드반테스트·키옥시아가 S.6088 서명 선언 직격탄으로 동반 하락 + 중국 희토류·핵심 자석 보복 검토.",
+        "updatedImplication": "오늘 성탄절 열린 일본 증시에서 **도쿄일렉트론·어드반테스트·키옥시아가 빠진 흐름은 12월 28일(월) 한국장 개장의 예고편**임! 월요일 한국장에서는 **중국 매출 비중이 높은 국내 반도체 소부장(장비·패키징) 종목이 단기 변동성에 노출**될 수 있는 반면, **미국 빅테크 AI 데이터센터 수요에 직결된 삼성전자(1Q×4 4.0배)·SK하이닉스(4Q 4.4배)·엔비디아(13.0배)·구글(4Q 14.9배)·TSMC(19.5배)** 5대 코어의 실적 해자는 오히려 공고함! 대중 의존 소부장 비중을 줄이고 5대 핵심 실적주에 집중할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/25 20:00",
+            "text": "📉 트럼프 S.6088 서명 선언에 성탄절 중·일 반도체 직격! 상하이 -0.73%(2개월 최악 주간)·도쿄일렉트론/어드반테스트/키옥시아 동반 약세!"
+          }
+        ],
+        "actionPoints": [
+          "12/28(월) 한국장 개장 시 중국향 매출 비중이 높은 반도체 장비·소부장 종목(MATCH Act 노출) 단기 약세 주의",
+          "중국 본토 매출과 분리된 미국 AI 인프라 핵심 5대 코어(NVDA·구글·TSMC·삼성·SK) 보유 원칙 유지"
+        ],
+        "sources": [
+          "The Edge Malaysia / Xinhua / Trading Economics / The Standard / Markets.com / TheLec (Dec 25 China Shanghai Composite falls -0.73% to 3,557.74 [blue-chips worst week in 2 months] and Japan chip stocks Advantest, Tokyo Electron & Kioxia slide on Trump's decision to sign S.6088 tightening AI chip & MATCH Act allied equipment curbs; Beijing weighs rare-earth/magnet retaliation; Nvidia guidance already largely decoupled from mainland China)",
+          "Yahoo Finance 실시간 NVDA ($141.83) / GOOGL ($292.91) / TSM ($348.11) / AMD ($481.10) / ANT ($157.05) / 삼성전자 (183,900원) / SK하이닉스 (1,175,000원)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-25 20:02 KST",
+        "sourceEdition": "2026년 12월 25일 20:00 PM 이브닝 에디션",
+        "importanceScore": 65,
+        "archiveTier": "7일 주간 핵심",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_346",
+        "asOfDate": "2026-12-25",
+        "category": "geopolitics",
+        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
+        "importance": "HIGH",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "⚔️ [12/25 성탄 휴전 실상 & 중동 확전!] 오늘 만료되는 러-우 48시간 성탄 휴전 중에도 우크라 합참 '12/25 하루에만 교전 100건+·포격·드론 발생' 보고 vs 러 국방부 '수천 건 위반' 상호 비난! 중동에선 사우디 연합군이 예멘 후티 거점 사나(Sanaa)·암란(Amran) 공습 & 타이즈 전략 고지 지상전 격화!",
+        "title": "[12/25 이브닝·러-우 '48시간 성탄 휴전' 만료 — 12/25 하루만 교전 100건+ 살얼음판!] 사우디 연합군 예멘 사나·암란 공습 & 타이즈 지상전 격화",
+        "subtitle": "대규모 미사일 공습만 잠시 멈춘 불완전 휴전… 아이젠코트 이스라엘 총리 '군사 대비·경제 압박·대체 교역로' 3축 대이란 전략 강조!",
+        "chartImage": "assets/charts/agenda_346.svg",
+        "chartConfig": {
+          "type": "infographic",
+          "title": "12/25 성탄절 저녁 양대 전쟁 전선 실전 전황 & 2027 방산·에너지 시사점",
+          "subtitle": "크리스마스 휴전 만료와 동시에 동유럽·예멘·호르무즈 3개 전선에서 국지 교전과 공습이 끊이지 않는 현실 확인!",
+          "center_label": "성탄 휴전 하루 100+ 교전\n사우디, 사나·암란 공습",
+          "badge_text": "12/25 전선 실전 리포트",
+          "nodes": [
+            {
+              "title": "우크라 성탄 휴전 실상: 하루 100+ 교전",
+              "metric": "우크라 합참 보고 vs 러 '수천 건 위반'",
+              "desc": "대규모 도시 미사일 폭격만 일시 중단됐을 뿐 12/25 당일에도 최전선에서 100건 넘는 교전·포격·드론 공격이 이어진 채 휴전 만료!",
+              "color": "#e11d48"
+            },
+            {
+              "title": "사우디 연합군, 사나·암란 공습 확대",
+              "metric": "예멘 타이즈 전략 고지 지상전 격화",
+              "desc": "후티의 제다·자잔·리야드 에너지 타격에 맞서 사우디 연합군이 사나(Sanaa)·암란(Amran) 군사·산업 거점을 공습했고 타이즈 지상전도 격화!",
+              "color": "#ea580c"
+            },
+            {
+              "title": "이스라엘 신정부 '3축 대이란 전략'",
+              "metric": "군사 대비 · 경제 압박 · 대체 교역로",
+              "desc": "아이젠코트 총리 체제는 호르무즈 의존도를 낮추기 위해 군사 억지력·경제 제재·대체 에너지 교역로 구축을 병행하는 장기전 태세로 전환!",
+              "color": "#0284c7"
+            },
+            {
+              "title": "2027 방산 · 금 안전자산 수요 고착",
+              "metric": "금 $3,646.70(+0.78%) · WTI $80.93",
+              "desc": "내일(12/26) 미국 상품시장 재개장 시 휴전 만료 후 대규모 공습 재개 여부가 유가 변동성 변수 — K-방산·금 헤지 명분은 흔들림 없음!",
+              "color": "#059669"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "러-우 48시간 성탄 휴전 만료 실태 (Kyiv Ind.)",
+            "value": "12/25 하루만 100건 이상 최전선 교전·포격·드론 발생 (러시아는 수천 건 위반 주장)",
+            "change": "신년·정교회 성탄절 2·3차 단기 휴전이 예정돼 있으나 모스크바가 연속 휴전을 일축해 전면 재충돌 우려 상존!"
+          },
+          {
+            "label": "예멘·홍해 전선 공습 및 지상전 확대 (ISW·China Daily)",
+            "value": "사우디 연합군 사나(Sanaa)·암란(Amran) 공습 + 타이즈(Taiz) 전략 고지 격전",
+            "change": "이란-미국 호르무즈 해상 봉쇄가 예멘 내전 전면 재발로 번지며 중동 방공·탄약 소모전 장기화!"
+          },
+          {
+            "label": "에너지 · 귀금속 성탄절 휴장 기준가",
+            "value": "WTI $80.93(-0.44%) · 국제 금 $3,646.70(+0.78%) · 구리 $5.51(+1.89%)",
+            "change": "내일(12/26) 미국 선물·증시 재개장 시 동유럽 휴전 만료 직후 교전 강도에 따른 유가·금 반응 주시!"
+          }
+        ],
+        "facts": [
+          "미국 중재로 12월 23일 밤 발효돼 **오늘(12월 25일) 만료되는 우크라이나–러시아 48시간 성탄 휴전**이 최전선에서는 사실상 무력화됐음이 확인됐습니다(Kyiv Independent·Anadolu Agency·SBS). 우크라이나 합동참모본부는 성탄절 당일인 **12월 25일 하루 동안에만 100건 이상의 최전선 교전과 국지 포격·드론 공격**이 발생했다고 보고했고, 러시아 국방부 역시 우크라이나 측의 수천 건 위반을 주장했습니다. 대규모 도시 미사일 공습만 잠시 멈췄을 뿐, 모스크바가 2주 연장 제안을 거부하면서 휴전 종료 직후 대규모 교전 재개 우려가 커졌습니다.",
+          "중동 전선에서는 미국–이란 호르무즈 해상 봉쇄 갈등이 예멘 내전 전면 재발로 확전되는 양상입니다(ISW·i24NEWS·China Daily Asia). 후티의 사우디 에너지 시설 공격에 맞서 **사우디 주도 연합군이 후티 장악 지역인 사나(Sanaa)와 암란(Amran)의 군사·산업 시설을 공습**했고, 예멘 내부 전략 요충지인 **타이즈(Taiz) 고지대 일대에서도 치열한 지상전**이 벌어지며 지역 안정이 급속히 무너지고 있습니다.",
+          "한편 호르무즈 해협의 상선·기뢰 위협이 지속되자 유럽과 역내 국가들이 민간 인프라 위협을 규탄하는 공동 압박에 나섰으며, 가디 아이젠코트 이스라엘 총리 정부는 이란의 해상 지렛대를 무력화하기 위해 **군사 대비·경제 압박·대체 교역로 확보**를 결합한 장기 대응 전략을 강조했습니다(Iran International)."
+        ],
+        "previousImplication": "오늘 만료되는 우크라 48시간 성탄 휴전 직후 대규모 교전 재개 여부와 사우디 방공 수요 재확인 속 K-방산·국제 금 헤지 유지를 권고함 (12/25 모닝).",
+        "newCatalyst": "12/25 러-우 성탄 휴전 중에도 하루 100건+ 최전선 교전 발생 확인 및 휴전 만료 + 사우디 연합군 예멘 사나·암란 공습 및 타이즈 지상전 격화.",
+        "updatedImplication": "**'48시간 성탄 휴전조차 하루 100건 이상 교전이 이어진 현실 + 예멘 사나·암란 공습 및 타이즈 지상전 전면 재개'**는 2027년에도 글로벌 탄약·방공·미사일 재고 보충 사이클이 결코 꺾이지 않을 것임을 증명함! 내일(12/26) 미국 증시·원자재 시장 재개장 시 휴전 만료 직후 러시아의 보복 공습 재개 여부로 **WTI 유가($80.93)와 국제 금($3,646.70)**이 재차 흔들릴 수 있으므로, **금(5~10%)·K-방산 핵심 헤지 비중을 2027년 초까지 굳건히 유지**할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/25 20:00",
+            "text": "⚔️ 러-우 성탄 휴전 만료(12/25 하루만 100건+ 교전 폭로) & 사우디 연합군 예멘 사나·암란 공습 + 타이즈 지상전 격화!"
+          }
+        ],
+        "actionPoints": [
+          "내일(12/26) 미국 증시·원자재 재개장 시 러-우 성탄 휴전 만료 직후 대규모 미사일 공습 재개 여부 및 WTI($80.93) 반응 확인",
+          "중동·동유럽 소모전 장기화 재확인 — K-방산 및 국제 금($3,646.70) 안전자산 헤지 비중 유지"
+        ],
+        "sources": [
+          "Kyiv Independent / Anadolu Agency / SBS / Arab News / The Guardian (Dec 25 US-brokered 48-hour Russia-Ukraine Christmas ceasefire expires amid over 100 frontline combat engagements reported by Ukraine's General Staff and mutual violation claims; Moscow downplays extending truce)",
+          "ISW / China Daily Asia / i24NEWS / Iran International (Saudi-led coalition strikes Houthi military/industrial assets in Sanaa & Amran while fierce ground battles escalate around Taiz highlands; Eisenkot emphasizes military readiness, economic leverage & alternative trade routes amid Hormuz threats)",
+          "Yahoo Finance 실시간 CL=F ($80.93) / GC=F ($3,646.70) / HG=F ($5.51)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-25 20:02 KST",
+        "sourceEdition": "2026년 12월 25일 20:00 PM 이브닝 에디션",
+        "importanceScore": 65,
+        "archiveTier": "7일 주간 핵심",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_366",
+        "asOfDate": "2026-12-28",
+        "category": "realestate",
+        "categoryLabel": "한국 부동산 · 정책",
+        "importance": "HIGH",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "📉 [12/28 KB부동산·부동산R114 최신 지표 충격!] ① 전국 시총 상위 50개 대장 단지 'KB선도아파트50' 지수가 12월 전월 대비 '-1.43%' 급락(4개월 연속 하락 · 3년 11개월 만에 최대 낙폭) — 은마·올림픽훼밀리 등 강남권 수억 원 급매 출회! ② 서울 전세 매물 55%+가 보증금 10억 초과 고가 쏠림(서민 5억 이하 8%대 품귀 · 월세 비중 70% 육박)! ③ 2027년 전국 민간 분양 예정 18.6만 가구(-3.5% 추가 축소)!",
+        "title": "[12/28 모닝·'KB선도아파트50' 전월 대비 -1.43% 3년 11개월 만에 최대 급락!] 서울 전세 매물 '55%'가 10억 초과 고가 쏠림(5억 이하 8%대) · 2027 분양 18.6만 가구(-3.5%)",
+        "subtitle": "상급지 대장 아파트는 세제·대출 압박에 수억 원씩 빠지는데, 서민 5억 이하 전세는 씨가 마른 '매매·전세 극한 엇박자' 고착!",
+        "chartImage": "assets/charts/agenda_366.svg",
+        "chartConfig": {
+          "type": "infographic",
+          "title": "12/28 KB부동산 · 부동산R114 한국 아파트 매매·전세·분양 4대 핵심 충격 지표",
+          "subtitle": "전국 50대 대장주 아파트가 3년 11개월 만에 가장 큰 폭으로 미끄러진 반면, 서민 중저가 전세와 내년 분양 물량은 동시 위축!",
+          "center_label": "12/28 한국 부동산 엇박자\n선도50 -1.43% · 10억전세 55%",
+          "badge_text": "12/28 KB·R114 지표",
+          "nodes": [
+            {
+              "title": "KB선도아파트50 '-1.43%' 급락",
+              "metric": "4개월 연속 하락 · 3년 11개월 최대 낙폭",
+              "desc": "전국 시총 상위 50개 대장 단지가 9월(-0.22%) 이후 4개월째 내리며 3년 11개월 만에 최대 폭 하락 — 강남 대장주 직격탄!",
+              "color": "#dc2626"
+            },
+            {
+              "title": "강남 재건축·대단지 수억 원 급매",
+              "metric": "은마·올림픽훼밀리 등 직전가 하회 거래",
+              "desc": "종부세 실거주 차별화·다주택 양도세 및 대출 만기 연장 제한 여파로 비거주 보유자 급매가 상급지 호가를 빠르게 끌어내리는 중!",
+              "color": "#ea580c"
+            },
+            {
+              "title": "서울 전세 '10억 초과 55% vs 5억 이하 8%'",
+              "metric": "고가 매물 적체 · 서민 전세 극심한 품귀",
+              "desc": "서울 전세 매물이 늘어도 절반 이상이 10억 초과 고가 물건! 5억 이하 매물은 8%대에 불과해 월세 비중 70% 육박!",
+              "color": "#7c3aed"
+            },
+            {
+              "title": "2027년 전국 민간 분양 '18.6만 가구'",
+              "metric": "올해 실적 대비 -3.5% 감소 (수도권 53.5%)",
+              "desc": "부동산R114 집계: 내년 분양 예정 물량마저 올해보다 3.5% 더 축소 — 단기 매매 조정 뒤편의 중기 공급 부족 고착!",
+              "color": "#0284c7"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "대장 아파트 가격 충격 (12월 KB부동산)",
+            "value": "KB선도아파트50 지수 전월 대비 '-1.43%' (4개월 연속 하락 · 3년 11개월 만에 최대 낙폭)",
+            "change": "강남 은마아파트·송파 올림픽훼밀리타운 등 핵심 재건축·대단지서 직전가 대비 수억 원 낮아진 급매 체결!"
+          },
+          {
+            "label": "서울 전세 시장 미스매치 (매일경제·뉴스1)",
+            "value": "보증금 10억 원 초과 전세 매물 비중 '55% 이상' vs 5억 원 이하 서민 전세 '8%대'",
+            "change": "전세 대출 부담·매물 편중으로 전월세 시장 월세 비중 70% 육박 — 무주택 서민 체감 주거비 압박 지속!"
+          },
+          {
+            "label": "2027년 민간 분양 공급 전망 (부동산R114)",
+            "value": "전국 민간 아파트 분양 예정 약 18만 6,000가구 (올해 실적 대비 -3.5% · 수도권 53.5%)",
+            "change": "10대 건설사 2026년 공급 미달(65.5%)에 이어 내년 분양까지 감소 ➔ 2027~2028 신축 희소성 누적!"
+          }
+        ],
+        "facts": [
+          "전국 초고가 대장 아파트 가격이 3년 11개월 만에 가장 가파르게 꺾였습니다(조선일보·파이낸셜포스트). KB부동산 12월 통계에 따르면 전국 시가총액 상위 50개 대단지의 시세를 추적하는 **'KB선도아파트50' 지수가 전월 대비 -1.43% 하락**하며 지난 9월(-0.22%) 이후 **4개월 연속 내림세이자 3년 11개월 만에 최대 낙폭**을 기록했습니다. 강남구 은마아파트·송파구 올림픽훼밀리타운 등 상징적 재건축·대단지에서도 직전 실거래가보다 수억 원 낮아진 급매가 잇따라 체결되고 있습니다.",
+          "반면 전세 시장은 극심한 가격대별 미스매치를 드러냈습니다(매일경제·뉴스1). 최근 서울 아파트 전체 전세 매물이 일부 증가세로 돌아섰음에도 **전체 매물의 55% 이상이 보증금 10억 원을 초과하는 고가 전세**에 쏠려 있는 반면, 서민·실수요자가 찾는 **보증금 5억 원 이하 전세 매물 비중은 8%대**에 불과합니다. 이 때문에 전월세 시장의 월세 비중이 70%에 육박하며 무주택 실수요자의 체감 주거비 부담은 오히려 커지고 있습니다.",
+          "중기 공급 전망도 여전히 어둡습니다(동아일보·데일리안). 부동산R114 조사 결과 **2027년 전국 민간 아파트 분양 예정 물량은 18만 6,000여 가구로 올해 실적보다 3.5% 더 감소**(수도권 비중 53.5%)할 것으로 집계됐습니다. 고금리와 세제·대출 규제로 단기 고가 매매가는 급속히 식고 있으나, 분양·입주 물량 축소가 겹치며 중장기 임대차 시장 불안의 불씨는 꺼지지 않는 구조입니다."
+        ],
+        "previousImplication": "10대 건설사 2026년 공급 미달(65.5%)과 자산 K자 양극화(상위 1% 34억) 속에서 2027년 상반기 상급지 조정 구간을 핵심지 아파트 실거주 선점 기회로 활용할 것을 제안함 (12/27 모닝).",
+        "newCatalyst": "12/28 KB선도아파트50 전월 대비 -1.43%(3년 11개월 최대 낙폭 · 4개월 연속 하락) + 서울 전세 매물 55% '10억 초과' 쏠림(5억 이하 8%대) + 부동산R114 2027 분양 18.6만 가구(-3.5%) 공개.",
+        "updatedImplication": "전국 시총 50대 대장 아파트 지수가 **3년 11개월 만에 최대 폭(-1.43%)**으로 무너지며 강남 핵심 단지에서 수억 원 낮은 급매가 실제로 거래되기 시작했다는 점이 핵심임! ① **강남·한강벨트 실거주 갈아타기 대기자**는 1월 1일 다주택 양도세 완화·종부세 실거주 개편 시행 이후 급매가 본격 누적되는 **2027년 1분기~상반기**를 최우선 매수 타이밍으로 노릴 것(2027 분양마저 -3.5% 축소되므로 중기 희소성은 탄탄)! ② **5억 이하 중저가 임차인**은 매물 비중이 8%대에 불과해 갱신·월세 세액공제(1,400만 원 확대) 방어가 필수임!",
+        "implicationHistory": [
+          {
+            "time": "12/28 08:00",
+            "text": "📉 KB선도아파트50 전월 대비 -1.43%(3년 11개월 최대 낙폭 · 강남 수억 원 급매)! 서울 전세 55% '10억 초과' vs 5억 이하 8%대 품귀 · 2027 분양 18.6만 가구(-3.5%)!"
+          }
+        ],
+        "actionPoints": [
+          "강남·송파·한강벨트 실거주 매수 대기자는 KB선도아파트50 하락 추세와 1월 다주택 급매 출회량을 추적하며 호가 협상력 극대화",
+          "5억 이하 중저가 전세 품귀(매물 8%대) 대응 — 계약갱신청구권 및 2027/1/1 시행 월세 세액공제 1,400만 원 한도 적극 활용"
+        ],
+        "sources": [
+          "조선일보 / 파이낸셜포스트 (2026.12.28 12월 KB부동산 'KB선도아파트50' 지수 전월 대비 -1.43%로 4개월 연속 하락·3년 11개월 만에 최대 낙폭; 은마·올림픽훼밀리타운 등 강남권 수억 원 하향 급매 체결)",
+          "매일경제 / 뉴스1 / 대한데일리 (2026.12.28 서울 전세 매물 중 보증금 10억 원 초과 비중 55% 이상 vs 5억 원 이하 8%대; 전월세 중 월세 비중 70% 육박)",
+          "동아일보 / 데일리안 (부동산R114 집계 2027년 전국 민간 아파트 분양 예정 물량 18만 6,000여 가구로 올해 대비 -3.5% 감소, 수도권 53.5%)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-28 08:03 KST",
+        "sourceEdition": "2026년 12월 28일 08:00 AM 모닝 에디션",
+        "importanceScore": 65,
+        "archiveTier": "7일 주간 핵심",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_367",
+        "asOfDate": "2026-12-28",
+        "category": "geopolitics",
+        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
+        "importance": "HIGH",
+        "deltaStatus": "CHALLENGED",
+        "deltaLabel": "🚀 [12/28 모닝·전쟁 판도 변화! 우크라이나, 사상 최초로 서방 무기 없이 '순수 자체 미사일 4종(탄도미사일 FP-7·삽산 + 순항미사일 FP-5 플라밍고·넵튠)'만으로 러시아 본토 브랸스크 군수공장('일렉트로데탈') 정밀 타격!] EU 내 슬로바키아 피초 총리는 모스크바 전격 방문 · 대만은 중 해경 상선 방해 규탄 및 '반침투법 최대 징역 10년' 강화!",
+        "title": "[12/28 모닝·우크라, 사상 첫 '순수 자체 미사일 4종(FP-7·플라밍고·삽산·넵튠)'으로 러 브랸스크 군수공장 정밀 타격!] 슬로바키아 피초 총리 모스크바 전격 방문 & 대만 '반침투법 10년형' 강화",
+        "subtitle": "서방 장거리 무기 사거리 제한을 자력으로 돌파한 우크라 국산 미사일 실전 데뷔… 연말 WTI $80.63·국제 금 $3,651.50 지정학 하단 지지!",
+        "chartImage": "assets/charts/agenda_367.svg",
+        "chartConfig": {
+          "type": "infographic",
+          "title": "12/28(월) 러-우 국산 미사일 본토 타격 · EU 균열 · 중동 · 대만 안보 4대 속보",
+          "subtitle": "우크라이나가 순수 국산 미사일 4종으로 러시아 본토 심부를 타격하며 장거리 타격전의 새 국면 진입!",
+          "center_label": "12/28 안보 판도 변화\n우크라 국산 미사일 · 대만 반침투법",
+          "badge_text": "12/28 안보·방산 속보",
+          "nodes": [
+            {
+              "title": "우크라 '순수 국산 미사일 4종' 첫 러 본토 타격",
+              "metric": "FP-7·삽산(탄도) + 플라밍고·넵튠(순항)",
+              "desc": "서방 무기·승인 없이 순수 우크라 자체 제작 미사일 4종만을 결합해 러 브랸스크주 카라체프 군수 전자공장 '일렉트로데탈' 정밀 타격!",
+              "color": "#dc2626"
+            },
+            {
+              "title": "슬로바키아 피초 총리 모스크바 전격 방문",
+              "metric": "정부 전용기 방러 · EU 대러 결속 균열",
+              "desc": "러시아의 키이우·하르키우·도네츠크 연쇄 공습 와중에 EU·NATO 회원국인 슬로바키아 총리가 모스크바를 전격 방문해 서방 내부 마찰!",
+              "color": "#ea580c"
+            },
+            {
+              "title": "레바논 베카밸리·예멘 보급망 추가 공습",
+              "metric": "헤즈볼라 수뇌 피살 후속 · 사우디 예멘 타격",
+              "desc": "이스라엘군이 레바논 동부 베카밸리·베이루트 인근 공습을 이어가고, 사우디 연합군은 예멘 타이즈·알바이다 후티 보급 거점 타격!",
+              "color": "#b91c1c"
+            },
+            {
+              "title": "대만 '반침투법 10년형' & 중 해경 규탄",
+              "metric": "중국 군산 연계 위성 안테나 전면 철거",
+              "desc": "대만 외교부가 중 해경선의 대만 동부 해역 상선 승선·방해를 규탄하고, 적대 세력 협력 처벌을 최대 징역 10년으로 강화 추진!",
+              "color": "#7c3aed"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "우크라 사상 첫 순수 자체 미사일 러 본토 타격",
+            "value": "러 브랸스크주 카라체프 '일렉트로데탈' 군수공장 타격 (FP-7·삽산 탄도미사일 + FP-5 플라밍고·넵튠 순항미사일)",
+            "change": "서방의 장거리 무기 사용 제한을 우회하는 우크라 자체 타격 역량 입증 ➔ 러시아 본토 방공·군수망 압박 확대!"
+          },
+          {
+            "label": "EU·중동·동아시아 안보 연쇄 변수",
+            "value": "슬로바키아 피초 총리 모스크바 전격 방문 + 이스라엘 레바논 베카밸리 공습 + 대만 반침투법 징역 10년 개정",
+            "change": "대만 국안국, 중국 군산복합체 공급망 연계 위성 위치측정 안테나 전면 철거 완료!"
+          },
+          {
+            "label": "에너지·안전자산 실시간 시세",
+            "value": "WTI $80.63 (-0.81%) · 국제 금 $3,651.50 (+0.91%)",
+            "change": "영국 은행 휴일(12/28) 저유동성 속 중동·우크라 확전 뉴스가 WTI $80선·금 $3,650선 하단을 견고히 지지!"
+          }
+        ],
+        "facts": [
+          "러시아-우크라이나 전쟁의 장거리 타격 구도가 중대한 전환점을 맞았습니다(조선일보·Kyiv Independent·Clash Report). 젤렌스키 우크라이나 대통령은 12월 26~27일 야간 작전에서 우크라이나군이 **사상 최초로 서방 무기 없이 오직 순수 자체 생산 미사일 4종(탄도미사일 FP-7·삽산[Sapsan]과 순항미사일 FP-5 플라밍고[Flamingo]·넵튠[Neptune])**만을 결합해 **러시아 브랸스크주 카라체프의 군수 전자부품 공장 '일렉트로데탈(Elektrodetal)'을 정밀 타격**했다고 공식 발표했습니다. 반면 러시아도 키이우·도네츠크·하르키우·미콜라이우 등에 주간 드론·미사일 공습을 퍼부어 민간인 사상자가 잇따랐고, EU 회원국인 **슬로바키아의 로베르트 피초 총리가 정부 전용기로 모스크바를 전격 방문**하며 서방 결속에 균열음을 냈습니다(Ukrayinska Pravda).",
+          "중동 전선에서도 양측의 보복 공습이 끊이지 않았습니다(Indian Express·Gulf News). 헤즈볼라 참모총장 피살 확인 이후 **이스라엘군은 레바논 동부 베카밸리와 베이루트 인근 거점에 추가 공습**을 가했고, 사우디 주도 연합군은 리야드 민간인 사망을 초래한 후티 반군에 맞서 **예멘 타이즈·알바이다 주의 후티 보급 거점과 통신 인프라를 집중 타격**했습니다.",
+          "동아시아에서는 대만이 중국의 해상 회색지대 전술에 정면으로 맞섰습니다(Taipei Times·ANI). 대만 외교부는 중국 해경선이 지난 나흘간 대만 동부 해역에서 '특수 해상교통 법집행 훈련' 명목으로 통항 상선에 승선·방해한 행위를 강력 규탄했고, 대만 정부는 적대 세력의 초국가적 억압에 협력하는 내부 조력자를 **최대 징역 10년에 처하는 반침투법 개정안**을 추진하는 동시에 중국 군산복합체 공급망과 연계된 **위성 위치측정 안테나를 전면 철거**했다고 발표했습니다."
+        ],
+        "previousImplication": "이스라엘의 헤즈볼라 참모총장 사살과 우크라이나 북한산 미사일 투입 규탄 속에서 금($3,650+)·방산 헤지 코어 유지를 권고함 (12/27 이브닝).",
+        "newCatalyst": "12/28 우크라 사상 첫 순수 국산 미사일 4종(FP-7·플라밍고·삽산·넵튠)으로 러 브랸스크 군수공장 정밀 타격 + 슬로바키아 피초 모스크바 방문 + 대만 반침투법 10년형 강화.",
+        "updatedImplication": "우크라이나가 서방의 승인·사거리 제약 없이 **자체 탄도·순항미사일 4종으로 러시아 본토 군수공장을 직접 타격하는 단계**에 진입함으로써, 휴전 협상은커녕 **양측 본토 미사일·방공 소모전이 2027년에도 구조적으로 장기화**할 가능성이 한층 높아졌음! 글로벌 방공·미사일·탄약 수주 사이클(한국 방산 포함)과 에너지(**WTI $80.63**)·**국제 금($3,651.50)**의 지정학 프리미엄 바닥이 더욱 단단해진 만큼 헤지 자산을 꾸준히 유지할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/28 08:00",
+            "text": "🚀 우크라 사상 첫 순수 자체 미사일 4종(FP-7·플라밍고·삽산·넵튠)으로 러 브랸스크 군수공장 타격! 피초 모스크바 방문 · 대만 반침투법 10년형 추진!"
+          }
+        ],
+        "actionPoints": [
+          "우크라 국산 장거리 미사일 실전 투입에 대한 러시아의 연말·신정 보복 수위 및 유럽 천연가스·WTI($80.63) 반응 확인",
+          "미사일·방공 소모전 장기화에 수혜를 입는 방산·안전자산 금($3,651.50) 헤지 포지션 유지"
+        ],
+        "sources": [
+          "조선일보 / Kyiv Independent / Clash Report / Ukrayinska Pravda (2026.12.27-28 Zelenskyy confirms first-ever Russian-soil strike using exclusively Ukrainian domestic missiles—FP-7 & Sapsan ballistic, FP-5 Flamingo & Neptune cruise—hitting Elektrodetal munitions plant in Karachev, Bryansk Oblast; Slovak PM Robert Fico flies to Moscow)",
+          "Indian Express / Gulf News / Critical Threats (Israeli airstrikes hit Lebanon's Bekaa Valley; Saudi-led coalition strikes Houthi supply & comms hubs in Taiz & al-Bayda)",
+          "Taipei Times / ANI (Taiwan MOFA condemns Chinese coast guard boarding/harassing vessels during 4-day east-of-Taiwan drill; Taiwan advances 10-year Anti-Infiltration Act amendments & removes Chinese-linked satellite antennas)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-28 08:03 KST",
+        "sourceEdition": "2026년 12월 28일 08:00 AM 모닝 에디션",
+        "importanceScore": 65,
+        "archiveTier": "7일 주간 핵심",
+        "promotedAt": "2026-12-31"
       }
     ]
   },
@@ -25889,96 +25875,6 @@ window.BRIEFING_PORTAL_DATA = {
     "description": "7일 단위 중요 브리핑들 중에서도 시장의 구조적 방향성을 바꾼 최중요 안건만 다시 추려 합산한 30일 단위 핵심 아카이브입니다.",
     "updatedAt": "2026-12-31 08:00:00 KST",
     "agendas": [
-      {
-        "id": "agenda_328",
-        "asOfDate": "2026-12-24",
-        "category": "geopolitics",
-        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "⚔️ [12/24 안보 긴급·러시아, 미 중재 '48시간 성탄 휴전' 발효 불과 수 시간 전 키이우 등 우크라 전역 대규모 미사일·드론 폭격(17~20명 사망 · 수력발전소 댐 위협)!] 현재 48시간 성탄 휴전 공식 돌입 + 트럼프 '이란이 얌전히 있길, 아니면 끝장낼 것' 재경고 · 호르무즈 기뢰/선박 나포 지속 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40(+0.95%) 반등!",
-        "title": "[12/24 모닝·러, '48시간 성탄 휴전' 발효 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입!] 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등",
-        "subtitle": "휴전 직전까지 민간·전력망 초토화한 러시아와 호르무즈 기뢰·봉쇄 지속되는 중동… 단기 유가는 식었지만 2027년 K-방산·금 안전자산 명분은 더 공고!",
-        "chartImage": "assets/charts/agenda_328.svg",
-        "chartConfig": {
-          "type": "infographic",
-          "title": "12/24 성탄절 양대 전선(우크라 48시간 휴전 · 이란/호르무즈) & 원자재(유가·금·구리) 현황",
-          "subtitle": "러시아의 휴전 직전 막판 공습과 호르무즈 기뢰 긴장이 이어지는 가운데, 즉각 대이란 공습 보류로 WTI 유가는 $81대로 급락 진정!",
-          "center_label": "48h 성탄 휴전 · 이란 경고\nWTI $81.18 · 금 $3,641.40",
-          "badge_text": "12/24 성탄 휴전·유가",
-          "nodes": [
-            {
-              "title": "러시아, 휴전 직전 우크라 대규모 폭격",
-              "metric": "사망 17~20명 · 키이우 수력댐 위협",
-              "desc": "미국이 중재한 48시간 성탄 휴전 발효 직전 러시아가 수십 발의 미사일과 수백 대 드론으로 키이우·하르키우·자포리자 전력·민간시설을 강타!",
-              "color": "#e11d48"
-            },
-            {
-              "title": "48시간 성탄 휴전 공식 돌입 · 살얼음판",
-              "metric": "크렘린 '위반 시 대규모 보복' 경고",
-              "desc": "현재 임시 휴전이 발효됐으나 젤렌스키 대통령이 막판 민간 폭격을 강력 규탄하고 러시아도 대규모 보복을 경고해 휴전 유지가 불투명!",
-              "color": "#ea580c"
-            },
-            {
-              "title": "트럼프 대이란 재경고 · 미 의회 청문회",
-              "metric": "'안 따르면 끝장낼 것' · 헤그세스 소환",
-              "desc": "트럼프가 즉각 타격 보류 하루 만에 '끝장내겠다'고 경고했고 호르무즈 기뢰·봉쇄 충돌도 계속! 차기 미 상원 군사위는 1월 헤그세스 국방 소환 예고!",
-              "color": "#7c3aed"
-            },
-            {
-              "title": "원자재: 유가 급락 · 금/구리 동반 반등",
-              "metric": "WTI $81.18(-3.75%) · 금 $3,641.40 · 구리 $5.51",
-              "desc": "대이란 즉각 공습 보류 여파로 WTI 유가가 이틀째 하락해 $81.1대로 안정된 반면, 국제 금(+0.95%)과 구리(+2.23%)는 동반 강세!",
-              "color": "#059669"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "우크라이나 48시간 성탄 휴전 & 직전 폭격 (Guardian)",
-            "value": "발효 직전 러 대규모 미사일·드론 폭격(17~20명 사망) ➔ 현재 48시간 임시 휴전 돌입",
-            "change": "키이우 외교·인도주의 공관 인근 및 수력발전소 댐 위협 — 휴전 연장보다 성탄 이후 재격화 우려 우세!"
-          },
-          {
-            "label": "중동 · 미국 국내 정치 변수 (Anadolu Agency)",
-            "value": "트럼프 '이란 안 따르면 끝장낼 것' 재경고 · 호르무즈 기뢰/봉쇄 위반 선박 무력화 지속",
-            "change": "차기 미 상원 군사위원장, 내년 1월 피트 헤그세스 국방장관 소환해 이란전 전략 집중 추궁 예고!"
-          },
-          {
-            "label": "에너지 · 귀금속 · 산업금속 실시간 마감",
-            "value": "WTI $81.18(-3.75%) · 국제 금 $3,641.40(+0.95%) · 구리 $5.51(+2.23%)",
-            "change": "유가 급락은 글로벌 증시·물가에 청신호, 금($3,641)과 구리($5.51) 동반 반등은 안전자산·경기회복 동시 반영!"
-          }
-        ],
-        "facts": [
-          "미국이 중재한 **우크라이나–러시아 48시간 성탄절 임시 휴전**이 발효되기 불과 수 시간 전, 러시아군이 수십 발의 탄도·순항미사일과 수백 대의 자폭 드론을 동원해 키이우·자포리자·하르키우 전역에 대규모 공습을 퍼부었습니다(The Guardian·Times of Israel·ANI). 이 공격으로 **약 17~20명이 숨지고 수십 명이 다쳤으며 키이우 수력발전소 댐과 외교·인도주의 공관 인근까지 위협**받았습니다. 현재 48시간 휴전이 공식 발효됐으나 크렘린궁은 우크라이나 위반 시 대규모 보복을 경고했고, 젤렌스키 대통령은 막판 민간 표적 공격을 강력히 규탄했습니다.",
-          "중동에서도 아슬아슬한 대치가 이어지고 있습니다(Anadolu Agency). 전날 '이란에 대한 즉각적 신규 타격 계획은 없다'고 밝혔던 트럼프 대통령은 12월 24일(현지) 다시 테헤란을 향해 **'얌전히 처신하길 바란다. 그렇지 않으면 끝장내 버릴 것(finish it off)'**이라고 강경 경고했고, 호르무즈 해협 인근에서는 기뢰·유조선 화재와 미군의 봉쇄 위반 선박 무력화 작전이 계속됐습니다. 미국 의회에서는 차기 상원 군사위원장이 내년 1월 **피트 헤그세스 국방장관을 소환해 이란전 전략 청문회**를 열겠다고 예고했습니다.",
-          "다만 단기 전면 공습이 보류된 안도감이 유지되며 **WTI 원유 선물은 -3.75% 급락한 배럴당 $81.18**로 내려앉아 인플레이션 압력을 크게 덜어냈습니다(TheStreet). 반대로 **국제 금(Gold)은 +0.95% 반등한 온스당 $3,641.40**, **구리는 미·중 휴전 연장 호재까지 겹쳐 +2.23% 급등한 $5.51**를 기록했습니다."
-        ],
-        "previousImplication": "트럼프의 즉각 타격 보류 선언에 따른 WTI 유가 급락이 인플레 우려를 덜어주는 호재이나 중동·동유럽 화약고가 건재하므로 금·방산 중장기 헤지를 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/24 러 48시간 성탄 휴전 직전 우크라 대규모 공습(17~20명 사망) 후 휴전 돌입 + 트럼프 대이란 재경고 · 호르무즈 기뢰 지속 + WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등.",
-        "updatedImplication": "**'48시간 성탄 휴전 직전 막판 초토화 폭격 + 호르무즈 기뢰·트럼프 재경고'**는 2027년에도 동유럽과 중동의 근본적 종전이 쉽지 않음을 보여줌! 단기적으로는 **WTI $81.18(-3.75%) 하락이 주식시장에 훈풍**을 주고 있으나, **국제 금($3,641.40, +0.95%)이 $3,600 지지선에서 즉각 반등하고 구리($5.51, +2.23%)까지 뛴 점**에 주목해 **금(5~10%)·K-방산·전력/구리 3대 실물 헤지**를 새해 핵심 방패로 변함없이 유지할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "⚔️ 러 '48시간 성탄 휴전' 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입! 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등!"
-          }
-        ],
-        "actionPoints": [
-          "48시간 성탄 휴전 종료(12/26 전후) 이후 우크라·중동 전선 재격화 여부 및 유가($81.18) $80 지지력 주시",
-          "국제 금($3,641.40 · $3,600 지지 후 반등) 및 K-방산·구리($5.51) 실물 헤지 비중 유지"
-        ],
-        "sources": [
-          "The Guardian / Times of Israel / ANI / Anadolu Agency (Dec 23-24 Russia unleashes massive missile & drone barrage across Ukraine killing 17-20 and threatening Kyiv hydroelectric dam hours before US-brokered 48-hour Christmas ceasefire takes effect; Trump warns Iran 'we'll just finish it off' if it fails to behave; Hormuz sea mine/tanker incidents continue; Senate Armed Services to summon DefSec Hegseth in Jan)",
-          "Yahoo Finance 실시간 CL=F ($81.18) / GC=F ($3,641.40) / HG=F ($5.51)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 85,
-        "archiveTier": "30일 월간 최중요",
-        "promotedAt": "2026-12-31"
-      },
       {
         "id": "agenda_338",
         "asOfDate": "2026-12-25",
@@ -27579,7 +27475,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 시장 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "30일 월간 최중요",
@@ -27670,7 +27566,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 네이버 금융 실시간 PER"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "30일 월간 최중요",
@@ -28229,195 +28125,6 @@ window.BRIEFING_PORTAL_DATA = {
         "promotedAt": "2026-12-31"
       },
       {
-        "id": "agenda_326",
-        "asOfDate": "2026-12-24",
-        "category": "macro",
-        "categoryLabel": "거시경제 · 금리",
-        "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🏆 [12/24 성탄 이브 역사적 돌파·다우존스 사상 최초 '50,000' 돌파 마감(50,106.46, +0.62%) · 나스닥 25,028.96 25,000 탈환 · S&P 7,378.44!] 11월 근원 PCE 전월비 +0.2%(연율 3.4% 3년 최고)·Q3 GDP +4.3% 확정으로 1월 연준 25bp 인상 확률 85% · 미 10년물 5.03% 고착에도 유가 -3.75% 급락 & 미·중 휴전 연장이 산타랠리 점화!",
-        "title": "[12/24 모닝·다우 사상 첫 '50,000' 공식 돌파(50,106.46) · 나스닥 25,000 탈환!] 11월 근원 PCE +0.2%(연율 3.4% · 1월 인상 확률 85%) 뚫고 성탄 산타랠리 · 국제 금 $3,641.40(+0.95%) 반등",
-        "subtitle": "미 10년물 5.03% 고금리에도 에너지발 헤드라인 PCE 둔화(+0.1%)와 Q3 GDP +4.3% 고성장, 유가 급락이 맞물리며 뉴욕 3대 지수 일제 랠리!",
-        "chartImage": "assets/charts/agenda_326.svg",
-        "chartConfig": {
-          "type": "line",
-          "liveChartSymbol": "dow",
-          "title": "다우존스 산업평균지수(^DJI) 사상 최초 50,000선 돌파 마감 실시간 추이 (50,106.46)",
-          "subtitle": "실시간 API 연동 차트 · 11월 PCE 소화·유가 급락·미중 무역휴전 6개월 연장에 힘입어 50,106.46(+0.62%) 안착!",
-          "labels": [
-            "12/09",
-            "12/10",
-            "12/11",
-            "12/14",
-            "12/15",
-            "12/16",
-            "12/17",
-            "12/18",
-            "12/21",
-            "12/23"
-          ],
-          "values": [
-            50735.17,
-            49148.59,
-            48993.88,
-            48499.55,
-            47713.51,
-            47916.42,
-            48973.79,
-            49574.63,
-            49799.83,
-            50106.46
-          ],
-          "unit": "pt",
-          "color": "#059669",
-          "benchmark_val": 50000.0,
-          "benchmark_label": "역사적 50,000pt 돌파",
-          "badge_text": "LIVE 50,106.46 (+0.62%)",
-          "annotations": [
-            {
-              "index": 9,
-              "text": "최신 50,106.46"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "12/23 미국 3대 핵심 거시지표 최종 결과",
-            "value": "11월 근원 PCE MoM +0.2% · YoY +3.4%(3년 최고) / 헤드라인 +0.1% · YoY +3.8% / Q3 GDP +4.3%",
-            "change": "GDP 물가지수 +2.0% · 휘발유/에너지 하락으로 헤드라인 둔화(10월 3.9%→3.8%)했으나 근원은 3.3%→3.4% 반등!"
-          },
-          {
-            "label": "뉴욕 3대 지수 역사적 마감 (12/23)",
-            "value": "다우 50,106.46(+0.62% · 사상 첫 50,000 돌파) · S&P 7,378.44(+0.40%) · 나스닥 25,028.96(+0.05%)",
-            "change": "오늘 밤(12/24) 뉴욕증시 미 동부 오후 1시 조기 폐장 · 내일(12/25) 성탄절 전면 휴장!"
-          },
-          {
-            "label": "미 10년물 · 1월 FOMC 인상 확률 & 금·구리",
-            "value": "미 10년물 5.03%(+0.36% · 1월 25bp 인상 확률 ~85%) / 국제 금 $3,641.40(+0.95%) · 구리 $5.51(+2.23%)",
-            "change": "국제 금은 5% 금리 부담 속에서도 저가매수 유입으로 $3,640대 반등, 구리는 미·중 휴전 연장에 +2%대 급등!"
-          }
-        ],
-        "facts": [
-          "성탄절 연휴를 앞두고 간밤 공개된 2026년 마지막 미국 대형 거시지표들이 **'끈적한 근원 물가 + 탄탄한 고성장'**을 동시에 확인시켰습니다(Newsquawk·TradingView·ABA). **3분기 GDP 최종치는 연율 +4.3%**(GDP 물가지수 +2.0%)로 견조함이 재확인됐고, 연준이 가장 중시하는 **11월 근원 PCE 물가지수는 전월비 +0.2%**로 시장 예상에 부합했으나 **전년비 +3.4%(10월 3.3%에서 상승 · 3년 만의 최고치)**로 끈적한 물가 압력을 드러냈습니다. 반면 에너지 가격 하락에 힘입어 **헤드라인 PCE는 전월비 +0.1%, 전년비 +3.8%(10월 3.9%에서 둔화)**로 숨을 돌렸습니다.",
-          "끈적한 근원 물가(3.4%)와 4.3% 고성장 탓에 **미국 10년물 국채금리는 5.03%(+0.36%)**의 고점권을 지켰고, 채권시장은 **2027년 1월 FOMC에서 연준이 기준금리를 25bp 추가 인상할 확률을 약 85%**까지 반영했습니다(Motley Fool). 그럼에도 월가는 근원 PCE 전월비(+0.2%)가 쇼크를 피한 데다 **WTI 유가 급락($81.18, -3.75%)**과 **미·중 무역휴전 6개월 연장** 소식까지 겹치자 강력한 성탄 산타랠리로 화답했습니다.",
-          "결국 **다우존스 산업평균지수가 50,106.46(+0.62%)에 마감하며 사상 최초로 '50,000선' 고지를 공식 정복**했고, **S&P 500은 7,378.44(+0.40%)**, **나스닥은 25,028.96(+0.05%)**으로 하루 만에 25,000선을 되찾았습니다. 안전자산인 **국제 금(Gold)도 저가 매수세가 유입되며 +0.95% 반등한 온스당 $3,641.40**, 경기 선행 지표인 **구리 선물은 +2.23% 급등한 $5.51**를 기록했습니다."
-        ],
-        "previousImplication": "근원 PCE가 전월비 +0.2% 이하로만 안착해도 유가 급락과 맞물려 저PER 반도체·구글·국제 금의 동반 안도 반등이 가능하다고 진단함 (12/23 이브닝).",
-        "newCatalyst": "12/23 미 11월 근원 PCE MoM +0.2%(예상 부합 · YoY +3.4%) · Q3 GDP +4.3% 확정 + 유가 급락(-3.75%) ➔ 다우 사상 첫 50,000 돌파(50,106.46) · 나스닥 25,000 탈환 · 국제 금 $3,641.40 반등.",
-        "updatedImplication": "어제 저녁 예측한 **'근원 PCE MoM +0.2% 안도 + 유가 급락 ➔ 주식·금 동반 반등'** 시나리오가 다우 50,000 사상 첫 돌파로 화려하게 적중함! 다만 **기쁨에 취해 간과해선 안 될 핵심 경고등은 '11월 근원 PCE 연율 3.4%(3년 최고) · 미 10년물 5.03% · 2027년 1월 FOMC 25bp 추가 인상 확률 85%'**임! 2027년 초 금리 인상 사이클이 실제 현실화될 경우 **고부채·적자 테마주와 장기 국채**는 직격탄을 맞을 수 있으므로, 연말 랠리 구간에서도 **현금흐름이 확실한 저PER 대형 실적주 + 국제 금($3,641.40)·구리($5.51) 실물 헤지** 원칙을 절대 흐트러뜨리지 말 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "🏆 다우존스 사상 첫 '50,000' 공식 돌파(50,106.46) · 나스닥 25,000 탈환! 11월 근원 PCE +0.2%(연율 3.4% · 1월 인상 확률 85%) 뚫고 성탄 산타랠리 · 국제 금 $3,641.40 반등!"
-          }
-        ],
-        "actionPoints": [
-          "2027년 1월 FOMC 25bp 금리 인상 가능성(시장 85% 반영) 및 미 10년물 5.03% 고금리 장기화 전제로 새해 포트폴리오 점검",
-          "오늘 밤(12/24) 뉴욕장 미 동부 13:00 조기 폐장 · 내일(12/25) 성탄 휴장 유동성 축소 구간 무리한 단타 자제"
-        ],
-        "sources": [
-          "Motley Fool / Newsquawk / TradingView / ABA / TheStreet (Dec 23 US Final Q3 GDP +4.3%, Nov Core PCE +0.2% MoM / +3.4% YoY [3-yr high], Headline PCE +0.1% MoM / +3.8% YoY; Dow closes above historic 50,000 milestone at 50,106, S&P 500 7,378, Nasdaq 25,029; US 10Y holds ~5.03% with ~85% odds priced for Jan 2027 25bp Fed hike; Gold rebounds ~0.95%, WTI drops >3%)",
-          "Yahoo Finance 실시간 ^DJI (50,106.46) / ^GSPC (7,378.44) / ^IXIC (25,028.96) / ^TNX (5.03%) / GC=F ($3,641.40) / HG=F ($5.51) / CL=F ($81.18)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 70,
-        "archiveTier": "30일 월간 최중요",
-        "promotedAt": "2026-12-31"
-      },
-      {
-        "id": "agenda_327",
-        "asOfDate": "2026-12-24",
-        "category": "tech",
-        "categoryLabel": "반도체 · AI 빅테크",
-        "importance": "CRITICAL",
-        "deltaStatus": "REINFORCED",
-        "deltaLabel": "🤝 [12/24 특급 호재·미·중 무역휴전('부산 합의') 6개월 전격 연장 확정(2027/1/10 → 2027/7/10)!] 베선트 재무·그리어 USTR 공동성명 — 저율 관세 유지 & 중국 희토류 수출통제 완화 합의! 트럼프의 S.6088 회의론과 맞물리며 엔비디아 $140.81(+4.36%)·앤트로픽 $152.91(+10.92%)·AMD $487.62(+2.52%)·TSMC $349.85(+0.80%) 일제 급반등!",
-        "title": "[12/24 모닝·미·중 무역휴전 '6개월 전격 연장(2027/7/10)' & 희토류 통제 완화!] 엔비디아 +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 일제 급반등",
-        "subtitle": "G20 정상회담 후속 '부산 합의' 연장 발표로 미-중 관세·희토류 전면전 공포 진화… S.6088 입법 압박 속에서도 빅테크 저가 매수세 폭발!",
-        "chartImage": "assets/charts/agenda_327.svg",
-        "chartConfig": {
-          "type": "infographic",
-          "title": "12/24 미·중 '부산 합의' 6개월 연장(2027/7/10) 핵심 내용 & 미국 AI·반도체 급반등",
-          "subtitle": "전일 중국 희토류 보복 경고를 단 하루 만에 뒤집은 백악관-베이징 전격 합의 — 글로벌 AI·반도체 공급망 안도 랠리!",
-          "center_label": "미·중 무역휴전 6개월 연장\nNVDA +4.36% · ANT +10.92%",
-          "badge_text": "12/24 무역휴전 연장",
-          "nodes": [
-            {
-              "title": "'부산 합의' 2027/7/10까지 6개월 연장",
-              "metric": "베선트 재무 · 그리어 USTR 공동성명",
-              "desc": "내년 1월 10일 만료 예정이던 미·중 무역휴전을 2027년 7월 10일까지 전격 연장하며 '불필요한 경제 충격 회피'를 공식 선언!",
-              "color": "#059669"
-            },
-            {
-              "title": "저율 관세 유지 & 중국 희토류 통제 완화",
-              "metric": "어제 희토류 보복 공포 즉각 해소",
-              "desc": "기존 저율 관세 기조를 이어가는 동시에 중국의 핵심 희토류 수출 제한 등 일부 수출통제를 완화하기로 합의해 공급망 안도감 확산!",
-              "color": "#0284c7"
-            },
-            {
-              "title": "NVDA +4.36% · 앤트로픽 +10.92%",
-              "metric": "NVDA 1Q×4 12.9배 · ANT $152.91",
-              "desc": "트럼프 대통령의 S.6088 강경 규제 회의론과 휴전 연장이 맞물리며 전일 급락했던 엔비디아($140.81)와 앤트로픽이 강하게 반등!",
-              "color": "#7c3aed"
-            },
-            {
-              "title": "TSMC +0.80% · AMD +2.52% 동반 회복",
-              "metric": "TSM 19.6배 · 구글 4Q 14.7배",
-              "desc": "TSMC($349.85)가 오픈AI·앤트로픽 지분 투자로 장기 AI 수요를 묶어둔 가운데 AMD($487.62)까지 반등(구글 $289.42 숨고르기)!",
-              "color": "#d97706"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "미·중 무역휴전 6개월 연장 공식 발표 (12/23)",
-            "value": "만료일 2027/1/10 ➔ 2027/7/10 연장 ('부산 합의' · 베선트·그리어 공동성명)",
-            "change": "현행 저율 관세 유지 및 중국 희토류 수출통제 완화 포함 — 2027년 상반기 관세 절벽 리스크 제거!"
-          },
-          {
-            "label": "12/23 뉴욕장 반도체·AI 5대 빅테크 반등 성적",
-            "value": "앤트로픽 $152.91(+10.92%) · NVDA $140.81(+4.36%) · AMD $487.62(+2.52%) · TSM $349.85(+0.80%)",
-            "change": "구글 $289.42(-0.17% · 4Q 14.7배) 숨고르기 · 필라델피아 반도체지수 9,831.26 회복세!"
-          },
-          {
-            "label": "글로벌 7대 반도체·AI 최신 분기 PER 현황",
-            "value": "NVDA 1Q×4 12.9배 · TSM 19.6배 · 구글 4Q 14.7배 · 삼성 3.9배 · SK 4.4배",
-            "change": "S.6088(의회 331-0 통과 · 백악관 서명 대기) 불확실성 속에서도 미·중 타협 의지가 확인되며 실적주 매력 재부각!"
-          }
-        ],
-        "facts": [
-          "트럼프 행정부가 12월 23일 **미국과 중국이 '부산 합의(Busan Agreement)'로 알려진 무역휴전을 6개월 전격 연장해 만료 시한을 기존 2027년 1월 10일에서 2027년 7월 10일로 늦추기로 공식 합의했다**고 발표했습니다(조선일보·Farm Progress·WCNC). 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부(USTR) 대표는 공동성명을 통해 불필요한 경제 혼란을 막기 위해 현행 저율 관세를 유지하고 **중국의 희토류 품목 등 일부 수출통제를 완화**한다고 밝혔습니다.",
-          "불과 하루 전 중국의 희토류 보복 경고가 불거졌던 상황에서 나온 이번 전격 연장은 G20 정상회의 계기 트럼프–시진핑 회담의 후속 조치로, 의회가 331-0으로 통과시킨 반도체 수출통제법(S.6088)에 대해 트럼프 대통령이 공개적 회의론을 표한 직후 나와 시장에 강한 안도감을 안겼습니다(SBS).",
-          "이 훈풍에 간밤 뉴욕 정규장에서 전일 급락했던 AI·반도체 빅테크에 대규모 저가 매수세가 쏟아졌습니다. **엔비디아($140.81)가 +4.36% 급반등**하며 S&P 신용등급 강등 낙폭을 하루 만에 거의 만회했고, **앤트로픽($152.91)이 +10.92% 급등**, **AMD($487.62) +2.52%**, **TSMC($349.85) +0.80%**로 일제히 반등했습니다(Motley Fool·TokenPost). 한편 TSMC는 오픈AI·앤트로픽 등 프런티어 AI 기업에 직접 투자를 확대하며 장기 첨단 파운드리 수요 기반을 한층 공고히 하고 있습니다(AI타임스)."
-        ],
-        "previousImplication": "트럼프 대통령의 S.6088 서명 주저와 중국 희토류 보복 경고로 향후 열흘간 극심한 뉴스 변동성이 예고되므로 미국 빅테크향 5대 저PER 코어 중심 원칙을 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/23 미·중 '부산 합의' 무역휴전 6개월 전격 연장(2027/7/10 · 저율 관세 유지 및 중국 희토류 수출통제 완화) 발표 ➔ NVDA +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 급반등.",
-        "updatedImplication": "어제 **'S&P 엔비디아 강등 + S.6088 + 중국 희토류 보복' 공포에서 공포 투매를 막았던 전략이 단 24시간 만에 NVDA +4.36% · 앤트로픽 +10.92% 대반격으로 100% 승리**함! 특히 **2027년 7월 10일까지 관세 휴전 및 중국 희토류 통제 완화**가 확정돼 내년 상반기 한국 수출과 글로벌 반도체 공급망의 최대 꼬리 위험이 제거됨! 다만 **의회 331-0 S.6088 서명 시한(10일)**은 여전히 남아 있으므로, 고PER·적자주(앤트로픽·AMD 82.3배) 급등 추격은 삼가고 **NVDA(1Q×4 12.9배)·TSMC(19.6배)·구글(4Q 14.7배)·삼성(3.9배)·SK(4.4배) 5대 실적 코어**를 확고히 보유할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "🤝 미·중 '부산 합의' 무역휴전 6개월 전격 연장(2027/7/10 · 희토류 통제 완화)! NVDA +4.36% · 앤트로픽 +10.92% · AMD +2.52% · TSMC +0.80% 일제 급반등!"
-          }
-        ],
-        "actionPoints": [
-          "중국 희토류 통제 완화에 따라 어제 급등했던 단기 희토류 테마주 차익 매물 출회 주의 — 실물 반도체 실적 코어로 중심 복귀",
-          "트럼프 대통령의 S.6088 최종 서명·거부권 결정(10일 기한) 및 한국 반도체(삼성·SK) 오늘 장중 외국인 연속 매수 확인"
-        ],
-        "sources": [
-          "조선일보 / SBS / Farm Progress / WCNC / Motley Fool / TokenPost (Dec 23 US Treasury Sec. Bessent & USTR Greer announce 6-month extension of US-China 'Busan Agreement' trade truce from Jan 10 to July 10, 2027 keeping low tariffs and easing rare-earth curbs; NVDA rebounds +4.36%, Anthropic surges +10.92%, AMD +2.52%, TSM +0.80%)",
-          "AI타임스 (TSMC deepens direct investments into frontier AI labs Anthropic & OpenAI to secure long-term foundry demand)",
-          "Yahoo Finance 실시간 NVDA ($140.81) / ANT ($152.91) / AMD ($487.62) / TSM ($349.85) / GOOGL ($289.42) / ^SOX (9,831.26) / 삼성전자 (180,800원) / SK하이닉스 (1,177,000원)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 70,
-        "archiveTier": "30일 월간 최중요",
-        "promotedAt": "2026-12-31"
-      },
-      {
         "id": "agenda_331",
         "asOfDate": "2026-12-24",
         "category": "realestate",
@@ -28505,6 +28212,300 @@ window.BRIEFING_PORTAL_DATA = {
         "importanceScore": 70,
         "archiveTier": "30일 월간 최중요",
         "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_337",
+        "asOfDate": "2026-12-25",
+        "category": "macro",
+        "categoryLabel": "거시경제 · 금리",
+        "importance": "CRITICAL",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🎄 [12/25 성탄절 축포·뉴욕 3대 지수 성탄 이브 단축장서 일제 사상 최고 산타랠리!] 다우 50,539.15(+0.86% · 50,500선 첫 돌파) · S&P 500 7,430.93(+0.71%) · 나스닥 25,187.15(+0.63%)! 미 10년물 5.03% 유지 속 달러 약세(-0.29%)에 국제 금 $3,646.70(+0.78%) · 구리 $5.51(+1.89%) 동반 강세 & WTI $80.93(-0.44%) 추가 진정!",
+        "title": "[12/25 모닝·뉴욕 3대 지수 성탄 이브 사상 최고 산타랠리!] 다우 50,539.15 · S&P 7,430.93 · 나스닥 25,187.15 일제 돌파 — 금 $3,646.70(+0.78%) 강세 · WTI $80.93 진정",
+        "subtitle": "미·중 무역휴전 6개월 연장 훈풍과 달러 약세·유가 안정이 5.03% 국채금리 부담을 압도… 오늘(12/25) 한국·미국 증시 성탄절 전면 휴장!",
+        "chartImage": "assets/charts/agenda_337.svg",
+        "chartConfig": {
+          "type": "line",
+          "liveChartSymbol": "sp500",
+          "title": "S&P 500 지수(^GSPC) 성탄 이브 산타랠리 7,430선 사상 최고 돌파 추이 (7,430.93)",
+          "subtitle": "실시간 API 연동 차트 · 미중 무역휴전 연장·AI 훈풍으로 13:00 ET 조기 폐장서 7,430.93(+0.71%) 신고가 마감!",
+          "labels": [
+            "12/11",
+            "12/14",
+            "12/15",
+            "12/16",
+            "12/17",
+            "12/18",
+            "12/21",
+            "12/22",
+            "12/23",
+            "12/24"
+          ],
+          "values": [
+            7066.17,
+            6984.58,
+            6893.46,
+            6974.08,
+            7196.6,
+            7301.33,
+            7349.16,
+            7318.07,
+            7378.44,
+            7430.93
+          ],
+          "unit": "pt",
+          "color": "#059669",
+          "benchmark_val": 7400.0,
+          "benchmark_label": "돌파한 신고가 7,400pt",
+          "badge_text": "LIVE 7,430.93 (+0.71%)",
+          "annotations": [
+            {
+              "index": 9,
+              "text": "최신 7,430.93"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "12/24 성탄 이브 뉴욕 3대 지수 조기 폐장",
+            "value": "S&P 500 7,430.93(+0.71%) · 나스닥 25,187.15(+0.63%) · 다우 50,539.15(+0.86%)",
+            "change": "다우 +430pt 급등하며 하루 만에 50,500선까지 돌파 — 전통적 '산타클로스 랠리' 구간 완벽 개막!"
+          },
+          {
+            "label": "금리 · 달러 · 환율 성탄절 마감 기준",
+            "value": "미 10년물 5.03% · 달러인덱스 106.06(-0.29%) · 원/달러 1,333.0원(-0.25%)",
+            "change": "5.03% 고금리에도 달러인덱스 106.0선 하락 진정이 글로벌 위험자산·안전자산 동반 랠리 지원!"
+          },
+          {
+            "label": "국제 금($/oz) · 원유 · 구리 실시간 시세",
+            "value": "국제 금 $3,646.70(+0.78%) · WTI $80.93(-0.44%) · 구리 $5.51(+1.89%)",
+            "change": "국제 금 1개월 +3.14% · 구리 +3.39% 강세 vs WTI 유가 1개월 -3.29% 진정(미 원유재고 증가)!"
+          }
+        ],
+        "facts": [
+          "성탄절 휴장을 앞두고 미 동부 오후 1시에 조기 폐장한 **12월 24일(목) 뉴욕증시가 3대 지수 일제 사상 최고치를 경신하며 전통적 '산타클로스 랠리' 구간의 완벽한 막을 열었습니다**(Motley Fool·FinanceFeeds·Nasdaq). **다우존스 산업평균지수가 약 430포인트(+0.86%) 급등한 50,539.15**로 50,500선까지 단숨에 넘었고, **S&P 500은 7,430.93(+0.71%)**, **나스닥 종합지수는 25,187.15(+0.63%)**으로 25,180선을 돌파했습니다.",
+          "랠리를 떠받친 2대 축은 **미·중 무역휴전 6개월 연장(2027/7/10)에 따른 관세 불확실성 해소**와 **국제 유가의 추가 하락**이었습니다. **WTI 원유 선물은 예상보다 많은 미국 상업 원유재고와 중동 즉각 공습 보류 기조에 -0.44% 내린 배럴당 $80.93**로 진정되며 인플레이션 압력을 덜어냈습니다(Forbes).",
+          "미국 10년물 국채금리가 5.03%에서 움직이지 않았음에도 **달러인덱스(106.06, -0.29%)**가 106.0선으로 소폭 내려서자 귀금속과 산업금속도 동반 상승했습니다. **국제 금(Gold) 선물은 +0.78% 오른 온스당 $3,646.70**(최근 1개월 +3.14%), **구리 선물은 +1.89% 뛴 $5.51**로 마감했습니다(Edge Consultancy)."
+        ],
+        "previousImplication": "다우 50,000 돌파와 유가 급락 훈풍 속에서도 1월 FOMC 25bp 인상 확률(85%)과 10년물 5.03% 고금리를 감안해 저PER 실적주·금·구리 균형 전략을 유지할 것을 권고함 (12/24 모닝).",
+        "newCatalyst": "12/24 성탄 이브 뉴욕증시 조기 폐장서 S&P 7,430.93 · 다우 50,539.15(50,500 돌파) · 나스닥 25,187.15 일제 신고가 마감 + 국제 금 $3,646.70(+0.78%) · 구리 $5.51 강세 · WTI $80.93 추가 하락.",
+        "updatedImplication": "**'유가 진정($80.9) + 달러 약세(106.0) + 미·중 6개월 무역휴전'** 조합이 5.03% 국채금리마저 무력화하며 2026년 연말 산타랠리를 완성하는 중임! 특히 **주식(S&P·다우 신고가)과 국제 금($3,646.70, +3.14%/1M)·구리($5.51, +3.39%/1M)가 동시에 오르는 전형적 '인플레·유동성 자산 랠리'**가 전개되고 있으므로, 오늘 성탄절 휴장일 동안 **2027년 1월 FOMC(인상 경계) 대비 현금 여력만 10~15% 확보한 채 핵심 주식·금·구리 포트폴리오를 굳건히 유지**할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/25 08:00",
+            "text": "🎄 성탄 이브 뉴욕 3대 지수 사상 최고 산타랠리! 다우 50,539.15(50,500 돌파)·S&P 7,430.93·나스닥 25,187.15 — 금 $3,646.70 강세 · WTI $80.93 진정!"
+          }
+        ],
+        "actionPoints": [
+          "오늘(12/25) 한국·미국 증시 성탄절 전면 휴장 — 다음 거래일(미국 12/26, 한국 12/28) 산타랠리 연장 흐름 대비",
+          "국제 금($3,646.70)·구리($5.51) 동반 강세 추세 유지 — 1월 FOMC 변수 대비 현금 여력(10~15%) 확보"
+        ],
+        "sources": [
+          "Motley Fool / FinanceFeeds / Nasdaq / Forbes / Edge Consultancy (Dec 24 Christmas Eve early close 1:00 PM ET: S&P 500 ~7,431-7,433 +0.71%, Nasdaq 25,187 +0.63%, Dow 50,539 +0.86%; US 10Y 5.03%; Gold rises +0.78% to ~$3,646-$3,651/oz; WTI settles near $80.91 -0.44% on higher US inventories; US & KR markets closed Dec 25)",
+          "Yahoo Finance 실시간 ^GSPC (7,430.93) / ^IXIC (25,187.15) / ^DJI (50,539.15) / ^TNX (5.03%) / DX-Y.NYB (106.06) / GC=F ($3,646.70) / CL=F ($80.93) / HG=F ($5.51)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-25 08:02 KST",
+        "sourceEdition": "2026년 12월 25일 08:00 AM 모닝 에디션",
+        "importanceScore": 70,
+        "archiveTier": "30일 월간 최중요",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_339",
+        "asOfDate": "2026-12-25",
+        "category": "crypto",
+        "categoryLabel": "비트코인 95%+",
+        "importance": "CRITICAL",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🎆 [12/25 성탄절 D-Day·데리빗 '$93억~$96.3억'(전 거래소 합산 최대 $126억) 연중 최대 분기 옵션 만기 결제!] 전통 금융·현물 ETF 전면 휴장 속 초박막 오더북·마켓메이커 헤지 언와인딩이 맞물리며 비트코인 6,547만원(+4.17% · $49,107) 단숨에 6,540만원 · '$49,000' 전격 돌파!",
+        "title": "[12/25 모닝·'$100억+' 성탄절 분기 옵션 만기 D-Day!] 비트코인 6,547만원(+4.17% · $49,107) '$49K · 6,540만원' 전격 돌파 — 결제 직후 마켓메이커 휩소 주의",
+        "subtitle": "데리빗 미결제약정 40~43% 일괄 만기(콜 편중 · 맥스 페인 $60K~$62K)… ETF 휴장일 초박막 유동성 장세, 추격·레버리지 절대 금지!",
+        "chartImage": "assets/charts/agenda_339.svg",
+        "chartConfig": {
+          "type": "line",
+          "liveChartSymbol": "btc",
+          "title": "비트코인(BTC-KRW, 만원) 12/25 성탄절 초대형 옵션 만기 D-Day 6,540만원 돌파 추이 (6,547만원)",
+          "subtitle": "실시간 API 연동 차트 · 전통 시장 휴장 속 옵션 결제 직전 상방 쏠림으로 6,547만원(+4.17% · $49,107) 급등!",
+          "labels": [
+            "12/15",
+            "12/16",
+            "12/17",
+            "12/18",
+            "12/19",
+            "12/20",
+            "12/21",
+            "12/22",
+            "12/23",
+            "12/24"
+          ],
+          "values": [
+            5936,
+            5957,
+            5999,
+            6140,
+            6321,
+            6238,
+            5994,
+            6417,
+            6285,
+            6547
+          ],
+          "unit": "만원",
+          "color": "#059669",
+          "benchmark_val": 6500.0,
+          "benchmark_label": "재돌파한 6,500만원",
+          "badge_text": "LIVE 6,547만원 (+4.17%)",
+          "annotations": [
+            {
+              "index": 9,
+              "text": "최신 6,547만원"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "비트코인 성탄절 아침 실시간 급등 시세",
+            "value": "6,547만원 (+4.17% · $49,107) · 최근 1개월 -18.40%",
+            "change": "사흘 전 5,999만원 바닥에서 +542만원 급반등하며 6,540만원 · $49,000선 전격 돌파!"
+          },
+          {
+            "label": "12/25 글로벌 분기 옵션 만기 구조 (TradingView)",
+            "value": "데리빗 $93억~$96.3억(미결제 40~43%) · 전 거래소 합산 최대 $126억 만기",
+            "change": "Put/Call 비율 0.59~0.74(콜 편중) · 맥스 페인 기준선 $60,000~$62,000 구간 · 하방 풋 지지선 $40,000~$45,000 구간!"
+          },
+          {
+            "label": "성탄절 휴장일 특수 유동성 & ETF 변수",
+            "value": "오늘(12/25) 미 현물 ETF 휴장(12월 누적 약 -$20억 유출) vs 크립토 24시간 단독 거래",
+            "change": "전통 유동성이 사라진 상태에서 대규모 옵션 만기·헤지 해제 물량이 겹쳐 결제 직후 격렬한 변동성 예고!"
+          }
+        ],
+        "facts": [
+          "글로벌 가상자산 시장의 올해 최대 파생상품 이벤트인 **12월 25일(성탄절) 분기 옵션 만기 D-Day**를 맞아 **비트코인이 +4.17% 급등한 6,547만원($49,107)**로 6,540만 원과 49,000달러 고지를 단숨에 돌파했습니다(Yahoo Finance). 최근 1개월 낙폭도 -18.40%까지 빠르게 만회하며 50,000달러 저항선 재도전에 나섰습니다.",
+          "이번 만기는 **데리빗(Deribit) 단독 약 93억~96억 3,000만 달러(전체 미결제약정의 40~43%), 글로벌 거래소 합산 최대 126억 달러**에 달하는 초대형 결제입니다(TradingView·AltcoinBuzz·TokenPost). 데리빗 풋/콜 비율은 0.59~0.74로 콜옵션 비중이 높고 **맥스 페인(Max Pain) 기준선은 $60,000~$62,000 구간**, 하방 풋 방어 지지선은 $40,000~$45,000 구간에 형성돼 있습니다(FXNX).",
+          "다만 **오늘 성탄절 당일은 미국·한국 주식시장과 미국 현물 비트코인 ETF(12월 누적 약 20억 달러 순유출)가 전면 휴장**한 채 크립토 시장만 24시간 단독으로 열리는 날입니다(Business Times·Zaobao). 애널리스트들은 옵션 만기 결제 직후 마켓메이커들이 기존 감마 헤지 포지션을 대거 해소(언와인딩)하는 과정에서 초박막 호가창을 뚫고 거친 양방향 급등락이 나타날 수 있다고 경고하고 있습니다."
+        ],
+        "previousImplication": "12/25 데리빗 초대형 옵션 만기 결제 완료 전까지 선물·레버리지·추격 매수를 전면 금지하고 12/26 이후 안착 여부를 확인할 것을 권고함 (12/24 이브닝).",
+        "newCatalyst": "12/25 성탄절 데리빗 $93억~$96.3억(합산 최대 $126억) 분기 옵션 만기 D-Day 도래 ➔ 전통 증시·ETF 휴장 속 비트코인 6,547만원(+4.17% · $49,107) $49K 전격 돌파.",
+        "updatedImplication": "사흘 전 **5,999만 원 이탈 위기에서 공포 투매를 막고 비트코인 95%+ 현물 코어를 지킨 원칙이 성탄절 아침 6,541만 원(+542만 원 급반등)이라는 최고의 선물**로 돌아옴! 그러나 **오늘 옵션 결제(한국시간 17:00 UTC 08:00 만기 정산) 전후**는 마켓메이커 헤지 해제로 가장 거친 흔들기가 나올 수 있고 바로 위에 **$50,000(6,700만 원) 강력한 매물 저항선**이 버티고 있음! **절대 $49K 추격 매수나 레버리지·알트코인에 손대지 말고, 오늘 오후 만기 정산 통과 및 내일(12/26) 6,400만 원($48K) 안착을 차분히 확인**할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/25 08:00",
+            "text": "🎆 '$100억+' 성탄절 분기 옵션 만기 D-Day! 전통 시장 휴장 속 비트코인 6,547만원(+4.17% · $49,107) '$49K · 6,540만원' 전격 돌파!"
+          }
+        ],
+        "actionPoints": [
+          "오늘(12/25) 오후 데리빗 $96억 분기 옵션 만기 정산 전후 마켓메이커 헤지 해소 급등락 주의 — 레버리지·알트코인 금지",
+          "$49K~$50K 저항선 추격 금지 — 내일(12/26) 결제 여진 종료 후 6,400만원($48K) 지지 안착 여부 확인"
+        ],
+        "sources": [
+          "TradingView / AltcoinBuzz / TokenPost / FXNX / Zaobao / Business Times (Dec 25 Christmas Day quarterly BTC options expiry: $9.3B-$9.63B on Deribit [40-43% OI] and up to $12.6B across exchanges; Put/Call ratio 0.59-0.74, Max Pain ~$60K-$62K, downside puts $40K-$45K; Dec US spot ETF outflows ~$2B; thin holiday liquidity & post-expiry market-maker hedge unwinding risk)",
+          "Yahoo Finance 실시간 BTC-KRW (6,547만원) / BTC-USD ($49,107)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-25 08:02 KST",
+        "sourceEdition": "2026년 12월 25일 08:00 AM 모닝 에디션",
+        "importanceScore": 70,
+        "archiveTier": "30일 월간 최중요",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_343",
+        "asOfDate": "2026-12-25",
+        "category": "crypto",
+        "categoryLabel": "비트코인 95%+",
+        "importance": "CRITICAL",
+        "deltaStatus": "REINFORCED",
+        "deltaLabel": "🚀 [12/25 성탄절 저녁 돌파·데리빗 '$95억'(이더리움 포함 $108억+) 연중 최대 분기 옵션 만기 정산(17:00 KST) 통과 직후, 비트코인 6,717만원(+2.39% · $50,248) 마침내 '$50,000 · 6,700만원' 전격 돌파!] 12월 급락의 벽이던 $50K 저항선 돌파 & 1개월 낙폭 -17.26%로 급축소 — 단 성탄절 초박막 유동성 속 12/26(토) 안착 검증 필수!",
+        "title": "[12/25 이브닝·'$108억' 성탄절 옵션 만기 통과 직후 비트코인 6,717만원($50,248) '$50,000' 전격 돌파!] 6,700만원 고지 탈환 — 2027년 롤오버 속 내일 미국장 재개장·ETF 수급이 진짜 시험대",
+        "subtitle": "17:00 KST 정산 직전 $49.7K 숏커버링 ➔ 만기 족쇄 풀리자마자 $50K 돌파! 사흘 전 5,999만원 바닥 대비 +720만원(+12%) 수직 반전!",
+        "chartImage": "assets/charts/agenda_343.svg",
+        "chartConfig": {
+          "type": "line",
+          "liveChartSymbol": "btc",
+          "title": "비트코인(BTC-KRW, 만원) 12/25 옵션 만기 정산 통과 후 6,700만원($50K) 돌파 추이 (6,717만원)",
+          "subtitle": "실시간 API 연동 차트 · 데리빗 $95억 분기 옵션 정산(17:00 KST) 해소와 함께 6,717만원(+2.39% · $50,248) 급등!",
+          "labels": [
+            "12/16",
+            "12/17",
+            "12/18",
+            "12/19",
+            "12/20",
+            "12/21",
+            "12/22",
+            "12/23",
+            "12/24",
+            "12/25"
+          ],
+          "values": [
+            5957,
+            5999,
+            6140,
+            6321,
+            6238,
+            5994,
+            6417,
+            6285,
+            6560,
+            6717
+          ],
+          "unit": "만원",
+          "color": "#059669",
+          "benchmark_val": 6700.0,
+          "benchmark_label": "돌파한 6,700만원($50K)",
+          "badge_text": "LIVE 6,717만원 (+2.39%)",
+          "annotations": [
+            {
+              "index": 9,
+              "text": "최신 6,717만원"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "비트코인 옵션 만기 통과 후 실시간 시세",
+            "value": "6,717만원 (+2.39% · $50,248) · 최근 1개월 -17.26%",
+            "change": "12/22 아침 저점 5,999만원 대비 단 사흘 만에 +723만원 급반등하며 6,700만원 · $50,000 심리선 돌파!"
+          },
+          {
+            "label": "12/25 17:00 KST(08:00 UTC) 데리빗 정산 결과",
+            "value": "BTC 약 $95억(이더리움 포함 $108억+) 분기 옵션 30분 TWAP 무사 정산 완료",
+            "change": "만기 직전 $49,700~$49,800 숏커버링 후 정산 족쇄가 풀리고 2027년 초 만기로 포지션 롤오버 개시!"
+          },
+          {
+            "label": "진짜 추세 전환 확인 관문 (12/26~28)",
+            "value": "성탄절 얇은 호가창 돌파 ➔ 내일(12/26) 미국 현물 BTC ETF 거래 재개 시 순유입 전환 여부",
+            "change": "12월 누적 -$20억 ETF 유출이 순유입으로 돌아서야 $50K(6,700만원) 안착이 완성됨!"
+          }
+        ],
+        "facts": [
+          "한국시간 12월 25일 오후 5시(08:00 UTC) 데리빗(Deribit)에서 **약 95억 달러 규모의 비트코인 분기 옵션(이더리움 포함 총 108억 달러 이상)**이 30분 시간가중평균가격(TWAP) 기준으로 무사히 최종 정산됐습니다(Markets.com·CoinGabbar·BigGo). 만기 직전 숏커버링으로 $49,700~$49,800 부근을 맴돌던 가격은 정산 직후 $48,800~$49,800대에서 숨을 고르다, 거대 옵션 핀(Pin) 족쇄가 풀리자마자 강한 상방 돌파에 나섰습니다.",
+          "결국 **12월 25일 저녁 비트코인은 +2.39% 상승한 6,717만원($50,248)**를 기록하며 12월 중순 이후 철옹성처럼 가로막혀 있던 **50,000달러와 6,700만 원 저항선을 마침내 돌파**했습니다(Yahoo Finance). 불과 사흘 전(12월 22일 아침) 5,999만 원까지 내려갔던 저점 대비 무려 720만 원 넘게 되돌리며 최근 1개월 낙폭도 -17.26%로 빠르게 좁혔습니다.",
+          "다만 오늘 성탄절은 미국·한국 전통 주식시장과 현물 비트코인 ETF 거래가 전면 멈춘 초박막 유동성 장세인 만큼(TradingView), 트레이더들의 2027년 초 만기 포지션 롤오버 과정에서 나타난 $50,000 돌파가 **내일(12월 26일) 미국 현물 ETF 시장 재개장 이후 기관 순유입으로 이어질지**가 진정한 상승 추세 복귀의 최종 검증대입니다."
+        ],
+        "previousImplication": "데리빗 초대형 옵션 만기 정산 통과 전까지 추격 매수·레버리지를 금지하고 12/26 이후 안착 여부를 확인할 것을 권고함 (12/25 모닝).",
+        "newCatalyst": "12/25 17:00 KST 데리빗 $95억(합산 $108억+) 분기 옵션 정산 완료 직후 비트코인 6,717만원(+2.39% · $50,248) $50,000 · 6,700만원 전격 돌파.",
+        "updatedImplication": "**5,999만 원 이탈 위기에서 공포 투매를 막고 비트코인 95%+ 무레버리지 현물 코어만 지킨 원칙이 단 사흘 만에 +720만 원(+12%) 돌파라는 완벽한 성과**로 이어짐! $50,000(6,700만 원) 돌파 자체는 옵션 만기 족쇄 해제와 양자보안 FUD 진화가 맞물린 매우 강력한 기술적 회복 신호이나, **ETF가 휴장한 성탄절 얇은 호가창 돌파인 만큼 지금 즉각 추격 매수나 레버리지 진입은 금물**! **기존 현물 코어를 유지한 채 내일(12/26) 미국 현물 ETF 재개장 수급과 $50,000 지지 안착을 확인**할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/25 20:00",
+            "text": "🚀 데리빗 '$108억' 성탄절 옵션 정산 통과 직후 비트코인 6,717만원(+2.39% · $50,248) 마침내 '$50,000 · 6,700만원' 전격 돌파!"
+          }
+        ],
+        "actionPoints": [
+          "성탄절 휴장 얇은 호가창 돌파 구간 — 추격 매수·선물 레버리지·알트코인 금지, 비트코인 95%+ 기존 현물 코어 유지",
+          "내일(12/26) 미국 증시·현물 BTC ETF 재개장 후 6,700만원($50K) 지지 안착 및 ETF 순유입 전환 여부 확인"
+        ],
+        "sources": [
+          "Markets.com / CoinGabbar / BigGo / Global-View / TradingView (Dec 25 08:00 UTC Deribit settles ~$9.5B BTC quarterly options [$10.8B+ incl. ETH] via 30-min TWAP after pre-expiry short covering toward $49.7K-$49.8K; thin holiday liquidity & early-2027 rollover underway)",
+          "Yahoo Finance 실시간 BTC-KRW (6,717만원) / BTC-USD ($50,248)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-25 20:02 KST",
+        "sourceEdition": "2026년 12월 25일 20:00 PM 이브닝 에디션",
+        "importanceScore": 70,
+        "archiveTier": "30일 월간 최중요",
+        "promotedAt": "2026-12-31"
       }
     ]
   },
@@ -28513,96 +28514,6 @@ window.BRIEFING_PORTAL_DATA = {
     "description": "30일 단위 최중요 브리핑들을 모아 120일 동안의 거시경제·반도체·금·비트코인·한국 부동산 대세 흐름을 집대성한 분기 아카이브입니다.",
     "updatedAt": "2026-12-31 08:00:00 KST",
     "agendas": [
-      {
-        "id": "agenda_328",
-        "asOfDate": "2026-12-24",
-        "category": "geopolitics",
-        "categoryLabel": "전쟁 · 지정학 · 방산 · 원자재",
-        "importance": "CRITICAL",
-        "deltaStatus": "CHALLENGED",
-        "deltaLabel": "⚔️ [12/24 안보 긴급·러시아, 미 중재 '48시간 성탄 휴전' 발효 불과 수 시간 전 키이우 등 우크라 전역 대규모 미사일·드론 폭격(17~20명 사망 · 수력발전소 댐 위협)!] 현재 48시간 성탄 휴전 공식 돌입 + 트럼프 '이란이 얌전히 있길, 아니면 끝장낼 것' 재경고 · 호르무즈 기뢰/선박 나포 지속 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40(+0.95%) 반등!",
-        "title": "[12/24 모닝·러, '48시간 성탄 휴전' 발효 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입!] 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등",
-        "subtitle": "휴전 직전까지 민간·전력망 초토화한 러시아와 호르무즈 기뢰·봉쇄 지속되는 중동… 단기 유가는 식었지만 2027년 K-방산·금 안전자산 명분은 더 공고!",
-        "chartImage": "assets/charts/agenda_328.svg",
-        "chartConfig": {
-          "type": "infographic",
-          "title": "12/24 성탄절 양대 전선(우크라 48시간 휴전 · 이란/호르무즈) & 원자재(유가·금·구리) 현황",
-          "subtitle": "러시아의 휴전 직전 막판 공습과 호르무즈 기뢰 긴장이 이어지는 가운데, 즉각 대이란 공습 보류로 WTI 유가는 $81대로 급락 진정!",
-          "center_label": "48h 성탄 휴전 · 이란 경고\nWTI $81.18 · 금 $3,641.40",
-          "badge_text": "12/24 성탄 휴전·유가",
-          "nodes": [
-            {
-              "title": "러시아, 휴전 직전 우크라 대규모 폭격",
-              "metric": "사망 17~20명 · 키이우 수력댐 위협",
-              "desc": "미국이 중재한 48시간 성탄 휴전 발효 직전 러시아가 수십 발의 미사일과 수백 대 드론으로 키이우·하르키우·자포리자 전력·민간시설을 강타!",
-              "color": "#e11d48"
-            },
-            {
-              "title": "48시간 성탄 휴전 공식 돌입 · 살얼음판",
-              "metric": "크렘린 '위반 시 대규모 보복' 경고",
-              "desc": "현재 임시 휴전이 발효됐으나 젤렌스키 대통령이 막판 민간 폭격을 강력 규탄하고 러시아도 대규모 보복을 경고해 휴전 유지가 불투명!",
-              "color": "#ea580c"
-            },
-            {
-              "title": "트럼프 대이란 재경고 · 미 의회 청문회",
-              "metric": "'안 따르면 끝장낼 것' · 헤그세스 소환",
-              "desc": "트럼프가 즉각 타격 보류 하루 만에 '끝장내겠다'고 경고했고 호르무즈 기뢰·봉쇄 충돌도 계속! 차기 미 상원 군사위는 1월 헤그세스 국방 소환 예고!",
-              "color": "#7c3aed"
-            },
-            {
-              "title": "원자재: 유가 급락 · 금/구리 동반 반등",
-              "metric": "WTI $81.18(-3.75%) · 금 $3,641.40 · 구리 $5.51",
-              "desc": "대이란 즉각 공습 보류 여파로 WTI 유가가 이틀째 하락해 $81.1대로 안정된 반면, 국제 금(+0.95%)과 구리(+2.23%)는 동반 강세!",
-              "color": "#059669"
-            }
-          ]
-        },
-        "keyMetrics": [
-          {
-            "label": "우크라이나 48시간 성탄 휴전 & 직전 폭격 (Guardian)",
-            "value": "발효 직전 러 대규모 미사일·드론 폭격(17~20명 사망) ➔ 현재 48시간 임시 휴전 돌입",
-            "change": "키이우 외교·인도주의 공관 인근 및 수력발전소 댐 위협 — 휴전 연장보다 성탄 이후 재격화 우려 우세!"
-          },
-          {
-            "label": "중동 · 미국 국내 정치 변수 (Anadolu Agency)",
-            "value": "트럼프 '이란 안 따르면 끝장낼 것' 재경고 · 호르무즈 기뢰/봉쇄 위반 선박 무력화 지속",
-            "change": "차기 미 상원 군사위원장, 내년 1월 피트 헤그세스 국방장관 소환해 이란전 전략 집중 추궁 예고!"
-          },
-          {
-            "label": "에너지 · 귀금속 · 산업금속 실시간 마감",
-            "value": "WTI $81.18(-3.75%) · 국제 금 $3,641.40(+0.95%) · 구리 $5.51(+2.23%)",
-            "change": "유가 급락은 글로벌 증시·물가에 청신호, 금($3,641)과 구리($5.51) 동반 반등은 안전자산·경기회복 동시 반영!"
-          }
-        ],
-        "facts": [
-          "미국이 중재한 **우크라이나–러시아 48시간 성탄절 임시 휴전**이 발효되기 불과 수 시간 전, 러시아군이 수십 발의 탄도·순항미사일과 수백 대의 자폭 드론을 동원해 키이우·자포리자·하르키우 전역에 대규모 공습을 퍼부었습니다(The Guardian·Times of Israel·ANI). 이 공격으로 **약 17~20명이 숨지고 수십 명이 다쳤으며 키이우 수력발전소 댐과 외교·인도주의 공관 인근까지 위협**받았습니다. 현재 48시간 휴전이 공식 발효됐으나 크렘린궁은 우크라이나 위반 시 대규모 보복을 경고했고, 젤렌스키 대통령은 막판 민간 표적 공격을 강력히 규탄했습니다.",
-          "중동에서도 아슬아슬한 대치가 이어지고 있습니다(Anadolu Agency). 전날 '이란에 대한 즉각적 신규 타격 계획은 없다'고 밝혔던 트럼프 대통령은 12월 24일(현지) 다시 테헤란을 향해 **'얌전히 처신하길 바란다. 그렇지 않으면 끝장내 버릴 것(finish it off)'**이라고 강경 경고했고, 호르무즈 해협 인근에서는 기뢰·유조선 화재와 미군의 봉쇄 위반 선박 무력화 작전이 계속됐습니다. 미국 의회에서는 차기 상원 군사위원장이 내년 1월 **피트 헤그세스 국방장관을 소환해 이란전 전략 청문회**를 열겠다고 예고했습니다.",
-          "다만 단기 전면 공습이 보류된 안도감이 유지되며 **WTI 원유 선물은 -3.75% 급락한 배럴당 $81.18**로 내려앉아 인플레이션 압력을 크게 덜어냈습니다(TheStreet). 반대로 **국제 금(Gold)은 +0.95% 반등한 온스당 $3,641.40**, **구리는 미·중 휴전 연장 호재까지 겹쳐 +2.23% 급등한 $5.51**를 기록했습니다."
-        ],
-        "previousImplication": "트럼프의 즉각 타격 보류 선언에 따른 WTI 유가 급락이 인플레 우려를 덜어주는 호재이나 중동·동유럽 화약고가 건재하므로 금·방산 중장기 헤지를 유지할 것을 권고함 (12/23 이브닝).",
-        "newCatalyst": "12/24 러 48시간 성탄 휴전 직전 우크라 대규모 공습(17~20명 사망) 후 휴전 돌입 + 트럼프 대이란 재경고 · 호르무즈 기뢰 지속 + WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등.",
-        "updatedImplication": "**'48시간 성탄 휴전 직전 막판 초토화 폭격 + 호르무즈 기뢰·트럼프 재경고'**는 2027년에도 동유럽과 중동의 근본적 종전이 쉽지 않음을 보여줌! 단기적으로는 **WTI $81.18(-3.75%) 하락이 주식시장에 훈풍**을 주고 있으나, **국제 금($3,641.40, +0.95%)이 $3,600 지지선에서 즉각 반등하고 구리($5.51, +2.23%)까지 뛴 점**에 주목해 **금(5~10%)·K-방산·전력/구리 3대 실물 헤지**를 새해 핵심 방패로 변함없이 유지할 것!",
-        "implicationHistory": [
-          {
-            "time": "12/24 08:00",
-            "text": "⚔️ 러 '48시간 성탄 휴전' 직전 우크라 대규모 폭격(17~20명 사망) 후 휴전 돌입! 트럼프 대이란 재경고 속 WTI $81.18(-3.75%) 급락 · 국제 금 $3,641.40 반등!"
-          }
-        ],
-        "actionPoints": [
-          "48시간 성탄 휴전 종료(12/26 전후) 이후 우크라·중동 전선 재격화 여부 및 유가($81.18) $80 지지력 주시",
-          "국제 금($3,641.40 · $3,600 지지 후 반등) 및 K-방산·구리($5.51) 실물 헤지 비중 유지"
-        ],
-        "sources": [
-          "The Guardian / Times of Israel / ANI / Anadolu Agency (Dec 23-24 Russia unleashes massive missile & drone barrage across Ukraine killing 17-20 and threatening Kyiv hydroelectric dam hours before US-brokered 48-hour Christmas ceasefire takes effect; Trump warns Iran 'we'll just finish it off' if it fails to behave; Hormuz sea mine/tanker incidents continue; Senate Armed Services to summon DefSec Hegseth in Jan)",
-          "Yahoo Finance 실시간 CL=F ($81.18) / GC=F ($3,641.40) / HG=F ($5.51)"
-        ],
-        "factVerified": true,
-        "factVerifiedAt": "2026-12-24 08:02 KST",
-        "sourceEdition": "2026년 12월 24일 08:00 AM 모닝 에디션",
-        "importanceScore": 85,
-        "archiveTier": "120일 빅픽처",
-        "promotedAt": "2026-12-31"
-      },
       {
         "id": "agenda_338",
         "asOfDate": "2026-12-25",
@@ -30203,7 +30114,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 시장 실시간 API"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "120일 빅픽처",
@@ -30294,7 +30205,7 @@ window.BRIEFING_PORTAL_DATA = {
           "Yahoo Finance / 네이버 금융 실시간 PER"
         ],
         "factVerified": true,
-        "factVerifiedAt": "2026-12-31 08:03 KST",
+        "factVerifiedAt": "2026-12-31 08:04 KST",
         "sourceEdition": "2026년 12월 31일 08:00 AM 모닝 에디션",
         "importanceScore": 85,
         "archiveTier": "120일 빅픽처",
@@ -30748,6 +30659,106 @@ window.BRIEFING_PORTAL_DATA = {
         "factVerified": true,
         "factVerifiedAt": "2026-12-28 20:03 KST",
         "sourceEdition": "2026년 12월 28일 20:00 PM 이브닝 에디션",
+        "importanceScore": 80,
+        "archiveTier": "120일 빅픽처",
+        "promotedAt": "2026-12-31"
+      },
+      {
+        "id": "agenda_391",
+        "asOfDate": "2026-12-30",
+        "category": "macro",
+        "categoryLabel": "거시 · 글로벌 증시 · 원자재",
+        "importance": "CRITICAL",
+        "deltaStatus": "NEW",
+        "deltaLabel": "🌏 [12/30 글로벌 결산·원자재 대충격!] ① 일본 도쿄증시 대납회: 닛케이225 사상 첫 6만 선 돌파 '61,060.46(+0.50%)' 마감(연간 +21% · 4년 연속 두 자릿수 상승 신기록)! ② 미국 석유협회(API) 주간 원유 재고 '+850만 배럴' 폭증(시장 예상 -210만 감소 정면 역행) ➔ WTI $77.12(-2.29%) 급락! ③ 구리 $5.51(+2.46%) $5.51 급등 · 국제 금 $3,558.20(-0.17%) 보합권 — 잠시 후(12/31 04:00) 미 FOMC 의사록 & 내일 중국 12월 PMI(예상 49.5) 대기!",
+        "title": "[12/30 이브닝·일본 닛케이 사상 첫 '61,060(+0.50%)' 6만 돌파 폐장 & 미 API 원유 재고 '+850만 배럴' 폭증에 WTI $77.12(-2.29%) 급락!] 구리 $5.51 급등 · FOMC 의사록 초읽기",
+        "subtitle": "일본 4년 연속 두 자릿수 강세장 대기록 vs 미국 원유 재고 충격에 WTI $77선 추락… 내일 새벽 04:00 미 FOMC 의사록 최종 심판!",
+        "chartImage": "assets/charts/agenda_391.svg",
+        "chartConfig": {
+          "type": "line",
+          "liveChartSymbol": "wti",
+          "title": "WTI 원유($/bbl) 미 API 재고 +850만 배럴 폭증 충격에 $77.12(-2.29%) 급락 실시간 추이",
+          "subtitle": "실시간 API 연동 차트 · 시장 예상(-210만 감소)을 뒤집은 원유 재고 급증에 $80 지지선 붕괴 후 $77선으로 후퇴!",
+          "labels": [
+            "12/16",
+            "12/17",
+            "12/18",
+            "12/21",
+            "12/22",
+            "12/23",
+            "12/24",
+            "12/28",
+            "12/29",
+            "12/30"
+          ],
+          "values": [
+            78.34,
+            81.51,
+            81.25,
+            81.94,
+            84.34,
+            81.29,
+            80.93,
+            79.89,
+            78.93,
+            77.12
+          ],
+          "unit": "$/bbl",
+          "color": "#dc2626",
+          "benchmark_val": 80.0,
+          "benchmark_label": "WTI $80 붕괴선",
+          "badge_text": "LIVE $77.12 (-2.29%)",
+          "annotations": [
+            {
+              "index": 9,
+              "text": "최신 $77.12"
+            }
+          ]
+        },
+        "keyMetrics": [
+          {
+            "label": "일본 도쿄증시 2026년 대납회 신기록 (12/30)",
+            "value": "닛케이225 '61,060.46' (+0.50% · +304.65p) — 사상 첫 연말 6만 돌파 & 연간 약 +21%(4년 연속 두 자릿수)",
+            "change": "다카이치 사나에 총리 폐장 타종 · 연간 AI/메모리(키옥시아 등) 주도 후 연말 토요타·해운·통신 순환매 강세!"
+          },
+          {
+            "label": "미 API 원유 재고 쇼크 & WTI 급락 (12/30)",
+            "value": "API 주간 원유 재고 '+850만 배럴' 폭증 (시장 예상 -210만 배럴 감소) ➔ WTI $77.12 (-2.29%)",
+            "change": "중동 호르무즈 리스크에도 미 원유 공급 과잉 신호가 유가를 $77선까지 급락 압박!"
+          },
+          {
+            "label": "원자재 분화 & 잠시 후 2대 거시 이벤트",
+            "value": "구리 $5.51 (+2.46%) 급등 vs 국제 금 $3,558.20 (-0.17%) · DXY 106.90 · 미 10년물 5.06%",
+            "change": "한국 12/31 04:00 미 12월 FOMC 의사록(12-0 인상 내막) & 12/31 중국 12월 NBS 제조업 PMI(예상 49.5) 발표!"
+          }
+        ],
+        "facts": [
+          "**일본 도쿄증시가 12월 30일(수) 2026년 마지막 거래일(대납회)에서 사상 최초로 6만 선을 돌파한 채 한 해를 마감**했습니다(BigGo·SBS·NewsOnJapan). 다카이치 사나에 일본 총리가 도쿄증권거래소 폐장 종을 울린 가운데 **닛케이225 지수는 전일 대비 +0.50%(+304.65p) 오른 61,060.46**으로 마감하며 **연간 약 +21% 상승 및 4년 연속 두 자릿수 상승** 대기록을 세웠습니다. 올해 글로벌 AI·메모리(키옥시아 등) 랠리가 지수를 끌어올린 뒤 연말에는 자동차(토요타)·해운·통신 업종으로 건강한 순환매가 전개됐습니다.",
+          "원자재 시장에서는 **미국 원유 재고 폭증 쇼크**가 터졌습니다(OilPrice·Trading Economics·PrimeXBT). 미국 석유협회(API)가 발표한 12월 25일 주간 미국 원유 재고가 시장 컨센서스(-210만 배럴 감소)를 정면으로 뒤집는 **+850만 배럴 급증**을 기록하면서 **WTI 원유 가격이 $77.12(-2.29%)로 급락**해 배럴당 $77선까지 밀려났습니다. 중동 호르무즈 해협의 공급 불안보다 미국 내 원유 공급 과잉과 수요 둔화 우려가 유가를 강하게 짓누른 결과입니다.",
+          "반면 **구리 가격은 $5.51(+2.46%)로 $5.51까지 뛰어오르며** 산업금속 독주를 이어갔고, **국제 금($3,558.20, -0.17%)**은 강달러(**DXY 106.90**)와 미 10년물(**5.06%**) 고공행진 속에서 3,550달러대 숨 고르기에 들어갔습니다. 글로벌 시장은 한국시간 **내일 새벽 4시(미 12/30 14:00 ET) 공개되는 미 12월 FOMC 의사록**과 내일 발표될 **중국 12월 NBS 제조업 PMI(로이터 컨센서스 49.5 · 3개월 연속 수축 예상)**를 숨죽여 기다리고 있습니다(Admiral Markets·KFGO)."
+        ],
+        "previousImplication": "미 10년물 5.06%·강달러 압박에 국제 금($3,600)과 WTI($80)가 붕괴된 만큼 FOMC 의사록 직후 달러·금리 되돌림 여부를 확인한 뒤 대응할 것을 권고함 (12/30 모닝).",
+        "newCatalyst": "12/30 일본 닛케이225 61,060.46(+0.50% · 연 +21%) 사상 첫 6만 돌파 대납회 + 미 API 원유 재고 +850만 배럴 폭증(예상 -210만) ➔ WTI $77.12(-2.04%) 급락 · 구리 $5.51(+2.41%) 급등.",
+        "updatedImplication": "**WTI 원유가 미 API 재고 +850만 배럴 폭증으로 $77.32까지 꺾여 준 것은 2027년 1분기 글로벌 에너지 인플레이션과 연준의 추가 긴축 명분을 식혀 줄 뜻밖의 호재**임! 유가가 $70대 중후반으로 내려오면 미 10년물(5.06%) 상단 압력도 점차 완화될 여지가 커지며, 한국(코스피 +22.9%)과 일본(닛케이 +21% · 6만 돌파) 증시가 나란히 20%대 강세장으로 2026년을 마친 **동아시아 AI·반도체 주도 랠리**의 체력을 다시 확인시켜 줬음! **잠시 후 04:00 FOMC 의사록과 내일 중국 PMI(49.5 예상) 확인 후 2027년 자산 배분을 점검**할 것!",
+        "implicationHistory": [
+          {
+            "time": "12/30 20:00",
+            "text": "🌏 일본 닛케이 사상 첫 '61,060' 6만 돌파 폐장(연 +21%)! 미 API 원유 재고 '+850만 배럴' 폭증에 WTI $77.12(-2.29%) 급락 · 구리 $5.51(+2.46%) 급등!"
+          }
+        ],
+        "actionPoints": [
+          "한국시간 12/31 새벽 04:00 미 12월 FOMC 의사록 공개 직후 미 10년물(5.06%)·DXY(106.90)·국제 금($3,558.20) 반응 확인",
+          "12/31 오전 중국 12월 공식 NBS 제조업 PMI(컨센서스 49.5) 결과 및 WTI $77선·구리 $5.51 추이 점검"
+        ],
+        "sources": [
+          "BigGo / SBS / NewsOnJapan (2026.12.30 Nikkei 225 closes final session 'Dainokai' up +0.50% [+304.65 pts] at record year-end 61,060.46—first close above 60,000, ~+21% for 2026 & 4th straight double-digit year; PM Sanae Takaichi rings closing bell)",
+          "OilPrice / Trading Economics / PrimeXBT / FXEmpire (2026.12.30 API reports massive +8.5M barrel US crude inventory build vs consensus -2.1M draw, sending WTI down ~2% toward $77.32)",
+          "Federal Reserve / Admiral Markets / KFGO (Dec 8-9 FOMC minutes due Dec 30 2:00 PM ET / Dec 31 04:00 KST; Reuters poll forecasts China Dec NBS manufacturing PMI at 49.5 for 3rd straight contraction)",
+          "Yahoo Finance 실시간 (WTI $77.12, 구리 $5.51, 국제 금 $3,558.20, DXY 106.90, 미 10년물 5.06%)"
+        ],
+        "factVerified": true,
+        "factVerifiedAt": "2026-12-30 20:03 KST",
+        "sourceEdition": "2026년 12월 30일 20:00 PM 이브닝 에디션",
         "importanceScore": 80,
         "archiveTier": "120일 빅픽처",
         "promotedAt": "2026-12-31"

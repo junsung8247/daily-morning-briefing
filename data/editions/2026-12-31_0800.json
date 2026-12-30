@@ -1,6 +1,6 @@
 {
   "editionId": "2026-12-31_0800",
-  "generatedAt": "2026-12-31 08:03:55 KST",
+  "generatedAt": "2026-12-31 08:04:59 KST",
   "displayDate": "2026년 12월 31일",
   "shortDate": "12/31 08:00",
   "slotLabel": "08:00 AM 모닝 에디션",
@@ -12,7 +12,7 @@
     "NEW": 2,
     "MAINTAINED": 0
   },
-  "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
+  "executiveHeadline": "[12/31 모닝 · 당일 신규 5건 실시간 팩트체크 브리핑] ①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 49,962.51(-0.98%) '50,000선 붕괴' · 국제 금 $3,537.00(-0.76%) 약세 vs 구리 $5.51(+2.45%) 강세! · ②[뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · ③[엔비디아 $136.67(-2.46%) 약세 vs 앤트로픽 $153.37(+2.02%)·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · ④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI $77.43(-1.90%) 하락!] · ⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!",
   "marketQuotes": [
     {
       "symbol": "^GSPC",
@@ -372,9 +372,9 @@
       "unit": "만원",
       "color": "#f97316",
       "scale": 0.0001,
-      "price": 6627,
-      "dayChangePct": 3.63,
-      "monthChangePct": -15.98,
+      "price": 6634,
+      "dayChangePct": 3.73,
+      "monthChangePct": -15.91,
       "historyLabels": [
         "12/21",
         "12/22",
@@ -397,7 +397,7 @@
         6567,
         6552,
         6395,
-        6627
+        6634
       ]
     },
     {
@@ -486,12 +486,12 @@
       ],
       "marketCap": 1771000000000,
       "marketCapCurrency": "USD",
-      "netIncome4Q": 76461005990,
-      "netIncome1Q": 23083293160,
+      "netIncome4Q": 76463319065,
+      "netIncome1Q": 23083991469,
       "netIncomeCurrency": "TWD",
       "netIncome4QRawTwd": 2527571475000,
       "netIncome1QRawTwd": 763064422000,
-      "usdTwdRate": 33.057,
+      "usdTwdRate": 33.056,
       "latestQuarterDate": "2026-09-30",
       "quartersUsed": [
         "2025-12-31",
@@ -1031,16 +1031,16 @@
     {
       "category": "crypto",
       "source": "Google 뉴스 (비트코인 ETF)",
-      "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 06:30:02"
+      "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 05:45:14"
     },
     {
       "category": "crypto",
       "source": "Google 뉴스 (비트코인 ETF)",
-      "title": "비트코인 ETF에 다시 돈 몰렸다…기관투자가의 귀환 신호인가 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iMFBNQUF3SmlRMzR1ZWNHdDJFMC1hZ2ZMUWhRMWE4U0RvdTNvSmlRQmZ0aC0zbGNMN1NQMms1VHFTVWx4UWdrU3VVMWJmMmJvaEVSX21mM0FrR0JkZ3o2X1RfYXMxZ3R3LV9zc0JzUGp3akXSAXdBVV95cUxNUVpHRnpqUTRIZVlLUnJ1cXBCMWNHcy0xaGtacmVtWkFtbWY2TkVuMnpjUUNsRGoyWm9EZzJqQTR6UG5CemdwWWdMQURLNXhVTzFCOTZvQVpfVW44VGZ5ekxjVGtiS0tNb3JkN2FKYUNaZVhPZnZMOA?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 05:45:14"
+      "title": "[코인 시황] 비트코인, 4만9000달러대 회복…현물 ETF 자금 유입 재개 - https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueEJ3R0w2Rl8zZ0lVVDRxbUh2T3VsS1ItREZHSzNhOUJmVHN6U1RfRkhlX05xU0ZQRms1Nm14UTZtam5UdTNpZkdmZVJ0dFV2NG5STGR3WEYwWVhQMkxxYldMbTA?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 06:30:02"
     }
   ],
   "agendas": [
@@ -1137,7 +1137,7 @@
         "Yahoo Finance / 시장 실시간 API"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-31 08:03 KST"
+      "factVerifiedAt": "2026-12-31 08:04 KST"
     },
     {
       "id": "agenda_396",
@@ -1146,14 +1146,14 @@
       "categoryLabel": "가상자산 · 비트코인",
       "importance": "CRITICAL",
       "deltaStatus": "REINFORCED",
-      "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,627만원(+3.63% · $49,688)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
-      "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
+      "deltaLabel": "🪙 [12/31 비트코인 '나홀로 디커플링' 반등!] 초매파 FOMC 의사록에 뉴욕증시·금($3,537.00)이 동반 하락한 가운데, 비트코인만 6,634만원(+3.73% · $49,719)으로 강하게 튀어 오르며 '$50K(6,650만원 저항선)' 턱밑 재도전! 다만 2026년 연간으로는 약 -44% 하락(사상 첫 2년 연속 연간 마이너스) & 미 현물 ETF 첫 연간 순유출(-71억~-73억 달러) 마감 확정권!",
+      "title": "[12/31 모닝·뉴욕증시·금 하락 속 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등!] '$50K' 턱밑 탈환전 vs 2026년 연간 -44% 결산",
       "subtitle": "2025년 말 $87,500 기준 반토막 가까운 연간 부진·현물 ETF -72억 달러 첫 순유출 딛고 연말 숏커버링·저가매수 폭발!",
       "chartImage": "assets/charts/agenda_396.svg",
       "chartConfig": {
         "type": "line",
         "liveChartSymbol": "btc",
-        "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,627만원(+3.63%) 디커플링 반등 실시간 추이",
+        "title": "비트코인(BTC · 만원) FOMC 쇼크 역행 6,634만원(+3.73%) 디커플링 반등 실시간 추이",
         "subtitle": "실시간 API 연동 차트 · $48K 바닥 확인 후 나스닥·금 약세를 역행하며 $50K 저항선(6,650만원) 턱밑 급반등!",
         "labels": [
           "12/21",
@@ -1177,24 +1177,24 @@
           6567,
           6552,
           6395,
-          6627
+          6634
         ],
         "unit": "만원",
         "color": "#f59e0b",
         "benchmark_val": 6650.0,
         "benchmark_label": "$50K 저항선 6,650만원",
-        "badge_text": "LIVE 6,627만원 (+3.63%)",
+        "badge_text": "LIVE 6,634만원 (+3.73%)",
         "annotations": [
           {
             "index": 9,
-            "text": "최신 6,627만원"
+            "text": "최신 6,634만원"
           }
         ]
       },
       "keyMetrics": [
         {
           "label": "비트코인 실시간 시세 (원화 · 달러 기준)",
-          "value": "6,627만원 (+3.63%) · 달러 환산 $49,688",
+          "value": "6,634만원 (+3.73%) · 달러 환산 $49,719",
           "change": "나스닥(-0.83%)·금(-0.76%) 동반 하락 속 나홀로 +3%대 강세 디커플링!"
         },
         {
@@ -1209,17 +1209,17 @@
         }
       ],
       "facts": [
-        "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.63% 오른 6,627만원(달러 기준 $49,688)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
+        "**12월 31일 아침 비트코인이 초매파 미 FOMC 의사록 쇼크를 정면으로 거스르는 강력한 '나홀로 디커플링' 반등**을 연출했습니다(Yahoo Finance·UkrMedia·MLQ). 뉴욕 3대 지수와 국제 금($3,537.00)이 일제히 하락한 밤, 비트코인은 전일 대비 **+3.73% 오른 6,634만원(달러 기준 $49,719)**까지 단숨에 회복하며 핵심 심리 저항선인 **$50,000(약 6,650만 원 저항선) 턱밑**을 두드리고 있습니다.",
         "다만 2026년 마지막 날을 맞아 집계된 **연간 성적표는 역사상 유례없는 혹독한 조정장**으로 기록될 전망입니다(Nasdaq·MLQ·KuCoin). 2025년 말 약 **$87,500 기준 대비 연간 약 -44%~-45% 하락**한 상태로 마감할 가능성이 높아, 비트코인 역사상 처음으로 **2년 연속 연간 하락(Back-to-back annual decline)**을 기록하게 됐습니다. 미국 비트코인 현물 ETF 역시 2024~2025년 누적 560억 달러 이상 순유입을 기록했던 것과 달리, **2026년 한 해 동안 약 -71억~-73억 달러의 사상 첫 연간 순유출**을 기록 중입니다.",
         "코인베이스 비트코인 프리미엄 지수가 마이너스권에 머무는 등 미국 기관의 연말 세금손실 확정 매도(Tax-Loss Harvesting)가 12월 내내 시세를 짓눌렀으나, 연말 마지막 24시간을 앞두고 과매도 구간에서의 **숏커버링과 2027년 1월 리밸런싱 선취매**가 유입되며 강한 반등이 나타났습니다. 폴리마켓·로빈후드 등 글로벌 예측시장은 2026년 최종 종가가 **$48,000~$50,000 구간**에서 결정될 확률을 가장 높게 반영하고 있습니다."
       ],
       "previousImplication": "비트코인이 $48K 바닥을 딛고 6,500만 원대로 반등했으나 FOMC 의사록과 미 법원의 단일주식 무기한 선물 제동으로 단기 변동성이 크므로 6,300만~6,650만 원 박스권 분할 대응을 제시함 (12/30 이브닝).",
-      "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,627만원(+3.63% · $49,688) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
-      "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,623만 원($49,688)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
+      "newCatalyst": "초매파 FOMC 의사록 쇼크(나스닥·금 하락)를 역행한 비트코인 6,634만원(+3.73% · $49,719) 나홀로 디커플링 반등 & 2026년 연간 -44%·현물 ETF -72억 달러 첫 연간 순유출 결산.",
+      "updatedImplication": "연준의 50bp 빅스텝 검토 발언에도 비트코인이 **오히려 +3%대 급반등하며 6,634만원($49,719)까지 치고 올라온 점은, 12월 내내 쏟아진 미국 기관의 연말 세금손실 매도 물량이 사실상 바닥났음을 알리는 강력한 시그널**임! 다만 1월 1일 새해 자금 재유입이 확인되기 전까지는 **$50K(6,650만 원 저항선) 안착 여부**를 반드시 검증해야 함 — 6,650만 원 상향 돌파·지지 확인 시 추격보다 **1월 초 미 현물 ETF 순유입 전환(코인베이스 프리미엄 양전환)을 확인한 뒤 비중을 단계적으로 확대**하는 전략이 가장 안전함!",
       "implicationHistory": [
         {
           "time": "12/31 08:00",
-          "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,627만원(+3.63% · $49,688) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
+          "text": "🪙 FOMC 쇼크 역행! 비트코인 나홀로 6,634만원(+3.73% · $49,719) 디커플링 반등으로 '$50K(6,650만원 저항선)' 턱밑 재도전 — 2026년 연간 -44%·ETF 첫 연간 순유출 마무리 국면!"
         }
       ],
       "actionPoints": [
@@ -1227,12 +1227,12 @@
         "1월 첫 주 미국 비트코인 현물 ETF 순유출(-72억 달러) 추세 반전 및 코인베이스 프리미엄 양전환 신호 모니터링"
       ],
       "sources": [
-        "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,623만원·$49,628 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
+        "Yahoo Finance / UkrMedia / MLQ (2026.12.30~31 비트코인 FOMC 매파 의사록 역행 6,634만원·$49,719 반등 및 $50,000 저항선 재도전, 폴리마켓·로빈후드 연말 종가 $48,000~$50,000 구간 전망)",
         "Nasdaq / KuCoin / MLQ (2026.12.30~31 비트코인 2026년 연간 약 -44%~-45% 하락 및 사상 첫 2년 연속 연간 하락 마감권, 미 비트코인 현물 ETF 2026년 첫 연간 순유출 -71억~-73억 달러·코인베이스 프리미엄 마이너스 지속)",
         "Upbit / Yahoo Finance 실시간 API"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-31 08:03 KST"
+      "factVerifiedAt": "2026-12-31 08:04 KST"
     },
     {
       "id": "agenda_397",
@@ -1319,7 +1319,7 @@
         "Yahoo Finance / 네이버 금융 실시간 PER"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-31 08:03 KST"
+      "factVerifiedAt": "2026-12-31 08:04 KST"
     },
     {
       "id": "agenda_398",
@@ -1406,7 +1406,7 @@
         "InvestingLive / Crux Investor / Invezz (2026.12.30 미 EIA 주간 원유 재고 +496만 배럴 공식 급증, WTI $77선 하락·브렌트 $87~$88 구간)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-31 08:03 KST"
+      "factVerifiedAt": "2026-12-31 08:04 KST"
     },
     {
       "id": "agenda_399",
@@ -1493,12 +1493,12 @@
         "통계청 / 금융위 / 기재부 (2026.12.31 한국 12월 소비자물가 발표 예정 및 2027.1.1 부동산·생산적금융 ISA 제도 전면 시행)"
       ],
       "factVerified": true,
-      "factVerifiedAt": "2026-12-31 08:03 KST"
+      "factVerifiedAt": "2026-12-31 08:04 KST"
     }
   ],
   "factCheckReport": {
     "passed": true,
-    "checkedAt": "2026-12-31 08:04:05 KST",
+    "checkedAt": "2026-12-31 08:05:10 KST",
     "checkedAgendas": 5,
     "liveReferenceCount": 21,
     "errorCount": 0,
