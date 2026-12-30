@@ -669,12 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/30 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[12/30 FOMC 의사록 D-Day 매크로 충격! 미 10년물 {{LIVE:us10y}}({{LIVE:us10y_chg}})·달러 {{LIVE:dxy}}({{LIVE:dxy_chg}}) 급등에 국제 금 {{LIVE:gold}}('$3,600' 붕괴) · WTI {{LIVE:wti}}('$80' 붕괴) 동시 이탈!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 홀로 플러스 방어! · "
-        "②[간밤 뉴욕 필라델피아 반도체(SOX) {{LIVE:sox}}({{LIVE:sox_chg}}) 급락 & 나스닥 {{LIVE:nasdaq}} 25,000선 붕괴!] NVDA·TSM·AMD·구글 일제 하락 · 오늘(12/30) 한국 증시 폐장일 & 내일(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-1 미발표 긴장! · "
-        "③[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$48,000' 턱밑 압박 & 무기한 선물 미결제약정 '53.9만 BTC(수개월 최고)' 레버리지 청산 경보!] 오늘 밤 FOMC 의사록 변동성 주의! · "
-        "④[유엔 안보리 '미 쿠바 공습' 긴급회의 격돌 & 오늘~내일 벨라루스서 러-우 '1,400명(각 700명)' 전쟁 최대 포로 교환!] 호르무즈 기뢰 화재에 브렌트유 '$91'선 고공행진! · "
-        "⑤[경기 외곽(여주·이천·동두천) 전세가율 '80% 초과' 깡통전세 경고등 & 금융당국 '고위험 주담대 위험가중치 상향' 예고!] 2027년 '상저하고' 전망 확산!"
+        f"[12/30 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[2026년 한국 증시 최종 폐장! 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}} · 연간 +22.9%) & 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}}) 급등!] 개인 +1.14조 매집 vs 반도체 투톱 2%대 하락(중국 팹 2027 장비 허가 연내 미발표) · 1/4(월) 10시 새해 개장! · "
+        "②[일본 닛케이225 사상 첫 '61,060.46(+0.50%)' 6만 돌파 대납회 마감(연 +21%) & 미 API 원유 재고 '+850만 배럴' 폭증에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 급락!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.51 급등 · 12/31 04:00 미 FOMC 의사록 초읽기! · "
+        "③[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$48K' 바닥 딛고 6,500만 원대 반등!] 미 뉴욕 연방법원 '코인베이스·칼시 단일주식 무기한 선물' CFTC 승인 전격 제동(1/5 시한 · CFTC 항소 예고)! · "
+        "④[1/1(D-2) 비거주 1주택 전세대출 금지 대상 '6만 건·9조 3,000억' 확정(보증 80%➔70%) & HUG '든든전세주택' 900가구(서울 446가구) 오늘 모집 개시!] · "
+        "⑤[러-우 '1,400명' 전쟁 최대 포로 교환 개시(이달 3,400명) & 오늘 밤 48시간 신정 휴전 발효!] WP '이란 지하 드론·미사일 재건' · 펜타곤 '중국 대만 작전 가속' 경고!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
