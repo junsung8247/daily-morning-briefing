@@ -669,12 +669,12 @@ def build_briefing_edition():
         delta_counts[st] = delta_counts.get(st, 0) + 1
 
     raw_exec_headline = (
-        f"[12/30 이브닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
-        "①[2026년 한국 증시 최종 폐장! 코스피 {{LIVE:kospi}}({{LIVE:kospi_chg}} · 연간 +22.9%) & 코스닥 {{LIVE:kosdaq}}({{LIVE:kosdaq_chg}}) 급등!] 개인 +1.14조 매집 vs 반도체 투톱 2%대 하락(중국 팹 2027 장비 허가 연내 미발표) · 1/4(월) 10시 새해 개장! · "
-        "②[일본 닛케이225 사상 첫 '61,060.46(+0.50%)' 6만 돌파 대납회 마감(연 +21%) & 미 API 원유 재고 '+850만 배럴' 폭증에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 급락!] 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) $5.51 급등 · 12/31 04:00 미 FOMC 의사록 초읽기! · "
-        "③[비트코인 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) '$48K' 바닥 딛고 6,500만 원대 반등!] 미 뉴욕 연방법원 '코인베이스·칼시 단일주식 무기한 선물' CFTC 승인 전격 제동(1/5 시한 · CFTC 항소 예고)! · "
-        "④[1/1(D-2) 비거주 1주택 전세대출 금지 대상 '6만 건·9조 3,000억' 확정(보증 80%➔70%) & HUG '든든전세주택' 900가구(서울 446가구) 오늘 모집 개시!] · "
-        "⑤[러-우 '1,400명' 전쟁 최대 포로 교환 개시(이달 3,400명) & 오늘 밤 48시간 신정 휴전 발효!] WP '이란 지하 드론·미사일 재건' · 펜타곤 '중국 대만 작전 가속' 경고!"
+        f"[12/31 모닝 · 당일 신규 {len(agendas)}건 실시간 팩트체크 브리핑] "
+        "①[초매파 12월 FOMC 의사록 쇼크: '2027년 2~3회 추가 인상·물가 정체 시 50bp 빅스텝 검토'!] 뉴욕 3대 지수 3연속 하락 · 다우 {{LIVE:dow}}({{LIVE:dow_chg}}) '50,000선 붕괴' · 국제 금 {{LIVE:gold}}({{LIVE:gold_chg}}) 약세 vs 구리 {{LIVE:copper}}({{LIVE:copper_chg}}) 강세! · "
+        "②[뉴욕증시·금 하락 속 비트코인 나홀로 {{LIVE:btc}}({{LIVE:btc_chg}} · {{LIVE:btc_usd}}) 디커플링 반등!] '$50K(6,650만원 저항선)' 턱밑 재도전 vs 2026년 연간 -44%·현물 ETF 첫 연간 순유출(-72억 달러) 마감권! · "
+        "③[엔비디아 {{LIVE:nvda}}({{LIVE:nvda_chg}}) 약세 vs 앤트로픽 {{LIVE:anthropic}}({{LIVE:anthropic_chg}})·TSMC 방어 & 오늘(12/31) 삼성·SK 중국 팹 미 장비 허가 만료 D-Day!] TSMC 2027년 NVDA 비중 53.4%➔45.6% 축소·구글 TPU 약진! · "
+        "④[트럼프-푸틴 40분 통화 '2027년 1월 아부다비 3자 평화협상 재개(윗코프·쿠슈너 참여)' 합의 & 이라크 친이란 민병대 2027/6/30 국가통제 통합 + 미 EIA 원유 재고 +496만 배럴 폭증에 WTI {{LIVE:wti}}({{LIVE:wti_chg}}) 하락!] · "
+        "⑤['강남 1호' 반포현대 재초환 174.8억(1인당 2.18억) 부과 확정 & 1~11월 수도권 주택 착공 '연간 목표(26.8만) 절반 미달' 공식화!] 내일(1/1) 부동산·생산적금융 ISA 대변화 D-1!"
     )
     token_map = build_live_token_map(market_data, extra_live)
     hydrated_exec = _replace_tokens_recursive(raw_exec_headline, token_map)
